@@ -1,0 +1,3070 @@
+{
+  "source": "eca-get-block-type queried across 9 categories",
+  "date": "2026-11-22",
+  "block_types": [
+    {
+      "category": "generic_api",
+      "type": "a",
+      "name": "action",
+      "description": "API action block. Statement block. extraState.X must be a valid configId or P1..Pn params will not exist.",
+      "fields": [
+        {
+          "key": "B",
+          "type": "string",
+          "description": "Label (auto-set from API)"
+        }
+      ],
+      "inputs": [],
+      "extraState": [
+        {
+          "key": "X",
+          "type": "number",
+          "description": "Required configId from eca-block-config-list. Missing or invalid X means no P1..Pn params."
+        },
+        {
+          "key": "T",
+          "type": "string",
+          "description": "API name. Fallback if config lookup fails."
+        },
+        {
+          "key": "L",
+          "type": "number[]",
+          "description": "Param order (1-based). -1 = newline."
+        },
+        {
+          "key": "O",
+          "type": "string[]",
+          "description": "Param operators. \"o\" = out, \"\" = in."
+        }
+      ],
+      "dynamicFieldsNote": "Out params create fields \"P{i+1}\".",
+      "dynamicInputsNote": "In params create value inputs \"P{i+1}\".",
+      "quickCreateNote": "Quick-create fills T/L/O only. X must already be valid.",
+      "example": {
+        "type": "a",
+        "extraState": {
+          "X": 51
+        },
+        "inputs": {
+          "P1": {
+            "block": {
+              "type": "ipi",
+              "fields": {
+                "V": 10
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "category": "generic_api",
+      "type": "e",
+      "name": "event",
+      "description": "Event block. Top-level. Params are out vars in fields \"Pn\". X must be a valid configId.",
+      "fields": [
+        {
+          "key": "B",
+          "type": "string",
+          "description": "Label (auto-set from API)"
+        }
+      ],
+      "inputs": [],
+      "extraState": [
+        {
+          "key": "X",
+          "type": "number",
+          "description": "Required configId from eca-block-config-list. Missing or invalid X means no P1..Pn fields."
+        },
+        {
+          "key": "T",
+          "type": "string",
+          "description": "Event API name, e.g. \"OnAwake\"; optional when X is set — Facade can fill from UGC row."
+        },
+        {
+          "key": "L",
+          "type": "number[]",
+          "description": "Param display order (1-based). -1 = newline."
+        },
+        {
+          "key": "O",
+          "type": "string[]",
+          "description": "Param operators (0-based); for events typically all \"o\" (OutVar)."
+        },
+        {
+          "key": "OT",
+          "type": "string|null",
+          "description": "OwnerType override (e.g. when disambiguating same event name); optional for quick-create."
+        }
+      ],
+      "dynamicFieldsNote": "Event params create fields \"P{i+1}\".",
+      "dynamicInputsNote": "Events do not create param value inputs.",
+      "quickCreateNote": "X is required. Omit T/L/O for Facade expansion. OT is optional.",
+      "example": {
+        "type": "e",
+        "extraState": {
+          "X": 135
+        }
+      }
+    },
+    {
+      "category": "generic_api",
+      "type": "v",
+      "name": "valuation",
+      "description": "API value block. Output block. extraState.X must be a valid configId or P1..Pn params will not exist.",
+      "fields": [
+        {
+          "key": "B",
+          "type": "string",
+          "description": "Label (auto-set from API)"
+        }
+      ],
+      "inputs": [],
+      "extraState": [
+        {
+          "key": "X",
+          "type": "number",
+          "description": "Required configId from eca-block-config-list. Missing or invalid X means no P1..Pn params."
+        },
+        {
+          "key": "T",
+          "type": "string",
+          "description": "API / variable ref name (e.g. from description); optional when X is set — Facade can fill from UGC row."
+        },
+        {
+          "key": "L",
+          "type": "number[]",
+          "description": "Param display order (1-based). -1 = newline. May be used to omit param."
+        },
+        {
+          "key": "O",
+          "type": "string[]",
+          "description": "Param operators (0-based, aligned with API param order). \"o\" = OutVar, \"\" = InVar."
+        }
+      ],
+      "dynamicFieldsNote": "Same as action.",
+      "dynamicInputsNote": "Same as action.",
+      "quickCreateNote": "Same as action. X is still required.",
+      "example": {
+        "type": "v",
+        "extraState": {
+          "X": 100
+        }
+      }
+    },
+    {
+      "category": "literals_constants",
+      "type": "ast",
+      "name": "animation_state",
+      "description": "Animation state literal / selector. Output block.",
+      "fields": [
+        {
+          "key": "HD",
+          "type": "string",
+          "description": "Controller file id."
+        },
+        {
+          "key": "E",
+          "type": "string",
+          "description": "State id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "ent",
+      "name": "this_entity",
+      "description": "Reference to \"this\" entity (self). Output block.",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "ipb",
+      "name": "input_boolean",
+      "description": "Boolean constant. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "\"T\"/\"F\". \"true\"/\"false\" also work."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "ipc",
+      "name": "input_color",
+      "description": "Color constant. Output block.",
+      "fields": [
+        {
+          "key": "CO",
+          "type": "string",
+          "description": "Picker value. Synced with CS."
+        },
+        {
+          "key": "CS",
+          "type": "string",
+          "description": "Hex string, e.g. \"#ff00ff\". Synced with CO."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "ipf",
+      "name": "input_float",
+      "description": "Float constant. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "number",
+          "description": "Float value"
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "ipi",
+      "name": "input_int",
+      "description": "Integer constant. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "number",
+          "description": "Integer value"
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "ipk",
+      "name": "input_localization_key",
+      "description": "Localization key literal. Output block.",
+      "fields": [],
+      "inputs": [
+        {
+          "key": "V1",
+          "connectionType": "value",
+          "description": "Localization key input."
+        },
+        {
+          "key": "V2",
+          "connectionType": "value",
+          "description": "Localization params array input."
+        }
+      ]
+    },
+    {
+      "category": "literals_constants",
+      "type": "ipn",
+      "name": "input_number",
+      "description": "Number constant (float). Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "number",
+          "description": "Number value"
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "ipt",
+      "name": "input_text",
+      "description": "String constant. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Text value"
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "ipv",
+      "name": "input_vector3",
+      "description": "Vector3 constant. Output block.",
+      "fields": [
+        {
+          "key": "V1",
+          "type": "number",
+          "description": "X component"
+        },
+        {
+          "key": "V2",
+          "type": "number",
+          "description": "Y component"
+        },
+        {
+          "key": "V3",
+          "type": "number",
+          "description": "Z component"
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "nul",
+      "name": "input_null",
+      "description": "Null value. Output block.",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pac",
+      "name": "pick_animation_clip_id",
+      "description": "Pick animation clip id. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Animation clip id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pal",
+      "name": "pick_animation_ctrl_id",
+      "description": "Pick animation controller id. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Animation controller id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "patl",
+      "name": "pick_atlas",
+      "description": "Pick animation atlas asset. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "AtlasID GIF GFile id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pcv",
+      "name": "pick_csv",
+      "description": "Pick CSV table asset. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "CSV GFile id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pef",
+      "name": "pick_effect",
+      "description": "Pick effect texture / present effect. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Effect resource id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pem",
+      "name": "pick_emote_skin",
+      "description": "Pick emote skin. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Emote skin resource id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "persona",
+      "name": "pick_persona_id",
+      "description": "Pick persona id. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Persona id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pet",
+      "name": "pick_effect_type",
+      "description": "Pick effect type enum / asset class. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Effect type token."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pfb",
+      "name": "pick_prefab",
+      "description": "Pick prefab asset. Output block.",
+      "fields": [
+        {
+          "key": "E",
+          "type": "string",
+          "description": "Prefab GFile id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pih",
+      "name": "pick_internal_hud",
+      "description": "Pick internal HUD type. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Internal HUD type id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pim",
+      "name": "pick_material_id",
+      "description": "Pick material id. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Material id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pin",
+      "name": "pick_icon",
+      "description": "Pick sprite / icon asset. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Icon / SpriteID GFile id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pk3",
+      "name": "pick_obj3d",
+      "description": "Pick 3D object resource. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Object3D GFile id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pkassett",
+      "name": "pick_registeredAsset",
+      "description": "Pick from registered asset table (generic). Output block.",
+      "fields": [
+        {
+          "key": "AssetTP",
+          "type": "string",
+          "description": "Asset type id."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "N",
+          "connectionType": "value",
+          "description": "Asset name/token."
+        }
+      ]
+    },
+    {
+      "category": "literals_constants",
+      "type": "pkbg",
+      "name": "pick_bag_id",
+      "description": "Pick bag / bag skin id. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Bag id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pkch",
+      "name": "pick_cloth_skin",
+      "description": "Pick cloth skin. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Cloth skin resource id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pkdc",
+      "name": "pick_dynamic_create_item",
+      "description": "Pick dynamic create item definition. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Dynamic item id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pke",
+      "name": "pick_entity",
+      "description": "Pick an entity by name.",
+      "fields": [
+        {
+          "key": "HD",
+          "type": "string",
+          "description": "Scene file id."
+        },
+        {
+          "key": "E",
+          "type": "string",
+          "description": "Entity id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pkh",
+      "name": "pick_hud",
+      "description": "Pick HUD layout asset. Output block.",
+      "fields": [
+        {
+          "key": "HD",
+          "type": "string",
+          "description": "HUD GFile id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pki",
+      "name": "pick_itemgoods",
+      "description": "Pick item goods id. Output block; extraState may carry entityType for typed ids.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Item goods id (GFile)."
+        }
+      ],
+      "inputs": [],
+      "extraState": [
+        {
+          "key": "entityType",
+          "type": "string",
+          "description": "Optional entity type label for picker context."
+        }
+      ]
+    },
+    {
+      "category": "literals_constants",
+      "type": "pkpskl",
+      "name": "pick_pet_skill_id",
+      "description": "Pick pet skill id. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Pet skill id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pks",
+      "name": "pick_scene_id",
+      "description": "Pick scene id. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Scene id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pkskl",
+      "name": "pick_skill_id",
+      "description": "Pick skill type id. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Skill type id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pkw",
+      "name": "pick_hudwidget",
+      "description": "Pick a HUD widget.",
+      "fields": [
+        {
+          "key": "T",
+          "type": "string",
+          "description": "Widget type. Usually \"any\" by default."
+        },
+        {
+          "key": "HD",
+          "type": "string",
+          "description": "HUD file id."
+        },
+        {
+          "key": "E",
+          "type": "string",
+          "description": "Widget id."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "HD",
+          "connectionType": "value",
+          "description": "CustomHud source."
+        }
+      ]
+    },
+    {
+      "category": "literals_constants",
+      "type": "pkws",
+      "name": "pick_weapon_skin",
+      "description": "Pick weapon skin. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Weapon skin resource id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pme",
+      "name": "pick_mesh_id",
+      "description": "Pick mesh id. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Mesh id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "ppd",
+      "name": "pick_player_data_id",
+      "description": "Pick player data id field. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "PlayerDataID value."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pperformance",
+      "name": "pick_performance",
+      "description": "Pick performance / timeline asset id. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Performance asset id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "ppt",
+      "name": "pick_particles_id",
+      "description": "Pick particles / VFX id. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Particles id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "psc",
+      "name": "pick_script",
+      "description": "Pick script asset. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Script GFile id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "psd",
+      "name": "pick_sound",
+      "description": "Pick a sound asset.",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "ptx",
+      "name": "pick_texture",
+      "description": "Pick texture asset. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Texture GFile id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pvs",
+      "name": "pick_vehicle_skin",
+      "description": "Pick vehicle skin. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Vehicle skin resource id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pwi",
+      "name": "pick_hudwidgetid",
+      "description": "Pick HUD widget by numeric/widget id. Output block.",
+      "fields": [
+        {
+          "key": "HD",
+          "type": "string",
+          "description": "HUD file id."
+        },
+        {
+          "key": "E",
+          "type": "string",
+          "description": "Widget id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "pxbt",
+      "name": "pick_xbt",
+      "description": "Pick XBT / behavior asset. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Behavior resource id."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "rrs",
+      "name": "raw_resource",
+      "description": "Raw resource id literal (weakly typed picker). Output block.",
+      "fields": [
+        {
+          "key": "C",
+          "type": "string",
+          "description": "Mode: \"\" = necessary, \"D\" = dynamic."
+        },
+        {
+          "key": "T",
+          "type": "string",
+          "description": "Resource type token."
+        },
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Resource id string."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "tyc",
+      "name": "componentid",
+      "description": "Component type literal / selector (outputs Type). Output block.",
+      "fields": [
+        {
+          "key": "T",
+          "type": "string",
+          "description": "Component type name (FieldTypeEditor, SerializeKeys.Type)."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "literals_constants",
+      "type": "tyi",
+      "name": "typeid",
+      "description": "ECA type literal / selector (outputs Type). Output block.",
+      "fields": [
+        {
+          "key": "T",
+          "type": "string",
+          "description": "Type name (FieldTypeEditor, SerializeKeys.Type)."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "operators",
+      "type": "n2s",
+      "name": "num_to_string",
+      "description": "Format number as string. Output block.",
+      "fields": [
+        {
+          "key": "TO",
+          "type": "string",
+          "description": "Format code: \"G\", \"F\", \"E\", \"N\", or \"P\"."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "V",
+          "connectionType": "value",
+          "description": "Numeric input."
+        },
+        {
+          "key": "RN",
+          "connectionType": "value",
+          "description": "Precision / extra number. Default is usually input_int(2)."
+        }
+      ],
+      "extraState": [
+        {
+          "key": "TO",
+          "type": "string",
+          "description": "Saved format code. May duplicate field TO."
+        }
+      ]
+    },
+    {
+      "category": "operators",
+      "type": "opa",
+      "name": "op_arith",
+      "description": "Arithmetic operator. Output block.",
+      "fields": [
+        {
+          "key": "O",
+          "type": "string",
+          "description": "Operator code, e.g. AD, SU, MU, DI, or MD."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "V1",
+          "connectionType": "value",
+          "description": "Left operand"
+        },
+        {
+          "key": "V2",
+          "connectionType": "value",
+          "description": "Right operand"
+        }
+      ]
+    },
+    {
+      "category": "operators",
+      "type": "opc",
+      "name": "op_compare",
+      "description": "Comparison operator. Output block.",
+      "fields": [
+        {
+          "key": "O",
+          "type": "string",
+          "description": "Operator code, e.g. EQ, NE, GT, GE, LT, or LE."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "V1",
+          "connectionType": "value",
+          "description": "Left operand"
+        },
+        {
+          "key": "V2",
+          "connectionType": "value",
+          "description": "Right operand"
+        }
+      ]
+    },
+    {
+      "category": "operators",
+      "type": "opl",
+      "name": "op_logic",
+      "description": "Logic operator. Output block.",
+      "fields": [
+        {
+          "key": "O",
+          "type": "string",
+          "description": "Operator code: AND or OR."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "V1",
+          "connectionType": "value",
+          "description": "Left operand"
+        },
+        {
+          "key": "V2",
+          "connectionType": "value",
+          "description": "Right operand"
+        }
+      ]
+    },
+    {
+      "category": "operators",
+      "type": "ops",
+      "name": "op_string",
+      "description": "String concatenation. Output block.",
+      "fields": [],
+      "inputs": [
+        {
+          "key": "P1",
+          "connectionType": "value",
+          "description": "Left operand"
+        },
+        {
+          "key": "P2",
+          "connectionType": "value",
+          "description": "Right operand"
+        }
+      ]
+    },
+    {
+      "category": "operators",
+      "type": "tya",
+      "name": "as_type",
+      "description": "Type cast helper. Output block.",
+      "fields": [
+        {
+          "key": "T",
+          "type": "string",
+          "description": "Target type."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "V",
+          "connectionType": "value",
+          "description": "Source value."
+        }
+      ]
+    },
+    {
+      "category": "operators",
+      "type": "v2g",
+      "name": "vector2_get",
+      "description": "Get vector2 X or Y component as float. Output block.",
+      "fields": [
+        {
+          "key": "P",
+          "type": "string",
+          "description": "Component X|Y dropdown (SerializeKeys.Property)."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "V",
+          "connectionType": "value",
+          "description": "Vector2 input (SerializeKeys.Value)."
+        }
+      ],
+      "extraState": [
+        {
+          "key": "P",
+          "type": "string",
+          "description": "Selected component X|Y."
+        }
+      ]
+    },
+    {
+      "category": "operators",
+      "type": "v2op",
+      "name": "vector2_operation",
+      "description": "Vector2 arithmetic operation.",
+      "fields": [
+        {
+          "key": "O",
+          "type": "string",
+          "description": "Vector operator."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "V1",
+          "connectionType": "value",
+          "description": "Left operand"
+        },
+        {
+          "key": "V2",
+          "connectionType": "value",
+          "description": "Right operand"
+        }
+      ],
+      "extraState": [
+        {
+          "key": "O",
+          "type": "string",
+          "description": "Operator. Also mirrored in field O."
+        }
+      ]
+    },
+    {
+      "category": "operators",
+      "type": "v2s",
+      "name": "vector2_set",
+      "description": "Mutate one axis of a Vector2 in-place (statement).",
+      "fields": [
+        {
+          "key": "P",
+          "type": "string",
+          "description": "Axis X|Y (SerializeKeys.Property)."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "I",
+          "connectionType": "value",
+          "description": "Target Vector2 (SerializeKeys.Item)."
+        },
+        {
+          "key": "V",
+          "connectionType": "value",
+          "description": "New float value (SerializeKeys.Value)."
+        }
+      ],
+      "extraState": [
+        {
+          "key": "P",
+          "type": "string",
+          "description": "Selected axis X|Y."
+        }
+      ]
+    },
+    {
+      "category": "operators",
+      "type": "v2sxy",
+      "name": "vector2_setxy",
+      "description": "Return a new Vector2 with one axis replaced (valuation). Same wiring as vector3_setxyz but for Vector2.",
+      "fields": [
+        {
+          "key": "P",
+          "type": "string",
+          "description": "Axis X|Y (SerializeKeys.Property)."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "I",
+          "connectionType": "value",
+          "description": "Base Vector2 (SerializeKeys.Item)."
+        },
+        {
+          "key": "V",
+          "connectionType": "value",
+          "description": "New component float (SerializeKeys.Value)."
+        }
+      ],
+      "extraState": [
+        {
+          "key": "P",
+          "type": "string",
+          "description": "Selected axis X|Y."
+        }
+      ]
+    },
+    {
+      "category": "operators",
+      "type": "v3g",
+      "name": "vector3_get",
+      "description": "Get vector3 component.",
+      "fields": [
+        {
+          "key": "P",
+          "type": "string",
+          "description": "Axis: X, Y, or Z."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "V",
+          "connectionType": "value",
+          "description": "Vector3 input"
+        }
+      ],
+      "extraState": [
+        {
+          "key": "P",
+          "type": "string",
+          "description": "Axis. Also mirrored in field P."
+        }
+      ]
+    },
+    {
+      "category": "operators",
+      "type": "v3op",
+      "name": "vector3_operation",
+      "description": "Vector3 arithmetic operation.",
+      "fields": [
+        {
+          "key": "O",
+          "type": "string",
+          "description": "Vector operator."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "V1",
+          "connectionType": "value",
+          "description": "Left operand"
+        },
+        {
+          "key": "V2",
+          "connectionType": "value",
+          "description": "Right operand"
+        }
+      ],
+      "extraState": [
+        {
+          "key": "O",
+          "type": "string",
+          "description": "Operator. Also mirrored in field O."
+        }
+      ]
+    },
+    {
+      "category": "operators",
+      "type": "v3s",
+      "name": "vector3_set",
+      "description": "Set vector3 component.",
+      "fields": [
+        {
+          "key": "P",
+          "type": "string",
+          "description": "Axis to write: X, Y, or Z."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "I",
+          "connectionType": "value",
+          "description": "Base Vector3."
+        },
+        {
+          "key": "V",
+          "connectionType": "value",
+          "description": "New float value."
+        }
+      ],
+      "extraState": [
+        {
+          "key": "P",
+          "type": "string",
+          "description": "Axis. Also mirrored in field P."
+        }
+      ]
+    },
+    {
+      "category": "operators",
+      "type": "v3sxyz",
+      "name": "vector3_setxyz",
+      "description": "Return a new Vector3 with one axis replaced by a float. Valuation / output block.",
+      "fields": [
+        {
+          "key": "P",
+          "type": "string",
+          "description": "Axis dropdown X|Y|Z (SerializeKeys.Property); persisted in extraState."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "I",
+          "connectionType": "value",
+          "description": "Base Vector3 (SerializeKeys.Item)."
+        },
+        {
+          "key": "V",
+          "connectionType": "value",
+          "description": "New component value (float, SerializeKeys.Value)."
+        }
+      ],
+      "extraState": [
+        {
+          "key": "P",
+          "type": "string",
+          "description": "Selected axis X|Y|Z."
+        }
+      ]
+    },
+    {
+      "category": "control_flow",
+      "type": "ife",
+      "name": "ctrl_ifelse",
+      "description": "Legacy if/elseif/else (single condition with dropdown). Typically not created new.",
+      "fields": [
+        {
+          "key": "T",
+          "type": "string",
+          "description": "\"if\", \"elseif\", or \"else\"."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "C",
+          "connectionType": "value",
+          "description": "Condition"
+        },
+        {
+          "key": "D",
+          "connectionType": "statement",
+          "description": "Code body"
+        }
+      ]
+    },
+    {
+      "category": "control_flow",
+      "type": "ife1",
+      "name": "ctrl_ifelse1",
+      "description": "If/elseif/else block. ",
+      "fields": [],
+      "inputs": [
+        {
+          "key": "if",
+          "serializeKey": "C",
+          "connectionType": "value",
+          "description": "If condition (bool)"
+        },
+        {
+          "key": "do",
+          "serializeKey": "D",
+          "connectionType": "statement",
+          "description": "If body"
+        },
+        {
+          "key": "elseif_{id}",
+          "serializeKey": "C_{id}",
+          "connectionType": "value",
+          "isDynamic": true,
+          "description": "Elseif condition (bool)"
+        },
+        {
+          "key": "do_{id}",
+          "serializeKey": "D_{id}",
+          "connectionType": "statement",
+          "isDynamic": true,
+          "description": "Elseif body"
+        },
+        {
+          "key": "else_do",
+          "serializeKey": "D_else",
+          "connectionType": "statement",
+          "isDynamic": true,
+          "description": "Else body"
+        }
+      ],
+      "extraState": [
+        {
+          "key": "X",
+          "type": "number",
+          "description": "Condition count. 1=if, 2=if+else, 3+=if+elseif+else."
+        },
+        {
+          "key": "CIDS",
+          "type": "number[]",
+          "description": "Elseif ids. Example: [10,3]."
+        }
+      ],
+      "dynamicInputsNote": "CIDS controls dynamic elseif inputs. X=1: if. X=2: if+else. X>=3: if+elseif+else.",
+      "example": {
+        "type": "ife1",
+        "extraState": {
+          "X": 3,
+          "CIDS": [
+            1
+          ]
+        },
+        "inputs": {
+          "if": {
+            "block": {
+              "type": "ipb",
+              "fields": {
+                "V": true
+              }
+            }
+          },
+          "do": {
+            "block": {
+              "type": "a",
+              "extraState": {
+                "X": 1
+              }
+            }
+          },
+          "elseif_1": {
+            "block": {
+              "type": "ipb",
+              "fields": {
+                "V": true
+              }
+            }
+          },
+          "do_1": {
+            "block": {
+              "type": "a",
+              "extraState": {
+                "X": 2
+              }
+            }
+          },
+          "else_do": {
+            "block": {
+              "type": "a",
+              "extraState": {
+                "X": 3
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "category": "control_flow",
+      "type": "lpb",
+      "name": "loop_break",
+      "description": "Break statement.",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "control_flow",
+      "type": "lpc",
+      "name": "loop_continue",
+      "description": "Continue statement.",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "control_flow",
+      "type": "lpe",
+      "name": "loop_foreach",
+      "description": "For-each loop. Element var in field \"I\" (FieldVardef).",
+      "fields": [
+        {
+          "key": "I",
+          "type": "FieldVardef",
+          "description": "out Element value variable"
+        },
+        {
+          "key": "X",
+          "type": "FieldVardef",
+          "description": "out Element key variable"
+        }
+      ],
+      "inputs": [
+        {
+          "key": "RN",
+          "connectionType": "value",
+          "description": "List or Map to iterate"
+        },
+        {
+          "key": "D",
+          "connectionType": "statement",
+          "description": "Loop body"
+        }
+      ]
+    },
+    {
+      "category": "control_flow",
+      "type": "lpi",
+      "name": "loop_forindex",
+      "description": "For-index loop. Loop var in field \"X\" (FieldVardef).",
+      "fields": [
+        {
+          "key": "X",
+          "type": "FieldVardef",
+          "description": "Loop variable (e.g. \"i\")"
+        }
+      ],
+      "inputs": [
+        {
+          "key": "FR",
+          "connectionType": "value",
+          "description": "From value (number)"
+        },
+        {
+          "key": "TO",
+          "connectionType": "value",
+          "description": "To value (number)"
+        },
+        {
+          "key": "ST",
+          "connectionType": "value",
+          "description": "Step value (number)"
+        },
+        {
+          "key": "D",
+          "connectionType": "statement",
+          "description": "Loop body"
+        }
+      ]
+    },
+    {
+      "category": "control_flow",
+      "type": "lpw",
+      "name": "loop_while",
+      "description": "While loop. Condition in \"C\", code in \"D\".",
+      "fields": [],
+      "inputs": [
+        {
+          "key": "C",
+          "connectionType": "value",
+          "description": "Loop condition (bool)"
+        },
+        {
+          "key": "D",
+          "connectionType": "statement",
+          "description": "Loop body"
+        }
+      ]
+    },
+    {
+      "category": "variables",
+      "type": "grg",
+      "name": "graphvar_get",
+      "description": "Get a graph variable value. Output block.",
+      "fields": [
+        {
+          "key": "VR",
+          "type": "string",
+          "description": "Graph variable ref."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "variables",
+      "type": "grs",
+      "name": "graphvar_set",
+      "description": "Set a graph variable. Statement block.",
+      "fields": [
+        {
+          "key": "VR",
+          "type": "string",
+          "description": "Graph variable ref."
+        },
+        {
+          "key": "O",
+          "type": "string",
+          "description": "Operator code, e.g. UK, AD, SU, MU, or DI."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "V",
+          "connectionType": "value",
+          "description": "Value to set"
+        }
+      ]
+    },
+    {
+      "category": "variables",
+      "type": "lcd",
+      "name": "localvar_def",
+      "description": "Define a local variable. Statement block. Scope is the following next-chain.",
+      "fields": [
+        {
+          "key": "VD",
+          "type": "object",
+          "description": "{name, type?}. Local var definition. Ref id = blockId + \"VD\"."
+        },
+        {
+          "key": "T",
+          "type": "string",
+          "description": "Variable type. \"$Auto\" = infer from input."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "V",
+          "connectionType": "value",
+          "description": "Initial value"
+        }
+      ],
+      "example": {
+        "type": "lcd",
+        "fields": {
+          "VD": {
+            "name": "myVar",
+            "type": "number"
+          },
+          "T": "number"
+        }
+      }
+    },
+    {
+      "category": "variables",
+      "type": "lcg",
+      "name": "localvar_get",
+      "description": "Get a local variable. Output block. The variable must exist in scope.",
+      "fields": [
+        {
+          "key": "VR",
+          "type": "string",
+          "description": "Variable name."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "variables",
+      "type": "lcs",
+      "name": "localvar_set",
+      "description": "Set a local variable. Statement block. The variable must exist in scope.",
+      "fields": [
+        {
+          "key": "VR",
+          "type": "string",
+          "description": "Variable name."
+        },
+        {
+          "key": "O",
+          "type": "string",
+          "description": "Operator code, e.g. UK or AD."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "V",
+          "connectionType": "value",
+          "description": "Value to assign"
+        }
+      ]
+    },
+    {
+      "category": "functions",
+      "type": "exa",
+      "name": "extern_call_action",
+      "description": "Call an external graph action. Statement block. Unbound DTO may return extraState: {}.",
+      "fields": [
+        {
+          "key": "T",
+          "type": "string",
+          "description": "\"W\" = wait, \"S\" = start."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "H",
+          "connectionType": "value",
+          "description": "Target entity."
+        }
+      ],
+      "extraState": [
+        {
+          "key": "(binding)",
+          "type": "object",
+          "description": "Resolved binding. May be {} if unbound."
+        }
+      ]
+    },
+    {
+      "category": "functions",
+      "type": "exg",
+      "name": "externvar_get",
+      "description": "Read an external graph variable. Output block.",
+      "fields": [
+        {
+          "key": "G",
+          "type": "string",
+          "description": "Graph id."
+        },
+        {
+          "key": "VI",
+          "type": "string",
+          "description": "Variable id."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "H",
+          "connectionType": "value",
+          "description": "Target entity."
+        }
+      ]
+    },
+    {
+      "category": "functions",
+      "type": "exs",
+      "name": "externvar_set",
+      "description": "Write an external graph variable. Statement block.",
+      "fields": [
+        {
+          "key": "G",
+          "type": "string",
+          "description": "Graph id."
+        },
+        {
+          "key": "VI",
+          "type": "string",
+          "description": "Variable id."
+        },
+        {
+          "key": "O",
+          "type": "string",
+          "description": "Operator code, e.g. UK, AD, SU, MU, or DI."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "H",
+          "connectionType": "value",
+          "description": "Target entity."
+        },
+        {
+          "key": "V",
+          "connectionType": "value",
+          "description": "Value to assign."
+        }
+      ]
+    },
+    {
+      "category": "functions",
+      "type": "exv",
+      "name": "extern_call_value",
+      "description": "Call an external graph valuation. Output block. Unbound DTO may return extraState: {}.",
+      "fields": [],
+      "inputs": [
+        {
+          "key": "H",
+          "connectionType": "value",
+          "description": "Target entity."
+        }
+      ],
+      "extraState": [
+        {
+          "key": "(binding)",
+          "type": "object",
+          "description": "Resolved binding. May be {} if unbound."
+        }
+      ]
+    },
+    {
+      "category": "functions",
+      "type": "fca",
+      "name": "function_call_action",
+      "description": "Calls a user-defined action function. Statement block.",
+      "fields": [
+        {
+          "key": "T",
+          "type": "string",
+          "description": "\"W\" = wait, \"S\" = start."
+        }
+      ],
+      "inputs": [],
+      "extraState": [
+        {
+          "key": "id",
+          "type": "string",
+          "description": "Definition block id"
+        },
+        {
+          "key": "name",
+          "type": "string",
+          "description": "Function name"
+        },
+        {
+          "key": "params",
+          "type": "ArgumentDefine[]",
+          "description": "Array of {id, name, type, isOut?}"
+        }
+      ],
+      "dynamicFieldsNote": "Each out param creates a FieldVardef field keyed by arg.id.",
+      "dynamicInputsNote": "Each non-out param creates a value input keyed by arg.id.",
+      "quickCreateNote": "Pass id or name. params/tooltip can be omitted and will be resolved. returnType:null may appear in DTO and can be ignored.",
+      "example": {
+        "type": "fca",
+        "extraState": {
+          "name": "MyFunc"
+        }
+      }
+    },
+    {
+      "category": "functions",
+      "type": "fcv",
+      "name": "function_call_value",
+      "description": "Calls a user-defined valuation function. Output block.",
+      "fields": [],
+      "inputs": [],
+      "extraState": [
+        {
+          "key": "id",
+          "type": "string",
+          "description": "Definition block id"
+        },
+        {
+          "key": "name",
+          "type": "string",
+          "description": "Function name"
+        },
+        {
+          "key": "params",
+          "type": "ArgumentDefine[]",
+          "description": "Array of {id, name, type, isOut?}"
+        },
+        {
+          "key": "returnType",
+          "type": "string",
+          "description": "Return type"
+        }
+      ],
+      "dynamicFieldsNote": "Same as fca.",
+      "dynamicInputsNote": "Same as fca.",
+      "quickCreateNote": "Same as fca. returnType is must have (you may use empty string)",
+      "example": {
+        "type": "fcv",
+        "extraState": {
+          "name": "MyFunc",
+          "returnType": "number"
+        }
+      }
+    },
+    {
+      "category": "functions",
+      "type": "fna",
+      "name": "function_definition_action",
+      "description": "Action function definition. Top-level block. Body uses statement input \"D\".",
+      "fields": [
+        {
+          "key": "N",
+          "type": "string",
+          "description": "Function name"
+        }
+      ],
+      "inputs": [
+        {
+          "key": "D",
+          "connectionType": "statement",
+          "description": "Code body (statement input)"
+        }
+      ],
+      "extraState": [
+        {
+          "key": "(array)",
+          "type": "ArgumentDefine[]",
+          "description": "Array of {id, name, type, isOut?}. Each item also creates a field keyed by id."
+        }
+      ],
+      "dynamicFieldsNote": "Each param in extraState creates a field.",
+      "dynamicInputsNote": "Body uses statement input \"D\".",
+      "example": {
+        "type": "fna",
+        "fields": {
+          "N": "MyFunc"
+        },
+        "extraState": [
+          {
+            "id": "_arg0001",
+            "isOut": false,
+            "name": "param1",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "category": "functions",
+      "type": "fnr",
+      "name": "function_return",
+      "description": "Return statement inside a function. Statement block.",
+      "fields": [],
+      "inputs": [
+        {
+          "key": "R",
+          "connectionType": "value",
+          "description": "Return value (absent when void)"
+        }
+      ],
+      "extraState": [
+        {
+          "key": "rt",
+          "type": "string|null",
+          "description": "Return type, null for void"
+        }
+      ]
+    },
+    {
+      "category": "functions",
+      "type": "fnv",
+      "name": "function_definition_valuation",
+      "description": "Value function definition. Top-level block. Body uses statement input \"D\".",
+      "fields": [
+        {
+          "key": "N",
+          "type": "string",
+          "description": "Function name"
+        },
+        {
+          "key": "R",
+          "type": "string",
+          "description": "Return type label"
+        }
+      ],
+      "inputs": [
+        {
+          "key": "D",
+          "connectionType": "statement",
+          "description": "Code body (statement input)"
+        }
+      ],
+      "extraState": [
+        {
+          "key": "(array)",
+          "type": "ArgumentDefine[]",
+          "description": "Same as fna."
+        }
+      ],
+      "dynamicFieldsNote": "Same as fna.",
+      "dynamicInputsNote": "Body uses statement input \"D\"."
+    },
+    {
+      "category": "entity_properties",
+      "type": "glg",
+      "name": "globalvar_get",
+      "description": "Read global (module) property. Output block.",
+      "fields": [
+        {
+          "key": "P",
+          "type": "string",
+          "description": "Global property token in the form \"PropertyName:ComponentName\" (property first, then owning module/type, colon-separated). Same order as property_get; the reverse of the facade dot form."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "entity_properties",
+      "type": "gls",
+      "name": "globalvar_set",
+      "description": "Write global (module) property. Statement block.",
+      "fields": [
+        {
+          "key": "P",
+          "type": "string",
+          "description": "Global property token in the form \"PropertyName:ComponentName\" (property first, then owning module/type, colon-separated). Same order as property_set; the reverse of the facade dot form."
+        },
+        {
+          "key": "O",
+          "type": "string",
+          "description": "Operator code, e.g. UK, AD, SU, MU, or DI."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "V",
+          "connectionType": "value",
+          "description": "Value to assign."
+        }
+      ]
+    },
+    {
+      "category": "entity_properties",
+      "type": "gpi",
+      "name": "get_property_id",
+      "description": "Property-id picker. Output block.",
+      "fields": [
+        {
+          "key": "T",
+          "type": "string",
+          "description": "Owner type."
+        },
+        {
+          "key": "P",
+          "type": "string",
+          "description": "Property token in the form \"PropertyName:ComponentName\" (property first, then owning component/type, colon-separated)."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "entity_properties",
+      "type": "p",
+      "name": "propertyref",
+      "description": "Internal property reference block. Rarely created by hand.",
+      "fields": [
+        {
+          "key": "P",
+          "type": "string",
+          "description": "Property token."
+        }
+      ],
+      "inputs": [],
+      "extraState": [
+        {
+          "key": "(number)",
+          "type": "number",
+          "description": "Mode enum. Seen values: 2 = formula, 3 = tween."
+        }
+      ]
+    },
+    {
+      "category": "entity_properties",
+      "type": "prg",
+      "name": "property_get",
+      "description": "Read component property on an entity. Output block.",
+      "fields": [
+        {
+          "key": "P",
+          "type": "string",
+          "description": "Property token in the form \"PropertyName:ComponentName\" (property first, then owning component/type, colon-separated; e.g. \"IsMovementLocked:SpawnBox\"). This is the graph order — the REVERSE of the facade's ecaProps.ComponentName.PropertyName dot form used by asset-entity-update."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "H",
+          "connectionType": "value",
+          "description": "Target entity (typed component / this)."
+        }
+      ],
+      "extraState": [
+        {
+          "key": "X",
+          "type": "number",
+          "description": "Chain depth. X > 1 adds P2..P{X}."
+        },
+        {
+          "key": "T",
+          "type": "string",
+          "description": "Resolved type context."
+        }
+      ],
+      "dynamicFieldsNote": "When X > 1, extra path fields \"P2\"..\"P{X}\" are serialized."
+    },
+    {
+      "category": "entity_properties",
+      "type": "prs",
+      "name": "property_set",
+      "description": "Write component property on an entity. Statement block.",
+      "fields": [
+        {
+          "key": "P",
+          "type": "string",
+          "description": "Property token in the form \"PropertyName:ComponentName\" (property first, then owning component/type, colon-separated; e.g. \"IsMovementLocked:SpawnBox\"). This is the graph order — the REVERSE of the facade's ecaProps.ComponentName.PropertyName dot form used by asset-entity-update."
+        },
+        {
+          "key": "O",
+          "type": "string",
+          "description": "Operator code, e.g. UK, AD, SU, MU, or DI."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "H",
+          "connectionType": "value",
+          "description": "Target entity (typed component)."
+        },
+        {
+          "key": "V",
+          "connectionType": "value",
+          "description": "Value to assign."
+        }
+      ]
+    },
+    {
+      "category": "collections",
+      "type": "lia",
+      "name": "list_append",
+      "description": "Append a value to a list. Statement block.",
+      "fields": [],
+      "inputs": [
+        {
+          "key": "H",
+          "connectionType": "value",
+          "description": "Target list."
+        },
+        {
+          "key": "V",
+          "connectionType": "value",
+          "description": "Element to append."
+        }
+      ]
+    },
+    {
+      "category": "collections",
+      "type": "lic",
+      "name": "list_create",
+      "description": "Create a list with N static items. ",
+      "fields": [
+        {
+          "key": "T",
+          "type": "string",
+          "description": "Element type. Usually \"any\"."
+        }
+      ],
+      "inputs": [],
+      "extraState": [
+        {
+          "key": "X",
+          "type": "number",
+          "description": "Item count, cannot be greator than 100."
+        }
+      ],
+      "dynamicInputsNote": "Creates value inputs \"I0\"..\"I{X-1}\"."
+    },
+    {
+      "category": "collections",
+      "type": "lid",
+      "name": "list_dictionary",
+      "description": "Create a dictionary with N key-value pairs.",
+      "fields": [
+        {
+          "key": "T1",
+          "type": "string",
+          "description": "Key type. Usually \"any\"."
+        },
+        {
+          "key": "T2",
+          "type": "string",
+          "description": "Value type. Usually \"any\"."
+        }
+      ],
+      "inputs": [],
+      "extraState": [
+        {
+          "key": "X",
+          "type": "number",
+          "description": "Pair count"
+        }
+      ],
+      "dynamicInputsNote": "Creates key inputs \"K0\"..\"K{X-1}\" and value inputs \"V0\"..\"V{X-1}\"."
+    },
+    {
+      "category": "collections",
+      "type": "lig",
+      "name": "list_get",
+      "description": "Read a list or map element. Output block.",
+      "fields": [],
+      "inputs": [
+        {
+          "key": "H",
+          "connectionType": "value",
+          "description": "List or map."
+        },
+        {
+          "key": "X",
+          "connectionType": "value",
+          "description": "Index (int) or key."
+        }
+      ]
+    },
+    {
+      "category": "collections",
+      "type": "lii",
+      "name": "list_insert",
+      "description": "Insert a value into a list at index. Statement block.",
+      "fields": [],
+      "inputs": [
+        {
+          "key": "H",
+          "connectionType": "value",
+          "description": "Target list."
+        },
+        {
+          "key": "V",
+          "connectionType": "value",
+          "description": "Value to insert."
+        },
+        {
+          "key": "X",
+          "connectionType": "value",
+          "description": "Insert position (int)."
+        }
+      ]
+    },
+    {
+      "category": "collections",
+      "type": "lis",
+      "name": "list_set",
+      "description": "Write a list or map element. Statement block.",
+      "fields": [],
+      "inputs": [
+        {
+          "key": "H",
+          "connectionType": "value",
+          "description": "List or map."
+        },
+        {
+          "key": "X",
+          "connectionType": "value",
+          "description": "Index (int) or key."
+        },
+        {
+          "key": "V",
+          "connectionType": "value",
+          "description": "Value to store."
+        }
+      ]
+    },
+    {
+      "category": "collections",
+      "type": "tuc",
+      "name": "tuple_create",
+      "description": "Create a tuple with N items.",
+      "fields": [
+        {
+          "key": "T",
+          "type": "string",
+          "description": "Tuple type id/name."
+        }
+      ],
+      "inputs": [],
+      "extraState": [
+        {
+          "key": "X",
+          "type": "number",
+          "description": "Item count"
+        }
+      ],
+      "dynamicFieldsNote": "Creates selector fields \"K0\"..\"K{X-1}\".",
+      "dynamicInputsNote": "Creates value inputs \"V0\"..\"V{X-1}\"."
+    },
+    {
+      "category": "collections",
+      "type": "tug",
+      "name": "tuple_get",
+      "description": "Read a field from a tuple value. Output block.",
+      "fields": [
+        {
+          "key": "P",
+          "type": "string",
+          "description": "Tuple member selector (FieldProperty tuple_get)."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "H",
+          "connectionType": "value",
+          "description": "Tuple value input."
+        }
+      ],
+      "extraState": [
+        {
+          "key": "X",
+          "type": "number",
+          "description": "Chain depth. X > 1 adds P2..P{X}."
+        },
+        {
+          "key": "T",
+          "type": "string",
+          "description": "Resolved type context."
+        }
+      ],
+      "dynamicFieldsNote": "When X > 1, extra path fields \"P2\"..\"P{X}\" are serialized."
+    },
+    {
+      "category": "collections",
+      "type": "tus",
+      "name": "tuple_set",
+      "description": "Write a tuple field with operator. Statement block.",
+      "fields": [
+        {
+          "key": "P",
+          "type": "string",
+          "description": "Tuple member path (FieldProperty tuple_set)."
+        },
+        {
+          "key": "O",
+          "type": "string",
+          "description": "Operator code, e.g. UK, AD, SU, MU, or DI."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "H",
+          "connectionType": "value",
+          "description": "Tuple value."
+        },
+        {
+          "key": "V",
+          "connectionType": "value",
+          "description": "New field value."
+        }
+      ]
+    },
+    {
+      "category": "misc",
+      "type": "chd",
+      "name": "create_hud_deprecated",
+      "description": "Deprecated HUD creation helper; do not use in new graphs.",
+      "fields": [
+        {
+          "key": "E",
+          "type": "FieldVardef",
+          "description": "Created CustomHud local var."
+        },
+        {
+          "key": "HD",
+          "type": "string",
+          "description": "HUD asset id."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "PL",
+          "connectionType": "value",
+          "description": "Owner player."
+        }
+      ]
+    },
+    {
+      "category": "misc",
+      "type": "dsms",
+      "name": "data_storage_integrate",
+      "description": "Integrated data storage action block. Dimension dropdowns resolve to a concrete API action, then render that API's params.",
+      "fields": [
+        {
+          "key": "D1",
+          "type": "string",
+          "description": "Storage type dimension: DataStore, Leaderboard, or Accumulation."
+        },
+        {
+          "key": "D2",
+          "type": "string",
+          "description": "Operation dimension, e.g. ReadValue, WriteValue, DeleteValue, or BatchReadValue."
+        },
+        {
+          "key": "D3",
+          "type": "string",
+          "description": "Workshop-code dimension: Yes or No."
+        },
+        {
+          "key": "vReadCache",
+          "type": "string",
+          "description": "Optional dimension for read cache: true or false."
+        },
+        {
+          "key": "vWriteMode",
+          "type": "string",
+          "description": "Optional dimension for write mode: Blocking or Async."
+        },
+        {
+          "key": "vDeleteBy",
+          "type": "string",
+          "description": "Optional dimension for delete mode: Key or Order."
+        },
+        {
+          "key": "vReadBy",
+          "type": "string",
+          "description": "Optional dimension for read mode: Key or Range."
+        },
+        {
+          "key": "B",
+          "type": "string",
+          "description": "Resolved API title label."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "P{i}",
+          "connectionType": "value",
+          "isDynamic": true,
+          "description": "Resolved API input param."
+        }
+      ],
+      "extraState": [
+        {
+          "key": "DIM",
+          "type": "object",
+          "description": "Resolved dimension values: {d1,d2,d3,vReadCache?,vWriteMode?,vDeleteBy?,vReadBy?}."
+        },
+        {
+          "key": "X",
+          "type": "number",
+          "description": "Resolved graph element config id. 0 means unresolved."
+        },
+        {
+          "key": "T",
+          "type": "string",
+          "description": "Resolved API action ref. Empty string means unresolved."
+        },
+        {
+          "key": "L",
+          "type": "number[]|null",
+          "description": "Resolved param order. -1 entries are visual newlines."
+        },
+        {
+          "key": "O",
+          "type": "string[]",
+          "description": "Resolved param operators. \"o\" = out, \"\" = in."
+        }
+      ],
+      "dynamicFieldsNote": "Out params create fields \"P{i}\". Dimension dropdown availability depends on D1/D2.",
+      "dynamicInputsNote": "In params create value inputs \"P{i}\" after a full dimension selection resolves to an API.",
+      "quickCreateNote": "Set DIM (or matching D1/D2/D3 fields) to a complete rule; X/T/L/O are normally resolved from the dimensions.",
+      "example": {
+        "type": "dsms",
+        "fields": {
+          "D1": "DataStore",
+          "D2": "ReadValue",
+          "vReadCache": "true",
+          "D3": "No"
+        },
+        "extraState": {
+          "DIM": {
+            "d1": "DataStore",
+            "d2": "ReadValue",
+            "vReadCache": "true",
+            "d3": "No"
+          },
+          "X": 791,
+          "T": "ReadDBSheetValue_V2"
+        }
+      }
+    },
+    {
+      "category": "misc",
+      "type": "fnc",
+      "name": "function_mutator_container",
+      "description": "Blockly mutator UI container for function signatures (do not serialize manually).",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "fnp",
+      "name": "function_mutator_parameter",
+      "description": "Blockly mutator parameter row for function definitions (do not serialize manually).",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "fnxbta",
+      "name": "function_xbt_action",
+      "description": "XBT-specific action function wrapper (internal toolbox). Statement / definition variant.",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "fnxbtc",
+      "name": "function_xbt_condition",
+      "description": "XBT-specific condition / branch helper (internal toolbox). Valuation variant.",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "hbe",
+      "name": "hud_buttonevent",
+      "description": "UI button callback event.",
+      "fields": [
+        {
+          "key": "N",
+          "type": "string",
+          "description": "Callback name."
+        },
+        {
+          "key": "H",
+          "type": "vardef",
+          "description": "this ref: { name, type: \"HudButtonWidget\" }"
+        }
+      ],
+      "inputs": [],
+      "extraState": [
+        {
+          "key": "X",
+          "type": "number",
+          "description": "configId: 135=OnClick, 423=OnPress, 425=OnRelease, 427=OnDoubleClick"
+        },
+        {
+          "key": "T",
+          "type": "string",
+          "description": "Event ref name matching eventName (e.g. \"OnClick\", \"OnPress\")"
+        },
+        {
+          "key": "OT",
+          "type": "string",
+          "description": "Always \"HudButtonWidget\""
+        },
+        {
+          "key": "L",
+          "type": "number[]",
+          "description": "Param indices to display (1-based)"
+        },
+        {
+          "key": "O",
+          "type": "string[]",
+          "description": "Param operators — \"o\" = OutVar"
+        }
+      ],
+      "dynamicFieldsNote": "P{n} fields come from extraState.L. All params are out vars.",
+      "dynamicInputsNote": "Body uses the next connection."
+    },
+    {
+      "category": "misc",
+      "type": "hje",
+      "name": "hud_joystickevent",
+      "description": "UI joystick callback event. OnMove carries an extra Vector2 (direction * strength).",
+      "fields": [
+        {
+          "key": "N",
+          "type": "string",
+          "description": "Callback name."
+        },
+        {
+          "key": "H",
+          "type": "vardef",
+          "description": "this ref: { name, type: \"HudJoystick\" }"
+        }
+      ],
+      "inputs": [],
+      "extraState": [
+        {
+          "key": "X",
+          "type": "number",
+          "description": "configId of the joystick callback event row"
+        },
+        {
+          "key": "T",
+          "type": "string",
+          "description": "Event ref name matching eventName (\"OnPressed\", \"OnReleased\", \"OnMove\")"
+        },
+        {
+          "key": "OT",
+          "type": "string",
+          "description": "Always \"HudJoystick\""
+        },
+        {
+          "key": "L",
+          "type": "number[]",
+          "description": "Param indices to display (1-based)"
+        },
+        {
+          "key": "O",
+          "type": "string[]",
+          "description": "Param operators — \"o\" = OutVar"
+        }
+      ],
+      "dynamicFieldsNote": "P{n} fields come from extraState.L. OnMove has an extra Vector2 param. All params are out vars.",
+      "dynamicInputsNote": "Body uses the next connection."
+    },
+    {
+      "category": "misc",
+      "type": "ie",
+      "name": "input_e",
+      "description": "Euler / rotation-style literal helper. Output block.",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "ipbz",
+      "name": "input_bezier",
+      "description": "Bezier curve control / literal block. Output block.",
+      "fields": [
+        {
+          "key": "BZ",
+          "type": "string",
+          "description": "Serialized bezier curve payload."
+        },
+        {
+          "key": "BezierText",
+          "type": "string",
+          "description": "Preset label shown next to the curve editor."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "ipcm",
+      "name": "input_comments",
+      "description": "Comment-only statement (documentation). Statement block.",
+      "fields": [],
+      "inputs": [
+        {
+          "key": "V",
+          "connectionType": "value",
+          "description": "Comment content. Usually an input_textarea shadow."
+        }
+      ]
+    },
+    {
+      "category": "misc",
+      "type": "ipe",
+      "name": "input_enum",
+      "description": "Enum value dropdown. Output block.",
+      "fields": [
+        {
+          "key": "I",
+          "type": "string",
+          "description": "Selected enum item name (SerializeKeys.Item)"
+        },
+        {
+          "key": "B",
+          "type": "string",
+          "description": "Label (auto-set from enum type; removed when shadow)"
+        }
+      ],
+      "inputs": [],
+      "extraState": [
+        {
+          "key": "(string)",
+          "type": "string",
+          "description": "Enum type id from ECA type definitions"
+        }
+      ]
+    },
+    {
+      "category": "misc",
+      "type": "ipp",
+      "name": "input_intplus",
+      "description": "Non-negative integer literal (shadow for indices). Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "number",
+          "description": "Integer ≥ 0."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "ipta",
+      "name": "input_textarea",
+      "description": "Multi-line text literal. Output block.",
+      "fields": [
+        {
+          "key": "V",
+          "type": "string",
+          "description": "Text content."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "iptag",
+      "name": "input_tag",
+      "description": "Entity tag literal or picker. Output block.",
+      "fields": [
+        {
+          "key": "P2",
+          "type": "string",
+          "description": "Tag value."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "ipv2",
+      "name": "input_vector2",
+      "description": "Vector2 literal. Output block.",
+      "fields": [
+        {
+          "key": "V1",
+          "type": "number",
+          "description": "X component."
+        },
+        {
+          "key": "V2",
+          "type": "number",
+          "description": "Y component."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "kye",
+      "name": "key_enum",
+      "description": "Enum key literal for maps/dictionaries. Output block.",
+      "fields": [
+        {
+          "key": "I",
+          "type": "string",
+          "description": "Selected localization / key item."
+        }
+      ],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "pi",
+      "name": "input_pi",
+      "description": "Legacy π constant input; prefer documented literal blocks where available. Output block.",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "print",
+      "name": "print_info",
+      "description": "Log PrintString / PrintWarning / PrintError to editor log. Statement block.",
+      "fields": [
+        {
+          "key": "T",
+          "type": "string",
+          "description": "Log kind: PrintString, PrintWarning, or PrintError."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "V",
+          "connectionType": "value",
+          "description": "Payload (Object-typed value input)."
+        }
+      ]
+    },
+    {
+      "category": "misc",
+      "type": "rst",
+      "name": "read_statistic",
+      "description": "Read persisted statistic value. Statement or valuation depending on binding.",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "rst2",
+      "name": "read_statistic_v2",
+      "description": "Read statistic (v2 API). Prefer over legacy read when available.",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "rst3",
+      "name": "read_statistic_err",
+      "description": "Read statistic error channel (legacy).",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "scl",
+      "name": "sheet_column",
+      "description": "Sheet column descriptor access. Valuation block.",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "sdc",
+      "name": "sheet_data_client",
+      "description": "Read sheet row / cell (client sheet). Valuation block.",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "sdt",
+      "name": "sheet_data",
+      "description": "Read sheet row / cell (server sheet). Valuation block; consult sheet tools for keys.",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "slr",
+      "name": "signal_receive",
+      "description": "Custom event receive block. Top-level hat block. Params are out vars in fields \"Pn\".",
+      "fields": [],
+      "inputs": [],
+      "extraState": [
+        {
+          "key": "X",
+          "type": "number",
+          "description": "Always 0 for custom events"
+        },
+        {
+          "key": "T",
+          "type": "string",
+          "description": "Event key."
+        },
+        {
+          "key": "L",
+          "type": "number[]|null",
+          "description": "Param order. null = auto."
+        },
+        {
+          "key": "O",
+          "type": "string[]|null",
+          "description": "Param operators. null = auto."
+        },
+        {
+          "key": "OT",
+          "type": "string",
+          "description": "Owner type."
+        },
+        {
+          "key": "TPL",
+          "type": "string",
+          "description": "Display label."
+        }
+      ],
+      "dynamicFieldsNote": "Each event param creates a FieldVardef field \"P{i+1}\".",
+      "dynamicInputsNote": "Body uses the next connection. No value inputs.",
+      "quickCreateNote": "L/O may be omitted or null. DTO may normalize them to arrays; ignore that.",
+      "example": {
+        "type": "slr",
+        "extraState": {
+          "X": 0,
+          "T": "signal_30093128",
+          "L": null,
+          "O": null,
+          "OT": "Component"
+        }
+      }
+    },
+    {
+      "category": "misc",
+      "type": "sls",
+      "name": "signal_shoot",
+      "description": "Legacy custom event send (sls). Prefer slsv4.",
+      "fields": [],
+      "inputs": [],
+      "extraState": [
+        {
+          "key": "L",
+          "type": "number[]",
+          "description": "Resolved param order."
+        }
+      ],
+      "dynamicInputsNote": "Tested DTO expanded params to \"P1\"..\"P4\" and did not expose \"ow\"."
+    },
+    {
+      "category": "misc",
+      "type": "slsv2",
+      "name": "signal_shootv2",
+      "description": "Custom event send v2. Prefer slsv4.",
+      "fields": [],
+      "inputs": [],
+      "extraState": [
+        {
+          "key": "L",
+          "type": "number[]",
+          "description": "Resolved param order."
+        }
+      ],
+      "dynamicInputsNote": "Tested DTO expanded params to \"P1\"..\"P4\" and did not expose \"ow\"."
+    },
+    {
+      "category": "misc",
+      "type": "slsv4",
+      "name": "signal_shootV4",
+      "description": "Custom event send block. Statement block. Uses target input \"ow\".",
+      "fields": [
+        {
+          "key": "TO",
+          "type": "string",
+          "description": "Platform value. Usually \"0\"."
+        }
+      ],
+      "inputs": [
+        {
+          "key": "ow",
+          "connectionType": "value",
+          "description": "Target entity."
+        }
+      ],
+      "extraState": [
+        {
+          "key": "X",
+          "type": "number",
+          "description": "Always 0 for custom events"
+        },
+        {
+          "key": "T",
+          "type": "string",
+          "description": "Event key."
+        },
+        {
+          "key": "L",
+          "type": "number[]|null",
+          "description": "Param order. null = auto."
+        },
+        {
+          "key": "O",
+          "type": "string[]|null",
+          "description": "Param operators. null = auto."
+        },
+        {
+          "key": "OT",
+          "type": "string",
+          "description": "Owner type."
+        },
+        {
+          "key": "TPL",
+          "type": "string",
+          "description": "Display label."
+        }
+      ],
+      "dynamicFieldsNote": "Out params create FieldVardef fields \"P{i+1}\".",
+      "dynamicInputsNote": "In params create value inputs \"P{i+1}\".",
+      "quickCreateNote": "L/O may be omitted or null. DTO may normalize them to arrays; ignore that.",
+      "example": {
+        "type": "slsv4",
+        "extraState": {
+          "X": 0,
+          "T": "signal_30093128",
+          "L": null,
+          "O": null,
+          "OT": "Component"
+        }
+      }
+    },
+    {
+      "category": "misc",
+      "type": "smc",
+      "name": "sheet_multicol",
+      "description": "Multi-column sheet read. Valuation block.",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "smcc",
+      "name": "sheet_multicol_client",
+      "description": "Client multi-column sheet read. Valuation block.",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "srk",
+      "name": "sheet_rank",
+      "description": "Sheet rank / leaderboard read. Valuation block.",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "ss",
+      "name": "signal_shootV3",
+      "description": "Custom event send v3 (ss). Superseded by slsv4 when serialize version ≥ 45.",
+      "fields": [],
+      "inputs": [
+        {
+          "key": "ow",
+          "connectionType": "value",
+          "description": "Target."
+        }
+      ],
+      "extraState": [
+        {
+          "key": "D",
+          "type": "boolean",
+          "description": "Cross-platform flag. Default false."
+        }
+      ],
+      "dynamicInputsNote": "Includes \"ow\" plus param inputs \"P1\"..\"Pn\"."
+    },
+    {
+      "category": "misc",
+      "type": "sst",
+      "name": "sheet_statistic",
+      "description": "Sheet statistic aggregate read. Valuation block.",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "sstop",
+      "name": "statistic_sheet_operation",
+      "description": "Statistic sheet arithmetic operation literal. Output block returning the operator enum value used by statistic APIs.",
+      "fields": [
+        {
+          "key": "O",
+          "type": "string",
+          "description": "Operator code: AD for +=, SU for -=."
+        }
+      ],
+      "inputs": [],
+      "example": {
+        "type": "sstop",
+        "fields": {
+          "O": "AD"
+        }
+      }
+    },
+    {
+      "category": "misc",
+      "type": "tyd",
+      "name": "shadow_default",
+      "description": "Default value shadow. Rarely need manual construction.",
+      "fields": [],
+      "inputs": [],
+      "extraState": [
+        {
+          "key": "(string)",
+          "type": "string",
+          "description": "Type name"
+        }
+      ]
+    },
+    {
+      "category": "misc",
+      "type": "tys",
+      "name": "shadow_type",
+      "description": "Type shadow (dropdown for type selection). Rarely need manual construction.",
+      "fields": [],
+      "inputs": [],
+      "extraState": [
+        {
+          "key": "(string)",
+          "type": "string",
+          "description": "Type name, e.g. \"bool\", \"number\""
+        }
+      ]
+    },
+    {
+      "category": "misc",
+      "type": "wst",
+      "name": "write_statistic",
+      "description": "Write persisted statistic value. Statement block.",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "wst2",
+      "name": "write_statistic_v2",
+      "description": "Write statistic (v2 API). Prefer over legacy write when available.",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "wst3",
+      "name": "write_statistic_err",
+      "description": "Write statistic error channel (legacy deprecated).",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "wst4",
+      "name": "write_statistic_err_v2",
+      "description": "Write statistic error v2.",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "wstc",
+      "name": "write_statistic_cross_map",
+      "description": "Write statistic across map scope. Statement block.",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "wstc3",
+      "name": "write_statistic_cross_map_err",
+      "description": "Write statistic cross-map error (legacy deprecated).",
+      "fields": [],
+      "inputs": []
+    },
+    {
+      "category": "misc",
+      "type": "wstc4",
+      "name": "write_statistic_cross_map_err_v2",
+      "description": "Write statistic cross-map error v2.",
+      "fields": [],
+      "inputs": []
+    }
+  ]
+}
+

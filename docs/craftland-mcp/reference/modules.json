@@ -1,0 +1,371 @@
+{
+  "ecaModules": [
+    "AI",
+    "AirDrop",
+    "Animation",
+    "Avatar",
+    "BehaviourTree",
+    "Buff",
+    "CSVData",
+    "Camera",
+    "ChatChannel",
+    "CheckPoint",
+    "Collection",
+    "Combat",
+    "CommerceIAP",
+    "Convert",
+    "Database",
+    "Dyeing",
+    "Economy",
+    "FF_Platform",
+    "Football",
+    "GameResult",
+    "Hostility",
+    "Hud",
+    "InputSystem",
+    "Items",
+    "LLM",
+    "LevelObject",
+    "List",
+    "Map",
+    "MapResource",
+    "Math",
+    "MiniMap",
+    "Morph",
+    "Offline",
+    "Other",
+    "Physics",
+    "Playable",
+    "Player",
+    "Premium",
+    "PropertyFormula",
+    "RoomSocial",
+    "SafeZone",
+    "Scene",
+    "StatisticalReport",
+    "StdLibrary",
+    "Strings",
+    "Time",
+    "Workflow"
+  ],
+  "modifications": [
+    {
+      "modId": 7,
+      "name": "Football",
+      "installed": false,
+      "enabled": false,
+      "canUninstall": true,
+      "canToggle": true,
+      "containsInternalModuleIds": [
+        10006
+      ],
+      "relyModule": []
+    },
+    {
+      "modId": 8,
+      "name": "Camera",
+      "installed": true,
+      "enabled": true,
+      "canUninstall": false,
+      "canToggle": false,
+      "containsInternalModuleIds": [
+        10007
+      ],
+      "relyModule": [],
+      "assetId": "moewegwnhp-lw7livx9-dhmwxuucrti"
+    },
+    {
+      "modId": 10,
+      "name": "Other",
+      "installed": false,
+      "enabled": false,
+      "canUninstall": true,
+      "canToggle": true,
+      "containsInternalModuleIds": [
+        10009
+      ],
+      "relyModule": []
+    },
+    {
+      "modId": 11,
+      "name": "Player",
+      "installed": true,
+      "enabled": true,
+      "canUninstall": false,
+      "canToggle": false,
+      "containsInternalModuleIds": [
+        10010,
+        10020
+      ],
+      "relyModule": [],
+      "assetId": "cygsmk4qi8g-lw7livxb-j2x0ocbdxom"
+    },
+    {
+      "modId": 12,
+      "name": "Buff",
+      "installed": false,
+      "enabled": false,
+      "canUninstall": true,
+      "canToggle": true,
+      "containsInternalModuleIds": [
+        10011
+      ],
+      "relyModule": []
+    },
+    {
+      "modId": 14,
+      "name": "FF_Platform",
+      "installed": false,
+      "enabled": false,
+      "canUninstall": true,
+      "canToggle": true,
+      "containsInternalModuleIds": [
+        10013
+      ],
+      "relyModule": []
+    },
+    {
+      "modId": 17,
+      "name": "Collection",
+      "installed": true,
+      "enabled": true,
+      "canUninstall": true,
+      "canToggle": true,
+      "containsInternalModuleIds": [
+        10017
+      ],
+      "relyModule": [],
+      "assetId": "gqs7pw7hft-mat2uapz-i4aoe8nf4a"
+    },
+    {
+      "modId": 18,
+      "name": "Workflow",
+      "installed": true,
+      "enabled": true,
+      "canUninstall": false,
+      "canToggle": false,
+      "containsInternalModuleIds": [
+        1,
+        2
+      ],
+      "relyModule": [],
+      "assetId": "2p8htnc0qd8-lw7livxg-ga7w6valsn"
+    },
+    {
+      "modId": 23,
+      "name": "StatisticalReport",
+      "installed": false,
+      "enabled": false,
+      "canUninstall": true,
+      "canToggle": true,
+      "containsInternalModuleIds": [
+        17
+      ],
+      "relyModule": []
+    },
+    {
+      "modId": 25,
+      "name": "Economy",
+      "installed": true,
+      "enabled": false,
+      "canUninstall": true,
+      "canToggle": true,
+      "containsInternalModuleIds": [
+        19,
+        20
+      ],
+      "relyModule": [],
+      "assetId": "qwpxr6917pk-mat2uet5-crqcjz3fjqp"
+    },
+    {
+      "modId": 27,
+      "name": "Morph",
+      "installed": false,
+      "enabled": false,
+      "canUninstall": true,
+      "canToggle": true,
+      "containsInternalModuleIds": [
+        22
+      ],
+      "relyModule": []
+    },
+    {
+      "modId": 29,
+      "name": "Hostility",
+      "installed": true,
+      "enabled": true,
+      "canUninstall": false,
+      "canToggle": false,
+      "containsInternalModuleIds": [
+        26,
+        14,
+        25
+      ],
+      "relyModule": [],
+      "assetId": "wn18kz3fd2q-lw7livxj-c6m52xazfo8"
+    },
+    {
+      "modId": 31,
+      "name": "Database",
+      "installed": false,
+      "enabled": false,
+      "canUninstall": true,
+      "canToggle": true,
+      "containsInternalModuleIds": [
+        30
+      ],
+      "relyModule": []
+    },
+    {
+      "modId": 32,
+      "name": "Dyeing",
+      "installed": false,
+      "enabled": false,
+      "canUninstall": true,
+      "canToggle": true,
+      "containsInternalModuleIds": [
+        32
+      ],
+      "relyModule": []
+    },
+    {
+      "modId": 33,
+      "name": "Physics",
+      "installed": true,
+      "enabled": true,
+      "canUninstall": false,
+      "canToggle": false,
+      "containsInternalModuleIds": [
+        33
+      ],
+      "relyModule": [],
+      "assetId": "75kwpzduqx9-lw7livxm-va3e30ya8hl"
+    },
+    {
+      "modId": 34,
+      "name": "MiniMap",
+      "installed": true,
+      "enabled": true,
+      "canUninstall": false,
+      "canToggle": false,
+      "containsInternalModuleIds": [
+        34
+      ],
+      "relyModule": [],
+      "assetId": "42h3mk1ufgh-maqeu9aj-h9tozaaowuc"
+    },
+    {
+      "modId": 39,
+      "name": "Global",
+      "installed": true,
+      "enabled": true,
+      "canUninstall": false,
+      "canToggle": false,
+      "containsInternalModuleIds": [
+        0
+      ],
+      "relyModule": [],
+      "assetId": "ernacamyyus-lw7livxo-28iuzp1qcnx"
+    },
+    {
+      "modId": 40,
+      "name": "InputSystem",
+      "installed": true,
+      "enabled": true,
+      "canUninstall": false,
+      "canToggle": false,
+      "containsInternalModuleIds": [
+        47
+      ],
+      "relyModule": [],
+      "assetId": "ahu0x59cyu8-lw7livxs-2ltd5pkawzv"
+    },
+    {
+      "modId": 42,
+      "name": "Mechanism",
+      "installed": true,
+      "enabled": true,
+      "canUninstall": false,
+      "canToggle": false,
+      "containsInternalModuleIds": [
+        0
+      ],
+      "relyModule": [],
+      "assetId": "0uzk5qbmhyt-lw7livxv-rn87oiqp19d"
+    },
+    {
+      "modId": 45,
+      "name": "Premium",
+      "installed": false,
+      "enabled": false,
+      "canUninstall": true,
+      "canToggle": true,
+      "containsInternalModuleIds": [
+        42
+      ],
+      "relyModule": []
+    },
+    {
+      "modId": 46,
+      "name": "LLM",
+      "installed": false,
+      "enabled": false,
+      "canUninstall": true,
+      "canToggle": true,
+      "containsInternalModuleIds": [
+        43
+      ],
+      "relyModule": []
+    },
+    {
+      "modId": 48,
+      "name": "Offline",
+      "installed": false,
+      "enabled": false,
+      "canUninstall": true,
+      "canToggle": true,
+      "containsInternalModuleIds": [
+        10018
+      ],
+      "relyModule": []
+    },
+    {
+      "modId": 49,
+      "name": "CommerceIAP",
+      "installed": false,
+      "enabled": false,
+      "canUninstall": true,
+      "canToggle": true,
+      "containsInternalModuleIds": [
+        48
+      ],
+      "relyModule": []
+    },
+    {
+      "modId": 50,
+      "name": "RoomSocial",
+      "installed": true,
+      "enabled": true,
+      "canUninstall": false,
+      "canToggle": false,
+      "containsInternalModuleIds": [
+        50
+      ],
+      "relyModule": [],
+      "assetId": "0rppoyq0r8c-mwrmqsmw-lo77avfc4j"
+    },
+    {
+      "modId": 51,
+      "name": "MapResource",
+      "installed": false,
+      "enabled": false,
+      "canUninstall": true,
+      "canToggle": true,
+      "containsInternalModuleIds": [
+        49
+      ],
+      "relyModule": []
+    }
+  ]
+}
+

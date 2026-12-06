@@ -1,0 +1,383 @@
+{
+  "date": "2026-11-22",
+  "ground": {
+    "mapId": 10,
+    "groundType": "flat",
+    "baseGroundHeight": 0,
+    "hasSea": true,
+    "hasTerrain": false,
+    "hasGround": true
+  },
+  "registration": {
+    "supportedTypes": [
+      {
+        "registrationType": "ugcscript",
+        "mode": "single",
+        "scriptName": "FCG",
+        "typeName": "GraphID",
+        "assetType": "ugcscript",
+        "category": "normal",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "eca",
+        "mode": "single",
+        "scriptName": "ECA",
+        "typeName": "GraphID",
+        "assetType": "eca",
+        "category": "normal",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "prefab",
+        "mode": "single",
+        "scriptName": "Prefab",
+        "typeName": "PrefabID",
+        "assetType": "prefab",
+        "category": "normal",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "texture",
+        "mode": "single",
+        "scriptName": "Sprite",
+        "typeName": "SpriteID",
+        "assetType": "texture",
+        "category": "other",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "textureResource",
+        "mode": "single",
+        "scriptName": "Texture",
+        "typeName": "TextureID",
+        "assetType": "texture",
+        "category": "other",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "effecttype",
+        "mode": "single",
+        "scriptName": "Effect",
+        "typeName": "EffectID",
+        "assetType": "effecttype",
+        "category": "other",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "sound",
+        "mode": "single",
+        "scriptName": "Sound",
+        "typeName": "AudioID",
+        "assetType": "sound",
+        "category": "other",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "fitem",
+        "mode": "single",
+        "scriptName": "Item",
+        "typeName": "ItemID",
+        "assetType": "fitem",
+        "category": "other",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "fScenePrefab",
+        "mode": "single",
+        "scriptName": "LevelObject",
+        "typeName": "LevelObjectID",
+        "assetType": "fScenePrefab",
+        "category": "other",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "clothskin",
+        "mode": "single",
+        "scriptName": "Cloth",
+        "typeName": "ClothID",
+        "assetType": "clothskin",
+        "category": "other",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "weaponskin",
+        "mode": "single",
+        "scriptName": "WeaponSkin",
+        "typeName": "WeaponSkinID",
+        "assetType": "weaponskin",
+        "category": "other",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "vehicleskin",
+        "mode": "single",
+        "scriptName": "VehicleSkin",
+        "typeName": "VehicleSkinID",
+        "assetType": "vehicleskin",
+        "category": "other",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "emoteskin",
+        "mode": "single",
+        "scriptName": "Emote",
+        "typeName": "AnimationClipID",
+        "assetType": "emoteskin",
+        "category": "other",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "csv",
+        "mode": "single",
+        "scriptName": "CSV",
+        "typeName": "CsvID",
+        "assetType": "csv",
+        "category": "other",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "internalhudtype",
+        "mode": "single",
+        "scriptName": "InternalHud",
+        "typeName": "InternalHudType",
+        "assetType": "internalhudtype",
+        "category": "other",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "mesh",
+        "mode": "single",
+        "scriptName": "Mesh",
+        "typeName": "MeshID",
+        "assetType": "mesh",
+        "category": "other",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "material",
+        "mode": "single",
+        "scriptName": "Material",
+        "typeName": "MaterialID",
+        "assetType": "material",
+        "category": "other",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "ac",
+        "mode": "single",
+        "scriptName": "AnimationController",
+        "typeName": "AnimationCtrlID",
+        "assetType": "ac",
+        "category": "other",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "particles",
+        "mode": "single",
+        "scriptName": "Particles",
+        "typeName": "ParticlesID",
+        "assetType": "particles",
+        "category": "other",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "pd",
+        "mode": "single",
+        "scriptName": "PlayerData",
+        "typeName": "PlayerDataID",
+        "assetType": "pd",
+        "category": "other",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "xbt",
+        "mode": "single",
+        "scriptName": "BehaviorTree",
+        "typeName": "BTreeID",
+        "assetType": "xbt",
+        "category": "other",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "pfm",
+        "mode": "single",
+        "scriptName": "Performance",
+        "typeName": "TimeLineID",
+        "assetType": "pfm",
+        "category": "other",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "skilltype",
+        "mode": "single",
+        "scriptName": "Skill",
+        "typeName": "PlayerSkillID",
+        "assetType": "skilltype",
+        "category": "other",
+        "supportsChildren": false
+      },
+      {
+        "registrationType": "scene",
+        "mode": "nested",
+        "scriptName": "Scene",
+        "typeName": "String",
+        "assetType": "scene",
+        "category": "special",
+        "supportsChildren": true,
+        "childTypeName": "entity"
+      },
+      {
+        "registrationType": "ui",
+        "mode": "nested",
+        "scriptName": "UI",
+        "typeName": "CustomHudAssetID",
+        "assetType": "ui",
+        "category": "special",
+        "supportsChildren": true,
+        "childTypeName": "CustomHudWidgetID"
+      }
+    ],
+    "registrations": [],
+    "editorSessionActive": false,
+    "summary": {
+      "supportedTypeCount": 25,
+      "registrationCount": 0,
+      "childRegistrationCount": 0,
+      "missingAssets": 0,
+      "missingChildren": 0,
+      "hasMissing": false
+    }
+  },
+  "behaviorTemplates": {
+    "templates": [
+      {
+        "id": "Sequence",
+        "name": "Sequence",
+        "nodeType": "composite",
+        "custom": false,
+        "desc": "FE_42_JH_WS_EXSEQUENCE"
+      },
+      {
+        "id": "Priority",
+        "name": "Priority",
+        "nodeType": "composite",
+        "custom": false,
+        "desc": "FE_42_JH_WS_PRIORITY"
+      },
+      {
+        "id": "MemSequence",
+        "name": "MemSequence",
+        "nodeType": "composite",
+        "custom": false,
+        "desc": "FE_42_JH_WS_MENSEQUENCE"
+      },
+      {
+        "id": "MemPriority",
+        "name": "MemPriority",
+        "nodeType": "composite",
+        "custom": false,
+        "desc": "FE_42_JH_WS_MENPRIORITY"
+      },
+      {
+        "id": "Repeat@x",
+        "name": "Repeat @x",
+        "nodeType": "decorator",
+        "custom": false,
+        "desc": "FE_42_JH_WS_REPEATX"
+      },
+      {
+        "id": "RepeatUntilFailure",
+        "name": "Repeat Until Failure",
+        "nodeType": "decorator",
+        "custom": false,
+        "desc": "FE_42_JH_WS_REPETFAIL"
+      },
+      {
+        "id": "RepeatUntilSuccess",
+        "name": "Repeat Until Success",
+        "nodeType": "decorator",
+        "custom": false,
+        "desc": "FE_42_JH_WS_REPETSUCC"
+      },
+      {
+        "id": "Max@x",
+        "name": "Max@Ms",
+        "nodeType": "decorator",
+        "custom": false,
+        "desc": "FE_42_JH_WS_MAXS"
+      },
+      {
+        "id": "Inverter",
+        "name": "Inverter",
+        "nodeType": "decorator",
+        "custom": false,
+        "desc": "FE_42_JH_WS_INVERTER"
+      },
+      {
+        "id": "GeneralAction",
+        "name": "General Action",
+        "nodeType": "action",
+        "custom": true,
+        "desc": ""
+      },
+      {
+        "id": "Wait@ms",
+        "name": "Wait @ms",
+        "nodeType": "action",
+        "custom": false,
+        "desc": "FE_42_JH_WS_EXWAIT"
+      },
+      {
+        "id": "GeneralCondition",
+        "name": "General Condition",
+        "nodeType": "condition",
+        "custom": true,
+        "desc": ""
+      },
+      {
+        "id": "action",
+        "name": "Custom Action",
+        "nodeType": "action",
+        "custom": true,
+        "desc": "Blank custom action node (attach an ECA/UGCScript via ecaScript)."
+      },
+      {
+        "id": "condition",
+        "name": "Custom Condition",
+        "nodeType": "condition",
+        "custom": true,
+        "desc": "Blank custom condition node (attach an ECA/UGCScript via ecaScript)."
+      }
+    ]
+  },
+  "hudValuation": [
+    {
+      "name": "GetWidgetFromCustomHud",
+      "apiLevel": 4,
+      "apiTarget": "both",
+      "type": "HudWidget",
+      "params": [
+        {
+          "name": "OwnerPlayer",
+          "type": "PlayerOrObserver",
+          "label": "Owner"
+        },
+        {
+          "name": "HudEntity",
+          "type": "CustomHud",
+          "label": "Target"
+        },
+        {
+          "name": "WidgetID",
+          "type": "CustomHudWidgetID",
+          "label": "Widget ID"
+        }
+      ],
+      "label": "Get Widget From Custom UI",
+      "scriptName": "GetWidgetFromCustomUI",
+      "moduleLib": "Hud"
+    }
+  ]
+}
+

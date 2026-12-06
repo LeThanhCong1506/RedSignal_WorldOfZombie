@@ -1,0 +1,3572 @@
+{
+  "source": "entity-type-schemas-get",
+  "date": "2026-11-22",
+  "schemas": {
+    "Entity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      }
+    },
+    "SceneEntity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "position": {
+        "type": "vector3",
+        "description": "World position of the entity (x, y, z)"
+      },
+      "rotation": {
+        "type": "vector3",
+        "description": "Euler rotation of the entity in degrees (x, y, z)"
+      },
+      "scale": {
+        "type": "vector3",
+        "description": "Scale of the entity (x, y, z)"
+      },
+      "ActiveSelf": {
+        "type": "boolean",
+        "description": "Active state of the entity (活动状态). When false the entity is deactivated (inactive) in the scene. This is distinct from `visible`, which only toggles runtime rendering visibility."
+      },
+      "visible": {
+        "type": "boolean",
+        "description": "Runtime visibility of the entity (可见性). Only controls rendering; does not deactivate the entity. To toggle the active state use `ActiveSelf`."
+      },
+      "VisibilityLayer": {
+        "type": "number",
+        "description": "Visibility layer mask of the entity"
+      },
+      "modelOptimization": {
+        "type": "number",
+        "description": "Model optimization mode (0: None, 1: ClassicBatch, 2: OfflineCombine)",
+        "options": [
+          0,
+          1,
+          2
+        ]
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      }
+    },
+    "MeshEntity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "position": {
+        "type": "vector3",
+        "description": "World position of the entity (x, y, z)"
+      },
+      "rotation": {
+        "type": "vector3",
+        "description": "Euler rotation of the entity in degrees (x, y, z)"
+      },
+      "scale": {
+        "type": "vector3",
+        "description": "Scale of the entity (x, y, z)"
+      },
+      "ActiveSelf": {
+        "type": "boolean",
+        "description": "Active state of the entity (活动状态). When false the entity is deactivated (inactive) in the scene. This is distinct from `visible`, which only toggles runtime rendering visibility."
+      },
+      "visible": {
+        "type": "boolean",
+        "description": "Runtime visibility of the entity (可见性). Only controls rendering; does not deactivate the entity. To toggle the active state use `ActiveSelf`."
+      },
+      "VisibilityLayer": {
+        "type": "number",
+        "description": "Visibility layer mask of the entity"
+      },
+      "modelOptimization": {
+        "type": "number",
+        "description": "Model optimization mode (0: None, 1: ClassicBatch, 2: OfflineCombine)",
+        "options": [
+          0,
+          1,
+          2
+        ]
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      },
+      "mesh": {
+        "type": "mesh",
+        "description": "File ID of the mesh resource"
+      },
+      "materials": {
+        "type": "array",
+        "description": "Array of material file IDs applied to the mesh",
+        "itemSchema": "material"
+      }
+    },
+    "AvatarEntity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "position": {
+        "type": "vector3",
+        "description": "World position of the entity (x, y, z)"
+      },
+      "rotation": {
+        "type": "vector3",
+        "description": "Euler rotation of the entity in degrees (x, y, z)"
+      },
+      "scale": {
+        "type": "vector3",
+        "description": "Scale of the entity (x, y, z)"
+      },
+      "ActiveSelf": {
+        "type": "boolean",
+        "description": "Active state of the entity (活动状态). When false the entity is deactivated (inactive) in the scene. This is distinct from `visible`, which only toggles runtime rendering visibility."
+      },
+      "visible": {
+        "type": "boolean",
+        "description": "Runtime visibility of the entity (可见性). Only controls rendering; does not deactivate the entity. To toggle the active state use `ActiveSelf`."
+      },
+      "VisibilityLayer": {
+        "type": "number",
+        "description": "Visibility layer mask of the entity"
+      },
+      "modelOptimization": {
+        "type": "number",
+        "description": "Model optimization mode (0: None, 1: ClassicBatch, 2: OfflineCombine)",
+        "options": [
+          0,
+          1,
+          2
+        ]
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      },
+      "skeleton": {
+        "type": "skeleton",
+        "description": "File ID of the skeleton resource",
+        "format": "assetId"
+      },
+      "boneEntity": {
+        "type": "entity",
+        "description": "Bone entity",
+        "entityType": "BoneContentEntity"
+      }
+    },
+    "EmptyEntity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "position": {
+        "type": "vector3",
+        "description": "World position of the entity (x, y, z)"
+      },
+      "rotation": {
+        "type": "vector3",
+        "description": "Euler rotation of the entity in degrees (x, y, z)"
+      },
+      "scale": {
+        "type": "vector3",
+        "description": "Scale of the entity (x, y, z)"
+      },
+      "ActiveSelf": {
+        "type": "boolean",
+        "description": "Active state of the entity (活动状态). When false the entity is deactivated (inactive) in the scene. This is distinct from `visible`, which only toggles runtime rendering visibility."
+      },
+      "visible": {
+        "type": "boolean",
+        "description": "Runtime visibility of the entity (可见性). Only controls rendering; does not deactivate the entity. To toggle the active state use `ActiveSelf`."
+      },
+      "VisibilityLayer": {
+        "type": "number",
+        "description": "Visibility layer mask of the entity"
+      },
+      "modelOptimization": {
+        "type": "number",
+        "description": "Model optimization mode (0: None, 1: ClassicBatch, 2: OfflineCombine)",
+        "options": [
+          0,
+          1,
+          2
+        ]
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      }
+    },
+    "ParticleEntity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "position": {
+        "type": "vector3",
+        "description": "World position of the entity (x, y, z)"
+      },
+      "rotation": {
+        "type": "vector3",
+        "description": "Euler rotation of the entity in degrees (x, y, z)"
+      },
+      "scale": {
+        "type": "vector3",
+        "description": "Scale of the entity (x, y, z)"
+      },
+      "ActiveSelf": {
+        "type": "boolean",
+        "description": "Active state of the entity (活动状态). When false the entity is deactivated (inactive) in the scene. This is distinct from `visible`, which only toggles runtime rendering visibility."
+      },
+      "visible": {
+        "type": "boolean",
+        "description": "Runtime visibility of the entity (可见性). Only controls rendering; does not deactivate the entity. To toggle the active state use `ActiveSelf`."
+      },
+      "VisibilityLayer": {
+        "type": "number",
+        "description": "Visibility layer mask of the entity"
+      },
+      "modelOptimization": {
+        "type": "number",
+        "description": "Model optimization mode (0: None, 1: ClassicBatch, 2: OfflineCombine)",
+        "options": [
+          0,
+          1,
+          2
+        ]
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      },
+      "particle": {
+        "type": "particles",
+        "description": "File ID of the particles asset used by this ParticleEntity",
+        "format": "assetId",
+        "storagePath": "ecaProps.Particles.ResRef"
+      }
+    },
+    "BoneContentEntity": {
+      "activeGroupMapping": {
+        "type": "object",
+        "description": "Mutually exclusive appearance groups: keys are groupId strings; values are arrays of BoneMeshGroupEntity ids that are active for that group"
+      },
+      "skeletonBones": {
+        "type": "array",
+        "itemSchema": "string",
+        "description": "Read-only: all bone names of the avatar skeleton. Use one of these as BoneMeshEntity.avatarPartInfo.bone (mainly for Link bind, e.g. attaching a weapon/bag to a bone)."
+      }
+    },
+    "BoneMeshGroupEntity": {
+      "groupId": {
+        "type": "string",
+        "description": "Mutual-exclusion group id for this appearance group"
+      },
+      "enable": {
+        "type": "boolean",
+        "description": "Whether this appearance group is enabled"
+      }
+    },
+    "BoneMeshEntity": {
+      "mesh": {
+        "type": "mesh",
+        "description": "File ID of the mesh resource"
+      },
+      "materials": {
+        "type": "array",
+        "description": "Array of material file IDs applied to the mesh",
+        "itemSchema": "material"
+      },
+      "cloth": {
+        "type": "cloth",
+        "description": "File ID of the cloth-skin resource (UMA outward mode)"
+      },
+      "partType": {
+        "type": "number",
+        "description": "Avatar part kind: 0 Custom, 1 FF cloth, 2 weapon, 3 bag",
+        "options": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "outwardType": {
+        "type": "number",
+        "description": "0 Common mesh/material editor; 1 UMA (cloth / weapon / bag)",
+        "options": [
+          0,
+          1
+        ]
+      },
+      "avatarPartInfo": {
+        "type": "object",
+        "description": "Skeleton binding: target bone name and skin vs link bind",
+        "schema": {
+          "bone": {
+            "type": "string",
+            "description": "Bone name from skeleton"
+          },
+          "bindType": {
+            "type": "number",
+            "description": "0 Skin, 1 Link",
+            "options": [
+              0,
+              1
+            ]
+          }
+        }
+      }
+    },
+    "Scene": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      }
+    },
+    "UIEntity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "activeSelf": {
+        "type": "boolean",
+        "description": "Whether the entity is active/visible in the scene",
+        "storagePath": "propsData.activeSelf"
+      },
+      "alpha": {
+        "type": "number",
+        "description": "Transparency: 0 (fully transparent) to 100 (fully opaque)",
+        "storagePath": "propsData.alpha"
+      },
+      "priority": {
+        "type": "number",
+        "description": "Render priority; higher values render on top",
+        "storagePath": "propsData.priority"
+      },
+      "transform.rotate": {
+        "type": "number",
+        "description": "Rotation angle in degrees",
+        "storagePath": "propsData.transform.rotate"
+      },
+      "transform.anchoredPosition": {
+        "type": "vector2",
+        "description": "Position relative to the anchor point {x, y}",
+        "storagePath": "propsData.transform.anchoredPosition"
+      },
+      "transform.anchoredPosition.x": {
+        "type": "number",
+        "description": "Anchored position X",
+        "storagePath": "propsData.transform.anchoredPosition.x"
+      },
+      "transform.anchoredPosition.y": {
+        "type": "number",
+        "description": "Anchored position Y",
+        "storagePath": "propsData.transform.anchoredPosition.y"
+      },
+      "transform.sizeDelta": {
+        "type": "vector2",
+        "description": "Width (x) and height (y) of the UI element",
+        "storagePath": "propsData.transform.sizeDelta"
+      },
+      "transform.sizeDelta.x": {
+        "type": "number",
+        "description": "Width (sizeDelta X)",
+        "storagePath": "propsData.transform.sizeDelta.x"
+      },
+      "transform.sizeDelta.y": {
+        "type": "number",
+        "description": "Height (sizeDelta Y)",
+        "storagePath": "propsData.transform.sizeDelta.y"
+      },
+      "transform.anchorMin": {
+        "type": "vector2",
+        "description": "Minimum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMin"
+      },
+      "transform.anchorMin.x": {
+        "type": "number",
+        "description": "Anchor min X (0–1)",
+        "storagePath": "propsData.transform.anchorMin.x"
+      },
+      "transform.anchorMin.y": {
+        "type": "number",
+        "description": "Anchor min Y (0–1)",
+        "storagePath": "propsData.transform.anchorMin.y"
+      },
+      "transform.anchorMax": {
+        "type": "vector2",
+        "description": "Maximum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMax"
+      },
+      "transform.anchorMax.x": {
+        "type": "number",
+        "description": "Anchor max X (0–1)",
+        "storagePath": "propsData.transform.anchorMax.x"
+      },
+      "transform.anchorMax.y": {
+        "type": "number",
+        "description": "Anchor max Y (0–1)",
+        "storagePath": "propsData.transform.anchorMax.y"
+      },
+      "transform.pivot": {
+        "type": "vector2",
+        "description": "Pivot point {x, y} in [0, 1]; (0.5, 0.5) is the center",
+        "storagePath": "propsData.transform.pivot"
+      },
+      "transform.pivot.x": {
+        "type": "number",
+        "description": "Pivot X (0–1)",
+        "storagePath": "propsData.transform.pivot.x"
+      },
+      "transform.pivot.y": {
+        "type": "number",
+        "description": "Pivot Y (0–1)",
+        "storagePath": "propsData.transform.pivot.y"
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      }
+    },
+    "UIRootEntity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "activeSelf": {
+        "type": "boolean",
+        "description": "Whether the entity is active/visible in the scene",
+        "storagePath": "propsData.activeSelf"
+      },
+      "alpha": {
+        "type": "number",
+        "description": "Transparency: 0 (fully transparent) to 100 (fully opaque)",
+        "storagePath": "propsData.alpha"
+      },
+      "priority": {
+        "type": "number",
+        "description": "Render priority; higher values render on top",
+        "storagePath": "propsData.priority"
+      },
+      "transform.rotate": {
+        "type": "number",
+        "description": "Rotation angle in degrees",
+        "storagePath": "propsData.transform.rotate"
+      },
+      "transform.anchoredPosition": {
+        "type": "vector2",
+        "description": "Position relative to the anchor point {x, y}",
+        "storagePath": "propsData.transform.anchoredPosition"
+      },
+      "transform.anchoredPosition.x": {
+        "type": "number",
+        "description": "Anchored position X",
+        "storagePath": "propsData.transform.anchoredPosition.x"
+      },
+      "transform.anchoredPosition.y": {
+        "type": "number",
+        "description": "Anchored position Y",
+        "storagePath": "propsData.transform.anchoredPosition.y"
+      },
+      "transform.sizeDelta": {
+        "type": "vector2",
+        "description": "Width (x) and height (y) of the UI element",
+        "storagePath": "propsData.transform.sizeDelta"
+      },
+      "transform.sizeDelta.x": {
+        "type": "number",
+        "description": "Width (sizeDelta X)",
+        "storagePath": "propsData.transform.sizeDelta.x"
+      },
+      "transform.sizeDelta.y": {
+        "type": "number",
+        "description": "Height (sizeDelta Y)",
+        "storagePath": "propsData.transform.sizeDelta.y"
+      },
+      "transform.anchorMin": {
+        "type": "vector2",
+        "description": "Minimum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMin"
+      },
+      "transform.anchorMin.x": {
+        "type": "number",
+        "description": "Anchor min X (0–1)",
+        "storagePath": "propsData.transform.anchorMin.x"
+      },
+      "transform.anchorMin.y": {
+        "type": "number",
+        "description": "Anchor min Y (0–1)",
+        "storagePath": "propsData.transform.anchorMin.y"
+      },
+      "transform.anchorMax": {
+        "type": "vector2",
+        "description": "Maximum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMax"
+      },
+      "transform.anchorMax.x": {
+        "type": "number",
+        "description": "Anchor max X (0–1)",
+        "storagePath": "propsData.transform.anchorMax.x"
+      },
+      "transform.anchorMax.y": {
+        "type": "number",
+        "description": "Anchor max Y (0–1)",
+        "storagePath": "propsData.transform.anchorMax.y"
+      },
+      "transform.pivot": {
+        "type": "vector2",
+        "description": "Pivot point {x, y} in [0, 1]; (0.5, 0.5) is the center",
+        "storagePath": "propsData.transform.pivot"
+      },
+      "transform.pivot.x": {
+        "type": "number",
+        "description": "Pivot X (0–1)",
+        "storagePath": "propsData.transform.pivot.x"
+      },
+      "transform.pivot.y": {
+        "type": "number",
+        "description": "Pivot Y (0–1)",
+        "storagePath": "propsData.transform.pivot.y"
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      },
+      "layer": {
+        "type": "number",
+        "description": "UI canvas depth layer; higher values render on top of lower ones"
+      }
+    },
+    "UIEmptyEntity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "activeSelf": {
+        "type": "boolean",
+        "description": "Whether the entity is active/visible in the scene",
+        "storagePath": "propsData.activeSelf"
+      },
+      "alpha": {
+        "type": "number",
+        "description": "Transparency: 0 (fully transparent) to 100 (fully opaque)",
+        "storagePath": "propsData.alpha"
+      },
+      "priority": {
+        "type": "number",
+        "description": "Render priority; higher values render on top",
+        "storagePath": "propsData.priority"
+      },
+      "transform.rotate": {
+        "type": "number",
+        "description": "Rotation angle in degrees",
+        "storagePath": "propsData.transform.rotate"
+      },
+      "transform.anchoredPosition": {
+        "type": "vector2",
+        "description": "Position relative to the anchor point {x, y}",
+        "storagePath": "propsData.transform.anchoredPosition"
+      },
+      "transform.anchoredPosition.x": {
+        "type": "number",
+        "description": "Anchored position X",
+        "storagePath": "propsData.transform.anchoredPosition.x"
+      },
+      "transform.anchoredPosition.y": {
+        "type": "number",
+        "description": "Anchored position Y",
+        "storagePath": "propsData.transform.anchoredPosition.y"
+      },
+      "transform.sizeDelta": {
+        "type": "vector2",
+        "description": "Width (x) and height (y) of the UI element",
+        "storagePath": "propsData.transform.sizeDelta"
+      },
+      "transform.sizeDelta.x": {
+        "type": "number",
+        "description": "Width (sizeDelta X)",
+        "storagePath": "propsData.transform.sizeDelta.x"
+      },
+      "transform.sizeDelta.y": {
+        "type": "number",
+        "description": "Height (sizeDelta Y)",
+        "storagePath": "propsData.transform.sizeDelta.y"
+      },
+      "transform.anchorMin": {
+        "type": "vector2",
+        "description": "Minimum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMin"
+      },
+      "transform.anchorMin.x": {
+        "type": "number",
+        "description": "Anchor min X (0–1)",
+        "storagePath": "propsData.transform.anchorMin.x"
+      },
+      "transform.anchorMin.y": {
+        "type": "number",
+        "description": "Anchor min Y (0–1)",
+        "storagePath": "propsData.transform.anchorMin.y"
+      },
+      "transform.anchorMax": {
+        "type": "vector2",
+        "description": "Maximum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMax"
+      },
+      "transform.anchorMax.x": {
+        "type": "number",
+        "description": "Anchor max X (0–1)",
+        "storagePath": "propsData.transform.anchorMax.x"
+      },
+      "transform.anchorMax.y": {
+        "type": "number",
+        "description": "Anchor max Y (0–1)",
+        "storagePath": "propsData.transform.anchorMax.y"
+      },
+      "transform.pivot": {
+        "type": "vector2",
+        "description": "Pivot point {x, y} in [0, 1]; (0.5, 0.5) is the center",
+        "storagePath": "propsData.transform.pivot"
+      },
+      "transform.pivot.x": {
+        "type": "number",
+        "description": "Pivot X (0–1)",
+        "storagePath": "propsData.transform.pivot.x"
+      },
+      "transform.pivot.y": {
+        "type": "number",
+        "description": "Pivot Y (0–1)",
+        "storagePath": "propsData.transform.pivot.y"
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      }
+    },
+    "UIButtonEntity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "activeSelf": {
+        "type": "boolean",
+        "description": "Whether the entity is active/visible in the scene",
+        "storagePath": "propsData.activeSelf"
+      },
+      "alpha": {
+        "type": "number",
+        "description": "Transparency: 0 (fully transparent) to 100 (fully opaque)",
+        "storagePath": "propsData.alpha"
+      },
+      "priority": {
+        "type": "number",
+        "description": "Render priority; higher values render on top",
+        "storagePath": "propsData.priority"
+      },
+      "transform.rotate": {
+        "type": "number",
+        "description": "Rotation angle in degrees",
+        "storagePath": "propsData.transform.rotate"
+      },
+      "transform.anchoredPosition": {
+        "type": "vector2",
+        "description": "Position relative to the anchor point {x, y}",
+        "storagePath": "propsData.transform.anchoredPosition"
+      },
+      "transform.anchoredPosition.x": {
+        "type": "number",
+        "description": "Anchored position X",
+        "storagePath": "propsData.transform.anchoredPosition.x"
+      },
+      "transform.anchoredPosition.y": {
+        "type": "number",
+        "description": "Anchored position Y",
+        "storagePath": "propsData.transform.anchoredPosition.y"
+      },
+      "transform.sizeDelta": {
+        "type": "vector2",
+        "description": "Width (x) and height (y) of the UI element",
+        "storagePath": "propsData.transform.sizeDelta"
+      },
+      "transform.sizeDelta.x": {
+        "type": "number",
+        "description": "Width (sizeDelta X)",
+        "storagePath": "propsData.transform.sizeDelta.x"
+      },
+      "transform.sizeDelta.y": {
+        "type": "number",
+        "description": "Height (sizeDelta Y)",
+        "storagePath": "propsData.transform.sizeDelta.y"
+      },
+      "transform.anchorMin": {
+        "type": "vector2",
+        "description": "Minimum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMin"
+      },
+      "transform.anchorMin.x": {
+        "type": "number",
+        "description": "Anchor min X (0–1)",
+        "storagePath": "propsData.transform.anchorMin.x"
+      },
+      "transform.anchorMin.y": {
+        "type": "number",
+        "description": "Anchor min Y (0–1)",
+        "storagePath": "propsData.transform.anchorMin.y"
+      },
+      "transform.anchorMax": {
+        "type": "vector2",
+        "description": "Maximum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMax"
+      },
+      "transform.anchorMax.x": {
+        "type": "number",
+        "description": "Anchor max X (0–1)",
+        "storagePath": "propsData.transform.anchorMax.x"
+      },
+      "transform.anchorMax.y": {
+        "type": "number",
+        "description": "Anchor max Y (0–1)",
+        "storagePath": "propsData.transform.anchorMax.y"
+      },
+      "transform.pivot": {
+        "type": "vector2",
+        "description": "Pivot point {x, y} in [0, 1]; (0.5, 0.5) is the center",
+        "storagePath": "propsData.transform.pivot"
+      },
+      "transform.pivot.x": {
+        "type": "number",
+        "description": "Pivot X (0–1)",
+        "storagePath": "propsData.transform.pivot.x"
+      },
+      "transform.pivot.y": {
+        "type": "number",
+        "description": "Pivot Y (0–1)",
+        "storagePath": "propsData.transform.pivot.y"
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      },
+      "button.spriteName": {
+        "type": "texture",
+        "description": "File ID of the button background texture",
+        "storagePath": "propsData.button.spriteName"
+      },
+      "button.normal": {
+        "type": "string",
+        "description": "Normal state color as a hex string (e.g. \"#FFFFFF\")",
+        "storagePath": "propsData.button.normal"
+      },
+      "button.highlight": {
+        "type": "string",
+        "description": "Highlighted/hovered state color as a hex string",
+        "storagePath": "propsData.button.highlight"
+      },
+      "button.pressed": {
+        "type": "string",
+        "description": "Pressed state color as a hex string",
+        "storagePath": "propsData.button.pressed"
+      },
+      "button.disabled": {
+        "type": "string",
+        "description": "Disabled state color as a hex string",
+        "storagePath": "propsData.button.disabled"
+      },
+      "button.fillType": {
+        "type": "number",
+        "description": "Texture fill mode: 0 Simple, 1 Sliced, 2 Tiled, 3 Filled, 4 Fit",
+        "options": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "storagePath": "propsData.button.fillType"
+      },
+      "button.disableCollider": {
+        "type": "boolean",
+        "description": "When true the button is click-through (no touch collider)",
+        "storagePath": "propsData.button.disableCollider"
+      },
+      "button.clickHandlers": {
+        "type": "array",
+        "description": "Click callback handlers bound to this button. Each item: { type: \"eca\"|\"ugcscript\", fileID: \"<script file ID>\", funcKey: \"<hbe block ID for eca, or function name for ugcscript>\", eventName: \"OnClick\"|\"OnPress\"|\"OnDoubleClick\"|\"OnRelease\" }. IMPORTANT: the referenced ECA hbe block / UGCScript function AND its script file must be attached to the UI ROOT entity (root.ecaScripts) — attaching to the button widget or a child grouping node makes the callback fail at runtime with \"CallCustomFunc failed\". For UGCScript, the callback function signature must be: no return value, exactly 2 params — param[0] type \"UIWidgetButton\" (the button), param[1] type \"Player\" (the triggering player), e.g. func onClick(button: entity<UIWidgetButton>, player: entity<Player>).",
+        "storagePath": "propsData.button.clickHandlers",
+        "itemSchema": {
+          "type": {
+            "type": "string",
+            "description": "Script type: \"eca\" or \"ugcscript\""
+          },
+          "fileID": {
+            "type": "string",
+            "description": "File ID of the ECA or UGCScript asset. The script must be attached to the UI root entity (root.ecaScripts), not the button or a child grouping node."
+          },
+          "funcKey": {
+            "type": "string",
+            "description": "For ECA: the hbe block ID. For UGCScript: the function name; the function must have no return value and exactly 2 params — param[0] type \"entity<UIWidgetButton>\", param[1] type \"entity<Player>\"."
+          },
+          "eventName": {
+            "type": "string",
+            "description": "Event name: \"OnClick\", \"OnPress\", \"OnDoubleClick\", or \"OnRelease\""
+          }
+        }
+      }
+    },
+    "UIImageEntity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "activeSelf": {
+        "type": "boolean",
+        "description": "Whether the entity is active/visible in the scene",
+        "storagePath": "propsData.activeSelf"
+      },
+      "alpha": {
+        "type": "number",
+        "description": "Transparency: 0 (fully transparent) to 100 (fully opaque)",
+        "storagePath": "propsData.alpha"
+      },
+      "priority": {
+        "type": "number",
+        "description": "Render priority; higher values render on top",
+        "storagePath": "propsData.priority"
+      },
+      "transform.rotate": {
+        "type": "number",
+        "description": "Rotation angle in degrees",
+        "storagePath": "propsData.transform.rotate"
+      },
+      "transform.anchoredPosition": {
+        "type": "vector2",
+        "description": "Position relative to the anchor point {x, y}",
+        "storagePath": "propsData.transform.anchoredPosition"
+      },
+      "transform.anchoredPosition.x": {
+        "type": "number",
+        "description": "Anchored position X",
+        "storagePath": "propsData.transform.anchoredPosition.x"
+      },
+      "transform.anchoredPosition.y": {
+        "type": "number",
+        "description": "Anchored position Y",
+        "storagePath": "propsData.transform.anchoredPosition.y"
+      },
+      "transform.sizeDelta": {
+        "type": "vector2",
+        "description": "Width (x) and height (y) of the UI element",
+        "storagePath": "propsData.transform.sizeDelta"
+      },
+      "transform.sizeDelta.x": {
+        "type": "number",
+        "description": "Width (sizeDelta X)",
+        "storagePath": "propsData.transform.sizeDelta.x"
+      },
+      "transform.sizeDelta.y": {
+        "type": "number",
+        "description": "Height (sizeDelta Y)",
+        "storagePath": "propsData.transform.sizeDelta.y"
+      },
+      "transform.anchorMin": {
+        "type": "vector2",
+        "description": "Minimum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMin"
+      },
+      "transform.anchorMin.x": {
+        "type": "number",
+        "description": "Anchor min X (0–1)",
+        "storagePath": "propsData.transform.anchorMin.x"
+      },
+      "transform.anchorMin.y": {
+        "type": "number",
+        "description": "Anchor min Y (0–1)",
+        "storagePath": "propsData.transform.anchorMin.y"
+      },
+      "transform.anchorMax": {
+        "type": "vector2",
+        "description": "Maximum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMax"
+      },
+      "transform.anchorMax.x": {
+        "type": "number",
+        "description": "Anchor max X (0–1)",
+        "storagePath": "propsData.transform.anchorMax.x"
+      },
+      "transform.anchorMax.y": {
+        "type": "number",
+        "description": "Anchor max Y (0–1)",
+        "storagePath": "propsData.transform.anchorMax.y"
+      },
+      "transform.pivot": {
+        "type": "vector2",
+        "description": "Pivot point {x, y} in [0, 1]; (0.5, 0.5) is the center",
+        "storagePath": "propsData.transform.pivot"
+      },
+      "transform.pivot.x": {
+        "type": "number",
+        "description": "Pivot X (0–1)",
+        "storagePath": "propsData.transform.pivot.x"
+      },
+      "transform.pivot.y": {
+        "type": "number",
+        "description": "Pivot Y (0–1)",
+        "storagePath": "propsData.transform.pivot.y"
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      },
+      "image.source": {
+        "type": "texture",
+        "description": "File ID of the image texture source",
+        "storagePath": "propsData.image.source"
+      },
+      "image.color": {
+        "type": "string",
+        "description": "Tint color as a hex string (e.g. \"#FFFFFF\")",
+        "storagePath": "propsData.image.color"
+      },
+      "image.fillType": {
+        "type": "number",
+        "description": "Texture fill mode: 0 Simple, 1 Sliced, 2 Tiled, 3 Filled, 4 Fit",
+        "options": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "storagePath": "propsData.image.fillType"
+      },
+      "image.reverse.x": {
+        "type": "boolean",
+        "description": "Flip the image horizontally",
+        "storagePath": "propsData.image.reverse.x"
+      },
+      "image.reverse.y": {
+        "type": "boolean",
+        "description": "Flip the image vertically",
+        "storagePath": "propsData.image.reverse.y"
+      }
+    },
+    "UITextEntity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "activeSelf": {
+        "type": "boolean",
+        "description": "Whether the entity is active/visible in the scene",
+        "storagePath": "propsData.activeSelf"
+      },
+      "alpha": {
+        "type": "number",
+        "description": "Transparency: 0 (fully transparent) to 100 (fully opaque)",
+        "storagePath": "propsData.alpha"
+      },
+      "priority": {
+        "type": "number",
+        "description": "Render priority; higher values render on top",
+        "storagePath": "propsData.priority"
+      },
+      "transform.rotate": {
+        "type": "number",
+        "description": "Rotation angle in degrees",
+        "storagePath": "propsData.transform.rotate"
+      },
+      "transform.anchoredPosition": {
+        "type": "vector2",
+        "description": "Position relative to the anchor point {x, y}",
+        "storagePath": "propsData.transform.anchoredPosition"
+      },
+      "transform.anchoredPosition.x": {
+        "type": "number",
+        "description": "Anchored position X",
+        "storagePath": "propsData.transform.anchoredPosition.x"
+      },
+      "transform.anchoredPosition.y": {
+        "type": "number",
+        "description": "Anchored position Y",
+        "storagePath": "propsData.transform.anchoredPosition.y"
+      },
+      "transform.sizeDelta": {
+        "type": "vector2",
+        "description": "Width (x) and height (y) of the UI element",
+        "storagePath": "propsData.transform.sizeDelta"
+      },
+      "transform.sizeDelta.x": {
+        "type": "number",
+        "description": "Width (sizeDelta X)",
+        "storagePath": "propsData.transform.sizeDelta.x"
+      },
+      "transform.sizeDelta.y": {
+        "type": "number",
+        "description": "Height (sizeDelta Y)",
+        "storagePath": "propsData.transform.sizeDelta.y"
+      },
+      "transform.anchorMin": {
+        "type": "vector2",
+        "description": "Minimum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMin"
+      },
+      "transform.anchorMin.x": {
+        "type": "number",
+        "description": "Anchor min X (0–1)",
+        "storagePath": "propsData.transform.anchorMin.x"
+      },
+      "transform.anchorMin.y": {
+        "type": "number",
+        "description": "Anchor min Y (0–1)",
+        "storagePath": "propsData.transform.anchorMin.y"
+      },
+      "transform.anchorMax": {
+        "type": "vector2",
+        "description": "Maximum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMax"
+      },
+      "transform.anchorMax.x": {
+        "type": "number",
+        "description": "Anchor max X (0–1)",
+        "storagePath": "propsData.transform.anchorMax.x"
+      },
+      "transform.anchorMax.y": {
+        "type": "number",
+        "description": "Anchor max Y (0–1)",
+        "storagePath": "propsData.transform.anchorMax.y"
+      },
+      "transform.pivot": {
+        "type": "vector2",
+        "description": "Pivot point {x, y} in [0, 1]; (0.5, 0.5) is the center",
+        "storagePath": "propsData.transform.pivot"
+      },
+      "transform.pivot.x": {
+        "type": "number",
+        "description": "Pivot X (0–1)",
+        "storagePath": "propsData.transform.pivot.x"
+      },
+      "transform.pivot.y": {
+        "type": "number",
+        "description": "Pivot Y (0–1)",
+        "storagePath": "propsData.transform.pivot.y"
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      },
+      "text.value": {
+        "type": "string",
+        "description": "Displayed text content",
+        "storagePath": "propsData.text.value"
+      },
+      "text.key": {
+        "type": "string",
+        "description": "Localization key (overrides value when set)",
+        "storagePath": "propsData.text.key"
+      },
+      "text.font": {
+        "type": "string",
+        "description": "Font asset name (e.g. \"Default\")",
+        "storagePath": "propsData.text.font"
+      },
+      "text.fontSize": {
+        "type": "number",
+        "description": "Font size in points",
+        "storagePath": "propsData.text.fontSize"
+      },
+      "text.color": {
+        "type": "string",
+        "description": "Text color as a hex string (e.g. \"#FFFFFF\")",
+        "storagePath": "propsData.text.color"
+      },
+      "text.alignment.h": {
+        "type": "string",
+        "description": "Horizontal alignment: \"left\", \"center\", \"right\", or \"fillH\"",
+        "options": [
+          "left",
+          "center",
+          "right",
+          "fillH"
+        ],
+        "storagePath": "propsData.text.alignment.h"
+      },
+      "text.alignment.v": {
+        "type": "string",
+        "description": "Vertical alignment: \"top\", \"middle\", \"bottom\", or \"fillV\"",
+        "options": [
+          "top",
+          "middle",
+          "bottom",
+          "fillV"
+        ],
+        "storagePath": "propsData.text.alignment.v"
+      },
+      "text.lineSpacing": {
+        "type": "number",
+        "description": "Extra spacing between lines",
+        "storagePath": "propsData.text.lineSpacing"
+      },
+      "text.overflow": {
+        "type": "number",
+        "description": "Text overflow mode: 0 Overflow, 1 Ellipsis, 2 Truncate, 3 Scroll",
+        "options": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "storagePath": "propsData.text.overflow"
+      },
+      "text.shadow": {
+        "type": "boolean",
+        "description": "Whether drop-shadow is enabled",
+        "storagePath": "propsData.text.shadow"
+      },
+      "text.shadowColor": {
+        "type": "string",
+        "description": "Shadow color as a hex string (e.g. \"#000000\")",
+        "storagePath": "propsData.text.shadowColor"
+      }
+    },
+    "UIInputEntity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "activeSelf": {
+        "type": "boolean",
+        "description": "Whether the entity is active/visible in the scene",
+        "storagePath": "propsData.activeSelf"
+      },
+      "alpha": {
+        "type": "number",
+        "description": "Transparency: 0 (fully transparent) to 100 (fully opaque)",
+        "storagePath": "propsData.alpha"
+      },
+      "priority": {
+        "type": "number",
+        "description": "Render priority; higher values render on top",
+        "storagePath": "propsData.priority"
+      },
+      "transform.rotate": {
+        "type": "number",
+        "description": "Rotation angle in degrees",
+        "storagePath": "propsData.transform.rotate"
+      },
+      "transform.anchoredPosition": {
+        "type": "vector2",
+        "description": "Position relative to the anchor point {x, y}",
+        "storagePath": "propsData.transform.anchoredPosition"
+      },
+      "transform.anchoredPosition.x": {
+        "type": "number",
+        "description": "Anchored position X",
+        "storagePath": "propsData.transform.anchoredPosition.x"
+      },
+      "transform.anchoredPosition.y": {
+        "type": "number",
+        "description": "Anchored position Y",
+        "storagePath": "propsData.transform.anchoredPosition.y"
+      },
+      "transform.sizeDelta": {
+        "type": "vector2",
+        "description": "Width (x) and height (y) of the UI element",
+        "storagePath": "propsData.transform.sizeDelta"
+      },
+      "transform.sizeDelta.x": {
+        "type": "number",
+        "description": "Width (sizeDelta X)",
+        "storagePath": "propsData.transform.sizeDelta.x"
+      },
+      "transform.sizeDelta.y": {
+        "type": "number",
+        "description": "Height (sizeDelta Y)",
+        "storagePath": "propsData.transform.sizeDelta.y"
+      },
+      "transform.anchorMin": {
+        "type": "vector2",
+        "description": "Minimum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMin"
+      },
+      "transform.anchorMin.x": {
+        "type": "number",
+        "description": "Anchor min X (0–1)",
+        "storagePath": "propsData.transform.anchorMin.x"
+      },
+      "transform.anchorMin.y": {
+        "type": "number",
+        "description": "Anchor min Y (0–1)",
+        "storagePath": "propsData.transform.anchorMin.y"
+      },
+      "transform.anchorMax": {
+        "type": "vector2",
+        "description": "Maximum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMax"
+      },
+      "transform.anchorMax.x": {
+        "type": "number",
+        "description": "Anchor max X (0–1)",
+        "storagePath": "propsData.transform.anchorMax.x"
+      },
+      "transform.anchorMax.y": {
+        "type": "number",
+        "description": "Anchor max Y (0–1)",
+        "storagePath": "propsData.transform.anchorMax.y"
+      },
+      "transform.pivot": {
+        "type": "vector2",
+        "description": "Pivot point {x, y} in [0, 1]; (0.5, 0.5) is the center",
+        "storagePath": "propsData.transform.pivot"
+      },
+      "transform.pivot.x": {
+        "type": "number",
+        "description": "Pivot X (0–1)",
+        "storagePath": "propsData.transform.pivot.x"
+      },
+      "transform.pivot.y": {
+        "type": "number",
+        "description": "Pivot Y (0–1)",
+        "storagePath": "propsData.transform.pivot.y"
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      },
+      "text.font": {
+        "type": "string",
+        "description": "Font asset name for input text",
+        "storagePath": "propsData.text.font"
+      },
+      "text.fontSize": {
+        "type": "number",
+        "description": "Font size in points for input text",
+        "storagePath": "propsData.text.fontSize"
+      },
+      "text.color": {
+        "type": "string",
+        "description": "Input text color as a hex string",
+        "storagePath": "propsData.text.color"
+      },
+      "text.placeholder": {
+        "type": "string",
+        "description": "Placeholder text shown when input is empty",
+        "storagePath": "propsData.text.placeholder"
+      },
+      "text.maxLength": {
+        "type": "number",
+        "description": "Maximum number of characters allowed",
+        "storagePath": "propsData.text.maxLength"
+      },
+      "text.wordWrap": {
+        "type": "string",
+        "description": "Line wrapping: \"single\" (one line) or \"multiple\" (multiple lines)",
+        "options": [
+          "single",
+          "multiple"
+        ],
+        "storagePath": "propsData.text.wordWrap"
+      }
+    },
+    "UIScrollViewEntity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "activeSelf": {
+        "type": "boolean",
+        "description": "Whether the entity is active/visible in the scene",
+        "storagePath": "propsData.activeSelf"
+      },
+      "alpha": {
+        "type": "number",
+        "description": "Transparency: 0 (fully transparent) to 100 (fully opaque)",
+        "storagePath": "propsData.alpha"
+      },
+      "priority": {
+        "type": "number",
+        "description": "Render priority; higher values render on top",
+        "storagePath": "propsData.priority"
+      },
+      "transform.rotate": {
+        "type": "number",
+        "description": "Rotation angle in degrees",
+        "storagePath": "propsData.transform.rotate"
+      },
+      "transform.anchoredPosition": {
+        "type": "vector2",
+        "description": "Position relative to the anchor point {x, y}",
+        "storagePath": "propsData.transform.anchoredPosition"
+      },
+      "transform.anchoredPosition.x": {
+        "type": "number",
+        "description": "Anchored position X",
+        "storagePath": "propsData.transform.anchoredPosition.x"
+      },
+      "transform.anchoredPosition.y": {
+        "type": "number",
+        "description": "Anchored position Y",
+        "storagePath": "propsData.transform.anchoredPosition.y"
+      },
+      "transform.sizeDelta": {
+        "type": "vector2",
+        "description": "Width (x) and height (y) of the UI element",
+        "storagePath": "propsData.transform.sizeDelta"
+      },
+      "transform.sizeDelta.x": {
+        "type": "number",
+        "description": "Width (sizeDelta X)",
+        "storagePath": "propsData.transform.sizeDelta.x"
+      },
+      "transform.sizeDelta.y": {
+        "type": "number",
+        "description": "Height (sizeDelta Y)",
+        "storagePath": "propsData.transform.sizeDelta.y"
+      },
+      "transform.anchorMin": {
+        "type": "vector2",
+        "description": "Minimum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMin"
+      },
+      "transform.anchorMin.x": {
+        "type": "number",
+        "description": "Anchor min X (0–1)",
+        "storagePath": "propsData.transform.anchorMin.x"
+      },
+      "transform.anchorMin.y": {
+        "type": "number",
+        "description": "Anchor min Y (0–1)",
+        "storagePath": "propsData.transform.anchorMin.y"
+      },
+      "transform.anchorMax": {
+        "type": "vector2",
+        "description": "Maximum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMax"
+      },
+      "transform.anchorMax.x": {
+        "type": "number",
+        "description": "Anchor max X (0–1)",
+        "storagePath": "propsData.transform.anchorMax.x"
+      },
+      "transform.anchorMax.y": {
+        "type": "number",
+        "description": "Anchor max Y (0–1)",
+        "storagePath": "propsData.transform.anchorMax.y"
+      },
+      "transform.pivot": {
+        "type": "vector2",
+        "description": "Pivot point {x, y} in [0, 1]; (0.5, 0.5) is the center",
+        "storagePath": "propsData.transform.pivot"
+      },
+      "transform.pivot.x": {
+        "type": "number",
+        "description": "Pivot X (0–1)",
+        "storagePath": "propsData.transform.pivot.x"
+      },
+      "transform.pivot.y": {
+        "type": "number",
+        "description": "Pivot Y (0–1)",
+        "storagePath": "propsData.transform.pivot.y"
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      },
+      "scrollView.direction": {
+        "type": "number",
+        "description": "Scroll direction: 0 Horizontal, 1 Vertical, 2 Unrestrained, 3 Custom",
+        "options": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "storagePath": "propsData.scrollView.direction"
+      },
+      "scrollView.restrict": {
+        "type": "boolean",
+        "description": "Constrain content within the panel bounds",
+        "storagePath": "propsData.scrollView.restrict"
+      },
+      "scrollView.smoothStart": {
+        "type": "boolean",
+        "description": "Smooth drag start transition",
+        "storagePath": "propsData.scrollView.smoothStart"
+      },
+      "scrollView.cancelIFFits": {
+        "type": "boolean",
+        "description": "Disable drag when content fits within the view",
+        "storagePath": "propsData.scrollView.cancelIFFits"
+      },
+      "scrollView.disableCollider": {
+        "type": "boolean",
+        "description": "Make the scroll view click-through (no touch collider)",
+        "storagePath": "propsData.scrollView.disableCollider"
+      },
+      "scrollView.scrollWheelFactor": {
+        "type": "number",
+        "description": "Mouse scroll-wheel sensitivity multiplier",
+        "storagePath": "propsData.scrollView.scrollWheelFactor"
+      },
+      "scrollView.momentumAmount": {
+        "type": "number",
+        "description": "Momentum deceleration amount when drag effect is momentum-based",
+        "storagePath": "propsData.scrollView.momentumAmount"
+      },
+      "scrollView.dragEffect": {
+        "type": "number",
+        "description": "Drag physics: 0 None, 1 Momentum, 2 Momentum+Spring",
+        "options": [
+          0,
+          1,
+          2
+        ],
+        "storagePath": "propsData.scrollView.dragEffect"
+      }
+    },
+    "UIEasyListEntity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "activeSelf": {
+        "type": "boolean",
+        "description": "Whether the entity is active/visible in the scene",
+        "storagePath": "propsData.activeSelf"
+      },
+      "alpha": {
+        "type": "number",
+        "description": "Transparency: 0 (fully transparent) to 100 (fully opaque)",
+        "storagePath": "propsData.alpha"
+      },
+      "priority": {
+        "type": "number",
+        "description": "Render priority; higher values render on top",
+        "storagePath": "propsData.priority"
+      },
+      "transform.rotate": {
+        "type": "number",
+        "description": "Rotation angle in degrees",
+        "storagePath": "propsData.transform.rotate"
+      },
+      "transform.anchoredPosition": {
+        "type": "vector2",
+        "description": "Position relative to the anchor point {x, y}",
+        "storagePath": "propsData.transform.anchoredPosition"
+      },
+      "transform.anchoredPosition.x": {
+        "type": "number",
+        "description": "Anchored position X",
+        "storagePath": "propsData.transform.anchoredPosition.x"
+      },
+      "transform.anchoredPosition.y": {
+        "type": "number",
+        "description": "Anchored position Y",
+        "storagePath": "propsData.transform.anchoredPosition.y"
+      },
+      "transform.sizeDelta": {
+        "type": "vector2",
+        "description": "Width (x) and height (y) of the UI element",
+        "storagePath": "propsData.transform.sizeDelta"
+      },
+      "transform.sizeDelta.x": {
+        "type": "number",
+        "description": "Width (sizeDelta X)",
+        "storagePath": "propsData.transform.sizeDelta.x"
+      },
+      "transform.sizeDelta.y": {
+        "type": "number",
+        "description": "Height (sizeDelta Y)",
+        "storagePath": "propsData.transform.sizeDelta.y"
+      },
+      "transform.anchorMin": {
+        "type": "vector2",
+        "description": "Minimum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMin"
+      },
+      "transform.anchorMin.x": {
+        "type": "number",
+        "description": "Anchor min X (0–1)",
+        "storagePath": "propsData.transform.anchorMin.x"
+      },
+      "transform.anchorMin.y": {
+        "type": "number",
+        "description": "Anchor min Y (0–1)",
+        "storagePath": "propsData.transform.anchorMin.y"
+      },
+      "transform.anchorMax": {
+        "type": "vector2",
+        "description": "Maximum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMax"
+      },
+      "transform.anchorMax.x": {
+        "type": "number",
+        "description": "Anchor max X (0–1)",
+        "storagePath": "propsData.transform.anchorMax.x"
+      },
+      "transform.anchorMax.y": {
+        "type": "number",
+        "description": "Anchor max Y (0–1)",
+        "storagePath": "propsData.transform.anchorMax.y"
+      },
+      "transform.pivot": {
+        "type": "vector2",
+        "description": "Pivot point {x, y} in [0, 1]; (0.5, 0.5) is the center",
+        "storagePath": "propsData.transform.pivot"
+      },
+      "transform.pivot.x": {
+        "type": "number",
+        "description": "Pivot X (0–1)",
+        "storagePath": "propsData.transform.pivot.x"
+      },
+      "transform.pivot.y": {
+        "type": "number",
+        "description": "Pivot Y (0–1)",
+        "storagePath": "propsData.transform.pivot.y"
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      },
+      "scrollView.direction": {
+        "type": "number",
+        "description": "Scroll direction: 0 Horizontal, 1 Vertical, 2 Unrestrained, 3 Custom",
+        "options": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "storagePath": "propsData.scrollView.direction"
+      },
+      "scrollView.restrict": {
+        "type": "boolean",
+        "description": "Constrain content within the panel bounds",
+        "storagePath": "propsData.scrollView.restrict"
+      },
+      "scrollView.smoothStart": {
+        "type": "boolean",
+        "description": "Smooth drag start transition",
+        "storagePath": "propsData.scrollView.smoothStart"
+      },
+      "scrollView.cancelIFFits": {
+        "type": "boolean",
+        "description": "Disable drag when content fits within the view",
+        "storagePath": "propsData.scrollView.cancelIFFits"
+      },
+      "scrollView.disableCollider": {
+        "type": "boolean",
+        "description": "Make the scroll view click-through (no touch collider)",
+        "storagePath": "propsData.scrollView.disableCollider"
+      },
+      "scrollView.scrollWheelFactor": {
+        "type": "number",
+        "description": "Mouse scroll-wheel sensitivity multiplier",
+        "storagePath": "propsData.scrollView.scrollWheelFactor"
+      },
+      "scrollView.momentumAmount": {
+        "type": "number",
+        "description": "Momentum deceleration amount when drag effect is momentum-based",
+        "storagePath": "propsData.scrollView.momentumAmount"
+      },
+      "scrollView.dragEffect": {
+        "type": "number",
+        "description": "Drag physics: 0 None, 1 Momentum, 2 Momentum+Spring",
+        "options": [
+          0,
+          1,
+          2
+        ],
+        "storagePath": "propsData.scrollView.dragEffect"
+      },
+      "easyList.fillDirection": {
+        "type": "number",
+        "description": "Cell fill direction: 0 Horizontal, 1 Vertical",
+        "options": [
+          0,
+          1
+        ],
+        "storagePath": "propsData.easyList.fillDirection"
+      },
+      "easyList.cellSize": {
+        "type": "object",
+        "description": "Cell size {x, y}",
+        "storagePath": "propsData.easyList.cellSize"
+      },
+      "easyList.space": {
+        "type": "object",
+        "description": "Cell spacing {x, y}",
+        "storagePath": "propsData.easyList.space"
+      },
+      "easyList.constraint": {
+        "type": "number",
+        "description": "Layout constraint: 0 Flexible, 1 Fixed row count, 2 Fixed column count",
+        "options": [
+          0,
+          1,
+          2
+        ],
+        "storagePath": "propsData.easyList.constraint"
+      },
+      "easyList.constraintCount": {
+        "type": "number",
+        "description": "Fixed row/column count when constraint is not flexible",
+        "storagePath": "propsData.easyList.constraintCount"
+      },
+      "easyList.extraCacheLineCount": {
+        "type": "number",
+        "description": "Extra cached lines outside the viewport to reduce cell rebuild during fast scrolling",
+        "storagePath": "propsData.easyList.extraCacheLineCount"
+      },
+      "easyList.allowMultipleSelections": {
+        "type": "boolean",
+        "description": "Allow multiple cells to be selected at the same time",
+        "storagePath": "propsData.easyList.allowMultipleSelections"
+      }
+    },
+    "UIEasyCellEntity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "activeSelf": {
+        "type": "boolean",
+        "description": "Whether the entity is active/visible in the scene",
+        "storagePath": "propsData.activeSelf"
+      },
+      "alpha": {
+        "type": "number",
+        "description": "Transparency: 0 (fully transparent) to 100 (fully opaque)",
+        "storagePath": "propsData.alpha"
+      },
+      "priority": {
+        "type": "number",
+        "description": "Render priority; higher values render on top",
+        "storagePath": "propsData.priority"
+      },
+      "transform.rotate": {
+        "type": "number",
+        "description": "Rotation angle in degrees",
+        "storagePath": "propsData.transform.rotate"
+      },
+      "transform.anchoredPosition": {
+        "type": "vector2",
+        "description": "Position relative to the anchor point {x, y}",
+        "storagePath": "propsData.transform.anchoredPosition"
+      },
+      "transform.anchoredPosition.x": {
+        "type": "number",
+        "description": "Anchored position X",
+        "storagePath": "propsData.transform.anchoredPosition.x"
+      },
+      "transform.anchoredPosition.y": {
+        "type": "number",
+        "description": "Anchored position Y",
+        "storagePath": "propsData.transform.anchoredPosition.y"
+      },
+      "transform.sizeDelta": {
+        "type": "vector2",
+        "description": "Width (x) and height (y) of the UI element",
+        "storagePath": "propsData.transform.sizeDelta"
+      },
+      "transform.sizeDelta.x": {
+        "type": "number",
+        "description": "Width (sizeDelta X)",
+        "storagePath": "propsData.transform.sizeDelta.x"
+      },
+      "transform.sizeDelta.y": {
+        "type": "number",
+        "description": "Height (sizeDelta Y)",
+        "storagePath": "propsData.transform.sizeDelta.y"
+      },
+      "transform.anchorMin": {
+        "type": "vector2",
+        "description": "Minimum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMin"
+      },
+      "transform.anchorMin.x": {
+        "type": "number",
+        "description": "Anchor min X (0–1)",
+        "storagePath": "propsData.transform.anchorMin.x"
+      },
+      "transform.anchorMin.y": {
+        "type": "number",
+        "description": "Anchor min Y (0–1)",
+        "storagePath": "propsData.transform.anchorMin.y"
+      },
+      "transform.anchorMax": {
+        "type": "vector2",
+        "description": "Maximum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMax"
+      },
+      "transform.anchorMax.x": {
+        "type": "number",
+        "description": "Anchor max X (0–1)",
+        "storagePath": "propsData.transform.anchorMax.x"
+      },
+      "transform.anchorMax.y": {
+        "type": "number",
+        "description": "Anchor max Y (0–1)",
+        "storagePath": "propsData.transform.anchorMax.y"
+      },
+      "transform.pivot": {
+        "type": "vector2",
+        "description": "Pivot point {x, y} in [0, 1]; (0.5, 0.5) is the center",
+        "storagePath": "propsData.transform.pivot"
+      },
+      "transform.pivot.x": {
+        "type": "number",
+        "description": "Pivot X (0–1)",
+        "storagePath": "propsData.transform.pivot.x"
+      },
+      "transform.pivot.y": {
+        "type": "number",
+        "description": "Pivot Y (0–1)",
+        "storagePath": "propsData.transform.pivot.y"
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      },
+      "easyCell.triggerButton": {
+        "type": "string",
+        "description": "Entity id of the descendant button used to trigger cell selection",
+        "storagePath": "propsData.easyCell.triggerButton"
+      }
+    },
+    "UILayoutEntityV2": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "activeSelf": {
+        "type": "boolean",
+        "description": "Whether the entity is active/visible in the scene",
+        "storagePath": "propsData.activeSelf"
+      },
+      "alpha": {
+        "type": "number",
+        "description": "Transparency: 0 (fully transparent) to 100 (fully opaque)",
+        "storagePath": "propsData.alpha"
+      },
+      "priority": {
+        "type": "number",
+        "description": "Render priority; higher values render on top",
+        "storagePath": "propsData.priority"
+      },
+      "transform.rotate": {
+        "type": "number",
+        "description": "Rotation angle in degrees",
+        "storagePath": "propsData.transform.rotate"
+      },
+      "transform.anchoredPosition": {
+        "type": "vector2",
+        "description": "Position relative to the anchor point {x, y}",
+        "storagePath": "propsData.transform.anchoredPosition"
+      },
+      "transform.anchoredPosition.x": {
+        "type": "number",
+        "description": "Anchored position X",
+        "storagePath": "propsData.transform.anchoredPosition.x"
+      },
+      "transform.anchoredPosition.y": {
+        "type": "number",
+        "description": "Anchored position Y",
+        "storagePath": "propsData.transform.anchoredPosition.y"
+      },
+      "transform.sizeDelta": {
+        "type": "vector2",
+        "description": "Width (x) and height (y) of the UI element",
+        "storagePath": "propsData.transform.sizeDelta"
+      },
+      "transform.sizeDelta.x": {
+        "type": "number",
+        "description": "Width (sizeDelta X)",
+        "storagePath": "propsData.transform.sizeDelta.x"
+      },
+      "transform.sizeDelta.y": {
+        "type": "number",
+        "description": "Height (sizeDelta Y)",
+        "storagePath": "propsData.transform.sizeDelta.y"
+      },
+      "transform.anchorMin": {
+        "type": "vector2",
+        "description": "Minimum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMin"
+      },
+      "transform.anchorMin.x": {
+        "type": "number",
+        "description": "Anchor min X (0–1)",
+        "storagePath": "propsData.transform.anchorMin.x"
+      },
+      "transform.anchorMin.y": {
+        "type": "number",
+        "description": "Anchor min Y (0–1)",
+        "storagePath": "propsData.transform.anchorMin.y"
+      },
+      "transform.anchorMax": {
+        "type": "vector2",
+        "description": "Maximum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMax"
+      },
+      "transform.anchorMax.x": {
+        "type": "number",
+        "description": "Anchor max X (0–1)",
+        "storagePath": "propsData.transform.anchorMax.x"
+      },
+      "transform.anchorMax.y": {
+        "type": "number",
+        "description": "Anchor max Y (0–1)",
+        "storagePath": "propsData.transform.anchorMax.y"
+      },
+      "transform.pivot": {
+        "type": "vector2",
+        "description": "Pivot point {x, y} in [0, 1]; (0.5, 0.5) is the center",
+        "storagePath": "propsData.transform.pivot"
+      },
+      "transform.pivot.x": {
+        "type": "number",
+        "description": "Pivot X (0–1)",
+        "storagePath": "propsData.transform.pivot.x"
+      },
+      "transform.pivot.y": {
+        "type": "number",
+        "description": "Pivot Y (0–1)",
+        "storagePath": "propsData.transform.pivot.y"
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      },
+      "layout.type": {
+        "type": "string",
+        "description": "Layout type: \"grid\" (grid layout) or \"fill\" (flex-fill layout)",
+        "options": [
+          "grid",
+          "fill"
+        ],
+        "storagePath": "propsData.layout.type"
+      },
+      "layout.constraint": {
+        "type": "number",
+        "description": "Grid constraint: 0 Flexible, 1 Fixed row count, 2 Fixed column count",
+        "options": [
+          0,
+          1,
+          2
+        ],
+        "storagePath": "propsData.layout.constraint"
+      },
+      "layout.sortType": {
+        "type": "number",
+        "description": "Child sort order: 0 Hierarchy order, 1 Custom",
+        "options": [
+          0,
+          1
+        ],
+        "storagePath": "propsData.layout.sortType"
+      }
+    },
+    "UIJoystickEntity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "activeSelf": {
+        "type": "boolean",
+        "description": "Whether the entity is active/visible in the scene",
+        "storagePath": "propsData.activeSelf"
+      },
+      "alpha": {
+        "type": "number",
+        "description": "Transparency: 0 (fully transparent) to 100 (fully opaque)",
+        "storagePath": "propsData.alpha"
+      },
+      "priority": {
+        "type": "number",
+        "description": "Render priority; higher values render on top",
+        "storagePath": "propsData.priority"
+      },
+      "transform.rotate": {
+        "type": "number",
+        "description": "Rotation angle in degrees",
+        "storagePath": "propsData.transform.rotate"
+      },
+      "transform.anchoredPosition": {
+        "type": "vector2",
+        "description": "Position relative to the anchor point {x, y}",
+        "storagePath": "propsData.transform.anchoredPosition"
+      },
+      "transform.anchoredPosition.x": {
+        "type": "number",
+        "description": "Anchored position X",
+        "storagePath": "propsData.transform.anchoredPosition.x"
+      },
+      "transform.anchoredPosition.y": {
+        "type": "number",
+        "description": "Anchored position Y",
+        "storagePath": "propsData.transform.anchoredPosition.y"
+      },
+      "transform.sizeDelta": {
+        "type": "vector2",
+        "description": "Width (x) and height (y) of the UI element",
+        "storagePath": "propsData.transform.sizeDelta"
+      },
+      "transform.sizeDelta.x": {
+        "type": "number",
+        "description": "Width (sizeDelta X)",
+        "storagePath": "propsData.transform.sizeDelta.x"
+      },
+      "transform.sizeDelta.y": {
+        "type": "number",
+        "description": "Height (sizeDelta Y)",
+        "storagePath": "propsData.transform.sizeDelta.y"
+      },
+      "transform.anchorMin": {
+        "type": "vector2",
+        "description": "Minimum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMin"
+      },
+      "transform.anchorMin.x": {
+        "type": "number",
+        "description": "Anchor min X (0–1)",
+        "storagePath": "propsData.transform.anchorMin.x"
+      },
+      "transform.anchorMin.y": {
+        "type": "number",
+        "description": "Anchor min Y (0–1)",
+        "storagePath": "propsData.transform.anchorMin.y"
+      },
+      "transform.anchorMax": {
+        "type": "vector2",
+        "description": "Maximum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMax"
+      },
+      "transform.anchorMax.x": {
+        "type": "number",
+        "description": "Anchor max X (0–1)",
+        "storagePath": "propsData.transform.anchorMax.x"
+      },
+      "transform.anchorMax.y": {
+        "type": "number",
+        "description": "Anchor max Y (0–1)",
+        "storagePath": "propsData.transform.anchorMax.y"
+      },
+      "transform.pivot": {
+        "type": "vector2",
+        "description": "Pivot point {x, y} in [0, 1]; (0.5, 0.5) is the center",
+        "storagePath": "propsData.transform.pivot"
+      },
+      "transform.pivot.x": {
+        "type": "number",
+        "description": "Pivot X (0–1)",
+        "storagePath": "propsData.transform.pivot.x"
+      },
+      "transform.pivot.y": {
+        "type": "number",
+        "description": "Pivot Y (0–1)",
+        "storagePath": "propsData.transform.pivot.y"
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      },
+      "joystick.backGroundRadius": {
+        "type": "number",
+        "description": "Background circle radius in pixels",
+        "storagePath": "propsData.joystick.backGroundRadius"
+      },
+      "joystick.joystickCapRadius": {
+        "type": "number",
+        "description": "Joystick cap (thumb) radius in pixels",
+        "storagePath": "propsData.joystick.joystickCapRadius"
+      },
+      "joystick.joystickCapDragRadius": {
+        "type": "number",
+        "description": "Maximum drag radius for the joystick cap in pixels",
+        "storagePath": "propsData.joystick.joystickCapDragRadius"
+      },
+      "joystick.arrowOffset": {
+        "type": "number",
+        "description": "Distance from center to arrow indicator in pixels",
+        "storagePath": "propsData.joystick.arrowOffset"
+      },
+      "joystick.activatedAlpha": {
+        "type": "number",
+        "description": "Opacity when the joystick is being touched (0–100)",
+        "storagePath": "propsData.joystick.activatedAlpha"
+      },
+      "joystick.inactivatedAlpha": {
+        "type": "number",
+        "description": "Opacity when the joystick is idle (0–100)",
+        "storagePath": "propsData.joystick.inactivatedAlpha"
+      },
+      "joystick.disableCollider": {
+        "type": "boolean",
+        "description": "Make the joystick click-through (no touch collider)",
+        "storagePath": "propsData.joystick.disableCollider"
+      }
+    },
+    "UIToggleButtonEntity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "activeSelf": {
+        "type": "boolean",
+        "description": "Whether the entity is active/visible in the scene",
+        "storagePath": "propsData.activeSelf"
+      },
+      "alpha": {
+        "type": "number",
+        "description": "Transparency: 0 (fully transparent) to 100 (fully opaque)",
+        "storagePath": "propsData.alpha"
+      },
+      "priority": {
+        "type": "number",
+        "description": "Render priority; higher values render on top",
+        "storagePath": "propsData.priority"
+      },
+      "transform.rotate": {
+        "type": "number",
+        "description": "Rotation angle in degrees",
+        "storagePath": "propsData.transform.rotate"
+      },
+      "transform.anchoredPosition": {
+        "type": "vector2",
+        "description": "Position relative to the anchor point {x, y}",
+        "storagePath": "propsData.transform.anchoredPosition"
+      },
+      "transform.anchoredPosition.x": {
+        "type": "number",
+        "description": "Anchored position X",
+        "storagePath": "propsData.transform.anchoredPosition.x"
+      },
+      "transform.anchoredPosition.y": {
+        "type": "number",
+        "description": "Anchored position Y",
+        "storagePath": "propsData.transform.anchoredPosition.y"
+      },
+      "transform.sizeDelta": {
+        "type": "vector2",
+        "description": "Width (x) and height (y) of the UI element",
+        "storagePath": "propsData.transform.sizeDelta"
+      },
+      "transform.sizeDelta.x": {
+        "type": "number",
+        "description": "Width (sizeDelta X)",
+        "storagePath": "propsData.transform.sizeDelta.x"
+      },
+      "transform.sizeDelta.y": {
+        "type": "number",
+        "description": "Height (sizeDelta Y)",
+        "storagePath": "propsData.transform.sizeDelta.y"
+      },
+      "transform.anchorMin": {
+        "type": "vector2",
+        "description": "Minimum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMin"
+      },
+      "transform.anchorMin.x": {
+        "type": "number",
+        "description": "Anchor min X (0–1)",
+        "storagePath": "propsData.transform.anchorMin.x"
+      },
+      "transform.anchorMin.y": {
+        "type": "number",
+        "description": "Anchor min Y (0–1)",
+        "storagePath": "propsData.transform.anchorMin.y"
+      },
+      "transform.anchorMax": {
+        "type": "vector2",
+        "description": "Maximum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMax"
+      },
+      "transform.anchorMax.x": {
+        "type": "number",
+        "description": "Anchor max X (0–1)",
+        "storagePath": "propsData.transform.anchorMax.x"
+      },
+      "transform.anchorMax.y": {
+        "type": "number",
+        "description": "Anchor max Y (0–1)",
+        "storagePath": "propsData.transform.anchorMax.y"
+      },
+      "transform.pivot": {
+        "type": "vector2",
+        "description": "Pivot point {x, y} in [0, 1]; (0.5, 0.5) is the center",
+        "storagePath": "propsData.transform.pivot"
+      },
+      "transform.pivot.x": {
+        "type": "number",
+        "description": "Pivot X (0–1)",
+        "storagePath": "propsData.transform.pivot.x"
+      },
+      "transform.pivot.y": {
+        "type": "number",
+        "description": "Pivot Y (0–1)",
+        "storagePath": "propsData.transform.pivot.y"
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      },
+      "toggle.unSelectedSprite": {
+        "type": "texture",
+        "description": "File ID of the texture used in the un-selected (off) state",
+        "storagePath": "propsData.toggle.unSelectedSprite"
+      },
+      "toggle.unSelectedColor": {
+        "type": "string",
+        "description": "Tint color in the un-selected state as a hex string",
+        "storagePath": "propsData.toggle.unSelectedColor"
+      },
+      "toggle.selectedSprite": {
+        "type": "texture",
+        "description": "File ID of the texture used in the selected (on) state",
+        "storagePath": "propsData.toggle.selectedSprite"
+      },
+      "toggle.selectedColor": {
+        "type": "string",
+        "description": "Tint color in the selected state as a hex string",
+        "storagePath": "propsData.toggle.selectedColor"
+      },
+      "toggle.disableCollider": {
+        "type": "boolean",
+        "description": "Make the toggle click-through (no touch collider)",
+        "storagePath": "propsData.toggle.disableCollider"
+      }
+    },
+    "UITouchPadEntity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "activeSelf": {
+        "type": "boolean",
+        "description": "Whether the entity is active/visible in the scene",
+        "storagePath": "propsData.activeSelf"
+      },
+      "alpha": {
+        "type": "number",
+        "description": "Transparency: 0 (fully transparent) to 100 (fully opaque)",
+        "storagePath": "propsData.alpha"
+      },
+      "priority": {
+        "type": "number",
+        "description": "Render priority; higher values render on top",
+        "storagePath": "propsData.priority"
+      },
+      "transform.rotate": {
+        "type": "number",
+        "description": "Rotation angle in degrees",
+        "storagePath": "propsData.transform.rotate"
+      },
+      "transform.anchoredPosition": {
+        "type": "vector2",
+        "description": "Position relative to the anchor point {x, y}",
+        "storagePath": "propsData.transform.anchoredPosition"
+      },
+      "transform.anchoredPosition.x": {
+        "type": "number",
+        "description": "Anchored position X",
+        "storagePath": "propsData.transform.anchoredPosition.x"
+      },
+      "transform.anchoredPosition.y": {
+        "type": "number",
+        "description": "Anchored position Y",
+        "storagePath": "propsData.transform.anchoredPosition.y"
+      },
+      "transform.sizeDelta": {
+        "type": "vector2",
+        "description": "Width (x) and height (y) of the UI element",
+        "storagePath": "propsData.transform.sizeDelta"
+      },
+      "transform.sizeDelta.x": {
+        "type": "number",
+        "description": "Width (sizeDelta X)",
+        "storagePath": "propsData.transform.sizeDelta.x"
+      },
+      "transform.sizeDelta.y": {
+        "type": "number",
+        "description": "Height (sizeDelta Y)",
+        "storagePath": "propsData.transform.sizeDelta.y"
+      },
+      "transform.anchorMin": {
+        "type": "vector2",
+        "description": "Minimum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMin"
+      },
+      "transform.anchorMin.x": {
+        "type": "number",
+        "description": "Anchor min X (0–1)",
+        "storagePath": "propsData.transform.anchorMin.x"
+      },
+      "transform.anchorMin.y": {
+        "type": "number",
+        "description": "Anchor min Y (0–1)",
+        "storagePath": "propsData.transform.anchorMin.y"
+      },
+      "transform.anchorMax": {
+        "type": "vector2",
+        "description": "Maximum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMax"
+      },
+      "transform.anchorMax.x": {
+        "type": "number",
+        "description": "Anchor max X (0–1)",
+        "storagePath": "propsData.transform.anchorMax.x"
+      },
+      "transform.anchorMax.y": {
+        "type": "number",
+        "description": "Anchor max Y (0–1)",
+        "storagePath": "propsData.transform.anchorMax.y"
+      },
+      "transform.pivot": {
+        "type": "vector2",
+        "description": "Pivot point {x, y} in [0, 1]; (0.5, 0.5) is the center",
+        "storagePath": "propsData.transform.pivot"
+      },
+      "transform.pivot.x": {
+        "type": "number",
+        "description": "Pivot X (0–1)",
+        "storagePath": "propsData.transform.pivot.x"
+      },
+      "transform.pivot.y": {
+        "type": "number",
+        "description": "Pivot Y (0–1)",
+        "storagePath": "propsData.transform.pivot.y"
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      },
+      "touchPad.allowPressedOutside": {
+        "type": "boolean",
+        "description": "Keep the touch pad active even when the finger moves outside its bounds",
+        "storagePath": "propsData.touchPad.allowPressedOutside"
+      },
+      "touchPad.disableCollider": {
+        "type": "boolean",
+        "description": "Make the touch pad click-through (no touch collider)",
+        "storagePath": "propsData.touchPad.disableCollider"
+      }
+    },
+    "UITextureEntity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "activeSelf": {
+        "type": "boolean",
+        "description": "Whether the entity is active/visible in the scene",
+        "storagePath": "propsData.activeSelf"
+      },
+      "alpha": {
+        "type": "number",
+        "description": "Transparency: 0 (fully transparent) to 100 (fully opaque)",
+        "storagePath": "propsData.alpha"
+      },
+      "priority": {
+        "type": "number",
+        "description": "Render priority; higher values render on top",
+        "storagePath": "propsData.priority"
+      },
+      "transform.rotate": {
+        "type": "number",
+        "description": "Rotation angle in degrees",
+        "storagePath": "propsData.transform.rotate"
+      },
+      "transform.anchoredPosition": {
+        "type": "vector2",
+        "description": "Position relative to the anchor point {x, y}",
+        "storagePath": "propsData.transform.anchoredPosition"
+      },
+      "transform.anchoredPosition.x": {
+        "type": "number",
+        "description": "Anchored position X",
+        "storagePath": "propsData.transform.anchoredPosition.x"
+      },
+      "transform.anchoredPosition.y": {
+        "type": "number",
+        "description": "Anchored position Y",
+        "storagePath": "propsData.transform.anchoredPosition.y"
+      },
+      "transform.sizeDelta": {
+        "type": "vector2",
+        "description": "Width (x) and height (y) of the UI element",
+        "storagePath": "propsData.transform.sizeDelta"
+      },
+      "transform.sizeDelta.x": {
+        "type": "number",
+        "description": "Width (sizeDelta X)",
+        "storagePath": "propsData.transform.sizeDelta.x"
+      },
+      "transform.sizeDelta.y": {
+        "type": "number",
+        "description": "Height (sizeDelta Y)",
+        "storagePath": "propsData.transform.sizeDelta.y"
+      },
+      "transform.anchorMin": {
+        "type": "vector2",
+        "description": "Minimum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMin"
+      },
+      "transform.anchorMin.x": {
+        "type": "number",
+        "description": "Anchor min X (0–1)",
+        "storagePath": "propsData.transform.anchorMin.x"
+      },
+      "transform.anchorMin.y": {
+        "type": "number",
+        "description": "Anchor min Y (0–1)",
+        "storagePath": "propsData.transform.anchorMin.y"
+      },
+      "transform.anchorMax": {
+        "type": "vector2",
+        "description": "Maximum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMax"
+      },
+      "transform.anchorMax.x": {
+        "type": "number",
+        "description": "Anchor max X (0–1)",
+        "storagePath": "propsData.transform.anchorMax.x"
+      },
+      "transform.anchorMax.y": {
+        "type": "number",
+        "description": "Anchor max Y (0–1)",
+        "storagePath": "propsData.transform.anchorMax.y"
+      },
+      "transform.pivot": {
+        "type": "vector2",
+        "description": "Pivot point {x, y} in [0, 1]; (0.5, 0.5) is the center",
+        "storagePath": "propsData.transform.pivot"
+      },
+      "transform.pivot.x": {
+        "type": "number",
+        "description": "Pivot X (0–1)",
+        "storagePath": "propsData.transform.pivot.x"
+      },
+      "transform.pivot.y": {
+        "type": "number",
+        "description": "Pivot Y (0–1)",
+        "storagePath": "propsData.transform.pivot.y"
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      },
+      "texture.resource": {
+        "type": "texture",
+        "description": "File ID of the raw texture resource",
+        "storagePath": "propsData.texture.resource"
+      },
+      "texture.fillType": {
+        "type": "number",
+        "description": "Texture fill mode: 0 Simple, 1 Sliced, 2 Tiled, 3 Filled, 4 Fit",
+        "options": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "storagePath": "propsData.texture.fillType"
+      },
+      "texture.colorTint": {
+        "type": "object",
+        "description": "RGBA color tint applied to the texture {r, g, b, a} where r/g/b are 0–255 and a is 0–1",
+        "schema": {
+          "r": {
+            "type": "number",
+            "description": "Red channel (0–255)"
+          },
+          "g": {
+            "type": "number",
+            "description": "Green channel (0–255)"
+          },
+          "b": {
+            "type": "number",
+            "description": "Blue channel (0–255)"
+          },
+          "a": {
+            "type": "number",
+            "description": "Alpha channel (0–1)"
+          }
+        },
+        "storagePath": "propsData.texture.colorTint"
+      },
+      "texture.reverse.x": {
+        "type": "boolean",
+        "description": "Flip the texture horizontally",
+        "storagePath": "propsData.texture.reverse.x"
+      },
+      "texture.reverse.y": {
+        "type": "boolean",
+        "description": "Flip the texture vertically",
+        "storagePath": "propsData.texture.reverse.y"
+      }
+    },
+    "UIProfileEntity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "activeSelf": {
+        "type": "boolean",
+        "description": "Whether the entity is active/visible in the scene",
+        "storagePath": "propsData.activeSelf"
+      },
+      "alpha": {
+        "type": "number",
+        "description": "Transparency: 0 (fully transparent) to 100 (fully opaque)",
+        "storagePath": "propsData.alpha"
+      },
+      "priority": {
+        "type": "number",
+        "description": "Render priority; higher values render on top",
+        "storagePath": "propsData.priority"
+      },
+      "transform.rotate": {
+        "type": "number",
+        "description": "Rotation angle in degrees",
+        "storagePath": "propsData.transform.rotate"
+      },
+      "transform.anchoredPosition": {
+        "type": "vector2",
+        "description": "Position relative to the anchor point {x, y}",
+        "storagePath": "propsData.transform.anchoredPosition"
+      },
+      "transform.anchoredPosition.x": {
+        "type": "number",
+        "description": "Anchored position X",
+        "storagePath": "propsData.transform.anchoredPosition.x"
+      },
+      "transform.anchoredPosition.y": {
+        "type": "number",
+        "description": "Anchored position Y",
+        "storagePath": "propsData.transform.anchoredPosition.y"
+      },
+      "transform.sizeDelta": {
+        "type": "vector2",
+        "description": "Width (x) and height (y) of the UI element",
+        "storagePath": "propsData.transform.sizeDelta"
+      },
+      "transform.sizeDelta.x": {
+        "type": "number",
+        "description": "Width (sizeDelta X)",
+        "storagePath": "propsData.transform.sizeDelta.x"
+      },
+      "transform.sizeDelta.y": {
+        "type": "number",
+        "description": "Height (sizeDelta Y)",
+        "storagePath": "propsData.transform.sizeDelta.y"
+      },
+      "transform.anchorMin": {
+        "type": "vector2",
+        "description": "Minimum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMin"
+      },
+      "transform.anchorMin.x": {
+        "type": "number",
+        "description": "Anchor min X (0–1)",
+        "storagePath": "propsData.transform.anchorMin.x"
+      },
+      "transform.anchorMin.y": {
+        "type": "number",
+        "description": "Anchor min Y (0–1)",
+        "storagePath": "propsData.transform.anchorMin.y"
+      },
+      "transform.anchorMax": {
+        "type": "vector2",
+        "description": "Maximum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMax"
+      },
+      "transform.anchorMax.x": {
+        "type": "number",
+        "description": "Anchor max X (0–1)",
+        "storagePath": "propsData.transform.anchorMax.x"
+      },
+      "transform.anchorMax.y": {
+        "type": "number",
+        "description": "Anchor max Y (0–1)",
+        "storagePath": "propsData.transform.anchorMax.y"
+      },
+      "transform.pivot": {
+        "type": "vector2",
+        "description": "Pivot point {x, y} in [0, 1]; (0.5, 0.5) is the center",
+        "storagePath": "propsData.transform.pivot"
+      },
+      "transform.pivot.x": {
+        "type": "number",
+        "description": "Pivot X (0–1)",
+        "storagePath": "propsData.transform.pivot.x"
+      },
+      "transform.pivot.y": {
+        "type": "number",
+        "description": "Pivot Y (0–1)",
+        "storagePath": "propsData.transform.pivot.y"
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      },
+      "profile.showType": {
+        "type": "number",
+        "description": "Display style: 0 Style1 (avatar only), 1 Style2 (full card)",
+        "options": [
+          0,
+          1
+        ],
+        "storagePath": "propsData.profile.showType"
+      },
+      "profile.scale": {
+        "type": "number",
+        "description": "Overall scale multiplier for the profile widget (0–10)",
+        "storagePath": "propsData.profile.scale"
+      },
+      "profile.showPin": {
+        "type": "boolean",
+        "description": "Show the pin indicator on the profile",
+        "storagePath": "propsData.profile.showPin"
+      },
+      "profile.showName": {
+        "type": "boolean",
+        "description": "Show the player nickname (Style2 only)",
+        "storagePath": "propsData.profile.showName"
+      },
+      "profile.showRank": {
+        "type": "boolean",
+        "description": "Show the rank badge (Style2 only)",
+        "storagePath": "propsData.profile.showRank"
+      },
+      "profile.rankType": {
+        "type": "number",
+        "description": "Rank league to display: 0 BR, 1 CS",
+        "options": [
+          0,
+          1
+        ],
+        "storagePath": "propsData.profile.rankType"
+      }
+    },
+    "UIPlatformFeatureEntity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "activeSelf": {
+        "type": "boolean",
+        "description": "Whether the entity is active/visible in the scene",
+        "storagePath": "propsData.activeSelf"
+      },
+      "alpha": {
+        "type": "number",
+        "description": "Transparency: 0 (fully transparent) to 100 (fully opaque)",
+        "storagePath": "propsData.alpha"
+      },
+      "priority": {
+        "type": "number",
+        "description": "Render priority; higher values render on top",
+        "storagePath": "propsData.priority"
+      },
+      "transform.rotate": {
+        "type": "number",
+        "description": "Rotation angle in degrees",
+        "storagePath": "propsData.transform.rotate"
+      },
+      "transform.anchoredPosition": {
+        "type": "vector2",
+        "description": "Position relative to the anchor point {x, y}",
+        "storagePath": "propsData.transform.anchoredPosition"
+      },
+      "transform.anchoredPosition.x": {
+        "type": "number",
+        "description": "Anchored position X",
+        "storagePath": "propsData.transform.anchoredPosition.x"
+      },
+      "transform.anchoredPosition.y": {
+        "type": "number",
+        "description": "Anchored position Y",
+        "storagePath": "propsData.transform.anchoredPosition.y"
+      },
+      "transform.sizeDelta": {
+        "type": "vector2",
+        "description": "Width (x) and height (y) of the UI element",
+        "storagePath": "propsData.transform.sizeDelta"
+      },
+      "transform.sizeDelta.x": {
+        "type": "number",
+        "description": "Width (sizeDelta X)",
+        "storagePath": "propsData.transform.sizeDelta.x"
+      },
+      "transform.sizeDelta.y": {
+        "type": "number",
+        "description": "Height (sizeDelta Y)",
+        "storagePath": "propsData.transform.sizeDelta.y"
+      },
+      "transform.anchorMin": {
+        "type": "vector2",
+        "description": "Minimum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMin"
+      },
+      "transform.anchorMin.x": {
+        "type": "number",
+        "description": "Anchor min X (0–1)",
+        "storagePath": "propsData.transform.anchorMin.x"
+      },
+      "transform.anchorMin.y": {
+        "type": "number",
+        "description": "Anchor min Y (0–1)",
+        "storagePath": "propsData.transform.anchorMin.y"
+      },
+      "transform.anchorMax": {
+        "type": "vector2",
+        "description": "Maximum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMax"
+      },
+      "transform.anchorMax.x": {
+        "type": "number",
+        "description": "Anchor max X (0–1)",
+        "storagePath": "propsData.transform.anchorMax.x"
+      },
+      "transform.anchorMax.y": {
+        "type": "number",
+        "description": "Anchor max Y (0–1)",
+        "storagePath": "propsData.transform.anchorMax.y"
+      },
+      "transform.pivot": {
+        "type": "vector2",
+        "description": "Pivot point {x, y} in [0, 1]; (0.5, 0.5) is the center",
+        "storagePath": "propsData.transform.pivot"
+      },
+      "transform.pivot.x": {
+        "type": "number",
+        "description": "Pivot X (0–1)",
+        "storagePath": "propsData.transform.pivot.x"
+      },
+      "transform.pivot.y": {
+        "type": "number",
+        "description": "Pivot Y (0–1)",
+        "storagePath": "propsData.transform.pivot.y"
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      },
+      "social.type": {
+        "type": "number",
+        "description": "Platform social button type (enum from ECA description)",
+        "storagePath": "propsData.social.type"
+      },
+      "social.style": {
+        "type": "number",
+        "description": "Display style of the social button (enum from ECA description)",
+        "storagePath": "propsData.social.style"
+      }
+    },
+    "UI3DContainerEntity": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "activeSelf": {
+        "type": "boolean",
+        "description": "Whether the entity is active/visible in the scene",
+        "storagePath": "propsData.activeSelf"
+      },
+      "alpha": {
+        "type": "number",
+        "description": "Transparency: 0 (fully transparent) to 100 (fully opaque)",
+        "storagePath": "propsData.alpha"
+      },
+      "priority": {
+        "type": "number",
+        "description": "Render priority; higher values render on top",
+        "storagePath": "propsData.priority"
+      },
+      "transform.rotate": {
+        "type": "number",
+        "description": "Rotation angle in degrees",
+        "storagePath": "propsData.transform.rotate"
+      },
+      "transform.anchoredPosition": {
+        "type": "vector2",
+        "description": "Position relative to the anchor point {x, y}",
+        "storagePath": "propsData.transform.anchoredPosition"
+      },
+      "transform.anchoredPosition.x": {
+        "type": "number",
+        "description": "Anchored position X",
+        "storagePath": "propsData.transform.anchoredPosition.x"
+      },
+      "transform.anchoredPosition.y": {
+        "type": "number",
+        "description": "Anchored position Y",
+        "storagePath": "propsData.transform.anchoredPosition.y"
+      },
+      "transform.sizeDelta": {
+        "type": "vector2",
+        "description": "Width (x) and height (y) of the UI element",
+        "storagePath": "propsData.transform.sizeDelta"
+      },
+      "transform.sizeDelta.x": {
+        "type": "number",
+        "description": "Width (sizeDelta X)",
+        "storagePath": "propsData.transform.sizeDelta.x"
+      },
+      "transform.sizeDelta.y": {
+        "type": "number",
+        "description": "Height (sizeDelta Y)",
+        "storagePath": "propsData.transform.sizeDelta.y"
+      },
+      "transform.anchorMin": {
+        "type": "vector2",
+        "description": "Minimum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMin"
+      },
+      "transform.anchorMin.x": {
+        "type": "number",
+        "description": "Anchor min X (0–1)",
+        "storagePath": "propsData.transform.anchorMin.x"
+      },
+      "transform.anchorMin.y": {
+        "type": "number",
+        "description": "Anchor min Y (0–1)",
+        "storagePath": "propsData.transform.anchorMin.y"
+      },
+      "transform.anchorMax": {
+        "type": "vector2",
+        "description": "Maximum anchor corner; each component in [0, 1]",
+        "storagePath": "propsData.transform.anchorMax"
+      },
+      "transform.anchorMax.x": {
+        "type": "number",
+        "description": "Anchor max X (0–1)",
+        "storagePath": "propsData.transform.anchorMax.x"
+      },
+      "transform.anchorMax.y": {
+        "type": "number",
+        "description": "Anchor max Y (0–1)",
+        "storagePath": "propsData.transform.anchorMax.y"
+      },
+      "transform.pivot": {
+        "type": "vector2",
+        "description": "Pivot point {x, y} in [0, 1]; (0.5, 0.5) is the center",
+        "storagePath": "propsData.transform.pivot"
+      },
+      "transform.pivot.x": {
+        "type": "number",
+        "description": "Pivot X (0–1)",
+        "storagePath": "propsData.transform.pivot.x"
+      },
+      "transform.pivot.y": {
+        "type": "number",
+        "description": "Pivot Y (0–1)",
+        "storagePath": "propsData.transform.pivot.y"
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      },
+      "container.resource": {
+        "type": "string",
+        "description": "File ID of the prefab or AB game object to display inside the 3D container",
+        "format": "fileId",
+        "storagePath": "propsData.container.resource"
+      },
+      "container.rotation": {
+        "type": "vector3",
+        "description": "Euler rotation of the 3D object inside the container (x, y, z degrees)",
+        "storagePath": "propsData.container.rotation"
+      },
+      "container.scale": {
+        "type": "vector3",
+        "description": "Scale of the 3D object inside the container (x, y, z)",
+        "storagePath": "propsData.container.scale"
+      }
+    },
+    "Timeline": {
+      "frameRate": {
+        "type": "number",
+        "description": "Frame rate (integer, frames per second)"
+      },
+      "mode": {
+        "type": "string",
+        "options": [
+          "mix",
+          "ripple",
+          "replace"
+        ],
+        "description": "Blend mode: mix | ripple | replace"
+      },
+      "durationMode": {
+        "type": "string",
+        "options": [
+          "fixed",
+          "dynamic"
+        ],
+        "description": "Duration mode: fixed | dynamic"
+      },
+      "unit": {
+        "type": "string",
+        "options": [
+          "frames",
+          "seconds"
+        ],
+        "description": "Display unit: frames | seconds"
+      },
+      "zoom": {
+        "type": "number",
+        "description": "Timeline zoom factor"
+      },
+      "fixedLocation": {
+        "type": "number",
+        "description": "Fixed duration in seconds (used when durationMode is fixed)"
+      }
+    },
+    "Track": {
+      "name": {
+        "type": "string",
+        "storagePath": "_entityName",
+        "description": "Track display name"
+      },
+      "mute": {
+        "type": "boolean",
+        "description": "Whether the track is muted"
+      }
+    },
+    "TrackItem": {
+      "name": {
+        "type": "string",
+        "storagePath": "_entityName",
+        "description": "Item display name"
+      },
+      "start.s": {
+        "type": "number",
+        "description": "Start time in seconds"
+      }
+    },
+    "AnimclipItem": {
+      "speed": {
+        "type": "number",
+        "description": "Playback speed multiplier (>0)"
+      },
+      "wrapMode": {
+        "type": "number",
+        "options": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "description": "Loop mode: 1=Once, 2=Hold, 3=Loop, 4=LoopForever"
+      },
+      "fadeInTime": {
+        "type": "number",
+        "description": "Blend-in time in seconds"
+      },
+      "isLoop": {
+        "type": "boolean",
+        "description": "Whether the clip loops"
+      },
+      "durationStr": {
+        "type": "number",
+        "description": "Playback length in seconds (drives end time)"
+      }
+    },
+    "AudioItem": {
+      "speed": {
+        "type": "number",
+        "description": "Playback speed multiplier (>0)"
+      },
+      "wrapMode": {
+        "type": "number",
+        "options": [
+          1,
+          3,
+          4
+        ],
+        "description": "Loop mode: 1=Once, 3=Loop, 4=LoopForever"
+      },
+      "volume": {
+        "type": "number",
+        "description": "Volume (0-100)"
+      },
+      "fadeInTime": {
+        "type": "number",
+        "description": "Fade-in time in seconds"
+      },
+      "isLoop": {
+        "type": "boolean",
+        "description": "Whether the audio loops"
+      },
+      "durationStr": {
+        "type": "number",
+        "description": "Playback length in seconds (drives end time)"
+      }
+    },
+    "CameraItem": {
+      "fadeInTime": {
+        "type": "number",
+        "description": "Camera blend-in time in seconds"
+      },
+      "durationStr": {
+        "type": "number",
+        "description": "Playback length in seconds (drives end time)"
+      }
+    },
+    "AlongPathItem": {
+      "speed": {
+        "type": "number",
+        "description": "Move speed multiplier (>0)"
+      },
+      "style": {
+        "type": "number",
+        "options": [
+          1,
+          2,
+          3
+        ],
+        "description": "Tween style: 1=Once, 2=Loop, 3=PingPong"
+      },
+      "fadeInTime": {
+        "type": "number",
+        "description": "Blend-in time in seconds"
+      },
+      "isLoop": {
+        "type": "boolean",
+        "description": "Whether the motion loops"
+      },
+      "tangentFacing": {
+        "type": "boolean",
+        "description": "Face along the path tangent direction"
+      },
+      "durationStr": {
+        "type": "number",
+        "description": "Playback length in seconds (drives end time)"
+      }
+    },
+    "ACEntity": {
+      "name": {
+        "type": "string",
+        "storagePath": "_entityName",
+        "description": "Animation controller display name"
+      },
+      "aliasName": {
+        "type": "string",
+        "description": "Optional alias name"
+      },
+      "bpcFile": {
+        "type": "bpc",
+        "description": "Bound BodyPart config (.bpc) asset (fileId). Drives which body-part layers can be added to states; after setting it, create body-part layers with asset-entity-create type=layer + creationInfo.bodypartId."
+      }
+    },
+    "ACStateEntity": {
+      "name": {
+        "type": "string",
+        "storagePath": "_entityName",
+        "description": "State display name (also used as the ECA AnimationControllerStates enum value)"
+      },
+      "isLoop": {
+        "type": "boolean",
+        "description": "Whether the state loops"
+      },
+      "muteEvent": {
+        "type": "boolean",
+        "description": "Mute this state's animation events on export"
+      }
+    },
+    "ACLayerEntity": {
+      "name": {
+        "type": "string",
+        "storagePath": "_entityName",
+        "description": "Layer display name"
+      },
+      "mute": {
+        "type": "boolean",
+        "description": "Whether the layer is muted (excluded from export)"
+      },
+      "bodypartId": {
+        "type": "string",
+        "description": "Bound body-part id (non-base layers only; null for the base layer)"
+      }
+    },
+    "ACClipEntity": {
+      "clipRefer": {
+        "type": "anim",
+        "description": "Animation clip (.anim) asset reference (fileId)"
+      },
+      "speed": {
+        "type": "number",
+        "description": "Playback speed multiplier (>0)"
+      },
+      "wrapMode": {
+        "type": "number",
+        "options": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "description": "Wrap mode: 0=Hold, 1=Loop, 2=LoopForever, 3=Once"
+      },
+      "postExtrapolate": {
+        "type": "number",
+        "options": [
+          0,
+          1,
+          2
+        ],
+        "description": "Post-extrapolate (gap fill): 0=None, 1=Hold, 2=Loop"
+      },
+      "fadeInTime": {
+        "type": "number",
+        "description": "Blend-in time in seconds. Note: when this clip overlaps the previous clip on the timeline, the runtime applies extra blending roughly equal to the overlap duration, so the effective blend may differ from this value; if the overlap is not logically valid, the blend becomes unpredictable."
+      },
+      "startTime": {
+        "type": "number",
+        "storagePath": "StartTime",
+        "description": "Timeline start (seconds). Setting it keeps endTime fixed and changes the playback duration (durationTime); clamped to <= endTime."
+      },
+      "endTime": {
+        "type": "number",
+        "storagePath": "EndTime",
+        "description": "Timeline end (seconds). Setting it keeps startTime fixed and changes the playback duration (durationTime). Ignored if durationTime is set in the same update."
+      },
+      "durationTime": {
+        "type": "number",
+        "storagePath": "durationStr",
+        "description": "Playback duration on the timeline (seconds) = endTime - startTime. Setting it keeps startTime fixed and moves endTime (endTime = startTime + durationTime). This is the on-track length, NOT the clip resource length (see read-only clipDurationOneLoop)."
+      }
+    },
+    "ACBlendTreeEntity": {
+      "startTime": {
+        "type": "number",
+        "description": "Start time in seconds"
+      },
+      "durationStr": {
+        "type": "number",
+        "description": "Playback length in seconds (drives end time)"
+      }
+    },
+    "EventFrameEntity": {
+      "EventFrameName": {
+        "type": "string",
+        "description": "Event frame display name"
+      },
+      "startTime": {
+        "type": "number",
+        "description": "Event time in seconds (for state event frames)"
+      },
+      "FrameIndex": {
+        "type": "number",
+        "description": "Frame index within the clip"
+      }
+    },
+    "XBTEntity": {
+      "name": {
+        "type": "string",
+        "description": "Node display name (shown on the canvas)."
+      },
+      "desc": {
+        "type": "string",
+        "description": "Description. Only editable on custom action/condition nodes (iscustom=true)."
+      },
+      "varArr": {
+        "type": "array",
+        "description": "Node variables / blackboard parameters. Setting this replaces the whole list. Each item: { name: string, type: string (Int|Float|Bool|String|Vector3|Color|...), val: any }.",
+        "itemSchema": {
+          "name": {
+            "type": "string",
+            "description": "Variable name"
+          },
+          "type": {
+            "type": "string",
+            "description": "Variable value type (Int|Float|Bool|String|Vector3|Color|...)"
+          },
+          "val": {
+            "type": "string",
+            "description": "Variable value (as-is; matches the declared type)"
+          }
+        }
+      },
+      "ecaScript": {
+        "type": "string",
+        "description": "The ECA / UGCScript asset (fileId) mounted on this node to provide its logic. Pass an ECA / UGCScript fileId, or null / \"\" to clear. Only for custom action/condition nodes. The mounted script must define a graph function with an EXACT name and signature, or the node has no logic on export: action node -> function \"PlayAction\"(self: BehaviourTreeAttachable) returning BTreeNodeState; condition node -> function \"PlayCondition\"(self: BehaviourTreeAttachable) returning Bool. (For client-target trees the parameter type is BehaviourTreeAttachableForClient.) Create that script with ownerType \"BehaviourTreeNode\" (the behavior-tree node type); BehaviourTreeAttachable is only the first parameter (the attached entity), not the script ownerType."
+      }
+    },
+    "XBTRootEntity": {},
+    "PresetItem": {
+      "name": {
+        "type": "string",
+        "description": "Display name of the entity",
+        "nonNull": true
+      },
+      "aiPrompt": {
+        "type": "string",
+        "description": "AI hint describing the purpose of the entity (e.g. \"This is a door that can be opened by the player\")"
+      },
+      "parent": {
+        "type": "entity",
+        "description": "Parent entity ID. Set to an entity ID string to re-parent, or null/empty to attach to the scene root",
+        "valueType": "string",
+        "format": "entityId"
+      },
+      "position": {
+        "type": "vector3",
+        "description": "World position of the entity (x, y, z)"
+      },
+      "rotation": {
+        "type": "vector3",
+        "description": "Euler rotation of the entity in degrees (x, y, z)"
+      },
+      "scale": {
+        "type": "vector3",
+        "description": "Scale of the entity (x, y, z)"
+      },
+      "ActiveSelf": {
+        "type": "boolean",
+        "description": "Active state of the entity (活动状态). When false the entity is deactivated (inactive) in the scene. This is distinct from `visible`, which only toggles runtime rendering visibility."
+      },
+      "visible": {
+        "type": "boolean",
+        "description": "Runtime visibility of the entity (可见性). Only controls rendering; does not deactivate the entity. To toggle the active state use `ActiveSelf`."
+      },
+      "VisibilityLayer": {
+        "type": "number",
+        "description": "Visibility layer mask of the entity"
+      },
+      "modelOptimization": {
+        "type": "number",
+        "description": "Model optimization mode (0: None, 1: ClassicBatch, 2: OfflineCombine)",
+        "options": [
+          0,
+          1,
+          2
+        ]
+      },
+      "scripts": {
+        "type": "array",
+        "description": "ECA script file IDs attached to the entity",
+        "itemSchema": "ecascript",
+        "storagePath": "ecaScripts"
+      }
+    },
+    "WeatherEntity": {
+      "curWeatherPresetID": {
+        "type": "number",
+        "description": "Current weather preset ID"
+      },
+      "lightColor": {
+        "type": "color",
+        "description": "Light color for the weather"
+      },
+      "lightIntensity": {
+        "type": "number",
+        "description": "Light intensity value"
+      },
+      "darkness": {
+        "type": "number",
+        "description": "Darkness level"
+      },
+      "shadowStrength": {
+        "type": "number",
+        "description": "Shadow strength value"
+      },
+      "terrainWetness": {
+        "type": "number",
+        "description": "Terrain wetness level"
+      },
+      "lensFlare": {
+        "type": "number",
+        "description": "Lens flare intensity"
+      },
+      "fogColor": {
+        "type": "color",
+        "description": "Fog color"
+      },
+      "ambientColor": {
+        "type": "color",
+        "description": "Ambient color"
+      },
+      "nightMode": {
+        "type": "boolean",
+        "description": "Whether night mode is enabled"
+      },
+      "resId": {
+        "type": "string",
+        "description": "Resource ID"
+      },
+      "enableFog": {
+        "type": "boolean",
+        "description": "Whether fog is enabled"
+      },
+      "fogType": {
+        "type": "number",
+        "description": "Fog type"
+      },
+      "startDistance": {
+        "type": "number",
+        "description": "Fog start distance"
+      },
+      "endDistance": {
+        "type": "number",
+        "description": "Fog end distance"
+      },
+      "density": {
+        "type": "number",
+        "description": "Fog density"
+      },
+      "lightRotation": {
+        "type": "vector3",
+        "description": "Light rotation in Euler angles"
+      },
+      "skyMaterial": {
+        "type": "material",
+        "description": "Sky material asset reference"
+      }
+    },
+    "PhotoFilterEntity": {
+      "filterType": {
+        "type": "string",
+        "options": [
+          "Basic",
+          "Comic",
+          "Drawing",
+          "Pixel",
+          "RGB_Split",
+          "GoldenAge",
+          "Cyberpunk",
+          "None"
+        ],
+        "storagePath": "FilterType",
+        "nonNull": true,
+        "description": "Post-process filter type. One of: None, Basic, Comic, Drawing, Pixel, RGB_Split, GoldenAge, Cyberpunk. None disables the filter (no other properties apply). Changing this switches which filter-specific properties are available (see the entity's dynamicDefine)."
+      }
+    }
+  }
+}
+

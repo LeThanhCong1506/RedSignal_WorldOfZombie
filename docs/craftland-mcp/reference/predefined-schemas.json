@@ -1,0 +1,229 @@
+{
+  "string": {
+    "type": "string",
+    "description": "A string value",
+    "valueType": "string"
+  },
+  "number": {
+    "type": "number",
+    "description": "A number value",
+    "valueType": "number"
+  },
+  "boolean": {
+    "type": "boolean",
+    "description": "A boolean value",
+    "valueType": "boolean"
+  },
+  "object": {
+    "type": "object",
+    "description": "An object value",
+    "valueType": "object"
+  },
+  "array": {
+    "type": "array",
+    "description": "An array value",
+    "valueType": "array"
+  },
+  "vector2": {
+    "type": "vector2",
+    "description": "A two-dimensional vector with x, y components",
+    "schema": {
+      "x": {
+        "type": "number",
+        "description": "The x component of the vector",
+        "nonNull": true
+      },
+      "y": {
+        "type": "number",
+        "description": "The y component of the vector",
+        "nonNull": true
+      }
+    }
+  },
+  "vector3": {
+    "type": "vector3",
+    "description": "A three-dimensional vector with x, y, z components",
+    "schema": {
+      "x": {
+        "type": "number",
+        "description": "The x component of the vector",
+        "nonNull": true
+      },
+      "y": {
+        "type": "number",
+        "description": "The y component of the vector",
+        "nonNull": true
+      },
+      "z": {
+        "type": "number",
+        "description": "The z component of the vector",
+        "nonNull": true
+      }
+    }
+  },
+  "vector4": {
+    "type": "vector4",
+    "description": "A four-dimensional vector with x, y, z, w components",
+    "schema": {
+      "x": {
+        "type": "number",
+        "description": "The x component of the vector",
+        "nonNull": true
+      },
+      "y": {
+        "type": "number",
+        "description": "The y component of the vector",
+        "nonNull": true
+      },
+      "z": {
+        "type": "number",
+        "description": "The z component of the vector",
+        "nonNull": true
+      },
+      "w": {
+        "type": "number",
+        "description": "The w component of the vector",
+        "nonNull": true
+      }
+    }
+  },
+  "color": {
+    "type": "color",
+    "description": "A color value with r, g, b, a components",
+    "schema": {
+      "r": {
+        "type": "number",
+        "description": "The r component of the color (0 - 255)",
+        "nonNull": true
+      },
+      "g": {
+        "type": "number",
+        "description": "The g component of the color (0 - 255)",
+        "nonNull": true
+      },
+      "b": {
+        "type": "number",
+        "description": "The b component of the color (0 - 255)",
+        "nonNull": true
+      },
+      "a": {
+        "type": "number",
+        "description": "The a component of the color (0 - 1)"
+      }
+    }
+  },
+  "asset": {
+    "type": "asset",
+    "description": "An asset reference (stored as asset ID string)",
+    "valueType": "string",
+    "format": "assetId"
+  },
+  "texture2d": {
+    "type": "texture2d",
+    "description": "A 2D texture asset reference (stored as asset ID string)",
+    "valueType": "string",
+    "format": "assetId"
+  },
+  "sprite": {
+    "type": "sprite",
+    "description": "A sprite asset reference (stored as asset ID string)",
+    "valueType": "string",
+    "format": "assetId"
+  },
+  "mesh": {
+    "type": "mesh",
+    "description": "A mesh asset reference (stored as asset ID string)",
+    "valueType": "string",
+    "format": "assetId"
+  },
+  "material": {
+    "type": "material",
+    "description": "A material asset reference (stored as asset ID string)",
+    "valueType": "string",
+    "format": "assetId"
+  },
+  "particles": {
+    "type": "particles",
+    "description": "A particles asset reference (stored as asset ID string)",
+    "valueType": "string",
+    "format": "assetId"
+  },
+  "cloth": {
+    "type": "cloth",
+    "description": "A cloth / cloth-skin asset reference (stored as asset ID string)",
+    "valueType": "string",
+    "format": "assetId"
+  },
+  "shader": {
+    "type": "shader",
+    "description": "A shader asset reference (stored as asset ID string)",
+    "valueType": "string",
+    "format": "assetId"
+  },
+  "texture": {
+    "type": "texture",
+    "description": "A texture asset reference (stored as asset ID string)",
+    "valueType": "string",
+    "format": "assetId"
+  },
+  "skeleton": {
+    "type": "skeleton",
+    "description": "A skeleton / UMA asset reference (stored as asset ID string)",
+    "valueType": "string",
+    "format": "assetId"
+  },
+  "phymat": {
+    "type": "phymat",
+    "description": "A physical-material asset reference (stored as asset ID string)",
+    "valueType": "string",
+    "format": "assetId"
+  },
+  "bag": {
+    "type": "bag",
+    "description": "A bag asset reference (stored as asset ID string)",
+    "valueType": "string",
+    "format": "assetId"
+  },
+  "weaponskin": {
+    "type": "weaponskin",
+    "description": "A weapon-skin asset reference (stored as asset ID string)",
+    "valueType": "string",
+    "format": "assetId"
+  },
+  "ac": {
+    "type": "ac",
+    "description": "An animation-controller asset reference (stored as asset ID string)",
+    "valueType": "string",
+    "format": "assetId"
+  },
+  "btree": {
+    "type": "btree",
+    "description": "A behavior-tree (.xbt) asset reference (stored as asset ID string). The referenced tree's apiTarget (server / client) must match the mounting component: BehaviourTreeAttachable requires a server-target tree, BehaviourTreeAttachableForClient a client-target tree.",
+    "valueType": "string",
+    "format": "assetId"
+  },
+  "anim": {
+    "type": "anim",
+    "description": "An animation-clip (.anim) asset reference (stored as asset ID string)",
+    "valueType": "string",
+    "format": "assetId"
+  },
+  "bpc": {
+    "type": "bpc",
+    "description": "A body-part config (.bpc) asset reference (stored as asset ID string)",
+    "valueType": "string",
+    "format": "assetId"
+  },
+  "ecascript": {
+    "type": "ecascript",
+    "description": "An ECA / UGC script asset reference (stored as asset ID string)",
+    "valueType": "string",
+    "format": "assetId"
+  },
+  "entity": {
+    "type": "entity",
+    "description": "An entity object",
+    "valueType": "object"
+  }
+}
+

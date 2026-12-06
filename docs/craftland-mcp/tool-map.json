@@ -1,0 +1,837 @@
+{
+  "snapshotDate": "2026-11-22",
+  "tools": [
+    {
+      "name": "asset_delete",
+      "group": "Asset và thư viện",
+      "purpose": "Xóa asset; yêu cầu xác nhận cụ thể theo tool.",
+      "effect": "Xóa",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__asset_delete"
+    },
+    {
+      "name": "asset_get",
+      "group": "Asset và thư viện",
+      "purpose": "Đọc metadata, cây entity và thuộc tính của asset.",
+      "effect": "Đọc",
+      "status": "Đã đọc trực tiếp",
+      "toolName": "mcp__craftland_studio__asset_get"
+    },
+    {
+      "name": "asset_import",
+      "group": "Asset và thư viện",
+      "purpose": "Import file/thư mục ngoài vào Assets; kiểm tra idChanges và loại file bị bỏ qua.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__asset_import"
+    },
+    {
+      "name": "asset_library_categories",
+      "group": "Asset và thư viện",
+      "purpose": "Tra cây danh mục PresetItem hoặc trang phục trong thư viện.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__asset_library_categories"
+    },
+    {
+      "name": "asset_list",
+      "group": "Asset và thư viện",
+      "purpose": "Liệt kê asset theo loại, phân trang và lọc categoryId.",
+      "effect": "Đọc",
+      "status": "Đã đọc trực tiếp",
+      "toolName": "mcp__craftland_studio__asset_list"
+    },
+    {
+      "name": "asset_open",
+      "group": "Asset và thư viện",
+      "purpose": "Mở asset theo luồng editor; kiểm tra editorContext và openBehavior.",
+      "effect": "Giao diện",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__asset_open"
+    },
+    {
+      "name": "asset_refresh",
+      "group": "Asset và thư viện",
+      "purpose": "Đọc lại dữ liệu trên đĩa; có thể mất thay đổi editor chưa lưu.",
+      "effect": "Nạp lại",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__asset_refresh"
+    },
+    {
+      "name": "asset_save",
+      "group": "Asset và thư viện",
+      "purpose": "Lưu một asset; kiểm tra dirty/meta-dirty sau lưu.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__asset_save"
+    },
+    {
+      "name": "asset_set_property",
+      "group": "Asset và thư viện",
+      "purpose": "Sửa thuộc tính cấp asset theo propertyDefine.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__asset_set_property"
+    },
+    {
+      "name": "asset_store_categories",
+      "group": "Asset và thư viện",
+      "purpose": "Đọc danh mục Resource Store.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__asset_store_categories"
+    },
+    {
+      "name": "asset_store_open",
+      "group": "Asset và thư viện",
+      "purpose": "Mở trang chi tiết tài nguyên trong launcher; không mua hoặc import.",
+      "effect": "Giao diện",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__asset_store_open"
+    },
+    {
+      "name": "asset_store_search",
+      "group": "Asset và thư viện",
+      "purpose": "Tìm tài nguyên trên Resource Store; phụ thuộc trạng thái đăng nhập.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__asset_store_search"
+    },
+    {
+      "name": "asset_supported_types",
+      "group": "Asset và thư viện",
+      "purpose": "Tra các loại asset có thể liệt kê trong project.",
+      "effect": "Đọc",
+      "status": "Đã đọc trực tiếp",
+      "toolName": "mcp__craftland_studio__asset_supported_types"
+    },
+    {
+      "name": "read_raw_asset",
+      "group": "Asset và thư viện",
+      "purpose": "Đọc nội dung UTF-8 qua editor; không dùng cho asset nhị phân.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__read_raw_asset"
+    },
+    {
+      "name": "asset_entity_clone",
+      "group": "Entity và component",
+      "purpose": "Nhân bản entity hoặc cây con; có thể chọn parent mới.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__asset_entity_clone"
+    },
+    {
+      "name": "asset_entity_create",
+      "group": "Entity và component",
+      "purpose": "Tạo entity cho scene, UI, prefab, AC, timeline hoặc behavior tree.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__asset_entity_create"
+    },
+    {
+      "name": "asset_entity_get",
+      "group": "Entity và component",
+      "purpose": "Đọc entity, component, dynamicDefine và con có phân trang.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__asset_entity_get"
+    },
+    {
+      "name": "asset_entity_get_bounding_box",
+      "group": "Entity và component",
+      "purpose": "Lấy bounding box cục bộ chuẩn hóa của cây scene/prefab.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__asset_entity_get_bounding_box"
+    },
+    {
+      "name": "asset_entity_remove",
+      "group": "Entity và component",
+      "purpose": "Xóa entity; không xóa riêng gốc BoneContentEntity.",
+      "effect": "Xóa",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__asset_entity_remove"
+    },
+    {
+      "name": "asset_entity_search",
+      "group": "Entity và component",
+      "purpose": "Tìm entity bằng tên, loại, parent, aiPrompt hoặc giá trị thuộc tính.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__asset_entity_search"
+    },
+    {
+      "name": "asset_entity_update",
+      "group": "Entity và component",
+      "purpose": "Sửa một/nhiều thuộc tính trên một/nhiều entity.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__asset_entity_update"
+    },
+    {
+      "name": "asset_entity_update_components",
+      "group": "Entity và component",
+      "purpose": "Thêm, bỏ hoặc thay danh sách component; kiểm tra warnings.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__asset_entity_update_components"
+    },
+    {
+      "name": "component_list",
+      "group": "Entity và component",
+      "purpose": "Liệt kê component có schema thuộc tính facade.",
+      "effect": "Đọc",
+      "status": "Đã đọc trực tiếp",
+      "toolName": "mcp__craftland_studio__component_list"
+    },
+    {
+      "name": "component_schema_get",
+      "group": "Entity và component",
+      "purpose": "Đọc schema của một component theo tên.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__component_schema_get"
+    },
+    {
+      "name": "entity_type_schemas_get",
+      "group": "Entity và component",
+      "purpose": "Đọc schema tĩnh của một hoặc mọi loại entity.",
+      "effect": "Đọc",
+      "status": "Đã đọc trực tiếp",
+      "toolName": "mcp__craftland_studio__entity_type_schemas_get"
+    },
+    {
+      "name": "entity_eca_script_update",
+      "group": "Entity và component",
+      "purpose": "Gắn, tháo hoặc thay danh sách script ECA/FCG.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__entity_eca_script_update"
+    },
+    {
+      "name": "scene_create",
+      "group": "Scene và góc nhìn editor",
+      "purpose": "Tạo scene từ mapId đã tra; mapId không đổi được sau tạo.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__scene_create"
+    },
+    {
+      "name": "scene_ground_height",
+      "group": "Scene và góc nhìn editor",
+      "purpose": "Raycast độ cao tại các điểm x/z trên scene hiện tại.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__scene_ground_height"
+    },
+    {
+      "name": "scene_ground_info",
+      "group": "Scene và góc nhìn editor",
+      "purpose": "Đọc mô hình nền flat/terrain/none và độ cao nền.",
+      "effect": "Đọc",
+      "status": "Đã đọc trực tiếp",
+      "toolName": "mcp__craftland_studio__scene_ground_info"
+    },
+    {
+      "name": "scene_map_list",
+      "group": "Scene và góc nhìn editor",
+      "purpose": "Tra bản đồ nền, kích thước và loại địa hình.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__scene_map_list"
+    },
+    {
+      "name": "scene_map_regions",
+      "group": "Scene và góc nhìn editor",
+      "purpose": "Tra vùng, landmark và route; chỉ hỗ trợ bản đồ terrain lớn.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__scene_map_regions"
+    },
+    {
+      "name": "camera_get_state",
+      "group": "Scene và góc nhìn editor",
+      "purpose": "Đọc vị trí và góc xoay camera viewport.",
+      "effect": "Đọc",
+      "status": "Đã đọc trực tiếp",
+      "toolName": "mcp__craftland_studio__camera_get_state"
+    },
+    {
+      "name": "camera_reset",
+      "group": "Scene và góc nhìn editor",
+      "purpose": "Đưa camera viewport về mặc định.",
+      "effect": "Góc nhìn",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__camera_reset"
+    },
+    {
+      "name": "camera_screenshot",
+      "group": "Scene và góc nhìn editor",
+      "purpose": "Chụp viewport 3D, không chụp toàn bộ giao diện editor.",
+      "effect": "Đọc",
+      "status": "Đã đọc trực tiếp",
+      "toolName": "mcp__craftland_studio__camera_screenshot"
+    },
+    {
+      "name": "camera_set_state",
+      "group": "Scene và góc nhìn editor",
+      "purpose": "Chỉnh vị trí, góc, zoom, lookAt hoặc focusEntityId của viewport.",
+      "effect": "Góc nhìn",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__camera_set_state"
+    },
+    {
+      "name": "prefab_create",
+      "group": "Prefab",
+      "purpose": "Tạo prefab mới có root scene hoặc UI.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__prefab_create"
+    },
+    {
+      "name": "prefab_create_from_entity",
+      "group": "Prefab",
+      "purpose": "Tạo prefab từ entity; entity nguồn trở thành instance liên kết.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__prefab_create_from_entity"
+    },
+    {
+      "name": "prefab_detach",
+      "group": "Prefab",
+      "purpose": "Tách liên kết prefab ở một entity.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__prefab_detach"
+    },
+    {
+      "name": "prefab_detach_all",
+      "group": "Prefab",
+      "purpose": "Tách liên kết prefab trên toàn bộ cây con.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__prefab_detach_all"
+    },
+    {
+      "name": "prefab_instantiate",
+      "group": "Prefab",
+      "purpose": "Đặt instance prefab vào scene/UI/prefab phù hợp; có thể mở asset đích.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__prefab_instantiate"
+    },
+    {
+      "name": "ui_create",
+      "group": "UI",
+      "purpose": "Tạo asset giao diện; dùng tool entity để thêm widget.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__ui_create"
+    },
+    {
+      "name": "ui_snapshot",
+      "group": "UI",
+      "purpose": "Chụp canvas UI đang chỉnh, khác camera-screenshot.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__ui_snapshot"
+    },
+    {
+      "name": "eca_block_config_get",
+      "group": "Tra cứu ECA",
+      "purpose": "Lấy config block cụ thể bằng configId.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_block_config_get"
+    },
+    {
+      "name": "eca_block_config_list",
+      "group": "Tra cứu ECA",
+      "purpose": "Tìm config theo keyword, loại, category và apiTarget.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_block_config_list"
+    },
+    {
+      "name": "eca_get_action",
+      "group": "Tra cứu ECA",
+      "purpose": "Tra đầy đủ chữ ký action ECA.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_get_action"
+    },
+    {
+      "name": "eca_get_block_type",
+      "group": "Tra cứu ECA",
+      "purpose": "Tra schema Blockly, field, input và extraState.",
+      "effect": "Đọc",
+      "status": "Đã đọc trực tiếp",
+      "toolName": "mcp__craftland_studio__eca_get_block_type"
+    },
+    {
+      "name": "eca_get_event",
+      "group": "Tra cứu ECA",
+      "purpose": "Tra sự kiện bằng tên hoặc OwnerType::EventName.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_get_event"
+    },
+    {
+      "name": "eca_get_type",
+      "group": "Tra cứu ECA",
+      "purpose": "Tra type, enum, generic và yêu cầu component.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_get_type"
+    },
+    {
+      "name": "eca_get_valuation",
+      "group": "Tra cứu ECA",
+      "purpose": "Tra hàm trả về giá trị và scriptName tương ứng.",
+      "effect": "Đọc",
+      "status": "Đã đọc trực tiếp",
+      "toolName": "mcp__craftland_studio__eca_get_valuation"
+    },
+    {
+      "name": "eca_list_actions",
+      "group": "Tra cứu ECA",
+      "purpose": "Liệt kê action theo module và apiTarget.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_list_actions"
+    },
+    {
+      "name": "eca_list_addable_components",
+      "group": "Tra cứu ECA",
+      "purpose": "Tra component có thể thêm theo ecaType của entity.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_list_addable_components"
+    },
+    {
+      "name": "eca_list_events",
+      "group": "Tra cứu ECA",
+      "purpose": "Liệt kê sự kiện theo module và apiTarget.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_list_events"
+    },
+    {
+      "name": "eca_list_types",
+      "group": "Tra cứu ECA",
+      "purpose": "Liệt kê type/enum/generic theo module.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_list_types"
+    },
+    {
+      "name": "eca_list_valuations",
+      "group": "Tra cứu ECA",
+      "purpose": "Liệt kê hàm trả về giá trị theo module và apiTarget.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_list_valuations"
+    },
+    {
+      "name": "eca_create",
+      "group": "Tạo và chỉnh graph ECA",
+      "purpose": "Tạo graph server/client; phân biệt ownerType và componentType.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_create"
+    },
+    {
+      "name": "eca_check_export",
+      "group": "Tạo và chỉnh graph ECA",
+      "purpose": "Kiểm tra export một ECA; có thể thêm lỗi vào console.",
+      "effect": "Kiểm tra/log",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_check_export"
+    },
+    {
+      "name": "eca_graph_add_block",
+      "group": "Tạo và chỉnh graph ECA",
+      "purpose": "Thêm block hoặc cây block; kiểm tra issues khi không nối được.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_graph_add_block"
+    },
+    {
+      "name": "eca_graph_add_variable",
+      "group": "Tạo và chỉnh graph ECA",
+      "purpose": "Tạo graph variable có tên, kiểu và giá trị.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_graph_add_variable"
+    },
+    {
+      "name": "eca_graph_apply_operations",
+      "group": "Tạo và chỉnh graph ECA",
+      "purpose": "Đường sửa chính: gom nhiều thao tác, hỗ trợ tempId, một lần load/save.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_graph_apply_operations"
+    },
+    {
+      "name": "eca_graph_connect",
+      "group": "Tạo và chỉnh graph ECA",
+      "purpose": "Nối next hoặc input bằng key đã tra schema.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_graph_connect"
+    },
+    {
+      "name": "eca_graph_copy_blocks",
+      "group": "Tạo và chỉnh graph ECA",
+      "purpose": "Đọc/copy block và cây con thành JSON.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_graph_copy_blocks"
+    },
+    {
+      "name": "eca_graph_disconnect",
+      "group": "Tạo và chỉnh graph ECA",
+      "purpose": "Tách block; healStack có thể nối lại phần trên và dưới.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_graph_disconnect"
+    },
+    {
+      "name": "eca_graph_get",
+      "group": "Tạo và chỉnh graph ECA",
+      "purpose": "Đọc tổng quan graph, platform, biến và hàm; depth=0 để bắt đầu.",
+      "effect": "Đọc",
+      "status": "Đã đọc trực tiếp",
+      "toolName": "mcp__craftland_studio__eca_graph_get"
+    },
+    {
+      "name": "eca_graph_get_block",
+      "group": "Tạo và chỉnh graph ECA",
+      "purpose": "Đọc block và parentChain; giới hạn depth khi cần.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_graph_get_block"
+    },
+    {
+      "name": "eca_graph_list_variables",
+      "group": "Tạo và chỉnh graph ECA",
+      "purpose": "Liệt kê graph variable và varId.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_graph_list_variables"
+    },
+    {
+      "name": "eca_graph_paste_blocks",
+      "group": "Tạo và chỉnh graph ECA",
+      "purpose": "Dán block đã copy; tạo ID mới.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_graph_paste_blocks"
+    },
+    {
+      "name": "eca_graph_recommend",
+      "group": "Tạo và chỉnh graph ECA",
+      "purpose": "Đưa block gợi ý vào flyout; không tự chèn vào graph.",
+      "effect": "Gợi ý UI",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_graph_recommend"
+    },
+    {
+      "name": "eca_graph_remove_block",
+      "group": "Tạo và chỉnh graph ECA",
+      "purpose": "Xóa block và toàn bộ block con.",
+      "effect": "Xóa",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_graph_remove_block"
+    },
+    {
+      "name": "eca_graph_remove_variable",
+      "group": "Tạo và chỉnh graph ECA",
+      "purpose": "Xóa graph variable.",
+      "effect": "Xóa",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_graph_remove_variable"
+    },
+    {
+      "name": "eca_graph_set_component_types",
+      "group": "Tạo và chỉnh graph ECA",
+      "purpose": "Đổi kiểu this entity; không đổi ownerType; cần lưu.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_graph_set_component_types"
+    },
+    {
+      "name": "eca_graph_set_extra_state",
+      "group": "Tạo và chỉnh graph ECA",
+      "purpose": "Đổi cấu trúc động của block, ví dụ nhánh if hoặc tham số hàm.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_graph_set_extra_state"
+    },
+    {
+      "name": "eca_graph_set_field",
+      "group": "Tạo và chỉnh graph ECA",
+      "purpose": "Sửa một field đã được xác nhận trong schema.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__eca_graph_set_field"
+    },
+    {
+      "name": "definition_delete",
+      "group": "Định nghĩa, module và FC",
+      "purpose": "Xóa custom component/enum/event; có thể phá tham chiếu đang dùng.",
+      "effect": "Xóa",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__definition_delete"
+    },
+    {
+      "name": "definition_get",
+      "group": "Định nghĩa, module và FC",
+      "purpose": "Đọc một định nghĩa thuộc project bằng key chính xác.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__definition_get"
+    },
+    {
+      "name": "definition_list",
+      "group": "Định nghĩa, module và FC",
+      "purpose": "Liệt kê định nghĩa project; không coi thư viện/FCC là nội dung có thể sửa.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__definition_list"
+    },
+    {
+      "name": "definition_upsert",
+      "group": "Định nghĩa, module và FC",
+      "purpose": "Tạo hoặc cập nhật custom component, enum, event.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__definition_upsert"
+    },
+    {
+      "name": "modification_list_available",
+      "group": "Định nghĩa, module và FC",
+      "purpose": "Tra module, phụ thuộc, trạng thái và khả năng bật/tắt/gỡ.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__modification_list_available"
+    },
+    {
+      "name": "modification_set_state",
+      "group": "Định nghĩa, module và FC",
+      "purpose": "Cài, gỡ, bật hoặc tắt module theo khả năng đã tra.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__modification_set_state"
+    },
+    {
+      "name": "fc_asset_registration_list",
+      "group": "Định nghĩa, module và FC",
+      "purpose": "Đọc loại đăng ký, key hiện có và trạng thái cửa sổ đăng ký.",
+      "effect": "Đọc",
+      "status": "Đã đọc trực tiếp",
+      "toolName": "mcp__craftland_studio__fc_asset_registration_list"
+    },
+    {
+      "name": "fc_asset_registration_remove",
+      "group": "Định nghĩa, module và FC",
+      "purpose": "Gỡ đăng ký; cha UI/Scene phải hết child trước.",
+      "effect": "Xóa",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__fc_asset_registration_remove"
+    },
+    {
+      "name": "fc_asset_registration_upsert",
+      "group": "Định nghĩa, module và FC",
+      "purpose": "Đăng ký asset hoặc child rồi sinh lại EditorGen; có rollback khi lỗi.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__fc_asset_registration_upsert"
+    },
+    {
+      "name": "material_create",
+      "group": "Vật liệu, hiệu ứng và nhân vật",
+      "purpose": "Tạo material; tham số phải khớp schema shader.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__material_create"
+    },
+    {
+      "name": "particle_create",
+      "group": "Vật liệu, hiệu ứng và nhân vật",
+      "purpose": "Tạo particles; cần particle material để hiển thị.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__particle_create"
+    },
+    {
+      "name": "physics_material_create",
+      "group": "Vật liệu, hiệu ứng và nhân vật",
+      "purpose": "Tạo vật liệu vật lý .phymat cho ma sát và độ nảy.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__physics_material_create"
+    },
+    {
+      "name": "animationcontroller_create",
+      "group": "Vật liệu, hiệu ứng và nhân vật",
+      "purpose": "Tạo .ac với Idle; chỉnh state/layer/clip bằng tool entity.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__animationcontroller_create"
+    },
+    {
+      "name": "bodypart_create",
+      "group": "Vật liệu, hiệu ứng và nhân vật",
+      "purpose": "Tạo .bpc; tra skeleton/availableBones rồi đặt bodyparts.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__bodypart_create"
+    },
+    {
+      "name": "playerdata_create",
+      "group": "Vật liệu, hiệu ứng và nhân vật",
+      "purpose": "Tạo preset nhân vật .pd; chỉnh avatar, slot controller và hitbox.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__playerdata_create"
+    },
+    {
+      "name": "behavior_tree_create",
+      "group": "Behavior tree",
+      "purpose": "Tạo .xbt có root và apiTarget server/client.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__behavior_tree_create"
+    },
+    {
+      "name": "behavior_tree_list_node_templates",
+      "group": "Behavior tree",
+      "purpose": "Tra template node thật trước khi tạo cây.",
+      "effect": "Đọc",
+      "status": "Đã đọc trực tiếp",
+      "toolName": "mcp__craftland_studio__behavior_tree_list_node_templates"
+    },
+    {
+      "name": "timeline_add_item",
+      "group": "Timeline",
+      "purpose": "Thêm keyframe/clip theo loại track; cung cấp asset/entity ref phù hợp.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__timeline_add_item"
+    },
+    {
+      "name": "timeline_add_track",
+      "group": "Timeline",
+      "purpose": "Thêm track; tra propId chính xác và quy tắc parent/child.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__timeline_add_track"
+    },
+    {
+      "name": "timeline_create",
+      "group": "Timeline",
+      "purpose": "Tạo asset .pfm.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__timeline_create"
+    },
+    {
+      "name": "timeline_delete",
+      "group": "Timeline",
+      "purpose": "Xóa track/item; xóa track kéo theo các con.",
+      "effect": "Xóa",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__timeline_delete"
+    },
+    {
+      "name": "timeline_describe_properties",
+      "group": "Timeline",
+      "purpose": "Tra key, kiểu và animatableProperties của node.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__timeline_describe_properties"
+    },
+    {
+      "name": "timeline_get",
+      "group": "Timeline",
+      "purpose": "Đọc settings, tracks và items.",
+      "effect": "Đọc",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__timeline_get"
+    },
+    {
+      "name": "timeline_save",
+      "group": "Timeline",
+      "purpose": "Lưu timeline và kiểm tra dirty.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__timeline_save"
+    },
+    {
+      "name": "timeline_set_property",
+      "group": "Timeline",
+      "purpose": "Sửa thuộc tính theo schema; kiểm tra các key trong skipped.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__timeline_set_property"
+    },
+    {
+      "name": "timeline_set_settings",
+      "group": "Timeline",
+      "purpose": "Chỉnh frame rate, duration, mode, đơn vị và zoom.",
+      "effect": "Ghi",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__timeline_set_settings"
+    },
+    {
+      "name": "game_build",
+      "group": "Build và console",
+      "purpose": "Compile và đóng gói; chờ hoàn tất; không đồng nghĩa playtest hay publish.",
+      "effect": "Build",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__game_build"
+    },
+    {
+      "name": "game_console_add_log",
+      "group": "Build và console",
+      "purpose": "Ghi log AI, tùy chọn pin tới asset/entity.",
+      "effect": "Ghi log",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__game_console_add_log"
+    },
+    {
+      "name": "game_console_clear",
+      "group": "Build và console",
+      "purpose": "Xóa toàn bộ buffer log.",
+      "effect": "Xóa log",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__game_console_clear"
+    },
+    {
+      "name": "game_console_get_logs",
+      "group": "Build và console",
+      "purpose": "Đọc log có bộ lọc severity, category, keyword và limit.",
+      "effect": "Đọc",
+      "status": "Đã đọc trực tiếp",
+      "toolName": "mcp__craftland_studio__game_console_get_logs"
+    },
+    {
+      "name": "game_console_subscribe",
+      "group": "Build và console",
+      "purpose": "Bật/tắt stream log; phụ thuộc client nhận MCP notification.",
+      "effect": "Stream",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__game_console_subscribe"
+    },
+    {
+      "name": "requirement_intake_report",
+      "group": "Gửi phản hồi sản phẩm",
+      "purpose": "Gửi bug/yêu cầu tới dịch vụ bên ngoài; chỉ khi người dùng yêu cầu gửi rõ ràng.",
+      "effect": "Gửi bên ngoài",
+      "status": "Đã đọc tài liệu",
+      "toolName": "mcp__craftland_studio__requirement_intake_report"
+    }
+  ]
+}
