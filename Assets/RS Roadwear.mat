@@ -1,0 +1,50 @@
+{
+  "_entityName": "",
+  "_tag": {
+    "type": "Material"
+  },
+  "_entityId": "YsgCh9iY",
+  "children": [],
+  "prefabVariant": null,
+  "activeValue": null,
+  "unlockedValue": null,
+  "editorLockValue": false,
+  "editorVisibleValue": true,
+  "shader": {
+    "fileId": "s-64c4f071-1e93-4613-a3da-bef38339a2ec",
+    "filePath": "lib://ffshaders/BRMobile/UGC/DiffuseColor",
+    "_tag": {
+      "type": "GFileRefer"
+    },
+    "fileType": "shader"
+  },
+  "paramValue": {
+    "_Color": {
+      "r": 96,
+      "g": 98,
+      "b": 104,
+      "a": 1
+    },
+    "_Brightness": 1,
+    "_MainTex": {
+      "Texture": {
+        "fileId": "2c952fc36b6aa28b2bef8c6a6c73fec0",
+        "filePath": "lib://fftextures/WorkshopItemTexture/SceneEdit_Cube_Texture_Cement_01.png",
+        "_tag": {
+          "type": "GFileRefer"
+        },
+        "fileType": "texture"
+      },
+      "Tiling": {
+        "x": 3,
+        "y": 7
+      },
+      "Offset": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    "_CullMode": 2
+  }
+}
+//"{FE:{"v":"1.19.4689915","c":{"FF":5001},"s":100}
