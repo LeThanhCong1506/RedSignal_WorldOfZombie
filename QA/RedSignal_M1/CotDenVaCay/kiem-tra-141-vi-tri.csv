@@ -1,0 +1,142 @@
+﻿id,name,kind,old_x,old_z,x,y,z,old_yaw,yaw,bed,road_gap,to_route_axis,to_entry_outline,canopy_to_building
+mQ63lbFM,Avenue light,Streetlamp,8.86,-18,6.5,0.19,-18,-90,-90,,0.08,26.077,15.986,
+Eky6HBdI,Avenue light,Streetlamp,-8.26,6,-6.5,0.19,-11,90,90,,0.08,16.85,5.985,
+uP7DNU5M,Avenue light,Streetlamp,35.8,-6,34.88,0.1155,-10.5,0,90,,1.7,38.674,17.748,
+UAEWxk2B,Boulevard light north -14,Streetlamp,-14,21.9,-26.5,0.179,20.98,0,180,,0.119,14.63,11.014,
+IeEmkf1E,Boulevard light north -32,Streetlamp,-32,21.9,-34,0.179,20.98,0,180,,0.119,14.63,12.983,
+O9QJZp0T,Boulevard light north -66,Streetlamp,-66,21.9,-66,0.179,20.98,0,180,,0.119,22.614,3.334,
+Y8JkBTSt,Boulevard light north -86,Streetlamp,-86,21.9,-86,0.179,20.98,0,180,,0.119,39.337,21.953,
+mdcmmtHA,Boulevard light north 18,Streetlamp,18,21.9,18,0.179,20.98,0,180,,0.119,15.5,8.113,
+sf1mhK4K,Boulevard light north 33,Streetlamp,30.95,21.9,30.95,0.179,20.98,0,180,,0.119,28.45,3.585,
+vg6MxXIt,Boulevard light north 58,Streetlamp,58,21.9,57,0.179,20.98,0,180,,0.119,54.5,4.188,
+UE1Dwnkh,Boulevard light north 74,Streetlamp,74,21.9,74,0.179,20.98,0,180,,0.119,71.5,9.564,
+lu94SdI2,Boulevard light north 88,Streetlamp,88,21.9,88,0.179,20.98,0,180,,0.119,85.5,4.715,
+ej82gE8e,Boulevard light south -32,Streetlamp,-32,6.45,-32,0.178,4.85,180,0,,2.289,1.5,10.117,
+pHuVXGYT,Boulevard light south -66,Streetlamp,-66,6.45,-66,0.179,7.02,180,0,,0.119,16.041,16.878,
+q7P3tSKR,Boulevard light south -86,Streetlamp,-86,6.45,-86,0.179,7.02,180,0,,0.119,35.963,11.136,
+QZr4fD9y,Boulevard light south 18,Streetlamp,18,6.45,18,0.179,7.02,180,0,,0.119,16.544,6.898,
+EgVWk8wO,Boulevard light south 33,Streetlamp,30.95,6.45,30.95,0.179,7.02,180,0,,0.119,29.431,3.949,
+LGUzijFy,Boulevard light south 58,Streetlamp,58,6.45,57,0.179,7.02,180,0,,0.119,55.443,3.996,
+tHRVybck,Boulevard light south 74,Streetlamp,74,6.45,74,0.179,7.02,180,0,,0.119,72.433,9.073,
+YRI3WVAX,Boulevard light south 88,Streetlamp,88,6.45,88,0.179,7.02,180,0,,0.119,86.427,3.616,
+Sp9alyha,Distant avenue lamp,Streetlamp,-50.3,-41,-49.48,0.182,-43.5,90,90,,0.073,7.3,7.692,
+I6w3e1rx,Distant avenue lamp,Streetlamp,48.4,-21,51.5,0.1155,-20,90,270,,0.343,57.816,21.754,
+jSgv6kDE,Distant avenue lamp,Streetlamp,-50.3,35,-51.5,0.1155,35,90,90,,2.093,29.632,15.06,
+YIorpVmK,Distant avenue lamp,Streetlamp,48.4,58.1,49.48,0.182,57.1,90,270,,0.073,57.817,35.935,
+X9YD8MKS,Distant avenue lamp,Streetlamp,-29.834,58.1,-29.8342,0.015,58.5,90,180,,2.093,47.723,24.636,
+JgIpegYW,Tower boulevard lamp,Streetlamp,10.9,60,11.55,0.015,60,90,90,,3.643,37.702,39.177,
+eVviI2k8,Tower boulevard lamp,Streetlamp,17.1,69,16.45,0.015,69,90,270,,12.643,47.686,46.45,
+ZAmeIjkg,Tower boulevard lamp,Streetlamp,10.9,75,11.55,0.07,75,90,90,,18.643,52.388,53.432,
+NRe5Bqa8,Avenue light,Streetlamp,12,21.16,109.5,0.1115,23,180,180,,2.08,107.0,24.336,
+owLAUOhb,Avenue light,Streetlamp,-26,9.14,-12,0.015,4.85,0,0,,2.23,1.5,9.509,
+zLEiW1bp,North promenade palm 1,Coconut Tree,-89.5,130.2,-88.2,0.1578,132.55,0,0,lawn,5.56,133.213,31.788,17.985
+YwhkeSnz,North promenade palm 2,Coconut Tree,-86.2,132.4,-79.4714,0.1728,132.55,39,39,lawn,7.31,130.841,40.516,17.312
+Rx1ygHM2,North promenade palm 3,Coconut Tree,-76.4,133.1,-70.7429,0.1665,132.55,78,78,lawn,7.31,129.007,49.244,17.518
+G7APL0ey,North promenade palm 4,Coconut Tree,-66.6,131.5,-62.0143,0.1784,132.55,117,117,lawn,7.31,126.79,57.972,17.138
+qFOOP1mO,North promenade palm 5,Coconut Tree,-56.8,132.8,-53.2857,0.1578,132.55,156,156,lawn,7.31,122.58,66.701,19.861
+OjYXCbWa,North promenade palm 6,Coconut Tree,-47,130.2,-44.5571,0.1728,132.55,195,195,lawn,7.31,118.862,75.429,18.254
+iKxWmrYP,North promenade palm 7,Coconut Tree,-37.2,132.4,-35.8286,0.1665,132.55,234,234,lawn,7.31,115.684,84.158,17.018
+ZuSOufwE,North promenade palm 8,Coconut Tree,-27.4,133.1,-27.1,0.1784,132.55,273,273,lawn,7.31,113.092,92.886,16.632
+cuHlKaOc,North promenade palm 9,Coconut Tree,-17.6,131.5,-18.3714,0.1578,132.55,312,312,lawn,7.31,111.128,98.908,17.301
+FRqU3C7A,North promenade palm 10,Coconut Tree,-7.8,132.8,-9.6429,0.1728,132.55,351,351,lawn,7.31,109.823,100.044,18.181
+iuTE4rgM,North promenade palm 11,Coconut Tree,2,130.2,-0.9143,0.1665,132.55,30,30,lawn,7.31,109.203,101.917,22.9
+QC8uITen,North promenade palm 12,Coconut Tree,11.8,132.4,7.8143,0.1784,132.55,69,69,lawn,7.31,109.279,103.984,28.866
+x68z9Mzd,North promenade palm 13,Coconut Tree,21.6,133.1,16.5429,0.1578,132.55,108,108,lawn,7.31,110.05,95.605,36.824
+OFPf1a1g,North promenade palm 14,Coconut Tree,31.4,131.5,25.2714,0.1728,132.55,147,147,lawn,7.31,111.5,87.293,29.321
+Wf6l83QM,North promenade palm 15,Coconut Tree,36.1,132.8,34,0.1665,132.55,186,186,lawn,2.76,113.604,79.072,22.752
+zTnj6zw2,North promenade palm 16,Coconut Tree,51,130.2,51.6,0.1784,132.55,225,225,lawn,2.36,119.685,62.911,15.132
+nO5WnRrk,North promenade palm 17,Coconut Tree,60.8,132.4,60.75,0.1578,132.55,264,264,lawn,7.31,123.721,54.861,15.801
+Oy1J1j0M,North promenade palm 18,Coconut Tree,70.6,133.1,69.9,0.1728,132.55,303,303,lawn,7.31,128.283,47.213,15.316
+VDuC1imb,North promenade palm 19,Coconut Tree,80.4,131.5,79.05,0.1665,132.55,342,342,lawn,7.31,133.318,40.197,17.946
+IFO5HzfQ,North promenade palm 20,Coconut Tree,90.2,132.8,88.2,0.1784,132.55,21,21,lawn,5.56,138.774,34.206,17.632
+kP59HbEl,Greenbelt winter tree 1,Leafless Tree,-91.2,138.2,-88.2,0.5608,138.85,0,0,lawn,5.48,139.24,32.492,17.695
+opsz7Wq3,Greenbelt winter tree 3,Leafless Tree,-71.6,141.1,-66.6333,0.795,139.25,58,58,lawn,11.43,134.91,53.827,20.997
+qclLAqH8,Greenbelt winter tree 5,Leafless Tree,-52,140.8,-47.4667,0.5974,138.85,116,116,lawn,11.83,125.799,72.831,23.453
+CI2tguNq,Greenbelt winter tree 7,Leafless Tree,-32.4,140.4,-27.1,0.5608,139.25,174,174,lawn,11.43,119.572,93.159,22.017
+TxC2MznC,Greenbelt winter tree 9,Leafless Tree,-12.8,139.5,-5.1333,0.795,139.25,232,232,lawn,11.43,116.101,107.473,23.098
+GgMzgmg2,Greenbelt winter tree 11,Leafless Tree,6.8,138.2,13.6333,0.5974,138.85,290,290,lawn,11.83,115.986,96.793,35.793
+CuEIK9xC,Greenbelt winter tree 13,Leafless Tree,26.4,141.1,34,0.5608,138.85,348,348,lawn,2.68,119.67,77.074,25.848
+bvYAqQCd,Greenbelt winter tree 15,Leafless Tree,52.25,140.8,53.6,0.795,140.45,46,46,lawn,4.28,127.718,57.947,20.197
+sfay4wm9,Greenbelt winter tree 17,Leafless Tree,65.6,140.4,69.9,0.5974,139.25,104,104,lawn,11.43,134.03,43.589,20.283
+Q2MIBLgW,Greenbelt winter tree 19,Leafless Tree,85.2,139.5,88.2,0.5608,139.25,162,162,lawn,5.48,144.103,29.0,20.737
+Io6ywRwt,North boundary hedge 1,Bush,-88.8,140.2,-88.2,0.452,145.55,0,0,lawn,5.09,145.665,33.305,
+vo5gjE36,North boundary hedge 2,Bush,-84.2,142.4,-79.4714,0.644,145.55,23,23,lawn,5.09,143.489,41.296,
+sYegWUim,North boundary hedge 3,Bush,-74.4,143.1,-70.7429,0.548,145.55,46,46,lawn,5.09,141.818,49.537,
+Fb8OARLG,North boundary hedge 4,Bush,-64.6,141.5,-62.0143,0.452,145.55,69,69,lawn,5.09,138.14,57.921,
+QjFZPEfc,North boundary hedge 5,Bush,-54.8,142.8,-53.2857,0.644,145.55,92,92,lawn,5.09,134.286,66.394,
+JZfWjOl3,North boundary hedge 6,Bush,-45,140.2,-44.5571,0.548,145.55,115,115,lawn,5.09,130.901,74.925,
+MhvC5psy,North boundary hedge 7,Bush,-35.2,142.4,-35.8286,0.452,145.55,138,138,lawn,5.09,128.022,83.497,
+iCnKmZez,North boundary hedge 8,Bush,-25.4,143.1,-27.1,0.644,145.55,161,161,lawn,5.09,125.685,92.099,
+iAqseAL3,North boundary hedge 9,Bush,-15.6,141.5,-18.3714,0.548,145.55,4,4,lawn,5.09,123.92,100.722,
+B6QUv45l,North boundary hedge 10,Bush,-5.8,142.8,-9.6429,0.452,145.55,27,27,lawn,5.09,122.752,109.362,
+RBWaEiR6,North boundary hedge 11,Bush,4,140.2,-0.9143,0.644,145.55,50,50,lawn,5.09,122.198,109.914,
+kUFesH1f,North boundary hedge 12,Bush,13.8,142.4,7.8143,0.548,145.55,73,73,lawn,5.09,122.266,101.273,
+JM4C0fLq,North boundary hedge 13,Bush,23.6,143.1,16.5429,0.452,145.55,96,96,lawn,5.09,122.955,92.649,
+MX9enXra,North boundary hedge 14,Bush,33.4,141.5,25.2714,0.644,145.55,119,119,lawn,5.09,124.254,84.045,
+MnV1Pitk,North boundary hedge 15,Bush,36.6,142.8,34,0.548,145.55,142,142,lawn,2.64,126.146,75.471,
+okm446HV,North boundary hedge 16,Bush,53,140.2,50.4,0.452,147.15,165,165,lawn,1.04,132.697,59.102,
+NESNuiaT,North boundary hedge 17,Bush,62.8,142.4,60.75,0.644,145.55,8,8,lawn,5.09,135.328,49.53,
+aAevRdO3,North boundary hedge 18,Bush,72.6,143.1,69.9,0.548,145.55,31,31,lawn,5.09,139.511,40.897,
+aNZwmr1E,North boundary hedge 19,Bush,82.4,141.5,79.05,0.452,145.55,54,54,lawn,5.09,144.155,32.547,
+eBBh2pbA,North boundary hedge 20,Bush,90,142.8,88.2,0.644,145.55,77,77,lawn,5.09,149.215,24.77,
+Atg3k2Zn,Street planting,Shrub,8.48,-10.036,11.6297,0.512,-10.136,20,20,existing,5.23,21.676,18.794,
+hGaaMY4m,Street planting,Shrub,10.38,-10.036,11.5797,0.512,-8.186,20,20,existing,5.18,20.015,18.309,
+lpriB0qR,Street planting,Shrub,19.98,22.964,15.9797,0.485,39.114,20,20,existing,8.486,20.703,18.434,
+IHcRz249,Street planting,Shrub,-26.02,4.364,-26.7703,0.5855,2.314,20,20,existing,1.27,3.812,13.397,
+TuvUUxB6,Street planting,Shrub,-29.02,4.364,-27.8203,0.5855,0.364,20,20,existing,2.32,4.607,11.873,
+nLmS8MPe,Neighbourhood palm,Coconut Tree,10.9,-19,12.1,0.2407,-19.1,25,25,existing,3.66,29.484,15.953,8.782
+PlSXIbq2,Neighbourhood palm,Coconut Tree,12,1,11.9,0.2542,0.9,120,120,existing,5.66,13.228,13.672,2.911
+JJtcv1Ej,Neighbourhood palm,Coconut Tree,16.5,25,19,0.3291,41.15,75,75,existing,6.61,24.235,18.909,0.419
+PHsyOvSH,Neighbourhood palm,Coconut Tree,35.8,1.2,31.8,0.3209,-11.9,200,200,existing,4.96,36.841,18.005,0.438
+EbZVF2Wu,Neighbourhood palm,Coconut Tree,-22.4,-27.5,-18.6,0.2132,-26.3,40,40,existing,9.112,11.65,24.429,0.9
+r1n2k8gw,Neighbourhood palm,Coconut Tree,-19.93,-6,-16.78,0.2283,-12.6,110,110,existing,4.58,6.57,12.686,0.505
+yNYBhzde,Neighbourhood palm,Coconut Tree,-31,6.35,-27.2,0.3181,-2.85,160,160,existing,1.86,3.85,12.259,0.486
+Q0Ym3JEV,Neighbourhood palm,Coconut Tree,15.5,36,14.75,0.2176,43.05,120,120,existing,4.71,23.156,22.446,0.923
+wKVxP8r6,Neighbourhood palm,Coconut Tree,35,45.5,32.95,0.3209,44.1,215,215,existing,3.66,36.82,21.139,3.638
+yLDrhl0V,Neighbourhood palm,Coconut Tree,-37,44.5,-37.1,0.3126,43.75,60,60,existing,3.66,37.4,13.948,1.186
+qtJYr3hE,Neighbourhood palm,Coconut Tree,33,-36,32.9,0.412,-25.7,190,190,existing,3.81,46.88,7.352,0.511
+YLqr1udk,Neighbourhood palm,Coconut Tree,-36,-36,-36.75,0.3167,-36.1,45,45,existing,4.01,3.451,14.503,7.226
+DKUJRZHg,Neighbourhood palm,Coconut Tree,50.7,40,33.3,0.2245,59.65,105,105,existing,3.41,47.568,36.509,17.806
+hq9sd7sx,Neighbourhood palm,Coconut Tree,-52,-31,-53.15,0.3277,-26.3,217,217,existing,3.91,3.103,7.879,0.641
+QeuMNNrd,Neighbourhood palm,Coconut Tree,23,58,23.15,0.2217,60.1,145,145,existing,3.86,42.111,36.699,13.963
+I4JE2hVS,Neighbourhood palm,Coconut Tree,-19,58,-18.85,0.3567,60.1,32,32,existing,3.86,42.458,27.315,1.662
+xj0qftCU,Neighbourhood palm,Coconut Tree,-8,-55,-7.85,0.3112,-56.8,50,50,existing,3.36,13.05,17.279,5.802
+Ihh4ZkNB,Neighbourhood palm,Coconut Tree,26,-54,30.05,0.3112,-57.1,212,212,existing,3.86,50.95,13.691,0.433
+n8vKALER,Old district tree,Leafless Tree,-33,-43,-33.75,0.522,-41.15,10,10,new,1.43,3.5,18.241,2.859
+fOzgVxUf,Old district tree,Leafless Tree,35,-4,25.8,0.522,-13.85,130,130,new,4.18,33.421,19.386,0.807
+Jpl3lwcj,Old district tree,Leafless Tree,-51.7,60,-52.85,0.5895,79.65,29,29,lawn,3.53,74.222,52.393,0.607
+cZ5C0FEW,Old district tree,Leafless Tree,29,70,29.15,0.4215,70.15,65,65,new,7.53,53.812,46.664,5.723
+zlqbRDir,Court tree -81 -24,Coconut Tree,-81,-24,-80.85,0.2182,-23.85,-735,-735,lawn,2.86,30.763,14.056,3.451
+kNuWsFra,Court tree -65 -24,Coconut Tree,-65,-24,-64.85,0.2182,-23.85,-623,-623,lawn,2.86,14.765,16.832,3.48
+X7qfOysk,Court tree -77 -13.8,Coconut Tree,-77,-13.8,-76.85,0.2182,-13.65,-635.6,-635.6,lawn,3.36,26.661,16.482,1.451
+lpabSOMZ,Court tree 58 -22,Coconut Tree,58,-22,58.15,0.1507,-41.35,252,252,new,3.41,75.85,22.396,0.523
+ZCovXjSU,Court tree 77 -22,Coconut Tree,77,-22,77.15,0.1507,-39.4,385,385,new,5.36,89.832,28.216,0.573
+j0RJe9ry,Court tree 56 80,Coconut Tree,56,80,56.15,0.2182,80.15,952,952,lawn,6.91,78.095,57.351,2.323
+jVkzKxWN,Court tree 68 80,Coconut Tree,68,80,68.15,0.2182,80.15,1036,1036,lawn,7.61,86.778,57.079,2.323
+N8D1gBSX,Court tree 81 80,Coconut Tree,81,80,81.15,0.2182,80.15,1127,1127,lawn,7.61,96.987,54.585,1.551
+ckZ00kDv,Court tree -69 81,Coconut Tree,-69,81,-68.85,0.2182,81.15,84,84,lawn,6.61,78.428,57.351,3.823
+Yaw3fPdO,Court tree -55 81,Coconut Tree,-55,81,-58.1,0.2182,82.45,182,182,lawn,5.31,77.537,57.5,5.123
+Uhd2VoRZ,Court tree -34 80,Coconut Tree,-34,80,-33.85,0.2182,80.15,322,322,lawn,6.91,67.394,46.625,2.823
+Q69ORJsA,Court tree -26 80,Coconut Tree,-26,80,-25.85,0.2182,80.15,378,378,lawn,7.61,63.437,46.148,2.823
+tiUUyMfg,Court tree 23 44,Coconut Tree,23,44,22.9,0.2182,43.9,469,469,lawn,3.86,28.921,20.606,3.573
+Z4eSx84V,Court tree 30 44,Coconut Tree,30,44,28.6,0.2182,43.9,518,518,lawn,3.86,33.188,20.408,3.573
+Fmi0xtSg,Court tree 24 -25,Coconut Tree,24,-25,23.9,0.2182,-25.1,-7,-7,lawn,3.21,40.912,12.726,1.201
+O1KvXnBk,Court tree 32 -25,Coconut Tree,32,-25,28.65,0.2182,-25.1,49,49,lawn,3.21,43.683,9.467,1.201
+UyCkTSdV,Court tree -15 72,Coconut Tree,-15,72,-20.05,0.0502,76.05,399,399,new,11.71,57.276,42.598,0.682
+PRdjB9zF,Court tree 25 70,Coconut Tree,25,70,23.2,0.0502,70.15,665,665,new,13.56,51.128,46.726,4.173
+cLtE7Ifv,Court tree -16 82,Coconut Tree,-16,82,-20.4,0.0502,82.15,462,462,new,5.61,63.055,48.579,5.145
+IiDf0Rsb,Court tree 25 81,Coconut Tree,25,81,25.15,0.1052,81.15,742,742,new,9.447,62.033,57.658,1.351
+rHJEG7qn,Outer district palm 0,Coconut Tree,-169,173,-168.85,0.0415,173.15,0,0,new,7.11,205.936,16.572,1.425
+MKOvEvSn,Outer district palm 1,Coconut Tree,-150.7,149,-151.2,0.051,147.85,31,31,new,2.91,175.088,13.481,3.188
+N1IAHzPg,Outer district palm 2,Coconut Tree,-79,175,-78.85,0.0519,175.15,62,62,new,15.41,172.18,41.748,28.853
+fwsttfFG,Outer district palm 3,Coconut Tree,-31,187,-30.85,0.033,187.15,93,93,new,27.91,167.112,91.087,71.618
+wjBPlbXs,Outer district palm 4,Coconut Tree,7,163,7.15,0.0425,163.15,124,124,new,3.91,139.827,100.867,52.869
+ZUZZlePr,Outer district palm 5,Coconut Tree,85,183,85.15,0.0519,183.15,155,155,new,23.91,179.864,32.085,16.393
+dOUc7nz4,Outer district palm 6,Coconut Tree,126,162,126.15,0.033,162.15,186,186,new,2.91,185.852,16.208,6.245
+G0rmv4lT,Outer district palm 7,Coconut Tree,172,187,172.15,0.0425,187.15,217,217,new,1.41,235.786,30.069,8.67
+QsusT9U2,Outer district palm 8,Coconut Tree,-189.1,-149,-188.95,0.0519,-148.85,248,248,new,4.21,150.701,37.061,10.478
+Ce4mIDTv,Outer district palm 9,Coconut Tree,187,-157,187.15,0.0415,-156.85,279,279,new,2.41,224.45,99.951,10.588
+Q9fNz57C,Outer district palm 10,Coconut Tree,186,67,186.15,0.051,67.15,310,310,new,1.41,188.789,31.568,13.937
+m1pxjyLJ,Outer district palm 11,Coconut Tree,-188,75,-187.85,0.0604,75.15,341,341,new,3.11,154.629,12.036,8.828
+t5NX2JHw,Outer district palm 12,Coconut Tree,-136.8,-117.4,-136.65,0.0415,-117.25,12,12,new,3.11,94.577,7.236,1.903
+lliwjlC4,Outer district palm 13,Coconut Tree,81,-103,81.15,0.051,-103.5,43,43,new,2.26,106.679,14.958,6.287

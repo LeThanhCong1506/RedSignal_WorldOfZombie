@@ -1,0 +1,452 @@
+{
+  "fileId": "n8o5meiuoe-mxc27gjf-z1rzmg3kjc",
+  "globalscale": 1,
+  "enabletangent": false,
+  "properties": {
+    "Common": ""
+  },
+  "subDynamicResources": {},
+  "version": "1.6.4",
+  "manifest": {
+    "Meshes": [
+      {
+        "Name": "KerbD00.~@FFFUB",
+        "MeshName": "KerbD00",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "KerbD01.~@FFFUB",
+        "MeshName": "KerbD01",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "KerbD02.~@FFFUB",
+        "MeshName": "KerbD02",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "KerbD03.~@FFFUB",
+        "MeshName": "KerbD03",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "KerbD04.~@FFFUB",
+        "MeshName": "KerbD04",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "KerbD05.~@FFFUB",
+        "MeshName": "KerbD05",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "KerbD06.~@FFFUB",
+        "MeshName": "KerbD06",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "KerbD07.~@FFFUB",
+        "MeshName": "KerbD07",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "KerbD08.~@FFFUB",
+        "MeshName": "KerbD08",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "KerbD09.~@FFFUB",
+        "MeshName": "KerbD09",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "KerbD10.~@FFFUB",
+        "MeshName": "KerbD10",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "KerbD11.~@FFFUB",
+        "MeshName": "KerbD11",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "KerbD12.~@FFFUB",
+        "MeshName": "KerbD12",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "KerbD13.~@FFFUB",
+        "MeshName": "KerbD13",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      }
+    ],
+    "BoneInfos": [],
+    "Anims": [],
+    "ManifestJSON": {
+      "FBXName": "RS_StreetAlignment_D",
+      "ImportSucceeded": true,
+      "MaterialCount": 1,
+      "MaterialDetail": [
+        {
+          "Index": 0,
+          "MaterialName": "DefaultMaterial"
+        }
+      ],
+      "MeshCount": 14,
+      "MeshDetail": [
+        {
+          "MeshName": "KerbD00",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "KerbD01",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "KerbD02",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "KerbD03",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "KerbD04",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "KerbD05",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "KerbD06",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "KerbD07",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "KerbD08",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "KerbD09",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "KerbD10",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "KerbD11",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "KerbD12",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "KerbD13",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "subColliderLOD": {
+    "n8o5meiuoe-mxc27gjf-z1rzmg3kjc-KerbD00.~@FFFUB": 0,
+    "n8o5meiuoe-mxc27gjf-z1rzmg3kjc-KerbD01.~@FFFUB": 0,
+    "n8o5meiuoe-mxc27gjf-z1rzmg3kjc-KerbD02.~@FFFUB": 0,
+    "n8o5meiuoe-mxc27gjf-z1rzmg3kjc-KerbD03.~@FFFUB": 0,
+    "n8o5meiuoe-mxc27gjf-z1rzmg3kjc-KerbD04.~@FFFUB": 0,
+    "n8o5meiuoe-mxc27gjf-z1rzmg3kjc-KerbD05.~@FFFUB": 0,
+    "n8o5meiuoe-mxc27gjf-z1rzmg3kjc-KerbD06.~@FFFUB": 0,
+    "n8o5meiuoe-mxc27gjf-z1rzmg3kjc-KerbD07.~@FFFUB": 0,
+    "n8o5meiuoe-mxc27gjf-z1rzmg3kjc-KerbD08.~@FFFUB": 0,
+    "n8o5meiuoe-mxc27gjf-z1rzmg3kjc-KerbD09.~@FFFUB": 0,
+    "n8o5meiuoe-mxc27gjf-z1rzmg3kjc-KerbD10.~@FFFUB": 0,
+    "n8o5meiuoe-mxc27gjf-z1rzmg3kjc-KerbD11.~@FFFUB": 0,
+    "n8o5meiuoe-mxc27gjf-z1rzmg3kjc-KerbD12.~@FFFUB": 0,
+    "n8o5meiuoe-mxc27gjf-z1rzmg3kjc-KerbD13.~@FFFUB": 0
+  }
+}

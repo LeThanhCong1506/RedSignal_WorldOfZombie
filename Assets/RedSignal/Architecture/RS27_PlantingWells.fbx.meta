@@ -1,0 +1,632 @@
+{
+  "fileId": "e2j7epq8xw-mxc0zb4p-m7xsqdnvxp",
+  "globalscale": 1,
+  "enabletangent": false,
+  "properties": {
+    "Common": ""
+  },
+  "subDynamicResources": {},
+  "version": "1.6.4",
+  "manifest": {
+    "Meshes": [
+      {
+        "Name": "Groves_0_0_Rim.~@FFFUB",
+        "MeshName": "Groves_0_0_Rim",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Groves_0_0_Soil.~@FFFUB",
+        "MeshName": "Groves_0_0_Soil",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Groves_0_2_Rim.~@FFFUB",
+        "MeshName": "Groves_0_2_Rim",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Groves_0_2_Soil.~@FFFUB",
+        "MeshName": "Groves_0_2_Soil",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Groves_1_1_Rim.~@FFFUB",
+        "MeshName": "Groves_1_1_Rim",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Groves_1_1_Soil.~@FFFUB",
+        "MeshName": "Groves_1_1_Soil",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Groves_1_2_Rim.~@FFFUB",
+        "MeshName": "Groves_1_2_Rim",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Groves_1_2_Soil.~@FFFUB",
+        "MeshName": "Groves_1_2_Soil",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Groves_2_0_Rim.~@FFFUB",
+        "MeshName": "Groves_2_0_Rim",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Groves_2_0_Soil.~@FFFUB",
+        "MeshName": "Groves_2_0_Soil",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Groves_2_1_Rim.~@FFFUB",
+        "MeshName": "Groves_2_1_Rim",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Groves_2_1_Soil.~@FFFUB",
+        "MeshName": "Groves_2_1_Soil",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Groves_2_2_Rim.~@FFFUB",
+        "MeshName": "Groves_2_2_Rim",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Groves_2_2_Soil.~@FFFUB",
+        "MeshName": "Groves_2_2_Soil",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Groves_3_0_Rim.~@FFFUB",
+        "MeshName": "Groves_3_0_Rim",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Groves_3_0_Soil.~@FFFUB",
+        "MeshName": "Groves_3_0_Soil",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Groves_3_1_Rim.~@FFFUB",
+        "MeshName": "Groves_3_1_Rim",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Groves_3_1_Soil.~@FFFUB",
+        "MeshName": "Groves_3_1_Soil",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Groves_3_2_Rim.~@FFFUB",
+        "MeshName": "Groves_3_2_Rim",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Groves_3_2_Soil.~@FFFUB",
+        "MeshName": "Groves_3_2_Soil",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      }
+    ],
+    "BoneInfos": [],
+    "Anims": [],
+    "ManifestJSON": {
+      "FBXName": "RS27_PlantingWells",
+      "ImportSucceeded": true,
+      "MaterialCount": 1,
+      "MaterialDetail": [
+        {
+          "Index": 0,
+          "MaterialName": "DefaultMaterial"
+        }
+      ],
+      "MeshCount": 20,
+      "MeshDetail": [
+        {
+          "MeshName": "Groves_0_0_Rim",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Groves_0_0_Soil",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Groves_0_2_Rim",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Groves_0_2_Soil",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Groves_1_1_Rim",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Groves_1_1_Soil",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Groves_1_2_Rim",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Groves_1_2_Soil",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Groves_2_0_Rim",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Groves_2_0_Soil",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Groves_2_1_Rim",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Groves_2_1_Soil",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Groves_2_2_Rim",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Groves_2_2_Soil",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Groves_3_0_Rim",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Groves_3_0_Soil",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Groves_3_1_Rim",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Groves_3_1_Soil",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Groves_3_2_Rim",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Groves_3_2_Soil",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "subColliderLOD": {
+    "e2j7epq8xw-mxc0zb4p-m7xsqdnvxp-Groves_0_0_Rim.~@FFFUB": 0,
+    "e2j7epq8xw-mxc0zb4p-m7xsqdnvxp-Groves_0_0_Soil.~@FFFUB": 0,
+    "e2j7epq8xw-mxc0zb4p-m7xsqdnvxp-Groves_0_2_Rim.~@FFFUB": 0,
+    "e2j7epq8xw-mxc0zb4p-m7xsqdnvxp-Groves_0_2_Soil.~@FFFUB": 0,
+    "e2j7epq8xw-mxc0zb4p-m7xsqdnvxp-Groves_1_1_Rim.~@FFFUB": 0,
+    "e2j7epq8xw-mxc0zb4p-m7xsqdnvxp-Groves_1_1_Soil.~@FFFUB": 0,
+    "e2j7epq8xw-mxc0zb4p-m7xsqdnvxp-Groves_1_2_Rim.~@FFFUB": 0,
+    "e2j7epq8xw-mxc0zb4p-m7xsqdnvxp-Groves_1_2_Soil.~@FFFUB": 0,
+    "e2j7epq8xw-mxc0zb4p-m7xsqdnvxp-Groves_2_0_Rim.~@FFFUB": 0,
+    "e2j7epq8xw-mxc0zb4p-m7xsqdnvxp-Groves_2_0_Soil.~@FFFUB": 0,
+    "e2j7epq8xw-mxc0zb4p-m7xsqdnvxp-Groves_2_1_Rim.~@FFFUB": 0,
+    "e2j7epq8xw-mxc0zb4p-m7xsqdnvxp-Groves_2_1_Soil.~@FFFUB": 0,
+    "e2j7epq8xw-mxc0zb4p-m7xsqdnvxp-Groves_2_2_Rim.~@FFFUB": 0,
+    "e2j7epq8xw-mxc0zb4p-m7xsqdnvxp-Groves_2_2_Soil.~@FFFUB": 0,
+    "e2j7epq8xw-mxc0zb4p-m7xsqdnvxp-Groves_3_0_Rim.~@FFFUB": 0,
+    "e2j7epq8xw-mxc0zb4p-m7xsqdnvxp-Groves_3_0_Soil.~@FFFUB": 0,
+    "e2j7epq8xw-mxc0zb4p-m7xsqdnvxp-Groves_3_1_Rim.~@FFFUB": 0,
+    "e2j7epq8xw-mxc0zb4p-m7xsqdnvxp-Groves_3_1_Soil.~@FFFUB": 0,
+    "e2j7epq8xw-mxc0zb4p-m7xsqdnvxp-Groves_3_2_Rim.~@FFFUB": 0,
+    "e2j7epq8xw-mxc0zb4p-m7xsqdnvxp-Groves_3_2_Soil.~@FFFUB": 0
+  }
+}

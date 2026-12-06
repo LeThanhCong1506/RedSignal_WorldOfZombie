@@ -1,0 +1,692 @@
+{
+  "fileId": "kw5g14m1gy-mxc1nhvw-1ephw87tqu5",
+  "globalscale": 1,
+  "enabletangent": false,
+  "properties": {
+    "Common": ""
+  },
+  "subDynamicResources": {},
+  "version": "1.6.4",
+  "manifest": {
+    "Meshes": [
+      {
+        "Name": "S28_RSD000.~@FFFUB",
+        "MeshName": "S28_RSD000",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "S28_RSD004.~@FFFUB",
+        "MeshName": "S28_RSD004",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "S28_RSD005.~@FFFUB",
+        "MeshName": "S28_RSD005",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "S28_RSD007.~@FFFUB",
+        "MeshName": "S28_RSD007",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "S28_RSD009.~@FFFUB",
+        "MeshName": "S28_RSD009",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "S28_RSD010.~@FFFUB",
+        "MeshName": "S28_RSD010",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "S28_RSD011.~@FFFUB",
+        "MeshName": "S28_RSD011",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "S28_RSD014.~@FFFUB",
+        "MeshName": "S28_RSD014",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "S28_RSD016.~@FFFUB",
+        "MeshName": "S28_RSD016",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "S28_RSD018.~@FFFUB",
+        "MeshName": "S28_RSD018",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "S28_RSD019.~@FFFUB",
+        "MeshName": "S28_RSD019",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "S28_RSD020.~@FFFUB",
+        "MeshName": "S28_RSD020",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "S28_RSD022.~@FFFUB",
+        "MeshName": "S28_RSD022",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "S28_RSD024.~@FFFUB",
+        "MeshName": "S28_RSD024",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "S28_RSD025.~@FFFUB",
+        "MeshName": "S28_RSD025",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "S28_RSD026.~@FFFUB",
+        "MeshName": "S28_RSD026",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "S28_RSD028.~@FFFUB",
+        "MeshName": "S28_RSD028",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "S28_RSD030.~@FFFUB",
+        "MeshName": "S28_RSD030",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "S28_RSD031.~@FFFUB",
+        "MeshName": "S28_RSD031",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "S28_RSD032.~@FFFUB",
+        "MeshName": "S28_RSD032",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "S28_RSF052.~@FFFUB",
+        "MeshName": "S28_RSF052",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "S28_RSF058.~@FFFUB",
+        "MeshName": "S28_RSF058",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      }
+    ],
+    "BoneInfos": [],
+    "Anims": [],
+    "ManifestJSON": {
+      "FBXName": "RS28_CurbSetbacks",
+      "ImportSucceeded": true,
+      "MaterialCount": 1,
+      "MaterialDetail": [
+        {
+          "Index": 0,
+          "MaterialName": "DefaultMaterial"
+        }
+      ],
+      "MeshCount": 22,
+      "MeshDetail": [
+        {
+          "MeshName": "S28_RSF052",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "S28_RSF058",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "S28_RSD007",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "S28_RSD010",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "S28_RSD009",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "S28_RSD011",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "S28_RSD000",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "S28_RSD004",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "S28_RSD005",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "S28_RSD014",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "S28_RSD028",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "S28_RSD026",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "S28_RSD016",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "S28_RSD022",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "S28_RSD030",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "S28_RSD018",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "S28_RSD024",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "S28_RSD031",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "S28_RSD019",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "S28_RSD025",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "S28_RSD032",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "S28_RSD020",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "subColliderLOD": {
+    "kw5g14m1gy-mxc1nhvw-1ephw87tqu5-S28_RSD000.~@FFFUB": 0,
+    "kw5g14m1gy-mxc1nhvw-1ephw87tqu5-S28_RSD004.~@FFFUB": 0,
+    "kw5g14m1gy-mxc1nhvw-1ephw87tqu5-S28_RSD005.~@FFFUB": 0,
+    "kw5g14m1gy-mxc1nhvw-1ephw87tqu5-S28_RSD007.~@FFFUB": 0,
+    "kw5g14m1gy-mxc1nhvw-1ephw87tqu5-S28_RSD009.~@FFFUB": 0,
+    "kw5g14m1gy-mxc1nhvw-1ephw87tqu5-S28_RSD010.~@FFFUB": 0,
+    "kw5g14m1gy-mxc1nhvw-1ephw87tqu5-S28_RSD011.~@FFFUB": 0,
+    "kw5g14m1gy-mxc1nhvw-1ephw87tqu5-S28_RSD014.~@FFFUB": 0,
+    "kw5g14m1gy-mxc1nhvw-1ephw87tqu5-S28_RSD016.~@FFFUB": 0,
+    "kw5g14m1gy-mxc1nhvw-1ephw87tqu5-S28_RSD018.~@FFFUB": 0,
+    "kw5g14m1gy-mxc1nhvw-1ephw87tqu5-S28_RSD019.~@FFFUB": 0,
+    "kw5g14m1gy-mxc1nhvw-1ephw87tqu5-S28_RSD020.~@FFFUB": 0,
+    "kw5g14m1gy-mxc1nhvw-1ephw87tqu5-S28_RSD022.~@FFFUB": 0,
+    "kw5g14m1gy-mxc1nhvw-1ephw87tqu5-S28_RSD024.~@FFFUB": 0,
+    "kw5g14m1gy-mxc1nhvw-1ephw87tqu5-S28_RSD025.~@FFFUB": 0,
+    "kw5g14m1gy-mxc1nhvw-1ephw87tqu5-S28_RSD026.~@FFFUB": 0,
+    "kw5g14m1gy-mxc1nhvw-1ephw87tqu5-S28_RSD028.~@FFFUB": 0,
+    "kw5g14m1gy-mxc1nhvw-1ephw87tqu5-S28_RSD030.~@FFFUB": 0,
+    "kw5g14m1gy-mxc1nhvw-1ephw87tqu5-S28_RSD031.~@FFFUB": 0,
+    "kw5g14m1gy-mxc1nhvw-1ephw87tqu5-S28_RSD032.~@FFFUB": 0,
+    "kw5g14m1gy-mxc1nhvw-1ephw87tqu5-S28_RSF052.~@FFFUB": 0,
+    "kw5g14m1gy-mxc1nhvw-1ephw87tqu5-S28_RSF058.~@FFFUB": 0
+  }
+}

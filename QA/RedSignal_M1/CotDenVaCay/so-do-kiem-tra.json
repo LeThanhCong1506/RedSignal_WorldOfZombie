@@ -1,0 +1,211 @@
+{
+  "before": {
+    "lamps_in_road": 3,
+    "trees_in_building_projection": 6,
+    "tree_centers_on_walk": 10,
+    "shrubs_in_structure": 8,
+    "bases_on_crossing_or_ramp": 0,
+    "directed_road_lamps": 6,
+    "directed_park_lamps": 2,
+    "min_base_to_road_m": -0.42,
+    "min_tree_center_to_entrance_m": 1.327,
+    "min_base_to_mission_route_m": -0.261
+  },
+  "after": {
+    "lamps_in_road": 0,
+    "trees_in_building_projection": 0,
+    "tree_centers_on_walk": 0,
+    "shrubs_in_structure": 0,
+    "bases_on_crossing_or_ramp": 0,
+    "directed_road_lamps": 27,
+    "directed_park_lamps": 3,
+    "min_base_to_road_m": 0.073,
+    "min_tree_center_to_entrance_m": 7.236,
+    "min_base_to_mission_route_m": 1.08
+  },
+  "total": 141,
+  "objects_by_type": {
+    "Streetlamp": 30,
+    "Shrub": 5,
+    "Coconut Tree": 72,
+    "Leafless Tree": 14,
+    "Bush": 20
+  },
+  "paired_existing_objects": 41,
+  "new_wells": 23,
+  "soil_counts_trees": {
+    "lawn": 45,
+    "existing": 18,
+    "new": 23
+  },
+  "smallest_canopy_gap_to_buildings_m": 0.419,
+  "min_bed_or_base_to_mission_route_m": 1.08,
+  "min_bed_or_base_to_crossing_m": 1.048,
+  "min_lamp_clear_walk_by_layout_m": 1.16,
+  "roads": 94,
+  "walk_slabs": 293,
+  "entrance_shapes": 72,
+  "crossings_and_ramps": 159,
+  "scene_count": 2492,
+  "release": true,
+  "boulevard_flipped_180": 17,
+  "bounds_checked_soil_and_rim_meshes": 20,
+  "maximum_mesh_bounds_horizontal_error_m": 7.3e-06,
+  "walk_check": {
+    "closed": [
+      {
+        "route": "street",
+        "samples": 1264,
+        "blocked_samples": 0
+      },
+      {
+        "route": "market",
+        "samples": 1188,
+        "blocked_samples": 0
+      },
+      {
+        "route": "main stairs to H",
+        "samples": 490,
+        "blocked_samples": 5
+      },
+      {
+        "route": "fire escape",
+        "samples": 369,
+        "blocked_samples": 0
+      },
+      {
+        "route": "gara vao ban truc",
+        "samples": 93,
+        "blocked_samples": 0
+      },
+      {
+        "route": "gara ban truc ra duong",
+        "samples": 93,
+        "blocked_samples": 0
+      },
+      {
+        "route": "khu tu mat den cua giao hang",
+        "samples": 123,
+        "blocked_samples": 0
+      },
+      {
+        "route": "quay lai qua cho",
+        "samples": 1188,
+        "blocked_samples": 0
+      },
+      {
+        "route": "sanh toi cau dao",
+        "samples": 64,
+        "blocked_samples": 0
+      },
+      {
+        "route": "qua cua cuon",
+        "samples": 73,
+        "blocked_samples": 5
+      },
+      {
+        "route": "roi phong truc",
+        "samples": 64,
+        "blocked_samples": 0
+      },
+      {
+        "route": "hai nguoi hanh lang trai",
+        "samples": 35,
+        "blocked_samples": 0
+      },
+      {
+        "route": "hai nguoi hanh lang phai",
+        "samples": 35,
+        "blocked_samples": 0
+      },
+      {
+        "route": "hai nguoi cho trai",
+        "samples": 113,
+        "blocked_samples": 0
+      },
+      {
+        "route": "hai nguoi cho phai",
+        "samples": 113,
+        "blocked_samples": 0
+      }
+    ],
+    "open_geometry": [
+      {
+        "route": "street",
+        "samples": 1264,
+        "blocked_samples": 0
+      },
+      {
+        "route": "market",
+        "samples": 1188,
+        "blocked_samples": 0
+      },
+      {
+        "route": "main stairs to H",
+        "samples": 490,
+        "blocked_samples": 0
+      },
+      {
+        "route": "fire escape",
+        "samples": 369,
+        "blocked_samples": 0
+      },
+      {
+        "route": "gara vao ban truc",
+        "samples": 93,
+        "blocked_samples": 0
+      },
+      {
+        "route": "gara ban truc ra duong",
+        "samples": 93,
+        "blocked_samples": 0
+      },
+      {
+        "route": "khu tu mat den cua giao hang",
+        "samples": 123,
+        "blocked_samples": 0
+      },
+      {
+        "route": "quay lai qua cho",
+        "samples": 1188,
+        "blocked_samples": 0
+      },
+      {
+        "route": "sanh toi cau dao",
+        "samples": 64,
+        "blocked_samples": 0
+      },
+      {
+        "route": "qua cua cuon",
+        "samples": 73,
+        "blocked_samples": 0
+      },
+      {
+        "route": "roi phong truc",
+        "samples": 64,
+        "blocked_samples": 0
+      },
+      {
+        "route": "hai nguoi hanh lang trai",
+        "samples": 35,
+        "blocked_samples": 0
+      },
+      {
+        "route": "hai nguoi hanh lang phai",
+        "samples": 35,
+        "blocked_samples": 0
+      },
+      {
+        "route": "hai nguoi cho trai",
+        "samples": 113,
+        "blocked_samples": 0
+      },
+      {
+        "route": "hai nguoi cho phai",
+        "samples": 113,
+        "blocked_samples": 0
+      }
+    ]
+  },
+  "confirmed_soil_material_meshes": 28
+}

@@ -1,0 +1,115 @@
+﻿Dốc,Mép đo,X (m),Z (m),Mặt tiếp giáp,Cao độ dốc (m),Cao độ tiếp giáp (m),Chênh (m)
+RS Pedestrian ramp East transit west zebra -1,Lòng đường,33.2,7.6,Carriageway east west 14,0.089,0.089,0.0
+RS Pedestrian ramp East transit west zebra -1,Lòng đường,34,7.6,Carriageway east west 14,0.089,0.089,0.0
+RS Pedestrian ramp East transit west zebra -1,Lòng đường,34.8,7.6,Carriageway east west 14,0.089,0.089,0.0
+RS Pedestrian ramp East transit west zebra -1,Vỉa hè,33.2,5.78,Block sidewalk 14 2 -1 - landing 1,0.182,0.179,0.003
+RS Pedestrian ramp East transit west zebra -1,Vỉa hè,34,5.78,Block sidewalk 14 2 -1 - landing 1,0.182,0.179,0.003
+RS Pedestrian ramp East transit west zebra -1,Vỉa hè,34.8,5.78,Block sidewalk 14 2 -1 - landing 1,0.182,0.179,0.003
+RS Pedestrian ramp East transit west zebra 1,Lòng đường,33.2,20.400000000000002,Carriageway east west 14,0.089,0.089,0.0
+RS Pedestrian ramp East transit west zebra 1,Lòng đường,34,20.400000000000002,Carriageway east west 14,0.089,0.089,0.0
+RS Pedestrian ramp East transit west zebra 1,Lòng đường,34.8,20.400000000000002,Carriageway east west 14,0.089,0.089,0.0
+RS Pedestrian ramp East transit west zebra 1,Vỉa hè,33.2,22.22,Block sidewalk 14 2 1 - landing 1,0.182,0.179,0.003
+RS Pedestrian ramp East transit west zebra 1,Vỉa hè,34,22.22,Block sidewalk 14 2 1 - landing 1,0.182,0.179,0.003
+RS Pedestrian ramp East transit west zebra 1,Vỉa hè,34.8,22.22,Block sidewalk 14 2 1 - landing 1,0.182,0.179,0.003
+RS Pedestrian ramp East transit east zebra -1,Lòng đường,51.2,7.6,Carriageway east west 14,0.089,0.089,0.0
+RS Pedestrian ramp East transit east zebra -1,Lòng đường,52,7.6,Carriageway east west 14,0.089,0.089,0.0
+RS Pedestrian ramp East transit east zebra -1,Lòng đường,52.8,7.6,Carriageway east west 14,0.089,0.089,0.0
+RS Pedestrian ramp East transit east zebra -1,Vỉa hè,51.2,5.78,Block sidewalk 14 3 -1 - landing 1,0.182,0.179,0.003
+RS Pedestrian ramp East transit east zebra -1,Vỉa hè,52,5.78,Block sidewalk 14 3 -1 - landing 1,0.182,0.179,0.003
+RS Pedestrian ramp East transit east zebra -1,Vỉa hè,52.8,5.78,Block sidewalk 14 3 -1 - landing 1,0.182,0.179,0.003
+RS Pedestrian ramp East transit east zebra 1,Lòng đường,51.2,20.400000000000002,Carriageway east west 14,0.089,0.089,0.0
+RS Pedestrian ramp East transit east zebra 1,Lòng đường,52,20.400000000000002,Carriageway east west 14,0.089,0.089,0.0
+RS Pedestrian ramp East transit east zebra 1,Lòng đường,52.8,20.400000000000002,Carriageway east west 14,0.089,0.089,0.0
+RS Pedestrian ramp East transit east zebra 1,Vỉa hè,51.2,22.22,Block sidewalk 14 3 1 - landing 1,0.182,0.179,0.003
+RS Pedestrian ramp East transit east zebra 1,Vỉa hè,52,22.22,Block sidewalk 14 3 1 - landing 1,0.182,0.179,0.003
+RS Pedestrian ramp East transit east zebra 1,Vỉa hè,52.8,22.22,Block sidewalk 14 3 1 - landing 1,0.182,0.179,0.003
+RS Pedestrian ramp East transit south zebra -1,Lòng đường,37.1,4.8,Carriageway north south 43,0.073,0.073,0.0
+RS Pedestrian ramp East transit south zebra -1,Lòng đường,37.1,5.6,Carriageway north south 43,0.073,0.073,0.0
+RS Pedestrian ramp East transit south zebra -1,Lòng đường,37.1,6.3999999999999995,Carriageway north south 43,0.073,0.073,0.0
+RS Pedestrian ramp East transit south zebra -1,Vỉa hè,35.28,4.8,Collector sidewalk 43 1 -1 - QA 2 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp East transit south zebra -1,Vỉa hè,35.28,5.6,Collector sidewalk 43 1 -1 - QA 2 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp East transit south zebra -1,Vỉa hè,35.28,6.3999999999999995,RS Pedestrian ramp East transit west zebra -1,0.182,0.151,0.031
+RS Pedestrian ramp East transit south zebra 1,Lòng đường,48.9,4.8,Carriageway north south 43,0.073,0.073,0.0
+RS Pedestrian ramp East transit south zebra 1,Lòng đường,48.9,5.6,Carriageway north south 43,0.073,0.073,0.0
+RS Pedestrian ramp East transit south zebra 1,Lòng đường,48.9,6.3999999999999995,Carriageway north south 43,0.073,0.073,0.0
+RS Pedestrian ramp East transit south zebra 1,Vỉa hè,50.72,4.8,Collector sidewalk 43 1 1 - QA 2 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp East transit south zebra 1,Vỉa hè,50.72,5.6,Collector sidewalk 43 1 1 - QA 2 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp East transit south zebra 1,Vỉa hè,50.72,6.3999999999999995,RS Pedestrian ramp East transit east zebra -1,0.182,0.151,0.031
+RS Pedestrian ramp East transit north zebra -1,Lòng đường,37.1,21.48,Carriageway north south 43,0.073,0.073,0.0
+RS Pedestrian ramp East transit north zebra -1,Lòng đường,37.1,22.28,Carriageway north south 43,0.073,0.073,0.0
+RS Pedestrian ramp East transit north zebra -1,Lòng đường,37.1,23.080000000000002,Carriageway north south 43,0.073,0.073,0.0
+RS Pedestrian ramp East transit north zebra -1,Vỉa hè,35.28,21.48,RS Pedestrian ramp East transit west zebra 1,0.182,0.1446,0.0374
+RS Pedestrian ramp East transit north zebra -1,Vỉa hè,35.28,22.28,Collector sidewalk 43 2 -1 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp East transit north zebra -1,Vỉa hè,35.28,23.080000000000002,Collector sidewalk 43 2 -1 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp East transit north zebra 1,Lòng đường,48.9,21.7,Carriageway north south 43,0.073,0.073,0.0
+RS Pedestrian ramp East transit north zebra 1,Lòng đường,48.9,22.5,Carriageway north south 43,0.073,0.073,0.0
+RS Pedestrian ramp East transit north zebra 1,Lòng đường,48.9,23.3,Carriageway north south 43,0.073,0.073,0.0
+RS Pedestrian ramp East transit north zebra 1,Vỉa hè,50.72,21.7,RS Pedestrian ramp East transit east zebra 1,0.182,0.1564,0.0256
+RS Pedestrian ramp East transit north zebra 1,Vỉa hè,50.72,22.5,Collector sidewalk 43 2 1 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp East transit north zebra 1,Vỉa hè,50.72,23.3,Collector sidewalk 43 2 1 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp West collector south zebra -1,Lòng đường,-48.9,4.8,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp West collector south zebra -1,Lòng đường,-48.9,5.6,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp West collector south zebra -1,Lòng đường,-48.9,6.3999999999999995,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp West collector south zebra -1,Vỉa hè,-50.72,4.8,Collector sidewalk -45 1 -1 - QA 2 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp West collector south zebra -1,Vỉa hè,-50.72,5.6,Collector sidewalk -45 1 -1 - QA 2 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp West collector south zebra -1,Vỉa hè,-50.72,6.3999999999999995,RS Pedestrian ramp West collector west zebra -1,0.182,0.151,0.031
+RS Pedestrian ramp West collector south zebra 1,Lòng đường,-41.1,4.8,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp West collector south zebra 1,Lòng đường,-41.1,5.6,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp West collector south zebra 1,Lòng đường,-41.1,6.3999999999999995,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp West collector south zebra 1,Vỉa hè,-39.28,4.8,Collector sidewalk -45 1 1 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp West collector south zebra 1,Vỉa hè,-39.28,5.6,Collector sidewalk -45 1 1 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp West collector south zebra 1,Vỉa hè,-39.28,6.3999999999999995,Collector sidewalk -45 1 1 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp West collector west zebra -1,Lòng đường,-52.8,7.6,Carriageway east west 14,0.089,0.089,0.0
+RS Pedestrian ramp West collector west zebra -1,Lòng đường,-52,7.6,Carriageway east west 14,0.089,0.089,0.0
+RS Pedestrian ramp West collector west zebra -1,Lòng đường,-51.2,7.6,Carriageway east west 14,0.089,0.089,0.0
+RS Pedestrian ramp West collector west zebra -1,Vỉa hè,-52.8,5.78,Block sidewalk 14 0 -1 - landing 1,0.182,0.179,0.003
+RS Pedestrian ramp West collector west zebra -1,Vỉa hè,-52,5.78,Block sidewalk 14 0 -1 - landing 1,0.182,0.179,0.003
+RS Pedestrian ramp West collector west zebra -1,Vỉa hè,-51.2,5.78,Block sidewalk 14 0 -1 - landing 1,0.182,0.179,0.003
+RS Pedestrian ramp West collector west zebra 1,Lòng đường,-52.8,20.400000000000002,Carriageway east west 14,0.089,0.089,0.0
+RS Pedestrian ramp West collector west zebra 1,Lòng đường,-52,20.400000000000002,Carriageway east west 14,0.089,0.089,0.0
+RS Pedestrian ramp West collector west zebra 1,Lòng đường,-51.2,20.400000000000002,Carriageway east west 14,0.089,0.089,0.0
+RS Pedestrian ramp West collector west zebra 1,Vỉa hè,-52.8,22.22,Block sidewalk 14 0 1 - landing 1,0.182,0.179,0.003
+RS Pedestrian ramp West collector west zebra 1,Vỉa hè,-52,22.22,Block sidewalk 14 0 1 - landing 1,0.182,0.179,0.003
+RS Pedestrian ramp West collector west zebra 1,Vỉa hè,-51.2,22.22,Block sidewalk 14 0 1 - landing 1,0.182,0.179,0.003
+RS Pedestrian ramp North collector crossing -1,Lòng đường,-48.9,-54.8,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp North collector crossing -1,Lòng đường,-48.9,-54,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp North collector crossing -1,Lòng đường,-48.9,-53.2,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp North collector crossing -1,Vỉa hè,-50.72,-54.8,Collector sidewalk -45 0 -1 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp North collector crossing -1,Vỉa hè,-50.72,-54,Collector sidewalk -45 0 -1 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp North collector crossing -1,Vỉa hè,-50.72,-53.2,Collector sidewalk -45 0 -1 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp North collector crossing 1,Lòng đường,-41.1,-54.8,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp North collector crossing 1,Lòng đường,-41.1,-54,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp North collector crossing 1,Lòng đường,-41.1,-53.2,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp North collector crossing 1,Vỉa hè,-39.28,-54.8,Collector sidewalk -45 0 1 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp North collector crossing 1,Vỉa hè,-39.28,-54,Collector sidewalk -45 0 1 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp North collector crossing 1,Vỉa hè,-39.28,-53.2,Collector sidewalk -45 0 1 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp South collector crossing -1,Lòng đường,-48.9,-72.8,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp South collector crossing -1,Lòng đường,-48.9,-72,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp South collector crossing -1,Lòng đường,-48.9,-71.2,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp South collector crossing -1,Vỉa hè,-50.72,-72.8,Collector sidewalk -45 0 -1 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp South collector crossing -1,Vỉa hè,-50.72,-72,Collector sidewalk -45 0 -1 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp South collector crossing -1,Vỉa hè,-50.72,-71.2,Collector sidewalk -45 0 -1 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp South collector crossing 1,Lòng đường,-41.1,-72.8,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp South collector crossing 1,Lòng đường,-41.1,-72,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp South collector crossing 1,Lòng đường,-41.1,-71.2,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp South collector crossing 1,Vỉa hè,-39.28,-72.8,Collector sidewalk -45 0 1 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp South collector crossing 1,Vỉa hè,-39.28,-72,Collector sidewalk -45 0 1 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp South collector crossing 1,Vỉa hè,-39.28,-71.2,Collector sidewalk -45 0 1 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp Checkpoint diversion zebra -1,Lòng đường,-48.9,-37.0,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp Checkpoint diversion zebra -1,Lòng đường,-48.9,-36.2,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp Checkpoint diversion zebra -1,Lòng đường,-48.9,-35.400000000000006,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp Checkpoint diversion zebra -1,Vỉa hè,-50.72,-37.0,Collector sidewalk -45 1 -1 - landing 2,0.182,0.182,0.0
+RS Pedestrian ramp Checkpoint diversion zebra -1,Vỉa hè,-50.72,-36.2,Collector sidewalk -45 1 -1 - landing 2,0.182,0.182,0.0
+RS Pedestrian ramp Checkpoint diversion zebra -1,Vỉa hè,-50.72,-35.400000000000006,Collector sidewalk -45 1 -1 - landing 2,0.182,0.182,0.0
+RS Pedestrian ramp Checkpoint diversion zebra 1,Lòng đường,-41.1,-37.0,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp Checkpoint diversion zebra 1,Lòng đường,-41.1,-36.2,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp Checkpoint diversion zebra 1,Lòng đường,-41.1,-35.400000000000006,Carriageway north south -45,0.073,0.073,0.0
+RS Pedestrian ramp Checkpoint diversion zebra 1,Vỉa hè,-39.28,-37.0,Collector sidewalk -45 1 1 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp Checkpoint diversion zebra 1,Vỉa hè,-39.28,-36.2,Collector sidewalk -45 1 1 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp Checkpoint diversion zebra 1,Vỉa hè,-39.28,-35.400000000000006,Collector sidewalk -45 1 1 - landing 1,0.182,0.182,0.0
+RS Pedestrian ramp Rescue entrance north,Lòng đường,0.8,19.96,Carriageway east west 14,0.089,0.089,0.0
+RS Pedestrian ramp Rescue entrance north,Lòng đường,1.6,19.96,Carriageway east west 14,0.089,0.089,0.0
+RS Pedestrian ramp Rescue entrance north,Lòng đường,2.4000000000000004,19.96,Carriageway east west 14,0.089,0.089,0.0
+RS Pedestrian ramp Rescue entrance north,Vỉa hè,0.8,21.779999999999998,RS28 B crossing landing,0.2,0.179,0.021
+RS Pedestrian ramp Rescue entrance north,Vỉa hè,1.6,21.779999999999998,RS28 B crossing landing,0.2,0.179,0.021
+RS Pedestrian ramp Rescue entrance north,Vỉa hè,2.4000000000000004,21.779999999999998,RS28 B crossing landing,0.2,0.179,0.021
