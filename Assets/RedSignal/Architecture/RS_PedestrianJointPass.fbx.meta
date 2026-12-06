@@ -1,0 +1,422 @@
+{
+  "fileId": "kqttcnh7g8-mxc3908c-rj7azzq8s8i",
+  "globalscale": 1,
+  "enabletangent": false,
+  "properties": {
+    "Common": ""
+  },
+  "subDynamicResources": {},
+  "version": "1.6.4",
+  "manifest": {
+    "Meshes": [
+      {
+        "Name": "RampJoint00.~@FFFUB",
+        "MeshName": "RampJoint00",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RampJoint01.~@FFFUB",
+        "MeshName": "RampJoint01",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RampJoint02.~@FFFUB",
+        "MeshName": "RampJoint02",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RampJoint03.~@FFFUB",
+        "MeshName": "RampJoint03",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RampJoint04.~@FFFUB",
+        "MeshName": "RampJoint04",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RampJoint05.~@FFFUB",
+        "MeshName": "RampJoint05",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RampJoint06.~@FFFUB",
+        "MeshName": "RampJoint06",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RampJoint07.~@FFFUB",
+        "MeshName": "RampJoint07",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RampJoint08.~@FFFUB",
+        "MeshName": "RampJoint08",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RampJoint10.~@FFFUB",
+        "MeshName": "RampJoint10",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RampJoint12.~@FFFUB",
+        "MeshName": "RampJoint12",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RampJoint13.~@FFFUB",
+        "MeshName": "RampJoint13",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RampJoint18.~@FFFUB",
+        "MeshName": "RampJoint18",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      }
+    ],
+    "BoneInfos": [],
+    "Anims": [],
+    "ManifestJSON": {
+      "FBXName": "RS_PedestrianJointPass",
+      "ImportSucceeded": true,
+      "MaterialCount": 1,
+      "MaterialDetail": [
+        {
+          "Index": 0,
+          "MaterialName": "DefaultMaterial"
+        }
+      ],
+      "MeshCount": 13,
+      "MeshDetail": [
+        {
+          "MeshName": "RampJoint00",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RampJoint01",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RampJoint02",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RampJoint03",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RampJoint04",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RampJoint05",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RampJoint06",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RampJoint07",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RampJoint08",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RampJoint10",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RampJoint12",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RampJoint13",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RampJoint18",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "subColliderLOD": {
+    "kqttcnh7g8-mxc3908c-rj7azzq8s8i-RampJoint00.~@FFFUB": 0,
+    "kqttcnh7g8-mxc3908c-rj7azzq8s8i-RampJoint01.~@FFFUB": 0,
+    "kqttcnh7g8-mxc3908c-rj7azzq8s8i-RampJoint02.~@FFFUB": 0,
+    "kqttcnh7g8-mxc3908c-rj7azzq8s8i-RampJoint03.~@FFFUB": 0,
+    "kqttcnh7g8-mxc3908c-rj7azzq8s8i-RampJoint04.~@FFFUB": 0,
+    "kqttcnh7g8-mxc3908c-rj7azzq8s8i-RampJoint05.~@FFFUB": 0,
+    "kqttcnh7g8-mxc3908c-rj7azzq8s8i-RampJoint06.~@FFFUB": 0,
+    "kqttcnh7g8-mxc3908c-rj7azzq8s8i-RampJoint07.~@FFFUB": 0,
+    "kqttcnh7g8-mxc3908c-rj7azzq8s8i-RampJoint08.~@FFFUB": 0,
+    "kqttcnh7g8-mxc3908c-rj7azzq8s8i-RampJoint10.~@FFFUB": 0,
+    "kqttcnh7g8-mxc3908c-rj7azzq8s8i-RampJoint12.~@FFFUB": 0,
+    "kqttcnh7g8-mxc3908c-rj7azzq8s8i-RampJoint13.~@FFFUB": 0,
+    "kqttcnh7g8-mxc3908c-rj7azzq8s8i-RampJoint18.~@FFFUB": 0
+  }
+}

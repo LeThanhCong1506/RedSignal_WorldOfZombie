@@ -1,0 +1,482 @@
+{
+  "fileId": "v9nqyjvw3j-mxc3sr2f-rztvwv9np8",
+  "globalscale": 1,
+  "enabletangent": false,
+  "properties": {
+    "Common": ""
+  },
+  "subDynamicResources": {},
+  "version": "1.6.4",
+  "manifest": {
+    "Meshes": [
+      {
+        "Name": "AvenueKit_0_0.~@FFFUB",
+        "MeshName": "AvenueKit_0_0",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "AvenueKit_0_1.~@FFFUB",
+        "MeshName": "AvenueKit_0_1",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "AvenueKit_0_2.~@FFFUB",
+        "MeshName": "AvenueKit_0_2",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "AvenueKit_0_3.~@FFFUB",
+        "MeshName": "AvenueKit_0_3",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "AvenueKit_1_0.~@FFFUB",
+        "MeshName": "AvenueKit_1_0",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "AvenueKit_1_1.~@FFFUB",
+        "MeshName": "AvenueKit_1_1",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "AvenueKit_1_2.~@FFFUB",
+        "MeshName": "AvenueKit_1_2",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "AvenueKit_1_3.~@FFFUB",
+        "MeshName": "AvenueKit_1_3",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "AvenueKit_2_0.~@FFFUB",
+        "MeshName": "AvenueKit_2_0",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "AvenueKit_2_2.~@FFFUB",
+        "MeshName": "AvenueKit_2_2",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "AvenueKit_2_3.~@FFFUB",
+        "MeshName": "AvenueKit_2_3",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "AvenueKit_3_0.~@FFFUB",
+        "MeshName": "AvenueKit_3_0",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "AvenueKit_3_1.~@FFFUB",
+        "MeshName": "AvenueKit_3_1",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "AvenueKit_3_2.~@FFFUB",
+        "MeshName": "AvenueKit_3_2",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "AvenueKit_3_3.~@FFFUB",
+        "MeshName": "AvenueKit_3_3",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      }
+    ],
+    "BoneInfos": [],
+    "Anims": [],
+    "ManifestJSON": {
+      "FBXName": "RS29_OuterStreetKit",
+      "ImportSucceeded": true,
+      "MaterialCount": 1,
+      "MaterialDetail": [
+        {
+          "Index": 0,
+          "MaterialName": "DefaultMaterial"
+        }
+      ],
+      "MeshCount": 15,
+      "MeshDetail": [
+        {
+          "MeshName": "AvenueKit_0_0",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "AvenueKit_0_1",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "AvenueKit_0_2",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "AvenueKit_0_3",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "AvenueKit_3_0",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "AvenueKit_3_1",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "AvenueKit_3_2",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "AvenueKit_3_3",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "AvenueKit_1_0",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "AvenueKit_2_0",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "AvenueKit_1_3",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "AvenueKit_2_3",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "AvenueKit_2_2",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "AvenueKit_1_2",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "AvenueKit_1_1",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "subColliderLOD": {
+    "v9nqyjvw3j-mxc3sr2f-rztvwv9np8-AvenueKit_0_0.~@FFFUB": 0,
+    "v9nqyjvw3j-mxc3sr2f-rztvwv9np8-AvenueKit_0_1.~@FFFUB": 0,
+    "v9nqyjvw3j-mxc3sr2f-rztvwv9np8-AvenueKit_0_2.~@FFFUB": 0,
+    "v9nqyjvw3j-mxc3sr2f-rztvwv9np8-AvenueKit_0_3.~@FFFUB": 0,
+    "v9nqyjvw3j-mxc3sr2f-rztvwv9np8-AvenueKit_1_0.~@FFFUB": 0,
+    "v9nqyjvw3j-mxc3sr2f-rztvwv9np8-AvenueKit_1_1.~@FFFUB": 0,
+    "v9nqyjvw3j-mxc3sr2f-rztvwv9np8-AvenueKit_1_2.~@FFFUB": 0,
+    "v9nqyjvw3j-mxc3sr2f-rztvwv9np8-AvenueKit_1_3.~@FFFUB": 0,
+    "v9nqyjvw3j-mxc3sr2f-rztvwv9np8-AvenueKit_2_0.~@FFFUB": 0,
+    "v9nqyjvw3j-mxc3sr2f-rztvwv9np8-AvenueKit_2_2.~@FFFUB": 0,
+    "v9nqyjvw3j-mxc3sr2f-rztvwv9np8-AvenueKit_2_3.~@FFFUB": 0,
+    "v9nqyjvw3j-mxc3sr2f-rztvwv9np8-AvenueKit_3_0.~@FFFUB": 0,
+    "v9nqyjvw3j-mxc3sr2f-rztvwv9np8-AvenueKit_3_1.~@FFFUB": 0,
+    "v9nqyjvw3j-mxc3sr2f-rztvwv9np8-AvenueKit_3_2.~@FFFUB": 0,
+    "v9nqyjvw3j-mxc3sr2f-rztvwv9np8-AvenueKit_3_3.~@FFFUB": 0
+  }
+}

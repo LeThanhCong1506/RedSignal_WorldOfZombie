@@ -1,0 +1,242 @@
+{
+  "fileId": "ggo8600qlwg-mxc3b52v-12cpualhdsd9",
+  "globalscale": 1,
+  "enabletangent": false,
+  "properties": {
+    "Common": ""
+  },
+  "subDynamicResources": {},
+  "version": "1.6.4",
+  "manifest": {
+    "Meshes": [
+      {
+        "Name": "EdgeCap00.~@FFFUB",
+        "MeshName": "EdgeCap00",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "EdgeCap01.~@FFFUB",
+        "MeshName": "EdgeCap01",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "EdgeCap02.~@FFFUB",
+        "MeshName": "EdgeCap02",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "EdgeCap03.~@FFFUB",
+        "MeshName": "EdgeCap03",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "EdgeCap04.~@FFFUB",
+        "MeshName": "EdgeCap04",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "EdgeCap05.~@FFFUB",
+        "MeshName": "EdgeCap05",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "EdgeCap06.~@FFFUB",
+        "MeshName": "EdgeCap06",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      }
+    ],
+    "BoneInfos": [],
+    "Anims": [],
+    "ManifestJSON": {
+      "FBXName": "RS_StreetEdgeFinish",
+      "ImportSucceeded": true,
+      "MaterialCount": 1,
+      "MaterialDetail": [
+        {
+          "Index": 0,
+          "MaterialName": "DefaultMaterial"
+        }
+      ],
+      "MeshCount": 7,
+      "MeshDetail": [
+        {
+          "MeshName": "EdgeCap00",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "EdgeCap01",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "EdgeCap02",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "EdgeCap03",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "EdgeCap04",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "EdgeCap05",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "EdgeCap06",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "subColliderLOD": {
+    "ggo8600qlwg-mxc3b52v-12cpualhdsd9-EdgeCap00.~@FFFUB": 0,
+    "ggo8600qlwg-mxc3b52v-12cpualhdsd9-EdgeCap01.~@FFFUB": 0,
+    "ggo8600qlwg-mxc3b52v-12cpualhdsd9-EdgeCap02.~@FFFUB": 0,
+    "ggo8600qlwg-mxc3b52v-12cpualhdsd9-EdgeCap03.~@FFFUB": 0,
+    "ggo8600qlwg-mxc3b52v-12cpualhdsd9-EdgeCap04.~@FFFUB": 0,
+    "ggo8600qlwg-mxc3b52v-12cpualhdsd9-EdgeCap05.~@FFFUB": 0,
+    "ggo8600qlwg-mxc3b52v-12cpualhdsd9-EdgeCap06.~@FFFUB": 0
+  }
+}

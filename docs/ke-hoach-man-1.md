@@ -1,0 +1,259 @@
+# Màn 1 — Đường lên mái nhà
+
+Màn sinh tồn co-op dài khoảng 5–7 phút cho lượt thử đầu với 3 người. Đội rời trạm cứu hộ, vượt phố, mở cửa lên mái và giữ sân đáp. Màn 1 kết thúc khi trực thăng đáp hẳn, kể cả khi còn zombie trên mái. Màn 2 tiếp quản sân đáp và bắt đầu bằng mục tiêu “Lên trực thăng”.
+
+## Bản đồ đã chốt — Empty Map
+
+Gara, phố, mái đón trực thăng và tháp boss sẽ được bố trí trên nền tự dựng. Garena xếp Empty Map trong nhóm Basic Template và mô tả nhóm này là mẫu khởi đầu chưa có code gameplay. Với màn 1, người dựng sẽ tự đặt zombie, vùng kích hoạt và viết logic cửa cuốn, các đợt tiếp viện và đèn hiệu. [Ảnh chọn mẫu trong Studio PC](https://dl.dir.freefiremobile.com/common/OB46/CSH/OfficialWeb/02-EditorWindow/image-20240626170033082.png) · [Hướng dẫn về các loại template](https://ffcraftland-pre.garena.com/en/tutorial/fe/1-5/)
+
+**Zombie và trigger.** Trong thư viện Studio đã thấy `Zombie` và `Unit Generator`. Cho cửa cuốn, thử vùng hộp có tên hiển thị `T_35_XYL_WS_CUSTOMTRIGGER` và tên tài nguyên `triggerBox`. Mẫu cũ `Custom trigger` có cờ `[DEPRECATED]`. Trong Empty Map, kiểm tra sự kiện On Player Enter khi bước vào vùng cạnh cầu dao và khi hai người cùng vào. [AI Zombie](https://ffcraftland.garena.com/ind/tutorial/fe/1-23/) · [Module AI](https://ffcraftland.garena.com/en/docs/module-9) · [On Player Enter](https://ffcraftland.garena.com/en/docs/event-26-150)
+
+| Mốc tự dựng | Bố trí và điều kiện nghiệm thu |
+|---|---|
+| **A · Trạm cứu hộ** | Tại gara, tạo nền hoặc sàn có va chạm rồi đặt điểm xuất phát. Hướng cửa ra dãy phố, nhìn thấy đèn đỏ ở B. Xe hỏng chia tuyến qua cửa hàng và tuyến ngoài đường; hai tuyến gặp nhau ở sảnh. |
+| **B · Sân thượng đón đội** | Đặt tòa nhà đích phía bên kia đại lộ, cách gara vài ô phố. Chọn khoảng trống giữa hai dãy nhà để đèn mái B còn thấy được từ A. B có cầu dao, cửa cuốn, chiếu nghỉ và hai lối zombie lên mái. Chừa tâm mái làm sân đáp. Từ cửa sổ chiếu nghỉ và trên mái phải thấy đỉnh tháp C. Trực thăng đáp hẳn ở B là mốc kết thúc màn 1. |
+| **C · Tháp boss và đường bay** | Đặt trước tâm tháp, mặt vành phẳng và bãi đáp trên vành. Dành một hành lang bay bên hông tháp để bệ súng và cửa khoang cùng nhìn được bàn tay boss. Màn 2 bắt đầu bằng việc lên trực thăng ở B; sau khi boss buông tay, phi công mới hạ xuống C. |
+
+**Lượt thử kỹ thuật trong chặng gara.** Đo kích thước map, đặt sàn có va chạm và điểm xuất phát. Thử một zombie gốc thuộc phe địch có thể phát hiện, tìm đường và đuổi người chơi. Đặt vùng kích hoạt cạnh một cửa thử, chạy qua vùng và kiểm tra cửa mở đúng một lần kể cả khi hai người cùng vào. Bản cửa cuốn hoàn chỉnh vẫn dựng ở chặng 3. Sau đó đặt khối đại diện A/B/C để kiểm tra tầm nhìn, hai lối qua phố, đường bay tới vành tháp và khoảng hở cho cánh quạt cùng tay boss. [Hướng dẫn nền trống trong project](craftland-mcp/reference/instructions/entities-assets.md#ground-height-placing-entities-on-the-ground)
+
+## Quy hoạch khu phố đã dựng trong Studio
+
+Gara ở khối đế tòa cứu hộ phía nam. Từ đây, người chơi có thể men theo phố có xe hỏng hoặc đi xuyên tầng trệt Chợ Minh An. Hai đường gặp nhau trước sảnh cứu hộ ở đại lộ đông–tây. Khi ra sân đáp, nhìn về phía bắc sẽ thấy tháp bên kia công viên. [Mặt bằng hiện tại và hai tuyến](../QA/RedSignal_M1/ToanBanDo/hai-tuyen.jpg)
+
+| Khu vực | Quyết định trong scene |
+|---|---|
+| Đại lộ cứu hộ | Phần xe chạy rộng 13 m, chia bốn làn. Vạch qua đường trước sảnh nối hai phía đại lộ. Ga đường sắt trên cao và nhà ga cuối phố làm mốc khi nhìn về phía đông. |
+| Đường phụ và lối dịch vụ | Trục bắc–nam phía đông rộng 12 m, đường gom phía tây rộng 8 m. Phố rìa rộng khoảng 6 m. Các lối dịch vụ rộng khoảng 3,3–3,5 m đi giữa ô phố, dẫn vào sân sau. |
+| Cụm cao tầng phía đông | Hai mốc Exchange và Telecom, mái khoảng 86,4 m và 71,0 m, nằm ở hai góc của nút đại lộ. Khối đế bám mặt phố. Các tầng trên lùi vào, các tòa kế bên thấp dần. |
+| Phía tây và phía nam | Cụm công sở phía tây thấp hơn trung tâm phía đông. Cửa hàng mở ra phố ở khối đế. Sáu ô phía tây nam gồm 15 căn nhà nhỏ và năm khối căn hộ. Nhà từ 4 m đến các dãy 4–9 tầng tạo lớp trước cụm cao ốc. |
+| Công viên phía bắc | Đường ô tô dừng ở hai bên công viên. Lối bộ dẫn tới chân tháp. Khoảng trống giữa sân đáp và đỉnh tháp giữ được mốc định hướng cho màn 2. |
+
+Việc phân cấp đường dựa trên vai trò của từng tuyến trong hướng dẫn NACTO. Cách gom cao tầng, thu nhỏ thân tháp so với khối đế và hạ chiều cao dần về khu nhà ở dựa trên hướng dẫn của Toronto. Kích thước trong bảng được chọn cho màn chơi. [NACTO, Street Environments](https://nacto.org/publication/transit-street-design-guide/transit-streets/street-environments/) · [City of Toronto, Tall Building Design Guidelines](https://www.toronto.ca/wp-content/uploads/2018/01/96ea-cityplanning-tall-buildings-may2013-final-AODA.pdf#page=22)
+
+Ở bản quy hoạch đầu, các lượt xem từ trên cao và ở tầm mắt đã dẫn tới việc ngắt đường quanh chân tháp, nối vạch qua đủ bốn làn trước sảnh, dời đồ nội thất lên vỉa hè và dựng nhà ga ở cuối trục nhìn phía đông. Phép kiểm tra cuối trên 46 mặt bằng công trình dùng preset và 26 đoạn đường xác nhận các mặt bằng này nằm ngoài phần xe chạy và không chồng nhau. Hai đầu cầu cạn đã nối vào nhà xưởng. [Mặt bằng có chú thích](../QA/RedSignal_M1/QuyHoach/mat-bang-chu-thich.png) · [Ảnh đại lộ ở tầm mắt](../QA/RedSignal_M1/QuyHoach/dai-lo.png)
+
+**Đối chiếu bản dựng quận sơ tán.** Đã kiểm 1.264 điểm dọc đại lộ, 1.188 điểm qua tiệm, 490 điểm trên thang chính và 369 điểm trên thang thoát hiểm. Phép thử tìm được mặt đỡ và khoảng trống ở cả 3.311 điểm, đồng thời kiểm thêm hai đường lệch 40 cm trên cả hai nhánh. Thời gian chơi co-op và FPS chờ đo bằng client. [Báo cáo QA môi trường](../QA/RedSignal_M1/QuanSoTan/QA.md) · [Video đối chiếu từ ảnh MCP](../QA/RedSignal_M1/QuanSoTan/doi-chieu.mp4)
+
+## Năm chặng và các đợt zombie
+
+Số lượng và thời điểm dưới đây là thông số khởi điểm để chơi thử. “Tối đa 8 con” là tổng số zombie còn hoạt động trên toàn màn tại cùng một thời điểm, gồm cả những con còn đuổi theo từ chặng trước.
+
+| Chặng | Mục tiêu của đội | Cách bố trí zombie cho 3 người |
+|---|---|---|
+| Trạm cứu hộ · 30–45 giây | Xuất phát với súng Free Fire được cấp sẵn, nghe bộ đàm trên bàn, nhìn thấy đèn đỏ của mái đích qua khoảng hở giữa các dãy nhà. | Đặt sẵn 2 con ngoài cổng, đủ xa để đội nhìn thấy trước khi chúng áp sát. Dùng cuộc chạm trán này để người chơi nhận ra dáng chạy và tầm đánh. |
+| Băng qua phố · 60–90 giây | Chọn lối cửa hàng hoặc men theo dãy xe. Hai lối gặp nhau ở sảnh. | Đặt 3 con đi lảng vảng quanh xe. Khi có người tới nửa sau phố, xét một nhóm tối đa 3 con. Chọn giữa hẻm cạnh sảnh và lối giao hàng sau cửa tiệm trong số các lối có đường chạy tới đội và có điểm sinh khuất cả ba người. |
+| Mở cửa cuốn · 60–90 giây | Một người vào phòng bảo vệ bật cầu dao, những người còn lại giữ sảnh. | Tiếng mô-tơ là tín hiệu gọi đợt đầu gồm 4 con đi từ phía phố vào. Sau khoảng 6 giây, thêm 3 con từ hành lang bên nếu còn chỗ dưới mức trần. Cửa nâng theo thời gian để đội có thể rút trong lúc còn bị đuổi. |
+| Cầu thang · 45–60 giây | Tiếp tế ở chiếu nghỉ, chờ người đi sau và nhìn thấy tòa tháp qua cửa sổ. | Ngừng sinh thêm. Con nào còn bám đuôi phải đi qua cửa cuốn và lên thang theo cùng tuyến với đội. Chơi thử để đội dọn được số còn lại và có khoảng nghỉ trước khi mở cửa mái. |
+| Giữ sân đáp · 90–120 giây | Bật đèn, giữ vị trí và chờ trực thăng đáp. | Bật đèn mở hướng cầu thang chính với 4 con. Cho nhóm 3 con tiếp viện khoảng mỗi 15 giây nếu còn chỗ. Khoảng giây 40, phát tiếng đập và cho cửa bảo trì rung. Sau 3 giây, mở cửa để nhóm tiếp theo tràn ra từ hướng đó. Từ đây luân phiên hai hướng. Khi trực thăng đáp hẳn, dừng tiếp viện và kết thúc màn. |
+
+## Nhà cửa và môi trường
+
+Bối cảnh đề xuất là một quận đô thị trong dịch zombie, nơi lệnh sơ tán vừa đứt đoạn. Ba công trình người chơi vào được gồm trạm cứu hộ đặt trong gara, cửa hàng thông ra hẻm giao hàng và tòa nhà có sảnh, cầu thang dẫn lên sân đáp. Cửa hàng là một nhánh của tuyến qua phố. Đèn đỏ trên mái tòa nhà đích dẫn đường từ trạm. Tòa tháp của màn 2 nằm xa hơn, hiện qua cửa sổ chiếu nghỉ và khi đội bước ra mái.
+
+| Khu vực | Kiến trúc, cảnh vật và cách sử dụng |
+|---|---|
+| Gara cứu hộ | Dựng mái tôn, cửa gara mở ra sân, quầy trực, vạch đỗ xe và hàng rào. Băng ca gấp cùng vài thùng vật tư gợi chuyện sơ tán. Từ điểm xuất phát, khung cửa gara hướng mắt ra cổng và đèn đỏ phía cuối phố. |
+| Phố và cửa hàng | Ghép mặt đường, bó vỉa, vỉa hè, miệng cống và ngã rẽ. Cửa kính vỡ mở lối qua quầy hàng ra cửa sau. Dãy xe ngoài phố cho tầm nhìn dài hơn. Mái hiên, biển hiệu, ban công và cửa chớp tạo thành dãy nhà hai bên. Nhà làm nền có cửa đóng, còn hai lối chơi được có ngưỡng cửa thông thoáng. Hẻm giao hàng có góc khuất cho zombie chạy ra. |
+| Sảnh tòa nhà | Dựng cửa sảnh, quầy bảo vệ, vách kính, hành lang bên và cửa cuốn ở lối vào buồng thang. Đặt cửa phòng bảo vệ để người bật điện quay lại gặp đội dễ dàng. Kệ và đồ đổ cần chừa tầm nhìn xuyên ô kính. |
+| Buồng thang | Dựng các vế thang, chiếu nghỉ, tay vịn và cửa sổ. Dùng số tầng, vật liệu sàn và ánh sáng từ cửa mái để người đi sau nhận ra hướng đi. Chọn vị trí cửa sổ sao cho thấy hình dáng của tháp ở xa. |
+| Mái và đường chân trời | Dựng sàn mái, tường chắn thấp, nhà che thang, cửa bảo trì và vạch đáp. Gom ống gió, bồn nước về rìa để phi công có khoảng đáp và đội quan sát được cả hai cửa. Ngoài phạm vi chơi, dùng mái nhà và khối nhà xa với độ cao khác nhau để khu phố vẫn có chiều sâu khi nhìn từ trên xuống. |
+
+**Dựng và kiểm tra môi trường.** Đặt khối thô cho gara, hai lối đi qua các ô phố và mái đích. Sau lượt thử tầm nhìn và đường chạy, lắp các mẫu thư viện phù hợp. Blender bổ sung từng mảnh kiến trúc còn thiếu theo kích thước đã thử. Nhà ngoài tuyến ưu tiên mặt tiền, mái và những mặt có thể thấy từ sân thượng.
+
+**Ánh sáng, âm thanh và QA.** Đề xuất ánh sáng cuối chiều để đọc được hình zombie ở cả hai lối. Bên trong gara có tiếng bộ đàm và tiếng nền đường phố lọt qua cửa. Vào buồng thang thì tiếng phố nhỏ dần, lên mái nghe gió trước tiếng cánh quạt. Chụp cùng góc ở cửa gara, ngã rẽ cửa hàng, sảnh, chiếu nghỉ và sân đáp trước/sau khi thay khối thô. Chơi cả hai nhánh, kiểm tra zombie qua ngưỡng cửa và góc thang, kính chắn đúng chỗ, nhà nền không hở khi nhìn từ trên cao và tốc độ khung hình lúc nhìn toàn khu phố.
+
+### Quy hoạch quận trong dịch zombie
+
+**Quy hoạch sáu ô phố.** Lấy ô giáp ngay bên trái ô vàng trên ảnh người dùng làm điểm đứng nhìn vào khu phố. Bố trí các căn thấp nhất gần điểm đứng, tăng số nhà nhỏ so với bản năm căn và chia chúng theo mặt tiền, chiều sâu của sáu ô. Giữ lối đi và sân sau cho từng dãy. Từ điểm đứng nhìn vào, các mái nhà gần nằm thấp, phía sau lần lượt là dãy nhà cao vừa rồi tới các tòa tháp. Chọn chiều cao theo góc nhìn thực tế, để thấy được từng lớp mái và hai mốc cứu hộ B, tháp C từ các vị trí cốt truyện tương ứng.
+
+**Nội thất nhiệm vụ và chi tiết model.** Ưu tiên tòa B với tuyến cửa sảnh → phòng bảo vệ bật cầu dao → cửa cuốn → cầu thang → sân đáp. Ở nhánh cửa tiệm, thử bố trí lối xuyên tầng trệt một cao ốc ra hẻm giao hàng. Với preset có vỏ kín, thử lắp khối đế có cửa, sàn và va chạm riêng. Dùng góc nhìn nhân vật để kiểm tra ngưỡng cửa, chiều cao trần, chỗ quay đầu và đường trở ra. Báo riêng tòa vào được và trạng thái kích hoạt nhiệm vụ trong bản chơi thử.
+
+Mặt phố cần có chiều sâu ở ô cửa, mái đón, biển tên và quầy tầng trệt. Từ sân đáp thấy được mép mái, thiết bị kỹ thuật và lối bảo trì. Phân biệt kính với bê tông dưới ánh sáng trung tính, giữ tỷ lệ cửa sổ giữa các tầng và dùng chung mô-đun cho các mặt xa. Khi QA, đếm số nhà nhỏ trên ảnh thẳng từ trên cao, đối chiếu một mặt tiền ở tầm mắt và chụp bên trong tòa nhiệm vụ. Đọc lại Cost sau khi thay từng cụm.
+
+**Tham chiếu môi trường từ bản game**
+
+- *Resident Evil 3* dựng trung tâm Raccoon City quanh những địa điểm có công dụng riêng, như ga tàu điện và tiệm bánh. Đường phố rộng cho người chơi né tránh, trong khi ánh lửa hắt bóng zombie dọc hẻm. Với RedSignal, biển tiệm và cửa giao hàng giúp người chơi nhớ đường vòng. Trên đại lộ, chỉ một hàng xe kẹt ngay trước chốt cũng đủ giải thích vì sao đội phải bỏ xe đi bộ. [PlayStation, trải nghiệm các phố của Raccoon City](https://blog.playstation.com/2020/02/25/intense-action-elevates-the-horror-in-resident-evil-3-remake/)
+- *Resident Evil 2* cho đồn cảnh sát một quá khứ là bảo tàng. Đại sảnh, tượng và cửa kính trên cao khiến tòa nhà có nét riêng. Đạo diễn Kazunori Kadoi mô tả cách dùng góc khuất, bóng tối và âm thanh có hướng để người chơi biết có thứ gì gần mình trước khi thấy nó. Với RedSignal, sảnh vẫn mang dáng dấp một tòa văn phòng đã được trưng dụng. Bảng chỉ tầng còn trên tường, bàn bảo vệ có bảng phân ca cứu hộ viết tay. Qua một góc gấp, tiếng mô-tơ và vệt sáng dưới cửa giúp đội đoán vị trí cửa cuốn. [Phỏng vấn đạo diễn về thiết kế đồn cảnh sát](https://www.pcgamer.com/the-making-of-resident-evil-2-remakes-raccoon-city-police-department/)
+- *The Last of Us Part I* cho thấy ai đang quản lý một nơi qua những thứ họ duy trì. Khu cách ly Boston dùng hàng rào để điều khiển dòng người, ánh sáng lạnh và rất ít cây. Ở Bill’s Town, ánh sáng tự nhiên lọt vào nhà bỏ hoang, cây mọc trở lại, bẫy và chuông báo cho thấy có người vẫn bám trụ. Áp dụng vào RedSignal, sân gara còn sạch quanh bàn trực, còn hẻm dịch vụ cũ có rêu dưới ống rò và cây ở chỗ mái hở. Trạm vừa mất liên lạc nên dấu sơ tán còn mới. [Naughty Dog, Boston QZ và Bill’s Town trong game](https://www.naughtydog.com/blog/the_last_of_us_part_i_hbo_show_bills_town_boston_qz)
+- Khi làm bề mặt xuống cấp, giám đốc mỹ thuật Erick Pangilinan lần ngược từ hiện trạng về nguyên nhân, chẳng hạn nước vào từ đâu, đất tụ ở đâu, sàn hoặc mái chịu ảnh hưởng thế nào. Ở cửa sau tiệm, bắt đầu bằng chiếc máng xối gãy, kéo vệt ẩm xuống chân tường rồi để lại vũng nước ngay chỗ trũng. Nếu nhìn từ đầu hẻm đã hiểu nguyên nhân, có thể bỏ bớt rác trang trí. [Podcast chính thức của Naughty Dog, tập 2](https://www.naughtydog.com/podcasts/thelastofus/en/ep-02)
+
+**Khoảng cách và nhịp đi bộ.** Quy mô quận thể hiện ở mạng phố tiếp tục ra ngoài tuyến truyện, ở sự chuyển tiếp từ khu gara thấp tầng sang phố buôn bán và cụm văn phòng quanh nút đại lộ. Dành khoảng trời quanh tháp C ở phía bắc. Từ mái B, đội cần nhìn thấy cả những dãy phố nằm giữa hai tòa. Khi dựng thử, đo chiều dài theo đường nhân vật thực đi qua cửa và góc rẽ. Các cự ly dưới đây là mục tiêu thử trên Empty Map, có thể thu ngắn theo đồng hồ chơi. Chặng phố vẫn nhắm 60–90 giây với ba người có giao tranh.
+
+Trên bố cục đã dựng, ga đường sắt trên cao ở phía đông có thể kể phần sơ tán mà đội không trực tiếp đi qua. Đề xuất đặt bảng chuyến cuối ở chân ga, quay dải hàng rào xếp hàng về phía lối lên và để một khoảng trống nơi xe vừa đón khách. Ở mép phía tây, một dãy cửa văn phòng đã khóa và các cửa giao hàng quay vào sân chung giải thích được vì sao phố yên hơn. Ở phía bắc, giữ lối qua công viên thông thoáng để nhìn thấy tháp. Bố trí loa thông báo gần ga, bộ đàm trong gara và tiếng gió trên mái theo đúng vị trí người chơi có thể chỉ ra trên bản đồ.
+
+| Đoạn | Cự ly hoặc mốc thử | Diễn biến nhìn thấy ở tầm mắt |
+|---|---|---|
+| Cổng gara → góc phố thương mại | 35–50 m | Nhìn thấy đèn B từ sân. Dọc phố thấp tầng, một xe cứu hộ còn mở cửa cạnh biển chuyển tuyến. Tới mái hiên đầu phố, có thể nhận ra mặt tiền cửa tiệm và dãy xe dẫn sang hai lối. |
+| Góc phố → ngã tư trước sảnh | 65–90 m qua tiệm hoặc 80–110 m men đại lộ | Qua tiệm, biển hiệu khuất sau lưng, tiếng phố nhỏ đi, cửa kho mở ra hẻm có ánh sáng ở cuối. Ngoài đường, đội nhìn xa qua kính xe nhưng phải băng qua một khoảng trống công khai. Hai nhánh nhìn thấy cùng biển tên tòa B trước khi nhập lại. |
+| Ngã tư → sảnh B | 25–40 m | Đèn đỏ xuất hiện lại phía trên mái đón. Vạch qua đường, bó vỉa hạ thấp và cửa sảnh nằm trên cùng hướng tiếp cận. Tại sảnh, đội có chỗ quay lại đón người đi sau trước khi bật điện. |
+| Sảnh B → chiếu nghỉ → mái | Dùng 45–60 giây của chặng thang để thử khả năng tập hợp đội | Vừa qua cửa cuốn thì tiếng phố dịu xuống. Qua cửa sổ chiếu nghỉ chỉ lộ đỉnh tháp C. Lên mái mới thấy toàn cụm cao tầng và khoảng cách phải bay tới tháp ở màn sau. |
+
+Với bố trí này, hai đường đi bộ từ cổng tới sảnh dài khoảng 125–180 m và 140–200 m. Chụp ảnh cùng hướng ở cổng gara, góc tiệm và ngã tư để so lúc đèn B xuất hiện, khuất rồi xuất hiện lại. Nếu cả đội phải chạy quá lâu qua một đoạn không có lựa chọn, thu ngắn chính đoạn đó. Khoảng nghỉ trên thang bắt đầu có ý nghĩa khi người cuối đã thoát đàn còn bám đuôi. [Valve, điều tiết cường độ trong Left 4 Dead, trang 78–81](https://cdn.fastly.steamstatic.com/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf#page=78)
+
+**Năm lượt rà môi trường sau khi dựng.** Mỗi lượt lưu ảnh cùng vị trí trước và sau khi sửa. Ghi riêng phép thử trong editor và phép thử có nhân vật thật.
+
+| Lượt | Chỗ cần xem | Ví dụ lỗi cần sửa rồi kiểm tra lại |
+|---|---|---|
+| 1 · Toàn quận từ trên cao | Theo đại lộ, đường gom, đường dân cư và hẻm tới chỗ chúng kết thúc. Nhìn cụm cao tầng từ hai hướng. | Nối vỉa hè bị cụt, xoay mặt tiền ra phố, thu hẹp lối giao hàng hoặc dịch nhà che tháp. Chụp lại toàn quận cùng góc. |
+| 2 · Từng mặt phố ở tầm mắt | Đi cả hai nhánh, nhìn xuôi lẫn ngược. So mặt trước, cửa sau, số nhà, ô nhận hàng, lề và máng thoát nước. | Cửa kho cần có lối giao hàng tới được. Chỉnh bậc, xe hoặc thùng hàng nếu chắn lối. Quay lại đúng cửa và thử đi qua. |
+| 3 · Dấu sơ tán và thời gian bỏ hoang | Lần theo hướng xe từ gara đến chốt kẹt. Đối chiếu chỗ có điện, nước rò, vật tư bị bỏ lại và cây mọc. | Xoay đầu xe cho khớp dòng sơ tán, đặt kính vỡ ngay dưới ô vỡ, chuyển rêu và nước về chân tường ẩm. Kiểm tra lại từ phía đội tiếp cận. |
+| 4 · Định hướng và nhịp căng thẳng | Chơi hai nhánh với ba người. Ghi thời gian cổng–ngã rẽ–sảnh và góc nhìn của người đi cuối ở chiếu nghỉ. | Nếu biển tiệm lấn át đèn mái, hạ độ sáng của biển. Nếu đội mất dấu cả hai lối, mở góc nhìn tại chỗ rẽ. Chơi lại nhánh vừa sửa và so thời gian. |
+| 5 · Mái và cảnh xa | Lia từ cửa thang qua bãi đáp tới tháp C. Kiểm tra mặt sau nhà, thiết bị trên mái và hiệu năng lúc trực thăng tới trên thiết bị thử. | Bổ sung mặt nhà bị hở, dời thiết bị chắn lối, giản lược các mái lặp ở xa. Chụp lại khung hình và đo lại trên cùng thiết bị. |
+
+### Bản dựng quận đã kiểm ngày 06/12/2026
+
+**Bản toàn Empty Map.** Đã phủ nền dựng khoảng 392 × 392 m tới bốn mép. Phía nam là sân điều xe và hậu cần gara, phía tây là phố văn phòng và đường dịch vụ, phía đông là ga và xưởng đường sắt, phía bắc là công viên và kênh. Mẫu số 32 trong catalog ghi 200 m. Phần nền tự dựng vượt ra ngoài con số danh nghĩa này được dùng làm cảnh quan. Giới hạn người chơi thực tế chờ kiểm trong client. [Toàn cảnh trước/sau](../QA/RedSignal_M1/ToanBanDo/01-toan-canh.jpg)
+
+**Bản sáu ô và nội thất đã dựng.** Đặt camera tại ô liền trái ô vàng, ở cao độ 1,68 m, nhìn về đông bắc. Ô 1 có ba căn thấp 4,0–4,65 m. Ô 2 có năm căn, ô 3 có bốn căn, ô 4 có ba căn và một khối bốn tầng. Hai ô sau gồm bốn khối 4–9 tầng. Đã thay vạch bãi đỗ bằng sân và lối vào từng dãy. Gara A, Chợ Minh An, sảnh B, phòng bảo vệ và buồng thang có ảnh ở bảy góc mỗi nơi. Đã sửa góc bàn bộ đàm vướng người đi, góc quan sát của phòng trực, mặt tủ mát và bảng chỉ hướng trên chiếu nghỉ. Hai tuyến từ gara giữ cự ly 178,1 và 190,7 m. Build release thành công lúc 18:32. Studio hiển thị **46.900/50.000 Cost**, còn **3.100 (6,2%)** để phân bổ cho zombie và các phần gameplay còn lại. [Ảnh bộ đếm Cost](../QA/RedSignal_M1/SauOPho/cost-studio-46900.png) [Mặt bằng sáu ô](../QA/RedSignal_M1/SauOPho/01-mat-bang-sau-o.jpg) · [QA cùng ảnh và video bản mới](../QA/RedSignal_M1/SauOPho/QA.md)
+
+**QA đường phố và kiến trúc, 06/12/2026.** Đã sửa ba cửa đường qua công viên, vỉa hè tại các lối rẽ, trục vào gara, vạch ngã tư, đường vòng kho phía nam và các mối nối trong gara, chợ, phòng trực, nhà thang B. Đã kiểm nền va chạm của 234 đoạn trên 85 tuyến nguồn, chụp bảy góc cho từng không gian nhiệm vụ và build release qua Studio. Hai nhánh từ cổng gara tới sảnh đo được 178,1 m và 190,7 m. Số Cost 46.900 thuộc ảnh trước lượt sửa này. Chờ lượt chơi bằng nhân vật để xác nhận trigger và va chạm thực tế. [Ảnh, video và kết quả từng đoạn](../QA/RedSignal_M1/RaSoatDuongVaNoiThat/QA.md)
+
+**Bản hoàn thiện kiến trúc và vỉa hè ngày 06/12/2026.** Đã thêm chi tiết mặt đứng, ban công, mái đón, cửa phố và đường thoát nước. Đã rà 102 cặp thân–mái, sửa khe hở dưới thân South Market Court và mở lại tầm nhìn tới chóp tháp C từ chiếu nghỉ. Gộp 212 mảnh trang trí thành 64 mesh và giữ các collider của công trình. Build release thành công qua Studio. Ảnh người dựng gửi trước lượt tối ưu hiển thị **47.710/50.000 Cost**. Số Cost sau tối ưu chờ đọc trong Studio. [Ảnh đối chiếu và QA bản hoàn thiện](../QA/RedSignal_M1/KienTrucVaViaHe/QA.md)
+
+**Cột đèn và cây xanh ngày 06/12/2026.** Đã rà 30 cột đèn, 86 cây lớn và 25 cây bụi. Đèn đường quay về phía xe chạy, đèn công viên quay vào lối dạo. Gốc cây và bồn tránh vỉa đi bộ, cửa vào nhà và đầu vạch qua đường. Ở công viên phía bắc, cọ và cây rụng lá trồng so le, bụi thấp nằm dọc tường chắn. Khi chỉnh mặt phố về sau, kiểm cả chân cột, hướng cần đèn và tán cây ở tầm mắt. [Ảnh đối chiếu, sơ đồ 141 vị trí và kết quả 5 vòng kiểm](../QA/RedSignal_M1/CotDenVaCay/QA.md)
+
+**Khoảng lùi nhà và vỉa hè ngày 06/12/2026.** Xưởng cạnh gara trả lại phần vỉa rộng 4 m. Mặt tiền sảnh B, cửa giao hàng Chợ Minh An và các khối đế quanh đại lộ đã lùi vào trong lô. Thang thoát hiểm nằm trong sân dịch vụ. Hai nhánh lối dạo vòng quanh bệ tháp C nối về phía bắc. Khi thêm nhà, đo cả hình chiếu cột, mái đón và ban công so với mép trong vỉa. Mở lại scene và thử mặt lát, cửa vào, đường đến cầu dao và đường lên mái. [Ảnh trước/sau, các số đo và kết quả kiểm đường đi](../QA/RedSignal_M1/NhaVaMeVia/QA.md)
+
+**Kiểm tra 85 tuyến và model ngày 07/12/2026.** Đã dời hai hàng đèn khỏi lối đi đại lộ, chỉnh vị trí ghế, biển và thùng rác, bổ sung 46 cột đèn và 8 cây cho các đoạn phố còn trống. Bản cuối có 76 cột đèn, 94 cây lớn và 25 cây bụi. Xe cứu thương đã có cabin, bánh và khoang sau mới. Gara, Chợ Minh An, 56 bộ cửa và 14 khối đế cao ốc đã được bổ sung chi tiết. Đã kiểm bằng camera editor và build release. [Ảnh, video và bảng kiểm từng tuyến](../QA/RedSignal_M1/XeCuuThuongVaMatPho/bao-cao.md)
+
+**Mốc đối chiếu trước khi mở rộng ra sáu ô.** Bản dựng được chụp có năm nhà ở thấp tầng, cả năm nằm trong cùng ô phố công nhân phía tây nam cạnh khu hậu cần. Các lô nhà ở và văn phòng còn lại dùng cao ốc. Gara A, Chợ Minh An, sảnh cứu hộ B và các xưởng ngoài rìa nằm trong khối đế. So với nền Y = 0, mái Exchange từ 58,1 lên 86,4 m, Telecom từ 52,1 lên 71,0 m, mái chính phía đông tòa B từ 8,2 lên 45,8 m. Sân đáp vẫn ở phần mái thấp. Khi nghiệm thu bố cục mới, đánh dấu sáu ô và điểm đứng trên mặt bằng, rồi đối chiếu ảnh trước/sau ở tầm mắt từ ô bên trái ô vàng, cùng vị trí và hướng máy. [Mặt bằng đánh số năm căn của bản trước](../QA/RedSignal_M1/ToanBanDo/nam-can-nha.jpg)
+
+**Nhiệm vụ trong tòa B.** Đã gắn script máy chủ vào cảm biến trước cầu dao trong phòng trực. Lần kích hoạt đầu làm đổi tay gạt và cuộn lá cửa vào hộp mô-tơ. Đã kiểm đường tới cầu dao, cửa ở cả hai trạng thái, đường thang lên mái, đường xuyên tầng trệt chợ và đường quay lại. Đã biên dịch toàn bộ FC và build bằng Studio. Chưa thử sự kiện bằng nhân vật thật, co-op hoặc đo FPS. [Ảnh bên trong và hai trạng thái cửa](../QA/RedSignal_M1/ToanBanDo/06-nhiem-vu.jpg) · [Báo cáo và 5 vòng QA](../QA/RedSignal_M1/ToanBanDo/QA.md)
+
+Từ gara phía nam, đội đi chung 34,8 m rồi tách nhánh. Cửa trước Chợ Minh An dẫn qua quầy và kệ hàng, cửa giao nhận mở ra hẻm. Trên tuyến đại lộ, bốn xe dồn về chốt sơ tán. Hai nhánh gặp lại nhau cách sảnh B 36,1 m. Đã đo **178,1 m qua tiệm** và **190,7 m men đại lộ** từ cổng gara đến sảnh. Hai đoạn giữa ngã rẽ và điểm hội dài 107,2 m và 119,7 m. Giữ hai đoạn này cho lượt chơi có giao tranh để quyết định có cần rút ngắn. [Mặt bằng hai tuyến](../QA/RedSignal_M1/QuanSoTan/mat-bang.jpg)
+
+Tại cổng nhìn thấy đèn B, trong tiệm bị mái che và tới ngã tư lại thấy dấu thập dưới đèn. Nhà phố che tháp C từ gara. Từ khe cửa sổ chiếu nghỉ thấy chóp C, ra mái thấy cả thân tháp phía trên lan can và công viên phía sau. Ga phía đông có cửa đón khách, hàng rào xếp hàng và biển chuyến cuối 23:40. Sảnh B có bảng phân ca cứu hộ. Đã gắn âm thanh theo khoảng cách cho bộ đàm gara và mô-tơ cửa cuốn. Âm lượng thực tế chờ thử bằng client. [Năm vòng QA và ảnh trước/sau](../QA/RedSignal_M1/QuanSoTan/QA.md)
+
+**Vật liệu nhà mới.** Đặt từng mẫu thử ở tỷ lệ thật, chụp mặt tiền, mặt bên và mái. So phần khung hoặc bê tông với kính ngay trên cùng tòa. Kiểm tra ảnh màu gốc, slot và màu nhân vật liệu. Nếu tòa bị ám màu, giữ nguyên camera rồi thử ánh sáng trung tính, sương và phản chiếu trong phạm vi Studio hỗ trợ. Với preset khóa và không cung cấp slot, thử bề mặt thay thế trên một tòa trước khi áp dụng cho các module chung mẫu. Đã rà năm họ cao ốc A–E theo cách này. [Đối chiếu ba góc](../QA/RedSignal_M1/QuanSoTan/06-vat-lieu.jpg)
+
+### Kiểm kê môi trường trên Empty Map trước khi làm gameplay chi tiết
+
+Cập nhật ngày 06/12/2026. Bảng **Nguồn asset cho từng chặng màn 1** bên dưới ghi các mẫu đã tìm thấy qua MCP trong thư viện tích hợp của FFA_Mode, các mảnh có thể cần chỉnh và các món phải dự trù tự dựng. Đã đặt các mẫu của bản môi trường ở tỷ lệ thật và kiểm hai nhánh cùng góc nhìn trên mái qua Studio. Kết quả nằm ở mục bản dựng quận phía trên.
+
+| Bộ môi trường | Các mảnh cần đối chiếu | Cách chuẩn bị |
+|---|---|---|
+| Nền và rìa khu phố | Sàn đỡ cả ba công trình, cao độ sân gara, mặt đường và vỉa hè, mép tiếp giáp chân nhà. Ở hai đầu phố cần đoạn đường khuất sau nhà hoặc chỗ rào chắn hợp cảnh. | Dựng khối trong Studio, dùng người chơi đo bậc và chạy qua các mối nối. Chốt cao độ trước khi dựng cửa và thang trong Blender. |
+| Đường, vỉa hè và hẻm | Đoạn thẳng, góc rẽ, nút giao vào hẻm, bó vỉa hạ thấp, rãnh thoát nước và nắp cống. Vạch đỗ xe và vạch đường dùng chung giữa gara và phố. | Dùng `Basic Plane` đánh dấu mặt đường, đo bề rộng rồi bổ sung mảnh bó vỉa và thoát nước trong Blender. Vạch sơn dùng texture hoặc decal phù hợp với bản editor. |
+| Vỏ nhà và nội thất đi xuyên được | Bộ tường thẳng, góc, sàn, trần, khung cửa và cửa sổ. Gara cần thông ra sân, tiệm cần thông từ cửa kính tới hẻm sau, tòa đích cần nối sảnh với các vế thang và mái. | Xem cả mặt trong và mặt sau của mẫu nhà trong Studio. Nếu mẫu chỉ phù hợp làm nhà nền, dùng mẫu đó ngoài tuyến và ghép riêng phần nội thất đi được. Blender bổ sung mảnh theo kích thước cửa đã thử. |
+| Hạ tầng và dấu vết sơ tán | Đèn đường, hàng rào, xe bỏ lại và biển dẫn về trạm. Chọn thêm cột điện, tủ điện, ống thoát nước, cây ven đường hoặc bồn cây tại những góc cần che hay cần mốc nhận diện. Bàn trực, vật tư, kệ hàng và quầy bảo vệ phân biệt ba nội thất. | Ưu tiên mẫu dùng lại được. Garena có liệt kê đèn đường, ghế dài và biển quảng cáo. Đối chiếu hình dáng cùng kích thước trong Studio. Giấy thông báo, mũi tên sơ tán và số tầng có thể dùng chung một bộ hình. [Danh mục Garena](https://ffcraftland.garena.com/vn/docs/enum) |
+| Mái chơi được và cảnh nhìn xa | Sàn, mép mái, nhà che thang, hốc cửa bảo trì, thiết bị mái và đèn hiệu. Bên ngoài cần mái nhà thấp, lưng nhà sát tuyến, dãy nhà xa, dáng tháp C và khoảng trống trực thăng tiếp cận B. | Dùng lại dãy nhà phố, thêm mặt bên hoặc nắp mái ở góc bị lộ. Dùng khối nhẹ cho nhà xa và tháp. Xem từ sân đáp lẫn góc cao theo hướng bay dự kiến để biết mặt nào cần hoàn thiện. |
+| Vật liệu, ánh sáng và không khí | Bộ vật liệu dùng chung gồm nhựa đường, bê tông, tường sơn, tôn, kính và sàn trong nhà. Chọn màu biển dẫn đường, ánh sáng cuối chiều, độ sáng trong buồng thang và nền trời phía sau tháp. Tiếng phố, gió mái và bụi lúc đáp bổ sung khi bố cục đã ổn. | Thử vật liệu và ánh sáng trên một đoạn từ ngoài phố vào trong nhà. Dùng texture cho vết bẩn, vết nứt và vạch sơn. Dành hình khối cho vật có bóng dáng rõ hoặc ảnh hưởng lối đi. |
+
+**Mốc để chuyển sang gameplay chi tiết.** Dựng khối từ gara đến mái theo đúng thứ tự người chơi đi. Chạy trọn cả hai nhánh và quay lại qua các cửa, mép vỉa và chiếu nghỉ để kiểm tra sàn liên tục, va chạm đúng và đủ chỗ cho đồng đội đi qua. Từ gara phải nhận ra đèn đỏ, từ cửa sổ thang phải nhận ra tháp. Trên mái, quay một vòng kiểm tra mặt sau nhà và rìa Empty Map. Lưu ảnh ở năm điểm đã nêu và một góc cao, kèm danh sách mảnh còn thiếu. Có thể chuyển sang gameplay chi tiết khi cả tuyến đi được, các mốc nhìn rõ và mỗi mảnh ảnh hưởng đường đi đã có mẫu dùng được hoặc khối thay thế đúng kích thước. Đạo cụ trang trí có thể hoàn thiện sau.
+
+## Danh sách model cần đối chiếu theo cảnh
+
+**Ràng buộc của project.** Người chơi dùng nhân vật cố định, di chuyển, ngắm và bắn súng có sẵn của Free Fire. Phạm vi Tripo và Blender gồm môi trường, đạo cụ đặt trong cảnh, zombie, trực thăng và boss. Dùng nhân vật, tay cầm súng, súng khởi đầu, đạn và động tác bắn/nạp của game. Tài liệu Weapon có tùy chọn thay hình của một vũ khí nền. Project này dùng hình gốc. [Vật phẩm và kho đồ](https://ffcraftland.garena.com/en/docs/module-15) · [Thuộc tính Weapon](https://ffcraftland.garena.com/en/docs/type-79/)
+
+**Tương tác không cần cầm đạo cụ.** Bộ đàm nằm trên bàn và phát thoại khi bắt đầu. “Bật cầu dao” và “bật đèn” là hành động của vật thể trong cảnh. Đề xuất đặt một vùng nhỏ ngay trước từng bảng, chỉ mở khi đến đúng chặng. Khi người chơi bước vào, logic chung kích hoạt một lần, tay gạt hoặc đèn đổi trạng thái và phát âm thanh cho đội. Chơi thử hai người vào cùng lúc, người đi ngang ngoài vùng và kích hoạt lại sau checkpoint. Tiếp tế dùng đạn tương thích với khẩu súng gốc. [Sự kiện On Player Enter của Garena](https://ffcraftland.garena.com/en/docs/event-26-150) · [Module Items](https://ffcraftland.garena.com/en/docs/module-15)
+
+Đợt kết nối ngày 05/12/2026 đã đọc đủ hai trang `asset-list` của Craftland Studio trong FFA_Mode, gồm 371 ID preset khác nhau. Studio còn trả về 5 prefab nhân vật, 11 FBX và 35 mesh mang tên khối cơ bản hoặc bộ phận nhân vật. Scene đang mở trong đợt khảo sát được MCP nhận diện là Paradise Island. Bảng ngày 06/12 dùng dữ liệu từ lần kết nối đó. Lượt kết nối lại để xem chi tiết từng mẫu đã hết thời gian chờ. Kích thước, va chạm và chuyển động trên Empty Map còn cần thử. [Hướng dẫn kho asset Craftland Studio](https://ffcraftland.garena.com/en/tutorial/fe/1-70/)
+
+### Các bộ cần cho màn 1
+
+| Cảnh | Phần còn thiếu hoặc chưa tách rõ trong danh sách sản xuất | Nguồn đề xuất và cách nghiệm thu |
+|---|---|---|
+| Người chơi xuất phát | Player, súng và đạn dùng hệ có sẵn của Free Fire. Bộ đàm đặt trên bàn là nguồn thoại. Băng ca và thùng vật tư thuộc cảnh. | Kiểm tra súng và đạn khởi đầu từ góc người chơi và góc đồng đội. Dùng trạng thái nhân vật có sẵn cho thử nghiệm cứu người. |
+| Gara và sân | Cổng có trụ và cánh, bàn đặt bộ đàm, giá hoặc mặt bàn cấp vật tư. Tường và trần gara phải kín khi quay từ sân nhìn ngược vào. Một biển cứu hộ gắn tường giúp nhận ra trạm khi quay lại. | Ghép khung gara và cổng bằng mô-đun. Tận dụng nội thất, in ký hiệu cứu hộ trên vật liệu. Thử lối qua cổng với ba người và hai zombie. |
+| Hai lối qua phố | Đầu và góc nối vỉa hè, mép hạ thấp ở cửa xe ra vào, một mẫu xe dân dụng để ghép thành dãy xe, cửa sau giao hàng. Cửa tiệm cần khung kính vỡ, kệ hàng và mảng tường bẻ góc che vị trí đàn chạy ra. | Dùng `Car` cho xe bỏ lại và thử `Bookshelf A` cho nội thất cửa hàng. Dựng khung cửa, góc tường, mảnh đường lắp ghép trong Blender khi thiếu. Kiểm tra cả người đi qua tiệm và người quan sát từ phố. |
+| Sảnh và cửa cuốn | Lối người vào phòng bảo vệ, khung kính, hai ray dẫn cửa cuốn và hộp mô-tơ ở đầu cửa. Hành lang tiếp viện cần có sàn và tường khuất sau góc. | Ghép ray và hộp mô-tơ vào bộ cửa. Kiểm tra từ hai phía khi cửa đóng, mở nửa chừng và mở hết. |
+| Cầu thang lên mái | Ô sàn cho buồng thang, mép chiếu nghỉ, khúc nối tay vịn, khung cửa sổ, ngưỡng và cánh cửa ra mái. Cửa chính của buồng thang và cửa bảo trì là hai lối riêng khi phòng thủ. | Dùng mô-đun cùng kích thước với cửa và bậc. Thử zombie đi qua các góc. Từ cửa sổ, chụp được hình tòa tháp dù bản đầu chỉ dùng khối thô. |
+| Gọi cứu hộ và hạ cánh | Đế hoặc bảng điều khiển ở tầm tay cho người bật đèn. Bóng đỏ và ăng-ten là mốc nhìn xa. Có thể dùng chung một cụm với đèn định vị đã sáng, công tắc bật tín hiệu cứu hộ và đèn xác nhận. Hoàn thiện mặt trong hốc cửa bảo trì nhìn thấy sau khi mở và mặt dưới trực thăng nhìn thấy từ mái. | Làm mẫu bảng và đèn trong một bộ, kiểm tra hai trạng thái. Vạch đáp dùng vật liệu trên sàn. Kiểm tra vị trí người bật đèn, người giữ cửa và người ngước nhìn máy bay. |
+| Phố nhìn từ mái | Nắp mái, mảng lưng nhà, mặt bên nhà góc phố và đoạn đường tiếp nối tới chỗ khuất. Tòa tháp màn 2 cần bản hình khối nhìn xa với cùng tỷ lệ và dáng tổng thể dự kiến. | Blender ghép từ bộ kiến trúc. Quay một vòng từ sân đáp để phát hiện mặt hở hoặc đường phố cụt lộ ra giữa khung hình. |
+
+**Chi tiết môi trường thêm sau lượt chơi đầu.** Chọn một số mẫu lặp có ích cho bố cục như đèn đường, cột điện, thùng rác trong hẻm, ghế chờ trong sảnh hoặc đồ hàng trên kệ. Các mẫu `Streetlamp`, `Trash can` và `Bench` đã có trong danh sách preset. Số tầng, biển thoát hiểm, vết bánh xe, kính nứt và vạch sơn có thể thể hiện bằng texture hoặc decal. Khói, bụi do cánh quạt và ánh sáng nhấp nháy thuộc phần hiệu ứng.
+
+**Những góc dễ bỏ sót khi làm model.** Đứng ở trạm nhìn ngược từ sân vào gara để kiểm tra mặt trong cổng và mặt dưới mái. Trong tiệm, kiểm tra cả ngưỡng cửa sau và góc ngoặt ở lối giao hàng. Khi cửa cuốn đang nâng, camera thấp phải thấy mặt dưới cửa và sàn liên tục sang buồng thang. Trên mái, kiểm tra hốc phía sau cửa bảo trì, chân đế và ngàm giữ đèn, bụng và càng trực thăng đúng ở góc người chơi ngước lên. Bổ sung mặt hoặc mảnh ghép vào bộ đang dựng nếu playtest cho thấy chỗ hở. Biểu tượng trạng thái, vùng kích hoạt và điểm sinh zombie là phần UI hoặc logic.
+
+### Nguồn asset cho từng chặng màn 1
+
+Tên trong dấu mã là tên chính xác MCP trả về. Cột Craftland ghi mẫu có thể chọn ngay để dựng bản thô. Cột Blender ghi phần cần kiểm tra hoặc chỉnh trên model nguồn do nhóm sở hữu. Các preset tích hợp được liệt kê ở chế độ chỉ đọc. Nếu preset thiếu một phần, ưu tiên ghép thêm mảnh riêng trong Studio. Cột cuối ghi các món chưa tìm thấy mẫu chuyên dụng trong 371 preset và phương án sản xuất dự kiến.
+
+| Chặng | Craftland · chọn ngay từ thư viện | Blender · phần cần đo, chỉnh hoặc ghép bù | Chưa thấy mẫu chuyên dụng · phương án tự dựng |
+|---|---|---|---|
+| **1. Trạm cứu hộ** | `Garage` là gara gạch lớn. Dùng `Fence`, `Roadblock A`, `Medical Tent`, `Table A`, `Tool Shelf` và `Military Supply Box A` cho sân và trạm. Thử với `Zombie` gốc. | Đứng ở sân nhìn ngược vào gara để kiểm tra mặt trong mái và độ rộng cổng. Nếu hở, dựng mảnh mái hoặc trụ bù. Zombie tùy chỉnh từ Tripo cần chỉnh lưới, xương và các clip đứng, chạy, đánh, trúng đạn, chết trong Blender. | Dựng bộ đàm đặt bàn cho cảnh mở đầu. Biển cứu hộ dùng hình in trên bảng. Băng ca gấp là đạo cụ tùy chọn, có thể làm sau. Một model zombie riêng dùng suốt màn, gửi Tripo bốn ảnh **trước, trái, phải, sau** của cùng thiết kế. |
+| **2. Phố, cửa hàng và hẻm** | `Damaged Truck` chặn đường, `Car` là xe bỏ hoang để làm vật che. Dùng `House A`, `House B`, `2-Story House B` làm nhà phố. Có `Bookshelf A`, `Table B`, `Streetlamp`, `Bench`, `Trash can`, `Ad Board` và `Bush`. `Basic Plane` dùng đánh dấu nền phố. | Thử cửa trước và cửa sau của tiệm ở góc người chơi. Nếu vỏ nhà cản tuyến, dùng nhà đó làm nền và ghép riêng nội thất đi xuyên. Chỉnh kích thước khung kính vỡ, cửa giao hàng và mặt sau nhà theo các lỗ mở thực tế. | Dựng bộ đường theo bề rộng đã thử, gồm góc bó vỉa, đoạn hạ thấp, rãnh và nắp cống. Ghép sàn đường và vỉa hè bằng khối trước. Vạch sơn, biển tiệm và vết bánh xe dùng texture hoặc decal. |
+| **3. Sảnh, phòng bảo vệ và cửa cuốn** | `Outpost` có sẵn cửa và cửa sổ để thử bố cục phòng bảo vệ. Có `Concrete Pillar`, `Military Window A`, `Table A`, `Computer A`. `Futuristic Switch A` làm mẫu giữ chỗ cho cầu dao. `Gate` được mô tả là cổng hé mở. | Trên bộ cửa tự làm, tách tấm cửa khỏi hai ray và hộp mô-tơ. Đặt tâm quay tay gạt tại chốt cầu dao. Đo ngưỡng và quan sát từ hai phía khi cửa đóng, mở một nửa và mở hết. | Dựng bộ cửa cuốn nâng thẳng đứng và cầu dao công nghiệp nếu cần tay gạt chuyển trạng thái. Lượt thử dùng vùng `triggerBox` để kiểm tra kích hoạt một lần trước khi hoàn thiện chuyển động của cửa. |
+| **4. Cầu thang và chiếu nghỉ** | `Stairs` ghép được với `Landing A`, `Landing B`, `Landing C` theo mô tả của Studio. Có `Military Handrail A`, `Military Window A`, `Military Door A`, `Ammo Crate` và `Tube Light A`. | Thử góc quay ở chiếu nghỉ, chiều cao trần và ngưỡng cửa mái với người chơi và zombie. Đo phần thiếu ở khúc nối tay vịn, mép ô sàn hoặc khung cửa rồi mới dựng mảnh bù. | Chưa có nhu cầu dựng mới cả bộ thang. Số tầng và biển thoát hiểm dùng hình phẳng. Ưu tiên ghép thử để chốt mảnh nối nào thực sự phải làm. |
+| **5. Sân đáp và cảnh xa** | `Air Conditioner A`, `Solar Panel`, `Iron Platform` và `Refinery Tank` cho cảnh mái. Thử tỷ lệ bồn trước khi dùng. `Pointlight` giữ chỗ cho tín hiệu. `Skyscraper A Component A` dùng thử dáng tháp ở xa. | Kiểm tra mép và mặt sau nhà từ sân đáp. Làm đế đèn, tách bóng để đổi trạng thái, ghép cửa bảo trì có bản lề nếu cửa mẫu chỉ đứng yên. Với trực thăng, chỉnh tâm trục rotor, càng đáp và mặt bụng nhìn từ sân thượng. | Dựng cụm đèn cứu hộ có bảng bật và đèn xác nhận. Dự trù một model trực thăng cứu hộ từ Tripo dùng chung hai màn. Chốt kích thước cửa bên trước khi làm model chi tiết. Vạch sân đáp dùng vật liệu trên sàn. |
+
+**Hai kết quả ảnh hưởng tới sản xuất.** `asset-store-search` với từ khóa `helicopter` trả 0 kết quả trong phiên đã đăng nhập. Trong thư viện tích hợp có `UAV` và `Skyblaster`. Studio mô tả Skyblaster là cánh bay chở nhiều người. Kế hoạch trực thăng cần khoang hành khách, cửa bên và càng đáp. Với vùng hộp, ID trả về là `150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_triggerBox`. Lấy lại ID trong project đích trước khi đặt.
+
+**Thứ tự sản xuất.** Bắt đầu từ gara và ghép tuyến đến mái bằng các mẫu đã chọn. Thử kích thước, va chạm và đường đi trước khi chốt phần Blender. Ưu tiên bộ đàm, bộ cửa cuốn và đèn hiệu theo thứ tự người chơi gặp. Tripo phụ trách zombie riêng và trực thăng dự kiến. Ghế lái, bệ súng, nội thất khoang và boss chi tiết thuộc màn 2.
+
+Hình đối chiếu hình dáng nhà nằm trong [ảnh chính thức từ hướng dẫn Craftland Mobile](https://dl.dir.freefiremobile.com/common/OB46/CSH/OfficialWeb/CLtutorial/002_BasicSceneEditing/013.jpg). Có thể xem thêm [video dựng cụm nhà của Garena](https://www.youtube.com/watch?v=bPokcgeWyWQ).
+
+### Phần dùng chung và model nhìn thấy ở màn 2
+
+| Cảnh | Phần cần chuẩn bị | Phép thử quyết định |
+|---|---|---|
+| Lên trực thăng | Một thân máy bay dùng chung với màn 1, bổ sung ngưỡng hoặc bậc lên, sàn và vách trong, khung cửa mở, ghế lái, bảng điều khiển và bệ súng cố định trên máy bay. Cần kiểm chứng cách một người điều khiển hỏa lực tại bệ, người khác lái và hành khách dùng súng gốc khi máy bay đang di chuyển. | Đo khoang bằng nhân vật. Từ ba vai, kiểm tra tầm nhìn của phi công, góc quay của xạ thủ và góc người đứng dùng súng cá nhân. Ghế lái do một người chơi đảm nhiệm. |
+| Boss chộp máy bay | Model boss khổng lồ với tỷ lệ thân, cánh tay và bàn tay thống nhất. Cần bề mặt bàn tay nhìn được từ rất gần, giáp cổ tay nguyên và vỡ, cùng vị trí bàn tay có thể bám vào thân hoặc càng đáp. | Tripo và Blender cho boss có rig. Có thể đổi vật liệu hoặc mảnh giáp trên cùng rig. Dùng khối thô chốt tỷ lệ boss với trực thăng và tháp trước khi làm chi tiết. Thử tầm nhìn vào tay từ hai vị trí bắn. |
+| Hạ cánh và đánh quanh tháp | Bản tháp cận cảnh, mép ngoài nơi trực thăng đáp, lối từ điểm đáp vào vành đai, các đoạn sàn cong, mối nối và khoảng mở ở giữa cho thân boss. Nếu đòn đập tay được chốt, dành một khoảng sàn đủ nhìn rõ tay tiếp đất và đồng đội né đòn. | Ghép các đoạn vành trong Blender. Chạy vòng tháp từ điểm đáp, kiểm tra góc nhìn lên boss và vết giáp đã vỡ từ pha trên không. |
+
+Ưu tiên sản xuất vẫn theo đường người chơi đi. Đợt gara chỉ cần xác nhận cấu hình player và súng gốc, kiểm kê bộ gara, cổng, bàn đặt bộ đàm và hai mốc nhìn từ cửa gara là lối ra phố và đèn đỏ. Cụm tháp, trực thăng và boss chỉ cần chốt kích thước sớm ở những góc xuất hiện trong màn 1. Dựng chi tiết phần màn 2 theo tiến độ riêng.
+
+## Hành vi và cân bằng zombie
+
+- **Mẫu đầu tiên.** Dùng một AI Zombie cận chiến có sẵn trong Craftland. Đặt khác phe với đội, bật tự phát hiện và tấn công chủ động. Chỉnh máu, sát thương, tốc độ và tầm phát hiện trên mẫu dùng chung. Bộ sinh zombie của Craftland hỗ trợ số con mỗi đợt, số đợt và khoảng cách giữa các đợt. [Hướng dẫn AI Zombie của Garena](https://ffcraftland.garena.com/en/tutorial/fe/1-23/)
+- **Hành vi mong muốn.** Khi chưa phát hiện người, zombie đứng chờ hoặc đi tuần ngắn. Khi có mục tiêu, nó chạy vòng vật cản để áp sát, vung tay khi vào tầm và có nhịp hồi giữa hai cú đánh. Nếu mục tiêu rời phiên hoặc gục trong lúc còn đồng đội đứng gần, kiểm tra khả năng chuyển sang người còn chiến đấu. Người chơi khác phải thấy cùng mục tiêu, cùng cú đánh và cùng thời điểm zombie chết.
+- **Độ khó.** Dùng khẩu súng khởi đầu làm chuẩn. Mục tiêu thử là khoảng 3–4 phát trúng thân ở cự ly gần hạ được một con. Một cú đánh phải cho người chơi đủ thời gian phản ứng và lùi lại. Cân lượng đạn ở trạm và chiếu nghỉ dựa trên số phát đội thực sự dùng trong các lượt chơi.
+- **Sinh đàn.** Dùng các lối vào có thật như góc hẻm, đầu hành lang và khuất sau cửa. Kiểm tra từ góc nhìn của cả ba người, nhất là khi đội chia đường. Chỉ một bộ điều khiển chung nhận sự kiện cầu dao, đèn hiệu và lệnh sinh. Đạt trần 8 con thì bỏ qua phần vượt trần của đợt đó để tránh dồn nhiều đợt vào cùng một lúc.
+- **Đường đi và sát thương.** Kiểm tra xe chắn đường, kính phòng bảo vệ, khe cửa cuốn, góc cua cầu thang và cửa mái. Zombie chỉ lọt qua cửa khi có đủ khoảng trống. Kiểm tra một cú vung tay chỉ tính sát thương một lần và người đứng sau kính kín được che chắn. Nếu có con kẹt, ghi lại vị trí để sửa tuyến. Tiến độ mở cửa và cứu hộ vẫn phụ thuộc vào mục tiêu của đội.
+
+## Điều phối đàn theo nhịp chơi
+
+Trong *Left 4 Dead*, cùng một loại Common Infected có thể đi lang thang từ trước hoặc nhập thành đàn lao tới. AI Director theo dõi mức căng thẳng của từng người dựa trên những việc như bị thương, gục hoặc hạ quái ở rất gần. Sau cao trào, hệ thống cho cuộc giao tranh đang diễn ra lắng xuống rồi mới tính khoảng nghỉ. Valve cũng dùng thông tin đường đi và tầm nhìn của cả đội để chọn nơi tạo quái. [Michael Booth, Valve, *The AI Systems of Left 4 Dead*, phần bố trí đàn và điều tiết nhịp](https://cdn.fastly.steamstatic.com/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf#page=65)
+
+Đề xuất áp dụng cho lượt 3 người như sau. Các ngưỡng dưới đây cần cân lại bằng playtest.
+
+- **Trước mỗi nhóm tiếp viện tùy chọn**, bộ điều khiển chung kiểm tra số con còn sống, người đang gục và thời điểm từng người vừa mất máu do zombie. Nếu có người đang gục hoặc một người vừa trúng hai đòn trong 5 giây, bỏ qua nhóm tiếp viện ở nhịp đó. Đàn đang ở sảnh hoặc trên mái vẫn tiếp tục giao chiến. Chỉ xét lại ở nhịp kế tiếp, không cộng dồn số con đã bỏ.
+- **Sự kiện của màn vẫn chạy đúng tín hiệu.** Cầu dao gọi nhóm đầu từ phố. Cửa bảo trì rung và mở theo kịch bản. Khi đội đang quá tải, cửa vẫn mở nhưng lượt tiếp viện có thể bị bỏ qua. Trực thăng đáp theo tiến độ cứu hộ. Lịch trong bảng là lịch xét sinh và trần 8 con áp dụng cho mọi nguồn.
+- **Đường vào phải dùng được khi đội chia nhau.** Dành sẵn các điểm khuất sâu trong hẻm hoặc sau góc cầu thang, có đường chạy ra màn chơi. Nếu một người đang nhìn vào điểm tạo quái thì chọn điểm khuất khác có đường đi. Nếu mọi điểm đều lộ thì bỏ lượt. Cần thử khả năng kiểm tra tầm nhìn trong editor. Bản đầu có thể dùng phòng chờ sau góc tường và thử góc nhìn thủ công từ cả hai lối.
+- **Theo người chịu áp lực nhất.** Theo dõi riêng từng người. Khi có người vượt ngưỡng quá tải ở trên, đội bước vào giai đoạn hạ nhiệt. Giữ các con đang đuổi và tạm ngừng tiếp viện tùy chọn. Ví dụ, hai người đã ở chiếu nghỉ và người thứ ba vẫn đang bị đánh dưới sảnh. Chỉ bắt đầu tính khoảng nghỉ khi người cuối đã thoát giao tranh và người bị gục đã được cứu. Thử khoảng nghỉ 10 giây ở bản đầu, sau đó xét lại ở lượt tiếp viện kế tiếp. Khi người chơi chủ động bật đèn trên mái, đợt mở màn theo tín hiệu vẫn chạy. Reset trạng thái áp lực và đồng hồ nghỉ khi chơi lại checkpoint. [Valve, slide 79–82](https://cdn.fastly.steamstatic.com/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf#page=79)
+- **Tín hiệu đi cùng lối vào.** Phát bước chân ElevenLabs ở miệng hẻm thực sự được chọn, trước khi con đầu tiên lộ diện. Dùng một prefab cho cả zombie đi lảng vảng và đàn chạy tới. Thử một con rồi bốn con nối đuôi vòng qua hai đầu xe cứu hộ và góc cửa cuốn. Nếu đàn kẹt cùng một mép, chỉnh khoảng trống, tuyến chạy hoặc collider rồi quay lại cùng góc để so. [Valve, slide 12–29 về di chuyển qua vật cản](https://cdn.fastly.steamstatic.com/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf#page=12)
+- **Sau khi cân xong tuyến chính**, thử một điểm cấp đạn gốc bổ sung ở một trong hai vị trí do người dựng màn chọn trước, chẳng hạn trên quầy cửa hàng hoặc ở thùng sau xe. Giữ phần tiếp tế chính ở chiếu nghỉ. So sánh xem đội có trao đổi để tìm đạn và còn đủ đạn trước sân đáp ở cả hai lượt. [Valve, slide 75 về bố trí vật tư](https://cdn.fastly.steamstatic.com/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf#page=75)
+- **Thử hai lượt đối chứng ở cửa cuốn.** Lượt A, cả đội giữ sảnh tốt và còn chỗ dưới trần thì nhóm tiếp viện 3 con xuất hiện. Lượt B, một người gục ngay trước thời điểm tiếp viện thì nhóm này được bỏ qua. Ghi thời điểm bật cầu dao, số quái còn sống và lý do sinh hoặc bỏ qua. Thời gian mở cửa phải giống nhau ở cả hai lượt.
+
+Craftland có cấu hình tầm phát hiện, kiểu tấn công, tuyến tuần tra và bộ sinh theo đợt. Module AI có sự kiện bắt đầu hoặc dừng đuổi, bắt đầu hoặc dừng tấn công. Dùng hành vi gốc cho từng con trước, bổ sung phần điều phối chung bằng ECA sau khi kiểm tra các sự kiện trong editor. [AI Zombie trong Craftland Studio](https://ffcraftland.garena.com/ind/tutorial/fe/1-23/) · [Các sự kiện và thao tác AI](https://ffcraftland.garena.com/en/docs/module-9)
+
+## Cứu đồng đội và chơi lại
+
+Thử cơ chế cứu tại chỗ và trạng thái gục của nhân vật gốc trong chế độ co-op. Kiểm tra điều kiện đội, trạng thái gục và hồi sinh trong project trước khi chốt cơ chế. Cả đội gục trước khi lên mái thì chơi lại từ trạm. Khi cả đội tới mái, lưu checkpoint trước lúc bật đèn. Nếu thử lại từ đây, dọn đàn cũ, hủy các đợt và âm thanh đang chờ, đặt lại cửa, đèn và trực thăng. Khi trực thăng đáp, chuyển giao trạng thái người chơi, vị trí máy bay và đàn còn sống cho màn 2 đúng một lần.
+
+## Model và âm thanh
+
+| Cảnh | Âm thanh ElevenLabs |
+|---|---|
+| Trạm và phố | Thoại điều phối tiếng Việt từ bộ đàm, nhiễu sóng và nền phố. |
+| Zombie thường | Tiếng động khi chưa phát hiện người, bước chân chạy tới, tiếng vung tay, trúng đạn và chết. Chuẩn bị vài biến thể cho các tiếng thường lặp. Hạn chế tiếng gầm đồng thời để tiếng cửa bảo trì vẫn nghe rõ. |
+| Phòng bảo vệ | Tiếng gạt cầu dao, mô-tơ lặp và tiếng chạm chốt. |
+| Cầu thang và mái | Gió trên mái, báo nhận cuộc gọi, tiếng đập cửa, cánh quạt tới gần, càng chạm mái và động cơ chạy tại chỗ. |
+
+**Quy trình cho zombie tùy chỉnh là bộ ảnh bốn góc → Tripo 3D → Blender → Craftland Studio.**
+
+1. Chuẩn bị bốn ảnh toàn thân của cùng một thiết kế zombie, theo thứ tự **trước, trái, phải, sau**. Nếu đã có mẫu thô, chụp mẫu từ bốn hướng. Nếu bắt đầu từ bản vẽ, chuẩn bị bốn hình chiếu tương ứng. Trái và phải tính theo cơ thể zombie. Giữ nguyên tư thế chữ T, tỷ lệ trong khung, trang phục, ánh sáng và nền trơn. Kiểm tra các chi tiết bất đối xứng nằm đúng bên ở mọi góc.
+2. Lưu riêng `front.png`, `left.png`, `right.png` và `back.png`. Gửi cả bốn ảnh tham chiếu trong cùng một lần tạo model nhiều góc bằng Tripo 3D. Giữ bộ ảnh gốc để đối chiếu kết quả.
+3. Trong Blender, nhìn model từ đúng bốn góc trên và đối chiếu dáng người, trang phục và các chi tiết hai bên với bộ ảnh gốc. Kiểm tra tỷ lệ, hướng mặt, bàn chân chạm sàn và bộ xương. Chỉnh các vùng lưới bị biến dạng quanh vai, khuỷu tay hoặc đầu gối khi chạy hay vung tay.
+4. Xem lần lượt các clip đứng, chạy, đánh, trúng đạn và chết trên cùng bộ xương. Kiểm tra chỗ nối vòng lặp của clip chạy và ghi lại khung hình tay vung tới mục tiêu. Xuất model, xương và các clip đã kiểm tra sang FBX.
+5. Nhập qua Craftland Studio và thử trên một zombie. Xác minh khả năng dùng hình tùy chỉnh cùng AI, vị trí vùng trúng đạn và thời điểm gây sát thương so với cú vung tay. Khi một con chạy, đánh, nhận đạn và chết đúng trong game mới thử cả đàn. Trong lúc chuẩn bị model, dùng zombie có sẵn để cân nhịp chơi.
+
+### Kiểm tra trước khi nhập model
+
+Lấy kích thước từ cảnh dựng thô và xác định góc nhìn của người chơi. Bộ đàm trên bàn cần rõ ở cự ly gần. Đèn hiệu phải nhìn thấy từ trạm và dùng được khi lên mái. Với trực thăng cần sinh mới, chuẩn bị các góc tham chiếu nhất quán để xác định hình dáng thân và vị trí cửa bên.
+
+Với model đã chỉnh, lưu nguồn Blender, xuất FBX cùng các ảnh texture cần dùng rồi mở lại bản xuất để so tỷ lệ, vật liệu và chuyển động. Số mặt lưới và kích thước texture được cân theo số bản sao trong cảnh và kết quả chơi thử. Sau khi nhập qua Craftland Studio, đối chiếu kích thước với người chơi thật, đặt hoặc kiểm tra vùng va chạm và chạy thử hành động tương ứng trước khi nhân bản.
+
+## Các mốc triển khai và QA
+
+Hoàn thành lượt kiểm kê và chạy thử môi trường từ gara tới mái theo tiêu chí ở phần Nhà cửa và môi trường. Sau đó triển khai gameplay theo các mốc dưới đây. Sau mỗi chặng, chơi lại từ trạm đến điểm vừa dựng để kiểm tra đoạn nối.
+
+1. **Trạm cứu hộ.** Đặt điểm xuất phát với súng gốc được cấp sẵn, bộ đàm trên bàn và đèn đỏ trên mái đích ở xa. Thử một zombie ngoài cổng để kiểm tra phát hiện, đuổi, đánh, nhận đạn và chết. Sau đó chơi cảnh mở đầu với đủ hai con. Chặng đạt khi người chơi nghe bộ đàm, chỉ đúng mái cần tới và tự tìm được lối ra phố.
+2. **Băng qua phố.** Dựng hai lối từ cổng đến sảnh và các lối vào của zombie. Chơi với một người đi trước, một người đi sau và thử chia lối để phát hiện góc sinh lộ hoặc đường đi bị kẹt.
+3. **Phòng bảo vệ và cửa cuốn.** Nối sảnh với phòng bảo vệ, cầu dao và cửa. Thử đợt 4 con đầu và nhóm tiếp viện tối đa 3 con, kể cả khi hai người cùng bước vào vùng kích hoạt cầu dao. Quay từ trong phòng và ngoài sảnh.
+4. **Cầu thang và chiếu nghỉ.** Nối cửa cuốn với mái, đặt thùng tiếp tế và kiểm tra góc nhìn ra tháp. Cho một người tụt lại để kiểm tra lúc đàn cuối ngừng đuổi và cả đội được nghỉ.
+5. **Sân đáp và checkpoint.** Thử ba người cùng vào vùng kích hoạt đèn, một người gục giữa đợt, cả đội gục rồi chơi lại, và tình huống còn zombie lúc trực thăng đáp. Kiểm tra đợt sinh, cửa, âm thanh và kết thúc màn chỉ xảy ra một lần mỗi lượt.
+6. **Ghép model, âm thanh và cân nhịp toàn màn.** Ghi thời gian mỗi chặng, lượng đạn còn lại, số lần bị hạ, số zombie hoạt động cao nhất và tốc độ khung hình lúc trực thăng đến. So sánh lượt 3 người có cùng đường đi và súng khởi đầu trước và sau mỗi lần chỉnh.
+7. **Bàn giao.** Có bản build chơi thử hoặc cách mở playtest trong Craftland, báo cáo lỗi đã sửa và lỗi còn lại, ảnh điểm kẹt hoặc vị trí sinh lộ, cùng video trước/sau có âm thanh. Quay hai cảnh cố định là lúc bật cầu dao và lúc cửa bảo trì rung cho đến khi trực thăng đáp.
+
+Trong lượt thử có người tụt lại, ghi ba mốc riêng: đồng đội đầu tiên tới chiếu nghỉ, người cuối thoát giao tranh và lượt tiếp viện tùy chọn kế tiếp. Đối chiếu log với góc quay của người cuối để kiểm tra họ thực sự được nghỉ đủ khoảng đã cấu hình. Với lượt chia hai đường ngoài phố, kiểm tra tất cả góc nhìn và đối chiếu hướng tiếng bước chân với lối zombie chạy ra.

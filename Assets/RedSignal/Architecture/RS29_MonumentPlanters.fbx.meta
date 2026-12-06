@@ -1,0 +1,92 @@
+{
+  "fileId": "6jfeeuxo5od-mxc3m6rq-dz5bqc1qvae",
+  "globalscale": 1,
+  "enabletangent": false,
+  "properties": {
+    "Common": ""
+  },
+  "subDynamicResources": {},
+  "version": "1.6.4",
+  "manifest": {
+    "Meshes": [
+      {
+        "Name": "Groves_2_2_Rim.~@FFFUB",
+        "MeshName": "Groves_2_2_Rim",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Groves_2_2_Soil.~@FFFUB",
+        "MeshName": "Groves_2_2_Soil",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      }
+    ],
+    "BoneInfos": [],
+    "Anims": [],
+    "ManifestJSON": {
+      "FBXName": "RS29_MonumentPlanters",
+      "ImportSucceeded": true,
+      "MaterialCount": 1,
+      "MaterialDetail": [
+        {
+          "Index": 0,
+          "MaterialName": "DefaultMaterial"
+        }
+      ],
+      "MeshCount": 2,
+      "MeshDetail": [
+        {
+          "MeshName": "Groves_2_2_Rim",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Groves_2_2_Soil",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "subColliderLOD": {
+    "6jfeeuxo5od-mxc3m6rq-dz5bqc1qvae-Groves_2_2_Rim.~@FFFUB": 0,
+    "6jfeeuxo5od-mxc3m6rq-dz5bqc1qvae-Groves_2_2_Soil.~@FFFUB": 0
+  }
+}
