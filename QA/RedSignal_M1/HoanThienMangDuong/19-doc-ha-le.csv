@@ -1,0 +1,20 @@
+﻿Dốc,Rộng (m),Độ nghiêng (độ),Sai khác đầu dốc lớn nhất (mm),Khối va chạm hoạt động
+RS Pedestrian ramp East transit west zebra -1,2.76,3.059,0.036,Có
+RS Pedestrian ramp East transit west zebra 1,2.76,3.059,0.036,Có
+RS Pedestrian ramp East transit east zebra -1,2.76,3.059,0.036,Có
+RS Pedestrian ramp East transit east zebra 1,2.76,3.059,0.036,Có
+RS Pedestrian ramp East transit south zebra -1,2.76,3.585,0.049,Có
+RS Pedestrian ramp East transit south zebra 1,2.76,3.585,0.049,Có
+RS Pedestrian ramp East transit north zebra -1,2.32,3.585,0.049,Có
+RS Pedestrian ramp East transit north zebra 1,2.76,3.585,0.049,Có
+RS Pedestrian ramp West collector south zebra -1,2.76,3.585,0.049,Có
+RS Pedestrian ramp West collector south zebra 1,2.76,3.585,0.049,Có
+RS Pedestrian ramp West collector west zebra -1,2.76,3.059,0.036,Có
+RS Pedestrian ramp West collector west zebra 1,2.76,3.059,0.036,Có
+RS Pedestrian ramp North collector crossing -1,2.76,3.585,0.049,Có
+RS Pedestrian ramp North collector crossing 1,2.76,3.585,0.049,Có
+RS Pedestrian ramp South collector crossing -1,2.76,3.585,0.049,Có
+RS Pedestrian ramp South collector crossing 1,2.76,3.585,0.049,Có
+RS Pedestrian ramp Checkpoint diversion zebra -1,2.76,3.585,0.049,Có
+RS Pedestrian ramp Checkpoint diversion zebra 1,2.76,3.585,0.049,Có
+RS Pedestrian ramp Rescue entrance north,2.76,3.65,0.051,Có

@@ -1,0 +1,496 @@
+{
+ "audit_delivery": {
+  "entities": 2471,
+  "decks": 94,
+  "curbs": 171,
+  "source": 85,
+  "sections": 234,
+  "points": 85265,
+  "missing": 0,
+  "curbInLane": 0,
+  "drift": [],
+  "crossingEnds": 140,
+  "blockedEnds": 0,
+  "unfilledCornerQuadrants": 0
+ },
+ "continuous_delivery": {
+  "tracks": 1170,
+  "gaps": []
+ },
+ "pass3": {
+  "ramps": [
+   {
+    "name": "RS Pedestrian ramp East transit west zebra -1",
+    "width": 2.76,
+    "slopeDegrees": 3.059,
+    "errorMm": 0.036,
+    "solid": true,
+    "intrusions": []
+   },
+   {
+    "name": "RS Pedestrian ramp East transit west zebra 1",
+    "width": 2.76,
+    "slopeDegrees": 3.059,
+    "errorMm": 0.036,
+    "solid": true,
+    "intrusions": []
+   },
+   {
+    "name": "RS Pedestrian ramp East transit east zebra -1",
+    "width": 2.76,
+    "slopeDegrees": 3.059,
+    "errorMm": 0.036,
+    "solid": true,
+    "intrusions": []
+   },
+   {
+    "name": "RS Pedestrian ramp East transit east zebra 1",
+    "width": 2.76,
+    "slopeDegrees": 3.059,
+    "errorMm": 0.036,
+    "solid": true,
+    "intrusions": []
+   },
+   {
+    "name": "RS Pedestrian ramp East transit south zebra -1",
+    "width": 2.76,
+    "slopeDegrees": 3.585,
+    "errorMm": 0.049,
+    "solid": true,
+    "intrusions": []
+   },
+   {
+    "name": "RS Pedestrian ramp East transit south zebra 1",
+    "width": 2.76,
+    "slopeDegrees": 3.585,
+    "errorMm": 0.049,
+    "solid": true,
+    "intrusions": []
+   },
+   {
+    "name": "RS Pedestrian ramp East transit north zebra -1",
+    "width": 2.32,
+    "slopeDegrees": 3.585,
+    "errorMm": 0.049,
+    "solid": true,
+    "intrusions": []
+   },
+   {
+    "name": "RS Pedestrian ramp East transit north zebra 1",
+    "width": 2.76,
+    "slopeDegrees": 3.585,
+    "errorMm": 0.049,
+    "solid": true,
+    "intrusions": []
+   },
+   {
+    "name": "RS Pedestrian ramp West collector south zebra -1",
+    "width": 2.76,
+    "slopeDegrees": 3.585,
+    "errorMm": 0.049,
+    "solid": true,
+    "intrusions": []
+   },
+   {
+    "name": "RS Pedestrian ramp West collector south zebra 1",
+    "width": 2.76,
+    "slopeDegrees": 3.585,
+    "errorMm": 0.049,
+    "solid": true,
+    "intrusions": []
+   },
+   {
+    "name": "RS Pedestrian ramp West collector west zebra -1",
+    "width": 2.76,
+    "slopeDegrees": 3.059,
+    "errorMm": 0.036,
+    "solid": true,
+    "intrusions": []
+   },
+   {
+    "name": "RS Pedestrian ramp West collector west zebra 1",
+    "width": 2.76,
+    "slopeDegrees": 3.059,
+    "errorMm": 0.036,
+    "solid": true,
+    "intrusions": []
+   },
+   {
+    "name": "RS Pedestrian ramp North collector crossing -1",
+    "width": 2.76,
+    "slopeDegrees": 3.585,
+    "errorMm": 0.049,
+    "solid": true,
+    "intrusions": []
+   },
+   {
+    "name": "RS Pedestrian ramp North collector crossing 1",
+    "width": 2.76,
+    "slopeDegrees": 3.585,
+    "errorMm": 0.049,
+    "solid": true,
+    "intrusions": []
+   },
+   {
+    "name": "RS Pedestrian ramp South collector crossing -1",
+    "width": 2.76,
+    "slopeDegrees": 3.585,
+    "errorMm": 0.049,
+    "solid": true,
+    "intrusions": []
+   },
+   {
+    "name": "RS Pedestrian ramp South collector crossing 1",
+    "width": 2.76,
+    "slopeDegrees": 3.585,
+    "errorMm": 0.049,
+    "solid": true,
+    "intrusions": []
+   },
+   {
+    "name": "RS Pedestrian ramp Checkpoint diversion zebra -1",
+    "width": 2.76,
+    "slopeDegrees": 3.585,
+    "errorMm": 0.049,
+    "solid": true,
+    "intrusions": []
+   },
+   {
+    "name": "RS Pedestrian ramp Checkpoint diversion zebra 1",
+    "width": 2.76,
+    "slopeDegrees": 3.585,
+    "errorMm": 0.049,
+    "solid": true,
+    "intrusions": []
+   },
+   {
+    "name": "RS Pedestrian ramp Rescue entrance north",
+    "width": 2.76,
+    "slopeDegrees": 3.65,
+    "errorMm": 0.051,
+    "solid": true,
+    "intrusions": []
+   }
+  ],
+  "slabs": 122,
+  "flags": [],
+  "flatOverlaps": [],
+  "additionalCrossingEndsBlocked": [],
+  "maxRampEndpointErrorMm": 0.051,
+  "nonSolidSlabs": []
+ },
+ "release": {
+  "success": true,
+  "outputPath": "D:\\Hoc_Tap\\Game Design\\FreeFire_Mode\\RedSignal_WorldOfZombie\\Temp\\Build\\FEUserLevelData.bytes"
+ },
+ "boundsErrorMaxMeters": 2.044677732015998e-06,
+ "missions": {
+  "open": [
+   {
+    "tag": "street",
+    "ns": 1264,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.2,
+    "maxStep": 0.17,
+    "head": 3.68
+   },
+   {
+    "tag": "market",
+    "ns": 1188,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.2,
+    "maxStep": 0.17,
+    "head": 2.93
+   },
+   {
+    "tag": "main stairs to H",
+    "ns": 490,
+    "fails": 0,
+    "examples": [],
+    "endY": 8.2555,
+    "maxStep": 0.2,
+    "head": 2.43
+   },
+   {
+    "tag": "fire escape",
+    "ns": 369,
+    "fails": 0,
+    "examples": [],
+    "endY": 8.2,
+    "maxStep": 0.17,
+    "head": 2.9
+   },
+   {
+    "tag": "gara vao ban truc",
+    "ns": 93,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.16,
+    "maxStep": 0.15,
+    "head": 4.14
+   },
+   {
+    "tag": "gara ban truc ra duong",
+    "ns": 93,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.052,
+    "maxStep": 0.14,
+    "head": 4.14
+   },
+   {
+    "tag": "khu tu mat den cua giao hang",
+    "ns": 123,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.164,
+    "maxStep": 0.04,
+    "head": 2.93
+   },
+   {
+    "tag": "quay lai qua cho",
+    "ns": 1188,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.16,
+    "maxStep": 0.17,
+    "head": 2.93
+   },
+   {
+    "tag": "sanh toi cau dao",
+    "ns": 64,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.2,
+    "maxStep": 0,
+    "head": 4.19
+   },
+   {
+    "tag": "qua cua cuon",
+    "ns": 73,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.4,
+    "maxStep": 0.2,
+    "head": 2.75
+   },
+   {
+    "tag": "roi phong truc",
+    "ns": 64,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.2,
+    "maxStep": 0,
+    "head": 4.19
+   },
+   {
+    "tag": "hai nguoi hanh lang trai",
+    "ns": 35,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.2,
+    "maxStep": 0,
+    "head": 3.58
+   },
+   {
+    "tag": "hai nguoi hanh lang phai",
+    "ns": 35,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.2,
+    "maxStep": 0.13,
+    "head": 3.7
+   },
+   {
+    "tag": "hai nguoi cho trai",
+    "ns": 113,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.2,
+    "maxStep": 0,
+    "head": 2.93
+   },
+   {
+    "tag": "hai nguoi cho phai",
+    "ns": 113,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.2,
+    "maxStep": 0,
+    "head": 2.93
+   }
+  ],
+  "closed": [
+   {
+    "tag": "street",
+    "ns": 1264,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.2,
+    "maxStep": 0.17,
+    "head": 3.68
+   },
+   {
+    "tag": "market",
+    "ns": 1188,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.2,
+    "maxStep": 0.17,
+    "head": 2.93
+   },
+   {
+    "tag": "main stairs to H",
+    "ns": 490,
+    "fails": 5,
+    "examples": [
+     [
+      "Operable security shutter",
+      2.5,
+      27.5,
+      0.2
+     ]
+    ],
+    "endY": 8.2555,
+    "maxStep": 0.2,
+    "head": 2.43
+   },
+   {
+    "tag": "fire escape",
+    "ns": 369,
+    "fails": 0,
+    "examples": [],
+    "endY": 8.2,
+    "maxStep": 0.17,
+    "head": 2.9
+   },
+   {
+    "tag": "gara vao ban truc",
+    "ns": 93,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.16,
+    "maxStep": 0.15,
+    "head": 4.14
+   },
+   {
+    "tag": "gara ban truc ra duong",
+    "ns": 93,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.052,
+    "maxStep": 0.14,
+    "head": 4.14
+   },
+   {
+    "tag": "khu tu mat den cua giao hang",
+    "ns": 123,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.164,
+    "maxStep": 0.04,
+    "head": 2.93
+   },
+   {
+    "tag": "quay lai qua cho",
+    "ns": 1188,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.16,
+    "maxStep": 0.17,
+    "head": 2.93
+   },
+   {
+    "tag": "sanh toi cau dao",
+    "ns": 64,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.2,
+    "maxStep": 0,
+    "head": 4.19
+   },
+   {
+    "tag": "qua cua cuon",
+    "ns": 73,
+    "fails": 5,
+    "examples": [
+     [
+      "Operable security shutter",
+      2.5,
+      27.4,
+      0.2
+     ]
+    ],
+    "endY": 0.4,
+    "maxStep": 0.2,
+    "head": 2.75
+   },
+   {
+    "tag": "roi phong truc",
+    "ns": 64,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.2,
+    "maxStep": 0,
+    "head": 4.19
+   },
+   {
+    "tag": "hai nguoi hanh lang trai",
+    "ns": 35,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.2,
+    "maxStep": 0,
+    "head": 3.58
+   },
+   {
+    "tag": "hai nguoi hanh lang phai",
+    "ns": 35,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.2,
+    "maxStep": 0.13,
+    "head": 3.7
+   },
+   {
+    "tag": "hai nguoi cho trai",
+    "ns": 113,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.2,
+    "maxStep": 0,
+    "head": 2.93
+   },
+   {
+    "tag": "hai nguoi cho phai",
+    "ns": 113,
+    "fails": 0,
+    "examples": [],
+    "endY": 0.2,
+    "maxStep": 0,
+    "head": 2.93
+   }
+  ]
+ },
+ "crossingV21a": {
+  "overlapBeforeM2": 0.0645,
+  "overlapAfterM2": 0,
+  "newSideClearanceMeters": 0.09
+ },
+ "contactsAtCrossings": [],
+ "closedShutterIsSaved": true,
+ "openShutterSource": "Simulated with the measured open transform of the editor shutter",
+ "packedGeometry": {
+  "originalPieces": 212,
+  "newMeshes": 64,
+  "removedEntities": 148,
+  "all169RoadAndSidewalkObjectsEnabled": true
+ },
+ "cost": {
+  "valueInUserCapture": 47710,
+  "max": 50000,
+  "finalCost": null
+ }
+}

@@ -1,0 +1,3002 @@
+[
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_146",
+  "id": "qnNVa1KI",
+  "parentId": "h0WgTOSA",
+  "name": "Coastal tree line",
+  "position": {
+   "x": -85,
+   "y": 0.17,
+   "z": -66
+  },
+  "rotation": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.81,
+   "y": 0.81,
+   "z": 0.81
+  },
+  "itemId": 146,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_146",
+  "id": "XAj9KIp9",
+  "parentId": "h0WgTOSA",
+  "name": "Coastal tree line",
+  "position": {
+   "x": -62,
+   "y": 0.17,
+   "z": -73
+  },
+  "rotation": {
+   "x": 0,
+   "y": 44,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.92,
+   "y": 0.92,
+   "z": 0.92
+  },
+  "itemId": 146,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_146",
+  "id": "Wl4KOO3n",
+  "parentId": "h0WgTOSA",
+  "name": "Coastal tree line",
+  "position": {
+   "x": -28,
+   "y": 0.17,
+   "z": -70
+  },
+  "rotation": {
+   "x": 0,
+   "y": 88,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.03,
+   "y": 1.03,
+   "z": 1.03
+  },
+  "itemId": 146,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_146",
+  "id": "pGCnQmhe",
+  "parentId": "h0WgTOSA",
+  "name": "Coastal tree line",
+  "position": {
+   "x": 3,
+   "y": 0.17,
+   "z": -70
+  },
+  "rotation": {
+   "x": 0,
+   "y": 132,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.81,
+   "y": 0.81,
+   "z": 0.81
+  },
+  "itemId": 146,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_146",
+  "id": "CdcIJKqJ",
+  "parentId": "h0WgTOSA",
+  "name": "Coastal tree line",
+  "position": {
+   "x": 38,
+   "y": 0.17,
+   "z": -74
+  },
+  "rotation": {
+   "x": 0,
+   "y": 176,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.92,
+   "y": 0.92,
+   "z": 0.92
+  },
+  "itemId": 146,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_146",
+  "id": "Eegt4Noc",
+  "parentId": "h0WgTOSA",
+  "name": "Coastal tree line",
+  "position": {
+   "x": 77,
+   "y": 0.17,
+   "z": -64
+  },
+  "rotation": {
+   "x": 0,
+   "y": 220,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.03,
+   "y": 1.03,
+   "z": 1.03
+  },
+  "itemId": 146,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_146",
+  "id": "a8rdHOrz",
+  "parentId": "h0WgTOSA",
+  "name": "Coastal tree line",
+  "position": {
+   "x": 86,
+   "y": 0.17,
+   "z": -30
+  },
+  "rotation": {
+   "x": 0,
+   "y": 264,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.81,
+   "y": 0.81,
+   "z": 0.81
+  },
+  "itemId": 146,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_146",
+  "id": "EZeteIkm",
+  "parentId": "h0WgTOSA",
+  "name": "Coastal tree line",
+  "position": {
+   "x": 87,
+   "y": 0.17,
+   "z": 2
+  },
+  "rotation": {
+   "x": 0,
+   "y": 308,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.92,
+   "y": 0.92,
+   "z": 0.92
+  },
+  "itemId": 146,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_146",
+  "id": "YdBXTvtE",
+  "parentId": "h0WgTOSA",
+  "name": "Coastal tree line",
+  "position": {
+   "x": 83,
+   "y": 0.17,
+   "z": 37
+  },
+  "rotation": {
+   "x": 0,
+   "y": 352,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.03,
+   "y": 1.03,
+   "z": 1.03
+  },
+  "itemId": 146,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_146",
+  "id": "sb2Susfz",
+  "parentId": "h0WgTOSA",
+  "name": "Coastal tree line",
+  "position": {
+   "x": 81,
+   "y": 0.17,
+   "z": 68
+  },
+  "rotation": {
+   "x": 0,
+   "y": 396,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.81,
+   "y": 0.81,
+   "z": 0.81
+  },
+  "itemId": 146,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_146",
+  "id": "mNUvgLSf",
+  "parentId": "h0WgTOSA",
+  "name": "Coastal tree line",
+  "position": {
+   "x": 80,
+   "y": 0.17,
+   "z": 89
+  },
+  "rotation": {
+   "x": 0,
+   "y": 440,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.92,
+   "y": 0.92,
+   "z": 0.92
+  },
+  "itemId": 146,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_146",
+  "id": "tiX321d8",
+  "parentId": "h0WgTOSA",
+  "name": "Coastal tree line",
+  "position": {
+   "x": 47,
+   "y": 0.17,
+   "z": 98
+  },
+  "rotation": {
+   "x": 0,
+   "y": 484,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.03,
+   "y": 1.03,
+   "z": 1.03
+  },
+  "itemId": 146,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_146",
+  "id": "zuYr9fRZ",
+  "parentId": "h0WgTOSA",
+  "name": "Coastal tree line",
+  "position": {
+   "x": 7,
+   "y": 0.17,
+   "z": 103
+  },
+  "rotation": {
+   "x": 0,
+   "y": 528,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.81,
+   "y": 0.81,
+   "z": 0.81
+  },
+  "itemId": 146,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_146",
+  "id": "wFaMcvGj",
+  "parentId": "h0WgTOSA",
+  "name": "Coastal tree line",
+  "position": {
+   "x": -27,
+   "y": 0.17,
+   "z": 99
+  },
+  "rotation": {
+   "x": 0,
+   "y": 572,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.92,
+   "y": 0.92,
+   "z": 0.92
+  },
+  "itemId": 146,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_146",
+  "id": "Mi1BMbIV",
+  "parentId": "ODwLobwf",
+  "name": "Coastal tree line",
+  "position": {
+   "x": -62,
+   "y": 0.17,
+   "z": 98
+  },
+  "rotation": {
+   "x": 0,
+   "y": 616,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.03,
+   "y": 1.03,
+   "z": 1.03
+  },
+  "itemId": 146,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_146",
+  "id": "ec94fdCe",
+  "parentId": "ODwLobwf",
+  "name": "Coastal tree line",
+  "position": {
+   "x": -79,
+   "y": 0.17,
+   "z": 67
+  },
+  "rotation": {
+   "x": 0,
+   "y": 660,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.81,
+   "y": 0.81,
+   "z": 0.81
+  },
+  "itemId": 146,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_146",
+  "id": "te1C2HCl",
+  "parentId": "ODwLobwf",
+  "name": "Coastal tree line",
+  "position": {
+   "x": -82,
+   "y": 0.17,
+   "z": 34
+  },
+  "rotation": {
+   "x": 0,
+   "y": 704,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.92,
+   "y": 0.92,
+   "z": 0.92
+  },
+  "itemId": 146,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_146",
+  "id": "SR7B3Iiy",
+  "parentId": "ODwLobwf",
+  "name": "Coastal tree line",
+  "position": {
+   "x": -81,
+   "y": 0.17,
+   "z": 2
+  },
+  "rotation": {
+   "x": 0,
+   "y": 748,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.03,
+   "y": 1.03,
+   "z": 1.03
+  },
+  "itemId": 146,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_146",
+  "id": "cDT9HtcP",
+  "parentId": "ODwLobwf",
+  "name": "Coastal tree line",
+  "position": {
+   "x": -82,
+   "y": 0.17,
+   "z": -32
+  },
+  "rotation": {
+   "x": 0,
+   "y": 792,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.81,
+   "y": 0.81,
+   "z": 0.81
+  },
+  "itemId": 146,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_3",
+  "id": "SaKggew6",
+  "parentId": "jubVx1so",
+  "name": "District greenery",
+  "position": {
+   "x": -50.3,
+   "y": 0,
+   "z": -39.06717514421272
+  },
+  "rotation": {
+   "x": 0,
+   "y": 45,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.9,
+   "y": 1.9,
+   "z": 1.9
+  },
+  "itemId": 3,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_3",
+  "id": "uc8KfnJ4",
+  "parentId": "aIRbhqEH",
+  "name": "District greenery",
+  "position": {
+   "x": 30.90595479810219,
+   "y": 0,
+   "z": -36.06717514421272
+  },
+  "rotation": {
+   "x": 0,
+   "y": 45,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.9,
+   "y": 1.9,
+   "z": 1.9
+  },
+  "itemId": 3,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_3",
+  "id": "YBAewVSj",
+  "parentId": "aIRbhqEH",
+  "name": "District greenery",
+  "position": {
+   "x": 27.90595479810219,
+   "y": 0,
+   "z": 0.932824855787278
+  },
+  "rotation": {
+   "x": 0,
+   "y": 45,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.9,
+   "y": 1.9,
+   "z": 1.9
+  },
+  "itemId": 3,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_3",
+  "id": "da12L73i",
+  "parentId": "aIRbhqEH",
+  "name": "District greenery",
+  "position": {
+   "x": -39.09404520189781,
+   "y": 0,
+   "z": 39.93282485578728
+  },
+  "rotation": {
+   "x": 0,
+   "y": 45,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.9,
+   "y": 1.9,
+   "z": 1.9
+  },
+  "itemId": 3,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_3",
+  "id": "Pdo5aARI",
+  "parentId": "aIRbhqEH",
+  "name": "District greenery",
+  "position": {
+   "x": 33.90595479810219,
+   "y": 0,
+   "z": 58.1
+  },
+  "rotation": {
+   "x": 0,
+   "y": 45,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.9,
+   "y": 1.9,
+   "z": 1.9
+  },
+  "itemId": 3,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_3",
+  "id": "LQbMbJyH",
+  "parentId": "aIRbhqEH",
+  "name": "District greenery",
+  "position": {
+   "x": -51.09404520189781,
+   "y": 0,
+   "z": 58.1
+  },
+  "rotation": {
+   "x": 0,
+   "y": 45,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.9,
+   "y": 1.9,
+   "z": 1.9
+  },
+  "itemId": 3,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_3",
+  "id": "xldpdji2",
+  "parentId": "aIRbhqEH",
+  "name": "District greenery",
+  "position": {
+   "x": -50.3,
+   "y": 0,
+   "z": -2.067175144212722
+  },
+  "rotation": {
+   "x": 0,
+   "y": 45,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.9,
+   "y": 1.9,
+   "z": 1.9
+  },
+  "itemId": 3,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_3",
+  "id": "hQQK3EF8",
+  "parentId": "aIRbhqEH",
+  "name": "District greenery",
+  "position": {
+   "x": 48.4,
+   "y": 0,
+   "z": -27.067175144212722
+  },
+  "rotation": {
+   "x": 0,
+   "y": 45,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.9,
+   "y": 1.9,
+   "z": 1.9
+  },
+  "itemId": 3,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_3",
+  "id": "mOoMkNSX",
+  "parentId": "aIRbhqEH",
+  "name": "District greenery",
+  "position": {
+   "x": -50.3,
+   "y": 0,
+   "z": -62.06717514421272
+  },
+  "rotation": {
+   "x": 0,
+   "y": 45,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.9,
+   "y": 1.9,
+   "z": 1.9
+  },
+  "itemId": 3,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_3",
+  "id": "pOrG4Ogx",
+  "parentId": "aIRbhqEH",
+  "name": "District greenery",
+  "position": {
+   "x": 48.4,
+   "y": 0,
+   "z": 68.93282485578727
+  },
+  "rotation": {
+   "x": 0,
+   "y": 45,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.9,
+   "y": 1.9,
+   "z": 1.9
+  },
+  "itemId": 3,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_3",
+  "id": "Czwbz7MI",
+  "parentId": "aIRbhqEH",
+  "name": "District greenery",
+  "position": {
+   "x": -28.09404520189781,
+   "y": 0,
+   "z": 66.93282485578727
+  },
+  "rotation": {
+   "x": 0,
+   "y": 45,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.9,
+   "y": 1.9,
+   "z": 1.9
+  },
+  "itemId": 3,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "cJAYyr4j",
+  "parentId": "vCIBo6R8",
+  "name": "Garden hedge",
+  "position": {
+   "x": 16,
+   "y": 0.16,
+   "z": -27.2
+  },
+  "rotation": {
+   "x": 0,
+   "y": 25,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "HHijOSI6",
+  "parentId": "vCIBo6R8",
+  "name": "Garden hedge",
+  "position": {
+   "x": 17.55,
+   "y": 0.16,
+   "z": -27.2
+  },
+  "rotation": {
+   "x": 0,
+   "y": 75,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "BYpIY7u9",
+  "parentId": "vCIBo6R8",
+  "name": "Garden hedge",
+  "position": {
+   "x": 19.1,
+   "y": 0.16,
+   "z": -27.2
+  },
+  "rotation": {
+   "x": 0,
+   "y": 125,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "ogi9dFia",
+  "parentId": "vCIBo6R8",
+  "name": "Garden hedge",
+  "position": {
+   "x": 27,
+   "y": 0.16,
+   "z": -11.2
+  },
+  "rotation": {
+   "x": 0,
+   "y": 25,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "xc90pNpY",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": 28.55,
+   "y": 0.16,
+   "z": -11.2
+  },
+  "rotation": {
+   "x": 0,
+   "y": 75,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "IxIsOCDb",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": 30.1,
+   "y": 0.16,
+   "z": -11.2
+  },
+  "rotation": {
+   "x": 0,
+   "y": 125,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "g3un924L",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": -33,
+   "y": 0.16,
+   "z": -15.2
+  },
+  "rotation": {
+   "x": 0,
+   "y": 25,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "tjql1DhE",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": -31.45,
+   "y": 0.16,
+   "z": -15.2
+  },
+  "rotation": {
+   "x": 0,
+   "y": 75,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "prCcrdTY",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": -29.9,
+   "y": 0.16,
+   "z": -15.2
+  },
+  "rotation": {
+   "x": 0,
+   "y": 125,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "TKZ361hK",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": -25,
+   "y": 0.16,
+   "z": 32.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 25,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "UZ3TdoIg",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": -23.45,
+   "y": 0.16,
+   "z": 32.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 75,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "sgFUBLRh",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": -21.9,
+   "y": 0.16,
+   "z": 32.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 125,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "UoXTGnOu",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": 24,
+   "y": 0.16,
+   "z": 33.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 25,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "ItBSCn61",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": 25.55,
+   "y": 0.16,
+   "z": 33.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 75,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "b0BxCPlD",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": 27.1,
+   "y": 0.16,
+   "z": 33.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 125,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "PBqCoIg4",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": 55,
+   "y": 0.16,
+   "z": -21.2
+  },
+  "rotation": {
+   "x": 0,
+   "y": 25,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "dLrgY8oS",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": 56.55,
+   "y": 0.16,
+   "z": -21.2
+  },
+  "rotation": {
+   "x": 0,
+   "y": 75,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "vV1e49ju",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": 58.1,
+   "y": 0.16,
+   "z": -21.2
+  },
+  "rotation": {
+   "x": 0,
+   "y": 125,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "Au0v33m8",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": -59,
+   "y": 0.16,
+   "z": 3.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 25,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "EAhutPH7",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": -57.45,
+   "y": 0.16,
+   "z": 3.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 75,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "HT84F4pG",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": -55.9,
+   "y": 0.16,
+   "z": 3.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 125,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "kYZB4IS6",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": -28,
+   "y": 0.16,
+   "z": -55.2
+  },
+  "rotation": {
+   "x": 0,
+   "y": 25,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "qUOYbnls",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": -26.45,
+   "y": 0.16,
+   "z": -55.2
+  },
+  "rotation": {
+   "x": 0,
+   "y": 75,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "cqTvn4qf",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": -24.9,
+   "y": 0.16,
+   "z": -55.2
+  },
+  "rotation": {
+   "x": 0,
+   "y": 125,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "zam99pRR",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": 10,
+   "y": 0.16,
+   "z": -53.2
+  },
+  "rotation": {
+   "x": 0,
+   "y": 25,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "YxfcbJ29",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": 11.55,
+   "y": 0.16,
+   "z": -53.2
+  },
+  "rotation": {
+   "x": 0,
+   "y": 75,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "FtLq36ML",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": 13.1,
+   "y": 0.16,
+   "z": -53.2
+  },
+  "rotation": {
+   "x": 0,
+   "y": 125,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "t0aIAYLO",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": -39,
+   "y": 0.16,
+   "z": 64.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 25,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "Bwr79tyg",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": -37.45,
+   "y": 0.16,
+   "z": 64.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 75,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "Iqb2xw5K",
+  "parentId": "iXIGyN2n",
+  "name": "Garden hedge",
+  "position": {
+   "x": -35.9,
+   "y": 0.16,
+   "z": 64.8
+  },
+  "rotation": {
+   "x": 0,
+   "y": 125,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.58,
+   "y": 0.58,
+   "z": 0.58
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "yc4JGNN2",
+  "parentId": "jubVx1so",
+  "name": "Lower hedgerow",
+  "position": {
+   "x": -37.9,
+   "y": 0.4320000000000001,
+   "z": -37.9
+  },
+  "rotation": {
+   "x": 0,
+   "y": 30,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.35,
+   "y": 1.35,
+   "z": 1.35
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "imiW9GNJ",
+  "parentId": "aIRbhqEH",
+  "name": "Lower hedgerow",
+  "position": {
+   "x": 33.1,
+   "y": 0.4320000000000001,
+   "z": -34.9
+  },
+  "rotation": {
+   "x": 0,
+   "y": 30,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.35,
+   "y": 1.35,
+   "z": 1.35
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "geThn0S3",
+  "parentId": "aIRbhqEH",
+  "name": "Lower hedgerow",
+  "position": {
+   "x": 30.1,
+   "y": 0.4320000000000001,
+   "z": 2.1
+  },
+  "rotation": {
+   "x": 0,
+   "y": 30,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.35,
+   "y": 1.35,
+   "z": 1.35
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "j2pyMAUM",
+  "parentId": "aIRbhqEH",
+  "name": "Lower hedgerow",
+  "position": {
+   "x": -36.9,
+   "y": 0.4320000000000001,
+   "z": 41.1
+  },
+  "rotation": {
+   "x": 0,
+   "y": 30,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.35,
+   "y": 1.35,
+   "z": 1.35
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "u72Eb0S5",
+  "parentId": "aIRbhqEH",
+  "name": "Lower hedgerow",
+  "position": {
+   "x": 36.1,
+   "y": 0.4320000000000001,
+   "z": 58.1
+  },
+  "rotation": {
+   "x": 0,
+   "y": 30,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.35,
+   "y": 1.35,
+   "z": 1.35
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "wnPpWz0S",
+  "parentId": "aIRbhqEH",
+  "name": "Lower hedgerow",
+  "position": {
+   "x": -50.3,
+   "y": 0.4320000000000001,
+   "z": 58.1
+  },
+  "rotation": {
+   "x": 0,
+   "y": 30,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.35,
+   "y": 1.35,
+   "z": 1.35
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "tB2YyUPm",
+  "parentId": "aIRbhqEH",
+  "name": "Lower hedgerow",
+  "position": {
+   "x": -50.3,
+   "y": 0.4320000000000001,
+   "z": -0.8999999999999999
+  },
+  "rotation": {
+   "x": 0,
+   "y": 30,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.35,
+   "y": 1.35,
+   "z": 1.35
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "qvK76dil",
+  "parentId": "aIRbhqEH",
+  "name": "Lower hedgerow",
+  "position": {
+   "x": 48.4,
+   "y": 0.4320000000000001,
+   "z": -25.9
+  },
+  "rotation": {
+   "x": 0,
+   "y": 30,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.35,
+   "y": 1.35,
+   "z": 1.35
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "FAYywpy5",
+  "parentId": "aIRbhqEH",
+  "name": "Lower hedgerow",
+  "position": {
+   "x": -50.3,
+   "y": 0.4320000000000001,
+   "z": -60.9
+  },
+  "rotation": {
+   "x": 0,
+   "y": 30,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.35,
+   "y": 1.35,
+   "z": 1.35
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "V7VK54yw",
+  "parentId": "aIRbhqEH",
+  "name": "Lower hedgerow",
+  "position": {
+   "x": 48.4,
+   "y": 0.4320000000000001,
+   "z": 70.1
+  },
+  "rotation": {
+   "x": 0,
+   "y": 30,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.35,
+   "y": 1.35,
+   "z": 1.35
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "Zqft4Upw",
+  "parentId": "aIRbhqEH",
+  "name": "Lower hedgerow",
+  "position": {
+   "x": -25.9,
+   "y": 0.4320000000000001,
+   "z": 68.1
+  },
+  "rotation": {
+   "x": 0,
+   "y": 30,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.35,
+   "y": 1.35,
+   "z": 1.35
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "dn9xuFpo",
+  "parentId": "h0WgTOSA",
+  "name": "Outer district thicket",
+  "position": {
+   "x": -91,
+   "y": 0.32,
+   "z": -71
+  },
+  "rotation": {
+   "x": 0,
+   "y": 80,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.9,
+   "y": 1.9,
+   "z": 1.9
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "jLLFkATX",
+  "parentId": "h0WgTOSA",
+  "name": "Outer district thicket",
+  "position": {
+   "x": -34,
+   "y": 0.32,
+   "z": -75
+  },
+  "rotation": {
+   "x": 0,
+   "y": 80,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.9,
+   "y": 1.9,
+   "z": 1.9
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "LePg8GLL",
+  "parentId": "h0WgTOSA",
+  "name": "Outer district thicket",
+  "position": {
+   "x": 32,
+   "y": 0.32,
+   "z": -79
+  },
+  "rotation": {
+   "x": 0,
+   "y": 80,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.9,
+   "y": 1.9,
+   "z": 1.9
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "aqB7qHQ3",
+  "parentId": "h0WgTOSA",
+  "name": "Outer district thicket",
+  "position": {
+   "x": 80,
+   "y": 0.32,
+   "z": -35
+  },
+  "rotation": {
+   "x": 0,
+   "y": 80,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.9,
+   "y": 1.9,
+   "z": 1.9
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "VvkrkxMl",
+  "parentId": "h0WgTOSA",
+  "name": "Outer district thicket",
+  "position": {
+   "x": 77,
+   "y": 0.32,
+   "z": 32
+  },
+  "rotation": {
+   "x": 0,
+   "y": 80,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.9,
+   "y": 1.9,
+   "z": 1.9
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "ICoR3GGR",
+  "parentId": "h0WgTOSA",
+  "name": "Outer district thicket",
+  "position": {
+   "x": 74,
+   "y": 0.32,
+   "z": 84
+  },
+  "rotation": {
+   "x": 0,
+   "y": 80,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.9,
+   "y": 1.9,
+   "z": 1.9
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "E1c3Hl3B",
+  "parentId": "h0WgTOSA",
+  "name": "Outer district thicket",
+  "position": {
+   "x": 1,
+   "y": 0.32,
+   "z": 98
+  },
+  "rotation": {
+   "x": 0,
+   "y": 80,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.9,
+   "y": 1.9,
+   "z": 1.9
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "eeaJ0yLF",
+  "parentId": "ODwLobwf",
+  "name": "Outer district thicket",
+  "position": {
+   "x": -68,
+   "y": 0.32,
+   "z": 93
+  },
+  "rotation": {
+   "x": 0,
+   "y": 80,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.9,
+   "y": 1.9,
+   "z": 1.9
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "hxDUdkuL",
+  "parentId": "ODwLobwf",
+  "name": "Outer district thicket",
+  "position": {
+   "x": -88,
+   "y": 0.32,
+   "z": 29
+  },
+  "rotation": {
+   "x": 0,
+   "y": 80,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.9,
+   "y": 1.9,
+   "z": 1.9
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_148",
+  "id": "SjpoEav4",
+  "parentId": "ODwLobwf",
+  "name": "Outer district thicket",
+  "position": {
+   "x": -88,
+   "y": 0.32,
+   "z": -37
+  },
+  "rotation": {
+   "x": 0,
+   "y": 80,
+   "z": 0
+  },
+  "scale": {
+   "x": 1.9,
+   "y": 1.9,
+   "z": 1.9
+  },
+  "itemId": 148,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_344",
+  "id": "VWaRtnVh",
+  "parentId": "h0WgTOSA",
+  "name": "Outlying rock formation",
+  "position": {
+   "x": -88,
+   "y": -2.04,
+   "z": -68
+  },
+  "rotation": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.42,
+   "y": 0.42,
+   "z": 0.42
+  },
+  "itemId": 344,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_344",
+  "id": "jXHfDY5h",
+  "parentId": "h0WgTOSA",
+  "name": "Outlying rock formation",
+  "position": {
+   "x": -65,
+   "y": -2.04,
+   "z": -75
+  },
+  "rotation": {
+   "x": 0,
+   "y": 37,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.49,
+   "y": 0.49,
+   "z": 0.49
+  },
+  "itemId": 344,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_344",
+  "id": "bp96OMZm",
+  "parentId": "h0WgTOSA",
+  "name": "Outlying rock formation",
+  "position": {
+   "x": -31,
+   "y": -2.04,
+   "z": -72
+  },
+  "rotation": {
+   "x": 0,
+   "y": 74,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.56,
+   "y": 0.56,
+   "z": 0.56
+  },
+  "itemId": 344,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_344",
+  "id": "MCE41DbS",
+  "parentId": "h0WgTOSA",
+  "name": "Outlying rock formation",
+  "position": {
+   "x": 0,
+   "y": -2.04,
+   "z": -72
+  },
+  "rotation": {
+   "x": 0,
+   "y": 111,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.63,
+   "y": 0.63,
+   "z": 0.63
+  },
+  "itemId": 344,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_344",
+  "id": "Y4LKOsds",
+  "parentId": "h0WgTOSA",
+  "name": "Outlying rock formation",
+  "position": {
+   "x": 35,
+   "y": -2.04,
+   "z": -76
+  },
+  "rotation": {
+   "x": 0,
+   "y": 148,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.42,
+   "y": 0.42,
+   "z": 0.42
+  },
+  "itemId": 344,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_344",
+  "id": "qqTWLLiq",
+  "parentId": "h0WgTOSA",
+  "name": "Outlying rock formation",
+  "position": {
+   "x": 74,
+   "y": -2.04,
+   "z": -66
+  },
+  "rotation": {
+   "x": 0,
+   "y": 185,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.49,
+   "y": 0.49,
+   "z": 0.49
+  },
+  "itemId": 344,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_344",
+  "id": "U5BnupRs",
+  "parentId": "h0WgTOSA",
+  "name": "Outlying rock formation",
+  "position": {
+   "x": 83,
+   "y": -2.04,
+   "z": -32
+  },
+  "rotation": {
+   "x": 0,
+   "y": 222,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.56,
+   "y": 0.56,
+   "z": 0.56
+  },
+  "itemId": 344,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_344",
+  "id": "V37tKp8g",
+  "parentId": "h0WgTOSA",
+  "name": "Outlying rock formation",
+  "position": {
+   "x": 84,
+   "y": -2.04,
+   "z": 0
+  },
+  "rotation": {
+   "x": 0,
+   "y": 259,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.63,
+   "y": 0.63,
+   "z": 0.63
+  },
+  "itemId": 344,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_344",
+  "id": "MzoEizjy",
+  "parentId": "h0WgTOSA",
+  "name": "Outlying rock formation",
+  "position": {
+   "x": 80,
+   "y": -2.04,
+   "z": 35
+  },
+  "rotation": {
+   "x": 0,
+   "y": 296,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.42,
+   "y": 0.42,
+   "z": 0.42
+  },
+  "itemId": 344,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_344",
+  "id": "zMXuhMod",
+  "parentId": "h0WgTOSA",
+  "name": "Outlying rock formation",
+  "position": {
+   "x": 78,
+   "y": -2.04,
+   "z": 66
+  },
+  "rotation": {
+   "x": 0,
+   "y": 333,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.49,
+   "y": 0.49,
+   "z": 0.49
+  },
+  "itemId": 344,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_344",
+  "id": "t7nigt4Q",
+  "parentId": "h0WgTOSA",
+  "name": "Outlying rock formation",
+  "position": {
+   "x": 77,
+   "y": -2.04,
+   "z": 87
+  },
+  "rotation": {
+   "x": 0,
+   "y": 370,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.56,
+   "y": 0.56,
+   "z": 0.56
+  },
+  "itemId": 344,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_344",
+  "id": "OPqVeYdi",
+  "parentId": "h0WgTOSA",
+  "name": "Outlying rock formation",
+  "position": {
+   "x": 44,
+   "y": -2.04,
+   "z": 96
+  },
+  "rotation": {
+   "x": 0,
+   "y": 407,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.63,
+   "y": 0.63,
+   "z": 0.63
+  },
+  "itemId": 344,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_344",
+  "id": "xruxGDN5",
+  "parentId": "h0WgTOSA",
+  "name": "Outlying rock formation",
+  "position": {
+   "x": 4,
+   "y": -2.04,
+   "z": 101
+  },
+  "rotation": {
+   "x": 0,
+   "y": 444,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.42,
+   "y": 0.42,
+   "z": 0.42
+  },
+  "itemId": 344,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_344",
+  "id": "q1BXEelP",
+  "parentId": "h0WgTOSA",
+  "name": "Outlying rock formation",
+  "position": {
+   "x": -30,
+   "y": -2.04,
+   "z": 97
+  },
+  "rotation": {
+   "x": 0,
+   "y": 481,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.49,
+   "y": 0.49,
+   "z": 0.49
+  },
+  "itemId": 344,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_344",
+  "id": "kuTdxdhb",
+  "parentId": "h0WgTOSA",
+  "name": "Outlying rock formation",
+  "position": {
+   "x": -65,
+   "y": -2.04,
+   "z": 96
+  },
+  "rotation": {
+   "x": 0,
+   "y": 518,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.56,
+   "y": 0.56,
+   "z": 0.56
+  },
+  "itemId": 344,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_344",
+  "id": "fRi49gbi",
+  "parentId": "ODwLobwf",
+  "name": "Outlying rock formation",
+  "position": {
+   "x": -82,
+   "y": -2.04,
+   "z": 65
+  },
+  "rotation": {
+   "x": 0,
+   "y": 555,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.63,
+   "y": 0.63,
+   "z": 0.63
+  },
+  "itemId": 344,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_344",
+  "id": "ej449sqX",
+  "parentId": "ODwLobwf",
+  "name": "Outlying rock formation",
+  "position": {
+   "x": -85,
+   "y": -2.04,
+   "z": 32
+  },
+  "rotation": {
+   "x": 0,
+   "y": 592,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.42,
+   "y": 0.42,
+   "z": 0.42
+  },
+  "itemId": 344,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_344",
+  "id": "NyfBixpF",
+  "parentId": "ODwLobwf",
+  "name": "Outlying rock formation",
+  "position": {
+   "x": -84,
+   "y": -2.04,
+   "z": 0
+  },
+  "rotation": {
+   "x": 0,
+   "y": 629,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.49,
+   "y": 0.49,
+   "z": 0.49
+  },
+  "itemId": 344,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ },
+ {
+  "entityType": "PresetItem",
+  "ugcType": "DummyLevelObject",
+  "components": [],
+  "item": "150d8a69-8ec4-4ac6-9137-6c6298ecb4d9_344",
+  "id": "JeuKvSrK",
+  "parentId": "ODwLobwf",
+  "name": "Outlying rock formation",
+  "position": {
+   "x": -85,
+   "y": -2.04,
+   "z": -34
+  },
+  "rotation": {
+   "x": 0,
+   "y": 666,
+   "z": 0
+  },
+  "scale": {
+   "x": 0.56,
+   "y": 0.56,
+   "z": 0.56
+  },
+  "itemId": 344,
+  "ActiveSelf": false,
+  "visible": true,
+  "VisibilityLayer": 0,
+  "modelOptimization": 0,
+  "scripts": []
+ }
+]

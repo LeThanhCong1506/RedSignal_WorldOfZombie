@@ -1,0 +1,16 @@
+﻿Tuyến hoặc tình huống,Mẫu có nền đỡ,Điểm lỗi,Ví dụ điểm lỗi,Bậc lớn nhất (m),Khoảng không phía trên thấp nhất (m)
+street,1264,0,[],0.17,3.68
+market,1188,0,[],0.17,2.93
+main stairs to H,490,5,"[[""Operable security shutter"", 2.5, 27.5, 0.2]]",0.2,2.43
+fire escape,369,0,[],0.17,2.9
+gara vao ban truc,93,0,[],0.15,4.14
+gara ban truc ra duong,93,0,[],0.14,4.14
+khu tu mat den cua giao hang,123,0,[],0.04,2.93
+quay lai qua cho,1188,0,[],0.17,2.93
+sanh toi cau dao,64,0,[],0,4.19
+qua cua cuon,73,5,"[[""Operable security shutter"", 2.5, 27.4, 0.2]]",0.2,2.75
+roi phong truc,64,0,[],0,4.19
+hai nguoi hanh lang trai,35,0,[],0,3.58
+hai nguoi hanh lang phai,35,0,[],0.13,3.7
+hai nguoi cho trai,113,0,[],0,2.93
+hai nguoi cho phai,113,0,[],0,2.93
