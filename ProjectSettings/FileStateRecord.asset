@@ -1,0 +1,23 @@
+{
+  "_entityName": "",
+  "_tag": {
+    "type": "FileStateRecord"
+  },
+  "_entityId": "KCOa9Q14",
+  "fileState": {
+    "hffztsqqso7-lw7lmhnn-2mwx0ree7c5": {
+      "viewState": {
+        "x": -6.59465217590332,
+        "y": 5.687646389007568,
+        "z": -65.76771545410156
+      },
+      "rotationState": {
+        "x": 9.699994087219238,
+        "y": 2.1005642414093018,
+        "z": -1.3533697718060012e-8
+      }
+    }
+  },
+  "children": []
+}
+//"{FE:{"v":"1.19.4689915","c":{"FF":5001},"s":100}
