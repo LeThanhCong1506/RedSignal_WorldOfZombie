@@ -1,0 +1,86 @@
+﻿Mã,Tuyến,Số đoạn gồm tuyến,Điểm kiểm trong làn,Điểm thiếu mặt,Điểm vỉa lấn,Diện tích lòng đường thiết kế thiếu mặt va chạm (m²),Cặp mặt đường trùng liên quan trước sửa,Cặp trùng sau sửa,Đầu vạch kiểm,"Chênh cao lớn nhất sau sửa trên bước lấy mẫu 3,75 cm (m)"
+V01,Phố vành ngoài,10,4375,0,0,0,11,0,10,0.0085
+V02,Phố vành ngoài,10,4375,0,0,0,11,0,12,0.0085
+V03,Phố vành ngoài,7,4525,0,0,0,8,0,0,
+V04,Phố vành ngoài,7,4530,0,0,0,9,0,12,0.00825
+V05,Phố vành ngoài,5,1465,0,0,0,4,0,4,0.0085
+V06,Phố vành ngoài,5,1310,0,0,0,3,0,4,0.0085
+V07,Phố vành ngoài,5,1465,0,0,0,4,0,6,0.0085
+V08,Phố vành ngoài,5,1310,0,0,0,3,0,4,0.0085
+V09,Phố vành ngoài,5,1120,0,0,0,4,0,6,0.0085
+V10,Phố vành ngoài,2,430,0,0,0,2,0,2,0.0085
+V11,Phố vành ngoài,5,1120,0,0,0,3,0,6,0.0069
+V12,Phố vành ngoài,2,430,0,0,0,2,0,2,0.0066
+V13,Phố vành ngoài,6,1125,0,0,0,4,0,6,0.0085
+V14,Phố vành ngoài,2,430,0,0,0,2,0,2,0.01804
+V15,Phố vành ngoài,3,1100,0,0,0,5,0,2,0.006
+V16,Phố vành ngoài,4,720,0,0,0,2,0,0,
+V17,Phố vành ngoài,1,925,0,0,0,4,0,0,
+V18,Phố vành ngoài,3,1300,0,0,0,6,0,2,0.006
+V19,Phố vành ngoài,4,2300,0,0,0,5,0,4,0.006
+V20,Phố vành ngoài,3,1300,0,0,0,4,0,4,0.006
+V21a,Phố vành ngoài,3,1325,0,0,0,5,0,4,0.006
+V21b,Phố vành ngoài,1,125,0,0,0,2,0,0,
+V21c,Phố vành ngoài,1,340,0,0,0,2,0,0,
+V21d,Phố vành ngoài,1,125,0,0,0,2,0,0,
+V21e,Phố vành ngoài,2,640,0,0,0,3,0,2,0.006
+V22,Phố vành ngoài,3,1055,0,0,0,3,0,4,0.006
+V23,Phố vành ngoài,4,1055,0,0,0,5,0,4,0.006
+V24,Phố vành ngoài,4,1060,0,0,0,2,0,2,0.006
+V25,Phố vành ngoài,4,1060,0,0,0,2,0,2,0.006
+V26,Phố vành ngoài,4,1060,0,0,0,2,0,4,0.006
+V27,Phố vành ngoài,1,225,0,0,0,1,0,2,0.0045
+V28,Phố vành ngoài,4,1060,0,0,0,2,0,2,0.006
+V29,Phố vành ngoài,4,1060,0,0,0,2,0,2,0.006
+V30,Phố vành ngoài,3,1055,0,0,0,2,0,0,
+V31,Phố vành ngoài,4,1055,0,0,0,4,0,0,
+V32,Phố vành ngoài,3,1055,0,0,0,2,0,4,0.0125
+V33,Phố vành ngoài,3,1055,0,0,0,2,0,4,0.006
+V34,Phố vành ngoài,1,1050,0,0,0,2,0,0,
+V35,Phố vành ngoài,1,615,0,0,0,2,0,0,
+V36,Phố vành ngoài,1,350,0,0,0,2,0,0,
+V37,Phố vành ngoài,1,350,0,0,0,2,0,0,
+M01,Avenue asphalt,2,600,0,0,0,2,0,0,
+M02,Service alley pavement,1,125,0,0,0,3,0,0,
+M03,Service passage to stairs,2,350,0,0,0,2,0,0,
+M04,Rear fire access path,1,225,0,0,0,1,0,0,
+M05,Carriageway north south -97,7,2200,0,0,0,5,0,0,
+M06,Carriageway north south -45,6,2200,0,0,0,6,0,0,
+M07,Carriageway north south 43,7,2200,0,0,0,5,0,0,
+M08,Carriageway north south 97,9,2210,0,0,0,7,0,0,
+M09,Carriageway east west -78,7,2505,0,0,0,7,0,0,
+M10,Carriageway east west -49,6,2510,0,0,0,9,0,0,
+M11,Carriageway east west 14,6,2510,0,0,0,6,0,0,
+M12,Carriageway east west 52,5,2505,0,0,0,4,0,0,
+M13,North street park return -100,3,1155,0,0,0,2,0,0,
+M14,North street park return 32,3,855,0,0,0,3,0,0,
+M15,Service lane -71.4,1,565,0,0,0,1,0,0,
+M16,Service lane 71.5,1,565,0,0,0,0,0,0,
+M17,Service lane 26,1,265,0,0,0,0,0,0,
+M18,West avenue extension 14,2,555,0,0,0,1,0,0,
+M19,West avenue extension -49,2,555,0,0,0,1,0,0,
+M20,West avenue extension 52,2,555,0,0,0,1,0,0,
+M21,West return street,5,1360,0,0,0,6,0,4,0.0066
+M22,East avenue extension 14,2,555,0,0,0,1,0,0,
+M23,East avenue extension -49,2,555,0,0,0,1,0,0,
+M24,East avenue extension 52,2,555,0,0,0,1,0,0,
+M25,East return street,5,1360,0,0,0,5,0,2,0.0066
+M26,North collector extension -97,1,340,0,0,0,1,0,2,0.0066
+M27,North collector extension -45,1,340,0,0,0,1,0,2,0.0066
+M28,North collector extension 43,1,340,0,0,0,1,0,4,0.0066
+M29,North collector extension 97,1,340,0,0,0,2,0,2,0.0066
+M30,Northern loop road,5,2505,0,0,0,7,0,0,
+M31,South loading lane,3,260,0,0,0,3,0,0,
+M32,North loading lane,2,180,0,0,0,2,0,0,
+M33,Garage public approach,1,265,0,0,0,0,0,0,
+M34,Ambulance access drive,3,705,0,0,0,5,0,0,
+M35,Depot rear service road,2,505,0,0,0,3,0,0,
+M36,Market connection street,1,225,0,0,0,2,0,0,
+M37,Market street threshold,2,120,0,0,0,2,0,0,
+M38,Market rear alley link,1,225,0,0,0,3,0,0,
+M39,Market loading strip,1,70,0,0,0,3,0,0,
+M40,Receiving alley north leg,1,390,0,0,0,2,0,0,
+M41,Receiving alley corner,3,125,0,0,0,2,0,0,
+M42,Receiving alley passage,1,230,0,0,0,1,0,0,
+M43,South rail service access,2,180,0,0,0,4,0,0,
+M44,North rail service access,2,180,0,0,0,5,0,0,

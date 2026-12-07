@@ -1,0 +1,267 @@
+﻿Dốc,Vị trí ngang (m),Phía theo trục,X hoặc Z của mép,Chênh cao trước (m),Chênh cao sau (m)
+RS Pedestrian ramp East transit west zebra -1,-1.2,-1,5.82,0.00293,0.00293
+RS Pedestrian ramp East transit west zebra -1,-0.8,-1,5.82,0.00293,0.00293
+RS Pedestrian ramp East transit west zebra -1,-0.4,-1,5.82,0.00293,0.00293
+RS Pedestrian ramp East transit west zebra -1,0,-1,5.82,0.00293,0.00293
+RS Pedestrian ramp East transit west zebra -1,0.4,-1,5.82,0.00293,0.00293
+RS Pedestrian ramp East transit west zebra -1,0.8,-1,5.82,0.00293,0.00293
+RS Pedestrian ramp East transit west zebra -1,1.2,-1,5.82,7e-05,7e-05
+RS Pedestrian ramp East transit west zebra -1,-1.2,1,7.56,0.00014,0.00014
+RS Pedestrian ramp East transit west zebra -1,-0.8,1,7.56,0.00014,0.00014
+RS Pedestrian ramp East transit west zebra -1,-0.4,1,7.56,0.00014,0.00014
+RS Pedestrian ramp East transit west zebra -1,0,1,7.56,0.00014,0.00014
+RS Pedestrian ramp East transit west zebra -1,0.4,1,7.56,0.00014,0.00014
+RS Pedestrian ramp East transit west zebra -1,0.8,1,7.56,0.00014,0.00014
+RS Pedestrian ramp East transit west zebra -1,1.2,1,7.56,0.00014,0.00014
+RS Pedestrian ramp East transit west zebra 1,-1.2,-1,20.44,0.00014,0.00014
+RS Pedestrian ramp East transit west zebra 1,-0.8,-1,20.44,0.00014,0.00014
+RS Pedestrian ramp East transit west zebra 1,-0.4,-1,20.44,0.00014,0.00014
+RS Pedestrian ramp East transit west zebra 1,0,-1,20.44,0.00014,0.00014
+RS Pedestrian ramp East transit west zebra 1,0.4,-1,20.44,0.00014,0.00014
+RS Pedestrian ramp East transit west zebra 1,0.8,-1,20.44,0.00014,0.00014
+RS Pedestrian ramp East transit west zebra 1,1.2,-1,20.44,0.00014,0.00014
+RS Pedestrian ramp East transit west zebra 1,-1.2,1,22.18,0.00293,0.00293
+RS Pedestrian ramp East transit west zebra 1,-0.8,1,22.18,0.00293,0.00293
+RS Pedestrian ramp East transit west zebra 1,-0.4,1,22.18,0.00293,0.00293
+RS Pedestrian ramp East transit west zebra 1,0,1,22.18,0.00293,0.00293
+RS Pedestrian ramp East transit west zebra 1,0.4,1,22.18,0.00293,0.00293
+RS Pedestrian ramp East transit west zebra 1,0.8,1,22.18,0.00293,0.00293
+RS Pedestrian ramp East transit west zebra 1,1.2,1,22.18,7e-05,7e-05
+RS Pedestrian ramp East transit east zebra -1,-1.2,-1,5.82,7e-05,7e-05
+RS Pedestrian ramp East transit east zebra -1,-0.8,-1,5.82,0.00293,0.00293
+RS Pedestrian ramp East transit east zebra -1,-0.4,-1,5.82,0.00293,0.00293
+RS Pedestrian ramp East transit east zebra -1,0,-1,5.82,0.00293,0.00293
+RS Pedestrian ramp East transit east zebra -1,0.4,-1,5.82,0.00293,0.00293
+RS Pedestrian ramp East transit east zebra -1,0.8,-1,5.82,0.00293,0.00293
+RS Pedestrian ramp East transit east zebra -1,1.2,-1,5.82,0.00293,0.00293
+RS Pedestrian ramp East transit east zebra -1,-1.2,1,7.56,0.00014,0.00014
+RS Pedestrian ramp East transit east zebra -1,-0.8,1,7.56,0.00014,0.00014
+RS Pedestrian ramp East transit east zebra -1,-0.4,1,7.56,0.00014,0.00014
+RS Pedestrian ramp East transit east zebra -1,0,1,7.56,0.00014,0.00014
+RS Pedestrian ramp East transit east zebra -1,0.4,1,7.56,0.00014,0.00014
+RS Pedestrian ramp East transit east zebra -1,0.8,1,7.56,0.00014,0.00014
+RS Pedestrian ramp East transit east zebra -1,1.2,1,7.56,0.00014,0.00014
+RS Pedestrian ramp East transit east zebra 1,-1.2,-1,20.44,0.00014,0.00014
+RS Pedestrian ramp East transit east zebra 1,-0.8,-1,20.44,0.00014,0.00014
+RS Pedestrian ramp East transit east zebra 1,-0.4,-1,20.44,0.00014,0.00014
+RS Pedestrian ramp East transit east zebra 1,0,-1,20.44,0.00014,0.00014
+RS Pedestrian ramp East transit east zebra 1,0.4,-1,20.44,0.00014,0.00014
+RS Pedestrian ramp East transit east zebra 1,0.8,-1,20.44,0.00014,0.00014
+RS Pedestrian ramp East transit east zebra 1,1.2,-1,20.44,0.00014,0.00014
+RS Pedestrian ramp East transit east zebra 1,-1.2,1,22.18,7e-05,7e-05
+RS Pedestrian ramp East transit east zebra 1,-0.8,1,22.18,0.00293,0.00293
+RS Pedestrian ramp East transit east zebra 1,-0.4,1,22.18,0.00293,0.00293
+RS Pedestrian ramp East transit east zebra 1,0,1,22.18,0.00293,0.00293
+RS Pedestrian ramp East transit east zebra 1,0.4,1,22.18,0.00293,0.00293
+RS Pedestrian ramp East transit east zebra 1,0.8,1,22.18,0.00293,0.00293
+RS Pedestrian ramp East transit east zebra 1,1.2,1,22.18,0.00293,0.00293
+RS Pedestrian ramp East transit south zebra -1,-1.2,-1,35.32,8e-05,8e-05
+RS Pedestrian ramp East transit south zebra -1,-0.8,-1,35.32,8e-05,8e-05
+RS Pedestrian ramp East transit south zebra -1,-0.4,-1,35.32,8e-05,8e-05
+RS Pedestrian ramp East transit south zebra -1,0,-1,35.32,8e-05,8e-05
+RS Pedestrian ramp East transit south zebra -1,0.4,-1,35.32,0.00951,0.00019
+RS Pedestrian ramp East transit south zebra -1,0.8,-1,35.32,0.03089,0.00019
+RS Pedestrian ramp East transit south zebra -1,1.2,-1,35.32,0.05227,0.00019
+RS Pedestrian ramp East transit south zebra -1,-1.2,1,37.06,0.00017,0.00017
+RS Pedestrian ramp East transit south zebra -1,-0.8,1,37.06,0.00017,0.00017
+RS Pedestrian ramp East transit south zebra -1,-0.4,1,37.06,0.00017,0.00017
+RS Pedestrian ramp East transit south zebra -1,0,1,37.06,0.00017,0.00017
+RS Pedestrian ramp East transit south zebra -1,0.4,1,37.06,0.00017,0.00017
+RS Pedestrian ramp East transit south zebra -1,0.8,1,37.06,0.00017,0.00017
+RS Pedestrian ramp East transit south zebra -1,1.2,1,37.06,0.00017,0.00017
+RS Pedestrian ramp East transit south zebra 1,-1.2,-1,48.94,0.00017,0.00017
+RS Pedestrian ramp East transit south zebra 1,-0.8,-1,48.94,0.00017,0.00017
+RS Pedestrian ramp East transit south zebra 1,-0.4,-1,48.94,0.00017,0.00017
+RS Pedestrian ramp East transit south zebra 1,0,-1,48.94,0.00017,0.00017
+RS Pedestrian ramp East transit south zebra 1,0.4,-1,48.94,0.00017,0.00017
+RS Pedestrian ramp East transit south zebra 1,0.8,-1,48.94,0.00017,0.00017
+RS Pedestrian ramp East transit south zebra 1,1.2,-1,48.94,0.00017,0.00017
+RS Pedestrian ramp East transit south zebra 1,-1.2,1,50.68,8e-05,8e-05
+RS Pedestrian ramp East transit south zebra 1,-0.8,1,50.68,8e-05,8e-05
+RS Pedestrian ramp East transit south zebra 1,-0.4,1,50.68,8e-05,8e-05
+RS Pedestrian ramp East transit south zebra 1,0,1,50.68,8e-05,8e-05
+RS Pedestrian ramp East transit south zebra 1,0.4,1,50.68,0.00951,0.00019
+RS Pedestrian ramp East transit south zebra 1,0.8,1,50.68,0.03089,0.00019
+RS Pedestrian ramp East transit south zebra 1,1.2,1,50.68,0.05227,0.00019
+RS Pedestrian ramp East transit north zebra -1,-1.2,-1,35.32,0.0,0.00019
+RS Pedestrian ramp East transit north zebra -1,-0.8,-1,35.32,0.0373,0.00019
+RS Pedestrian ramp East transit north zebra -1,-0.4,-1,35.32,0.01592,0.00019
+RS Pedestrian ramp East transit north zebra -1,0,-1,35.32,8e-05,8e-05
+RS Pedestrian ramp East transit north zebra -1,0.4,-1,35.32,8e-05,8e-05
+RS Pedestrian ramp East transit north zebra -1,0.8,-1,35.32,8e-05,8e-05
+RS Pedestrian ramp East transit north zebra -1,1.2,-1,35.32,0.0665,0.0
+RS Pedestrian ramp East transit north zebra -1,-1.2,1,37.06,0.0,0.0
+RS Pedestrian ramp East transit north zebra -1,-0.8,1,37.06,0.00017,0.00017
+RS Pedestrian ramp East transit north zebra -1,-0.4,1,37.06,0.00017,0.00017
+RS Pedestrian ramp East transit north zebra -1,0,1,37.06,0.00017,0.00017
+RS Pedestrian ramp East transit north zebra -1,0.4,1,37.06,0.00017,0.00017
+RS Pedestrian ramp East transit north zebra -1,0.8,1,37.06,0.00017,0.00017
+RS Pedestrian ramp East transit north zebra -1,1.2,1,37.06,0.0,0.0
+RS Pedestrian ramp East transit north zebra 1,-1.2,-1,48.94,0.00017,0.00017
+RS Pedestrian ramp East transit north zebra 1,-0.8,-1,48.94,0.00017,0.00017
+RS Pedestrian ramp East transit north zebra 1,-0.4,-1,48.94,0.00017,0.00017
+RS Pedestrian ramp East transit north zebra 1,0,-1,48.94,0.00017,0.00017
+RS Pedestrian ramp East transit north zebra 1,0.4,-1,48.94,0.00017,0.00017
+RS Pedestrian ramp East transit north zebra 1,0.8,-1,48.94,0.00017,0.00017
+RS Pedestrian ramp East transit north zebra 1,1.2,-1,48.94,0.00017,0.00017
+RS Pedestrian ramp East transit north zebra 1,-1.2,1,50.68,0.04692,0.00019
+RS Pedestrian ramp East transit north zebra 1,-0.8,1,50.68,0.02554,0.00019
+RS Pedestrian ramp East transit north zebra 1,-0.4,1,50.68,0.00416,0.00019
+RS Pedestrian ramp East transit north zebra 1,0,1,50.68,8e-05,8e-05
+RS Pedestrian ramp East transit north zebra 1,0.4,1,50.68,8e-05,8e-05
+RS Pedestrian ramp East transit north zebra 1,0.8,1,50.68,8e-05,8e-05
+RS Pedestrian ramp East transit north zebra 1,1.2,1,50.68,8e-05,8e-05
+RS Pedestrian ramp West collector south zebra -1,-1.2,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp West collector south zebra -1,-0.8,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp West collector south zebra -1,-0.4,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp West collector south zebra -1,0,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp West collector south zebra -1,0.4,-1,-50.68,0.00951,0.00019
+RS Pedestrian ramp West collector south zebra -1,0.8,-1,-50.68,0.03089,0.00019
+RS Pedestrian ramp West collector south zebra -1,1.2,-1,-50.68,0.05227,0.00019
+RS Pedestrian ramp West collector south zebra -1,-1.2,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp West collector south zebra -1,-0.8,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp West collector south zebra -1,-0.4,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp West collector south zebra -1,0,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp West collector south zebra -1,0.4,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp West collector south zebra -1,0.8,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp West collector south zebra -1,1.2,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp West collector south zebra 1,-1.2,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp West collector south zebra 1,-0.8,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp West collector south zebra 1,-0.4,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp West collector south zebra 1,0,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp West collector south zebra 1,0.4,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp West collector south zebra 1,0.8,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp West collector south zebra 1,1.2,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp West collector south zebra 1,-1.2,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp West collector south zebra 1,-0.8,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp West collector south zebra 1,-0.4,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp West collector south zebra 1,0,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp West collector south zebra 1,0.4,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp West collector south zebra 1,0.8,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp West collector south zebra 1,1.2,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp West collector west zebra -1,-1.2,-1,5.82,0.00293,0.00293
+RS Pedestrian ramp West collector west zebra -1,-0.8,-1,5.82,0.00293,0.00293
+RS Pedestrian ramp West collector west zebra -1,-0.4,-1,5.82,0.00293,0.00293
+RS Pedestrian ramp West collector west zebra -1,0,-1,5.82,0.00293,0.00293
+RS Pedestrian ramp West collector west zebra -1,0.4,-1,5.82,0.00293,0.00293
+RS Pedestrian ramp West collector west zebra -1,0.8,-1,5.82,0.00293,0.00293
+RS Pedestrian ramp West collector west zebra -1,1.2,-1,5.82,7e-05,7e-05
+RS Pedestrian ramp West collector west zebra -1,-1.2,1,7.56,0.00014,0.00014
+RS Pedestrian ramp West collector west zebra -1,-0.8,1,7.56,0.00014,0.00014
+RS Pedestrian ramp West collector west zebra -1,-0.4,1,7.56,0.00014,0.00014
+RS Pedestrian ramp West collector west zebra -1,0,1,7.56,0.00014,0.00014
+RS Pedestrian ramp West collector west zebra -1,0.4,1,7.56,0.00014,0.00014
+RS Pedestrian ramp West collector west zebra -1,0.8,1,7.56,0.00014,0.00014
+RS Pedestrian ramp West collector west zebra -1,1.2,1,7.56,0.00014,0.00014
+RS Pedestrian ramp West collector west zebra 1,-1.2,-1,20.44,0.00014,0.00014
+RS Pedestrian ramp West collector west zebra 1,-0.8,-1,20.44,0.00014,0.00014
+RS Pedestrian ramp West collector west zebra 1,-0.4,-1,20.44,0.00014,0.00014
+RS Pedestrian ramp West collector west zebra 1,0,-1,20.44,0.00014,0.00014
+RS Pedestrian ramp West collector west zebra 1,0.4,-1,20.44,0.00014,0.00014
+RS Pedestrian ramp West collector west zebra 1,0.8,-1,20.44,0.00014,0.00014
+RS Pedestrian ramp West collector west zebra 1,1.2,-1,20.44,0.00014,0.00014
+RS Pedestrian ramp West collector west zebra 1,-1.2,1,22.18,0.00293,0.00293
+RS Pedestrian ramp West collector west zebra 1,-0.8,1,22.18,0.00293,0.00293
+RS Pedestrian ramp West collector west zebra 1,-0.4,1,22.18,0.00293,0.00293
+RS Pedestrian ramp West collector west zebra 1,0,1,22.18,0.00293,0.00293
+RS Pedestrian ramp West collector west zebra 1,0.4,1,22.18,0.00293,0.00293
+RS Pedestrian ramp West collector west zebra 1,0.8,1,22.18,0.00293,0.00293
+RS Pedestrian ramp West collector west zebra 1,1.2,1,22.18,7e-05,7e-05
+RS Pedestrian ramp North collector crossing -1,-1.2,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp North collector crossing -1,-0.8,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp North collector crossing -1,-0.4,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp North collector crossing -1,0,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp North collector crossing -1,0.4,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp North collector crossing -1,0.8,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp North collector crossing -1,1.2,-1,-50.68,0.09292,0.0
+RS Pedestrian ramp North collector crossing -1,-1.2,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp North collector crossing -1,-0.8,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp North collector crossing -1,-0.4,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp North collector crossing -1,0,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp North collector crossing -1,0.4,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp North collector crossing -1,0.8,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp North collector crossing -1,1.2,1,-48.94,0.0,0.0
+RS Pedestrian ramp North collector crossing 1,-1.2,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp North collector crossing 1,-0.8,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp North collector crossing 1,-0.4,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp North collector crossing 1,0,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp North collector crossing 1,0.4,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp North collector crossing 1,0.8,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp North collector crossing 1,1.2,-1,-41.06,0.0,0.0
+RS Pedestrian ramp North collector crossing 1,-1.2,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp North collector crossing 1,-0.8,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp North collector crossing 1,-0.4,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp North collector crossing 1,0,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp North collector crossing 1,0.4,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp North collector crossing 1,0.8,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp North collector crossing 1,1.2,1,-39.32,0.09292,0.0
+RS Pedestrian ramp South collector crossing -1,-1.2,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp South collector crossing -1,-0.8,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp South collector crossing -1,-0.4,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp South collector crossing -1,0,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp South collector crossing -1,0.4,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp South collector crossing -1,0.8,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp South collector crossing -1,1.2,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp South collector crossing -1,-1.2,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp South collector crossing -1,-0.8,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp South collector crossing -1,-0.4,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp South collector crossing -1,0,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp South collector crossing -1,0.4,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp South collector crossing -1,0.8,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp South collector crossing -1,1.2,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp South collector crossing 1,-1.2,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp South collector crossing 1,-0.8,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp South collector crossing 1,-0.4,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp South collector crossing 1,0,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp South collector crossing 1,0.4,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp South collector crossing 1,0.8,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp South collector crossing 1,1.2,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp South collector crossing 1,-1.2,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp South collector crossing 1,-0.8,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp South collector crossing 1,-0.4,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp South collector crossing 1,0,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp South collector crossing 1,0.4,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp South collector crossing 1,0.8,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp South collector crossing 1,1.2,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp Checkpoint diversion zebra -1,-1.2,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp Checkpoint diversion zebra -1,-0.8,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp Checkpoint diversion zebra -1,-0.4,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp Checkpoint diversion zebra -1,0,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp Checkpoint diversion zebra -1,0.4,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp Checkpoint diversion zebra -1,0.8,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp Checkpoint diversion zebra -1,1.2,-1,-50.68,8e-05,8e-05
+RS Pedestrian ramp Checkpoint diversion zebra -1,-1.2,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp Checkpoint diversion zebra -1,-0.8,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp Checkpoint diversion zebra -1,-0.4,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp Checkpoint diversion zebra -1,0,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp Checkpoint diversion zebra -1,0.4,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp Checkpoint diversion zebra -1,0.8,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp Checkpoint diversion zebra -1,1.2,1,-48.94,0.00017,0.00017
+RS Pedestrian ramp Checkpoint diversion zebra 1,-1.2,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp Checkpoint diversion zebra 1,-0.8,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp Checkpoint diversion zebra 1,-0.4,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp Checkpoint diversion zebra 1,0,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp Checkpoint diversion zebra 1,0.4,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp Checkpoint diversion zebra 1,0.8,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp Checkpoint diversion zebra 1,1.2,-1,-41.06,0.00017,0.00017
+RS Pedestrian ramp Checkpoint diversion zebra 1,-1.2,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp Checkpoint diversion zebra 1,-0.8,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp Checkpoint diversion zebra 1,-0.4,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp Checkpoint diversion zebra 1,0,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp Checkpoint diversion zebra 1,0.4,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp Checkpoint diversion zebra 1,0.8,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp Checkpoint diversion zebra 1,1.2,1,-39.32,8e-05,8e-05
+RS Pedestrian ramp Rescue entrance north,-1.2,-1,20.0,0.00018,0.0001
+RS Pedestrian ramp Rescue entrance north,-0.8,-1,20.0,0.00018,0.0001
+RS Pedestrian ramp Rescue entrance north,-0.4,-1,20.0,0.00018,0.0001
+RS Pedestrian ramp Rescue entrance north,0,-1,20.0,0.00018,0.0001
+RS Pedestrian ramp Rescue entrance north,0.4,-1,20.0,0.00018,0.0001
+RS Pedestrian ramp Rescue entrance north,0.8,-1,20.0,0.00018,0.0001
+RS Pedestrian ramp Rescue entrance north,1.2,-1,20.0,0.00018,0.0001
+RS Pedestrian ramp Rescue entrance north,-1.2,1,21.74,0.02092,0.0001
+RS Pedestrian ramp Rescue entrance north,-0.8,1,21.74,0.02092,0.0001
+RS Pedestrian ramp Rescue entrance north,-0.4,1,21.74,0.02092,0.0001
+RS Pedestrian ramp Rescue entrance north,0,1,21.74,0.02092,0.0001
+RS Pedestrian ramp Rescue entrance north,0.4,1,21.74,0.02092,0.0001
+RS Pedestrian ramp Rescue entrance north,0.8,1,21.74,0.02092,0.0001
+RS Pedestrian ramp Rescue entrance north,1.2,1,21.74,0.02092,0.0001
