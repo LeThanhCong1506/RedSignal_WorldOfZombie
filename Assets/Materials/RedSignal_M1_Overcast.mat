@@ -1,0 +1,126 @@
+{
+  "_entityName": "",
+  "_tag": {
+    "type": "Material"
+  },
+  "_entityId": "u2Em8gkh",
+  "children": [],
+  "prefabVariant": null,
+  "activeValue": null,
+  "unlockedValue": null,
+  "editorLockValue": false,
+  "editorVisibleValue": true,
+  "shader": {
+    "fileId": "s-3f157ehiu83-c6ee-6478ef-9107-edbe6giug40b8f50",
+    "filePath": "lib://ffshaders/BRMobile/UGC/Skybox",
+    "_tag": {
+      "type": "GFileRefer"
+    },
+    "fileType": "shader"
+  },
+  "paramValue": {
+    "_SunSize": 0.06,
+    "_UseMainLightColor": 1,
+    "_SunColor": {
+      "r": 255,
+      "g": 199,
+      "b": 129,
+      "a": 1
+    },
+    "_SkyTopColor": {
+      "r": 119,
+      "g": 136,
+      "b": 149,
+      "a": 1
+    },
+    "_SkyGradientExponent": 0.76,
+    "_SkyHorizonColor": {
+      "r": 166,
+      "g": 177,
+      "b": 185,
+      "a": 1
+    },
+    "_GroundHorizonColor": {
+      "r": 159,
+      "g": 170,
+      "b": 177,
+      "a": 1
+    },
+    "_GroundGradientExponent": 0.22,
+    "_GroundBottomColor": {
+      "r": 82,
+      "g": 89,
+      "b": 98,
+      "a": 1
+    },
+    "_TintColor": {
+      "r": 240,
+      "g": 244,
+      "b": 248,
+      "a": 1
+    },
+    "_Exposure": 0.77,
+    "_Rotation": 0,
+    "_FrontTex": {
+      "Texture": {
+        "fileId": "5h52bdour9d-mxdbzkq2-cttnp32d00l",
+        "filePath": "Assets\\Textures\\RedSignal_M1_Sky\\M1_Cloud_Front.jpg",
+        "_tag": {
+          "type": "GFileRefer"
+        },
+        "fileType": "texture"
+      }
+    },
+    "_BackTex": {
+      "Texture": {
+        "fileId": "etknj116fvd-mxdbzly2-pec7ypwu2te",
+        "filePath": "Assets\\Textures\\RedSignal_M1_Sky\\M1_Cloud_Back.jpg",
+        "_tag": {
+          "type": "GFileRefer"
+        },
+        "fileType": "texture"
+      }
+    },
+    "_LeftTex": {
+      "Texture": {
+        "fileId": "r67u95g77aj-mxdbzm7h-nosk453o6ln",
+        "filePath": "Assets\\Textures\\RedSignal_M1_Sky\\M1_Cloud_Left.jpg",
+        "_tag": {
+          "type": "GFileRefer"
+        },
+        "fileType": "texture"
+      }
+    },
+    "_RightTex": {
+      "Texture": {
+        "fileId": "080xibqu0wws-mxdbznrb-ldei7gec08l",
+        "filePath": "Assets\\Textures\\RedSignal_M1_Sky\\M1_Cloud_Right.jpg",
+        "_tag": {
+          "type": "GFileRefer"
+        },
+        "fileType": "texture"
+      }
+    },
+    "_UpTex": {
+      "Texture": {
+        "fileId": "ghsmr9zq24u-mxdbzpeo-0q7nvezvbsxl",
+        "filePath": "Assets\\Textures\\RedSignal_M1_Sky\\M1_Cloud_Up.jpg",
+        "_tag": {
+          "type": "GFileRefer"
+        },
+        "fileType": "texture"
+      }
+    },
+    "_DownTex": {
+      "Texture": {
+        "fileId": "jrus21dcn8o-mxdbztqe-15drjx2podh",
+        "filePath": "Assets\\Textures\\RedSignal_M1_Sky\\M1_Cloud_Down.jpg",
+        "_tag": {
+          "type": "GFileRefer"
+        },
+        "fileType": "texture"
+      }
+    }
+  }
+}
+//"{FE:{"v":"1.19.4689915","c":{"FF":5001},"s":100}
