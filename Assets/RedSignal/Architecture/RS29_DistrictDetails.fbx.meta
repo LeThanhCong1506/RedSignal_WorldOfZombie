@@ -1,0 +1,1232 @@
+{
+  "fileId": "hazticf61qn-mxc2zchj-kfm26ij7mnp",
+  "globalscale": 1,
+  "enabletangent": false,
+  "properties": {
+    "Common": ""
+  },
+  "subDynamicResources": {},
+  "version": "1.6.4",
+  "manifest": {
+    "Meshes": [
+      {
+        "Name": "CourtSeating.~@FFFUB",
+        "MeshName": "CourtSeating",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "FieldStretcher.~@FFFUB",
+        "MeshName": "FieldStretcher",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Panel_ControlB.~@FFFUB",
+        "MeshName": "Panel_ControlB",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_0_0.~@FFFUB",
+        "MeshName": "Street_0_0",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_0_1.~@FFFUB",
+        "MeshName": "Street_0_1",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_0_2.~@FFFUB",
+        "MeshName": "Street_0_2",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_0_3.~@FFFUB",
+        "MeshName": "Street_0_3",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_0_4.~@FFFUB",
+        "MeshName": "Street_0_4",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_1_1.~@FFFUB",
+        "MeshName": "Street_1_1",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_1_2.~@FFFUB",
+        "MeshName": "Street_1_2",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_1_3.~@FFFUB",
+        "MeshName": "Street_1_3",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_1_4.~@FFFUB",
+        "MeshName": "Street_1_4",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_2_0.~@FFFUB",
+        "MeshName": "Street_2_0",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_2_1.~@FFFUB",
+        "MeshName": "Street_2_1",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_2_2.~@FFFUB",
+        "MeshName": "Street_2_2",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_2_3.~@FFFUB",
+        "MeshName": "Street_2_3",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_3_0.~@FFFUB",
+        "MeshName": "Street_3_0",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_3_1.~@FFFUB",
+        "MeshName": "Street_3_1",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_3_2.~@FFFUB",
+        "MeshName": "Street_3_2",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_3_3.~@FFFUB",
+        "MeshName": "Street_3_3",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_4_0.~@FFFUB",
+        "MeshName": "Street_4_0",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_4_1.~@FFFUB",
+        "MeshName": "Street_4_1",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_4_2.~@FFFUB",
+        "MeshName": "Street_4_2",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_4_3.~@FFFUB",
+        "MeshName": "Street_4_3",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_4_4.~@FFFUB",
+        "MeshName": "Street_4_4",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_5_0.~@FFFUB",
+        "MeshName": "Street_5_0",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_5_1.~@FFFUB",
+        "MeshName": "Street_5_1",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_5_2.~@FFFUB",
+        "MeshName": "Street_5_2",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_5_3.~@FFFUB",
+        "MeshName": "Street_5_3",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Street_5_4.~@FFFUB",
+        "MeshName": "Street_5_4",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "TransitBollard.~@FFFUB",
+        "MeshName": "TransitBollard",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "TransitDisplay.~@FFFUB",
+        "MeshName": "TransitDisplay",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Unit04_Cab.~@FFFUB",
+        "MeshName": "Unit04_Cab",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Unit04_FlankL.~@FFFUB",
+        "MeshName": "Unit04_FlankL",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Unit04_FlankR.~@FFFUB",
+        "MeshName": "Unit04_FlankR",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Unit04_Interior.~@FFFUB",
+        "MeshName": "Unit04_Interior",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Unit04_LoadDoor.~@FFFUB",
+        "MeshName": "Unit04_LoadDoor",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Unit04_Rear.~@FFFUB",
+        "MeshName": "Unit04_Rear",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Unit04_Roof.~@FFFUB",
+        "MeshName": "Unit04_Roof",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Unit04_Underframe.~@FFFUB",
+        "MeshName": "Unit04_Underframe",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      }
+    ],
+    "BoneInfos": [],
+    "Anims": [],
+    "ManifestJSON": {
+      "FBXName": "RS29_DistrictDetails",
+      "ImportSucceeded": true,
+      "MaterialCount": 1,
+      "MaterialDetail": [
+        {
+          "Index": 0,
+          "MaterialName": "DefaultMaterial"
+        }
+      ],
+      "MeshCount": 40,
+      "MeshDetail": [
+        {
+          "MeshName": "Unit04_Underframe",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Unit04_Cab",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Unit04_Roof",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Unit04_FlankL",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Unit04_FlankR",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Unit04_Rear",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Unit04_LoadDoor",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Unit04_Interior",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_1_1",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_2_1",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_1_2",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_2_2",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_3_1",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_4_1",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_0_0",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_0_1",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_0_2",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_0_3",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_0_4",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_1_3",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_1_4",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_2_0",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_3_0",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_4_0",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_5_1",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_5_2",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_5_3",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_4_3",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_5_4",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_4_4",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_3_2",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_4_2",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_2_3",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_3_3",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Street_5_0",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Panel_ControlB",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "FieldStretcher",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "CourtSeating",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "TransitBollard",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "TransitDisplay",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "subColliderLOD": {
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-CourtSeating.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-FieldStretcher.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Panel_ControlB.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_0_0.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_0_1.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_0_2.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_0_3.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_0_4.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_1_1.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_1_2.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_1_3.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_1_4.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_2_0.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_2_1.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_2_2.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_2_3.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_3_0.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_3_1.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_3_2.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_3_3.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_4_0.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_4_1.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_4_2.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_4_3.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_4_4.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_5_0.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_5_1.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_5_2.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_5_3.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Street_5_4.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-TransitBollard.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-TransitDisplay.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Unit04_Cab.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Unit04_FlankL.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Unit04_FlankR.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Unit04_Interior.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Unit04_LoadDoor.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Unit04_Rear.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Unit04_Roof.~@FFFUB": 0,
+    "hazticf61qn-mxc2zchj-kfm26ij7mnp-Unit04_Underframe.~@FFFUB": 0
+  }
+}

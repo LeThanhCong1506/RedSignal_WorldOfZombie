@@ -1,0 +1,60 @@
+import "StdLibrary.fcc" as StdLibrary
+import "Animation.fcc" as AnimationLib
+import "Playable.fcc" as PlayableLib
+import "EditorGenLib.fcc" as EditorLib
+
+[platform_client]
+graph DQShutterRelayCue {
+    initialized bool
+    heard bool
+    closedHeight float
+
+    localSound entity<SoundEffect>
+
+    event OnAwake() {
+        var clip AudioID = EResSound.ShutterRelay
+        CreateSoundClient(out var sound, clip as SoundEffectType, LoopType.Once, false)
+        if sound == nil {
+            return
+        }
+        localSound = sound
+        sound<Transform>.Position = thisEntity<Transform>.Position
+        sound<SoundEffect>.Is3D = thisEntity<SoundEffect>.Is3D
+        sound<SoundEffect>.MaxDistance = thisEntity<SoundEffect>.MaxDistance
+        sound<SoundEffect>.MinDistance = thisEntity<SoundEffect>.MinDistance
+        sound<SoundEffect>.Volume = thisEntity<SoundEffect>.Volume
+        sound<SoundEffect>.Priority = thisEntity<SoundEffect>.Priority
+        sound<SoundEffect>.Speed = thisEntity<SoundEffect>.Speed
+        sound<SoundEffect>.StartTime = thisEntity<SoundEffect>.StartTime
+    }
+
+    event OnDestroy() {
+        if localSound != nil {
+            Destroy(localSound)
+        }
+    }
+
+    event OnUpdate() {
+        if localSound == nil {
+            return
+        }
+        if heard {
+            return
+        }
+        var leaf entity = EResSceneRescueDistrict.ShutterLeaf
+        if leaf == nil {
+            return
+        }
+        var height = leaf<Transform>.Position.Y
+        if !initialized {
+            closedHeight = height
+            initialized = true
+            return
+        }
+        if height > closedHeight + 0.04 {
+            Play(localSound<Playable>, true)
+            heard = true
+        }
+    }
+}
+

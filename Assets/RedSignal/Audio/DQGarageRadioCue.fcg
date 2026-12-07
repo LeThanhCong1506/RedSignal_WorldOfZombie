@@ -1,0 +1,54 @@
+import "StdLibrary.fcc" as StdLibrary
+import "Math.fcc" as Math
+import "Animation.fcc" as AnimationLib
+import "Playable.fcc" as PlayableLib
+import "EditorGenLib.fcc" as EditorLib
+
+[platform_client]
+graph DQGarageRadioCue {
+    heard bool
+
+    localSound entity<SoundEffect>
+
+    event OnAwake() {
+        var clip AudioID = EResSound.GarageRadio
+        CreateSoundClient(out var sound, clip as SoundEffectType, LoopType.Once, false)
+        if sound == nil {
+            return
+        }
+        localSound = sound
+        sound<Transform>.Position = thisEntity<Transform>.Position
+        sound<SoundEffect>.Is3D = thisEntity<SoundEffect>.Is3D
+        sound<SoundEffect>.MaxDistance = thisEntity<SoundEffect>.MaxDistance
+        sound<SoundEffect>.MinDistance = thisEntity<SoundEffect>.MinDistance
+        sound<SoundEffect>.Volume = thisEntity<SoundEffect>.Volume
+        sound<SoundEffect>.Priority = thisEntity<SoundEffect>.Priority
+        sound<SoundEffect>.Speed = thisEntity<SoundEffect>.Speed
+        sound<SoundEffect>.StartTime = thisEntity<SoundEffect>.StartTime
+    }
+
+    event OnDestroy() {
+        if localSound != nil {
+            Destroy(localSound)
+        }
+    }
+
+    event OnUpdate() {
+        if localSound == nil {
+            return
+        }
+        var listener = GetLocalPlayer()
+        if listener == nil {
+            return
+        }
+        var distance = Distance(listener<Player>.Position, thisEntity<Transform>.Position)
+        if !heard && distance < 8.0 {
+            Play(localSound<Playable>, true)
+            heard = true
+        }
+        if distance > 11.0 {
+            heard = false
+        }
+    }
+}
+

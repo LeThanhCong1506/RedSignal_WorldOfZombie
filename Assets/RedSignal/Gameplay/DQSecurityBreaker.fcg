@@ -1,0 +1,75 @@
+import "StdLibrary.fcc" as StdLibrary
+import "Physics.fcc" as Physics
+import "EditorGenLib.fcc" as EditorLib
+
+[platform_server]
+graph DQSecurityBreaker {
+    engaged bool
+    idleFrames int
+
+    async func RaiseShutter(leaf entity, closedAt Vector3) {
+        var closedScale = leaf<Transform>.Scale
+        for step = 1, 45, 1 {
+            wait WaitForMillisecond(80)
+            var progress = (step as float) / 45.0
+            var height = closedScale.Y * (1.0 - 0.96 * progress)
+            leaf<Transform>.Scale = Vector3{closedScale.X, height, closedScale.Z}
+            leaf<Transform>.Position = Vector3{closedAt.X, closedAt.Y + (closedScale.Y - height) * 0.5 + 0.23 * progress, closedAt.Z}
+        }
+        leaf<Transform>.Scale = Vector3{closedScale.X, closedScale.Y * 0.04, closedScale.Z}
+        leaf<Transform>.Position = Vector3{closedAt.X, closedAt.Y + closedScale.Y * 0.48 + 0.23, closedAt.Z}
+    }
+
+    func Engage() {
+        if engaged {
+            return
+        }
+        var leaf entity = EResSceneRescueDistrict.ShutterLeaf
+        if leaf == nil {
+            return
+        }
+        engaged = true
+        var lever entity = EResSceneRescueDistrict.BreakerLever
+        if lever != nil {
+            var old = lever<Transform>.Rotation
+            lever<Transform>.Rotation = Vector3{old.X + 42.0, old.Y, old.Z}
+        }
+        start RaiseShutter(leaf, leaf<Transform>.Position)
+    }
+
+    event OnTriggerEnter(target entity<Entity>) {
+        if engaged {
+            return
+        }
+        for index, player in GetAllPlayers() {
+            if target == player {
+                Engage()
+                return
+            }
+        }
+    }
+
+    event OnUpdate() {
+        if engaged {
+            return
+        }
+        idleFrames += 1
+        if idleFrames < 4 {
+            return
+        }
+        idleFrames = 0
+        var centre = thisEntity<Transform>.Position
+        for index, player in GetAllPlayers() {
+            var p = player<Player>.Position
+            var dx = p.X - centre.X
+            var dy = p.Y - centre.Y
+            var dz = p.Z - centre.Z
+            if dx >= -0.875 && dx <= 0.875 && dz >= -0.575 && dz <= 0.575 && dy >= -1.25 && dy <= 1.1 {
+                Engage()
+                return
+            }
+        }
+    }
+}
+
+
