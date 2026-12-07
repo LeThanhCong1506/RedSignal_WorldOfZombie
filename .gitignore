@@ -3,3 +3,12 @@ Cache/
 Libraries/
 Temp/
 *.lock
+
+# Machine-local editor sessions and generated tool paths
+/.codex/
+/.cursor/mcp.json
+/.aismith/
+/fcconfig.json
+.env
+.env.*
+!.env.example

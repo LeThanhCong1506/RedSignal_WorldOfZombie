@@ -1,0 +1,21 @@
+# Preserve the bytes of Studio-managed files across platforms.
+*.fbx binary
+*.fab binary
+*.png binary
+*.jpg binary
+*.mp3 binary
+*.mp4 binary
+*.zip binary
+*.gz binary
+*.scene -text
+*.meta -text
+*.asset -text
+*.mat -text
+*.gproj -text
+*.gpd -text
+*.ac -text
+*.bp -text
+*.wfl -text
+*.xbttemp -text
+*.cproj -text
+*.gdvar -text
