@@ -7032,10 +7032,157 @@
               },
               "ecaScripts": [],
               "ecaProps": {
-                "MeshRender": {}
+                "MeshRender": {},
+                "CustomLevelObject": {},
+                "LevelObject": {},
+                "Transform": {},
+                "Entity": {},
+                "Visibility": {},
+                "ColliderShape": {},
+                "Collider": {}
               },
               "propsData": {},
               "entityVersion": 3
+            },
+            {
+              "_entityName": "Sidewalk slabs (2)",
+              "_tag": {
+                "type": "UGCSceneEntity",
+                "resourceId": ""
+              },
+              "_entityId": "N5iZlv9R",
+              "children": [],
+              "prefabVariant": null,
+              "activeValue": {
+                "selfValue": true,
+                "valueTag": "activeValue"
+              },
+              "unlockedValue": {
+                "selfValue": true,
+                "valueTag": "unlockedValue"
+              },
+              "position": {
+                "x": -8,
+                "y": 0.08,
+                "z": -28.81
+              },
+              "scale": {
+                "x": 4,
+                "y": 0.22,
+                "z": 30.38
+              },
+              "rotation": {
+                "x": 0,
+                "y": 180,
+                "z": 0
+              },
+              "BTPath": [
+                null
+              ],
+              "visible": true,
+              "VisibilityLayer": 0,
+              "modelOptimization": 0,
+              "streamingLayer": "",
+              "attributes": [
+                2,
+                4
+              ],
+              "isTrigger": false,
+              "collidable": true,
+              "physicalLayer": 0,
+              "aoiSetting": 0,
+              "initialTypes": {},
+              "componentList": [
+                "MeshRender",
+                "ColliderShape",
+                "Collider"
+              ],
+              "entityTagData": {
+                "tagPointers": []
+              },
+              "mesh": {
+                "fileId": "73ne9mlyzjj-mxc2ym8z-7ggp0h46uhh-Joint130.~@FFFUB",
+                "filePath": "fab://Assets\\RedSignal\\Architecture\\RS_StreetJointPass.fbx\\Joint130.mesh",
+                "_tag": {
+                  "type": "GFileRefer"
+                },
+                "fileType": "mesh"
+              },
+              "materials": [
+                {
+                  "fileId": "mg4ohhmi89d-mxbzfv0h-avi95vapclg",
+                  "filePath": "Assets\\RedSignal\\Architecture\\Materials\\RS_Paving_3x20.mat",
+                  "_tag": {
+                    "type": "GFileRefer"
+                  },
+                  "fileType": "material"
+                }
+              ],
+              "colliders": [
+                {
+                  "colliderType": "MeshCollider",
+                  "enable": true,
+                  "meshUUID": {
+                    "fileId": "73ne9mlyzjj-mxc2ym8z-7ggp0h46uhh-Joint130.~@FFFUB",
+                    "filePath": "fab://Assets\\RedSignal\\Architecture\\RS_StreetJointPass.fbx\\Joint130.mesh",
+                    "_tag": {
+                      "type": "GFileRefer"
+                    },
+                    "fileType": "mesh"
+                  },
+                  "position": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "rotation": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0
+                  },
+                  "isConvexIfMesh": false,
+                  "size": {
+                    "x": 1,
+                    "y": 1,
+                    "z": 1
+                  }
+                }
+              ],
+              "IsNPC": false,
+              "isCreateAsEmpty": false,
+              "Rigidbody": {
+                "Type": 1,
+                "Mass": 1,
+                "CenterOfMass": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                },
+                "UseGravity": true,
+                "Drag": 0.05,
+                "AngularDrag": 0.05,
+                "FreezePosX": false,
+                "FreezeRotX": false,
+                "FreezePosY": false,
+                "FreezeRotY": false,
+                "FreezePosZ": false,
+                "FreezeRotZ": false
+              },
+              "ecaScripts": [],
+              "ecaProps": {
+                "MeshRender": {},
+                "CustomLevelObject": {},
+                "LevelObject": {},
+                "Transform": {},
+                "Entity": {},
+                "Visibility": {},
+                "ColliderShape": {},
+                "Collider": {}
+              },
+              "propsData": {},
+              "entityVersion": 3,
+              "editorLockValue": false,
+              "editorVisibleValue": true
             },
             {
               "_entityName": "Curb to avenue",
@@ -68128,7 +68275,7 @@
               "position": {
                 "x": 14,
                 "z": 84,
-                "y": 36
+                "y": 34
               },
               "scale": {
                 "x": 3,
@@ -68226,7 +68373,14 @@
               },
               "ecaScripts": [],
               "ecaProps": {
-                "MeshRender": {}
+                "MeshRender": {},
+                "CustomLevelObject": {},
+                "LevelObject": {},
+                "Transform": {},
+                "Entity": {},
+                "Visibility": {},
+                "ColliderShape": {},
+                "Collider": {}
               },
               "propsData": {},
               "entityVersion": 3
@@ -68253,12 +68407,12 @@
               "position": {
                 "x": 14,
                 "z": 84,
-                "y": 38.25
+                "y": 35.954097747802734
               },
               "scale": {
                 "x": 7,
                 "z": 7,
-                "y": 0.38
+                "y": 0.3799999952316284
               },
               "rotation": {
                 "x": 0,
@@ -68351,7 +68505,14 @@
               },
               "ecaScripts": [],
               "ecaProps": {
-                "MeshRender": {}
+                "MeshRender": {},
+                "CustomLevelObject": {},
+                "LevelObject": {},
+                "Transform": {},
+                "Entity": {},
+                "Visibility": {},
+                "ColliderShape": {},
+                "Collider": {}
               },
               "propsData": {},
               "entityVersion": 3
@@ -68378,11 +68539,11 @@
               "position": {
                 "x": 14,
                 "z": 84,
-                "y": 41.2
+                "y": 38.90409851074219
               },
               "scale": {
-                "x": 0.24,
-                "z": 0.24,
+                "x": 0.23999999463558197,
+                "z": 0.23999999463558197,
                 "y": 6
               },
               "rotation": {
@@ -68476,7 +68637,14 @@
               },
               "ecaScripts": [],
               "ecaProps": {
-                "MeshRender": {}
+                "MeshRender": {},
+                "CustomLevelObject": {},
+                "LevelObject": {},
+                "Transform": {},
+                "Entity": {},
+                "Visibility": {},
+                "ColliderShape": {},
+                "Collider": {}
               },
               "propsData": {},
               "entityVersion": 3
@@ -70452,7 +70620,14 @@
               },
               "ecaScripts": [],
               "ecaProps": {
-                "MeshRender": {}
+                "MeshRender": {},
+                "CustomLevelObject": {},
+                "LevelObject": {},
+                "Transform": {},
+                "Entity": {},
+                "Visibility": {},
+                "ColliderShape": {},
+                "Collider": {}
               },
               "propsData": {},
               "entityVersion": 3
@@ -83633,7 +83808,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -83715,7 +83893,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -84016,7 +84196,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -84098,7 +84281,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -84399,7 +84584,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -84481,7 +84669,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -84782,7 +84972,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -84864,7 +85057,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -85165,7 +85360,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -85247,7 +85445,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -85548,7 +85748,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -85630,7 +85833,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -85931,7 +86136,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -86013,7 +86221,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -86314,7 +86524,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -86396,7 +86609,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -86697,7 +86912,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -86779,7 +86997,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -87165,7 +87385,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -87247,7 +87470,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -87548,7 +87773,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -87630,7 +87858,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -87931,7 +88161,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -88013,7 +88246,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -88314,7 +88549,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -88396,7 +88634,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -88697,7 +88937,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -88779,7 +89022,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -89080,7 +89325,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -89162,7 +89410,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -89463,7 +89713,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -89545,7 +89798,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -89846,7 +90101,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -89928,7 +90186,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -90229,7 +90489,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -90311,7 +90574,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -135197,7 +135462,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -135279,7 +135547,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -135372,7 +135642,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -135454,7 +135727,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -135547,7 +135822,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -135629,7 +135907,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -135722,7 +136002,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -135804,7 +136087,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -135897,7 +136182,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -135979,7 +136267,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -136072,7 +136362,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -136154,7 +136447,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -136247,7 +136542,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -136329,7 +136627,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -136422,7 +136722,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -136504,7 +136807,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -136597,7 +136902,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -136679,7 +136987,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -136772,7 +137082,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -136854,7 +137167,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -136947,7 +137262,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -137029,7 +137347,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -137122,7 +137442,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -137204,7 +137527,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -137297,7 +137622,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -137379,7 +137707,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -137472,7 +137802,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -137554,7 +137887,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -137647,7 +137982,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -137729,7 +138067,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -137822,7 +138162,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -137904,7 +138247,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -137997,7 +138342,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -138079,7 +138427,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -138172,7 +138522,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -138254,7 +138607,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -138347,7 +138702,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -138429,7 +138787,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -138522,7 +138882,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -138604,7 +138967,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -158035,7 +158400,14 @@
               },
               "ecaScripts": [],
               "ecaProps": {
-                "MeshRender": {}
+                "MeshRender": {},
+                "CustomLevelObject": {},
+                "LevelObject": {},
+                "Transform": {},
+                "Entity": {},
+                "Visibility": {},
+                "ColliderShape": {},
+                "Collider": {}
               },
               "propsData": {},
               "entityVersion": 3
@@ -158918,7 +159290,14 @@
               },
               "ecaScripts": [],
               "ecaProps": {
-                "MeshRender": {}
+                "MeshRender": {},
+                "CustomLevelObject": {},
+                "LevelObject": {},
+                "Transform": {},
+                "Entity": {},
+                "Visibility": {},
+                "ColliderShape": {},
+                "Collider": {}
               },
               "propsData": {},
               "entityVersion": 3
@@ -159324,7 +159703,14 @@
               },
               "ecaScripts": [],
               "ecaProps": {
-                "MeshRender": {}
+                "MeshRender": {},
+                "CustomLevelObject": {},
+                "LevelObject": {},
+                "Transform": {},
+                "Entity": {},
+                "Visibility": {},
+                "ColliderShape": {},
+                "Collider": {}
               },
               "propsData": {},
               "entityVersion": 3
@@ -162859,7 +163245,14 @@
               },
               "ecaScripts": [],
               "ecaProps": {
-                "MeshRender": {}
+                "MeshRender": {},
+                "CustomLevelObject": {},
+                "LevelObject": {},
+                "Transform": {},
+                "Entity": {},
+                "Visibility": {},
+                "ColliderShape": {},
+                "Collider": {}
               },
               "propsData": {},
               "entityVersion": 3
@@ -162984,7 +163377,14 @@
               },
               "ecaScripts": [],
               "ecaProps": {
-                "MeshRender": {}
+                "MeshRender": {},
+                "CustomLevelObject": {},
+                "LevelObject": {},
+                "Transform": {},
+                "Entity": {},
+                "Visibility": {},
+                "ColliderShape": {},
+                "Collider": {}
               },
               "propsData": {},
               "entityVersion": 3
@@ -217163,7 +217563,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -217245,7 +217648,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -217413,7 +217818,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -217495,7 +217903,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -217588,7 +217998,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -217670,7 +218083,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -217763,7 +218178,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -217845,7 +218263,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -217938,7 +218358,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -218020,7 +218443,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -218188,7 +218613,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -218270,7 +218698,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -218438,7 +218868,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -218520,7 +218953,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -218613,7 +219048,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -218695,7 +219133,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -218788,7 +219228,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -218870,7 +219313,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -219038,7 +219483,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -219120,7 +219568,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -219213,7 +219663,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -219295,7 +219748,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -219388,7 +219843,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -219470,7 +219928,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -219563,7 +220023,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -219645,7 +220108,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -219813,7 +220278,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -219895,7 +220363,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -219988,7 +220458,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -220070,7 +220543,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -220163,7 +220638,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -220245,7 +220723,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -220338,7 +220818,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -220420,7 +220903,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -220588,7 +221073,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -220670,7 +221158,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -220838,7 +221328,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -220920,7 +221413,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -221013,7 +221508,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -221095,7 +221593,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -221188,7 +221688,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -221270,7 +221773,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -221523,7 +222028,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -221605,7 +222113,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -221698,7 +222208,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -221780,7 +222293,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -221873,7 +222388,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -221955,7 +222473,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -222048,7 +222568,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -222130,7 +222653,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -222298,7 +222823,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -222380,7 +222908,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -222473,7 +223003,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -222555,7 +223088,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -222648,7 +223183,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -222730,7 +223268,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -222823,7 +223363,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -222905,7 +223448,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -223073,7 +223618,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -223155,7 +223703,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -223323,7 +223873,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -223405,7 +223958,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -223498,7 +224053,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -223580,7 +224138,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -223673,7 +224233,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -223755,7 +224318,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -223923,7 +224488,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -224005,7 +224573,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -224098,7 +224668,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -224180,7 +224753,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -224273,7 +224848,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -224355,7 +224933,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -224448,7 +225028,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -224530,7 +225113,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -224698,7 +225283,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -224780,7 +225368,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -224873,7 +225463,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -224955,7 +225548,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -225048,7 +225643,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -225130,7 +225728,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -229311,7 +229911,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -229393,7 +229996,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -229486,7 +230091,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -229568,7 +230176,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -229661,7 +230271,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -229743,7 +230356,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -229836,7 +230451,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -229918,7 +230536,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -230011,7 +230631,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -230093,7 +230716,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -230186,7 +230811,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -230268,7 +230896,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -230361,7 +230991,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -230443,7 +231076,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -230536,7 +231171,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -230618,7 +231256,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -230711,7 +231351,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -230793,7 +231436,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -230886,7 +231531,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -230968,7 +231616,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -231061,7 +231711,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -231143,7 +231796,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -231236,7 +231891,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -231318,7 +231976,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -231411,7 +232071,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -231493,7 +232156,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -231586,7 +232251,10 @@
                     "selfValue": true,
                     "valueTag": "activeValue"
                   },
-                  "unlockedValue": null,
+                  "unlockedValue": {
+                    "selfValue": true,
+                    "valueTag": "unlockedValue"
+                  },
                   "editorLockValue": false,
                   "editorVisibleValue": true,
                   "position": {
@@ -231668,7 +232336,9 @@
                     "FreezeRotZ": false
                   },
                   "ecaScripts": [],
-                  "ecaProps": {},
+                  "ecaProps": {
+                    "MeshRender": {}
+                  },
                   "propsData": {},
                   "entityVersion": 3
                 }
@@ -271905,7 +272575,12 @@
       "ecaProps": {
         "MeshRender": {},
         "ColliderShape": {},
-        "Collider": {}
+        "Collider": {},
+        "CustomLevelObject": {},
+        "LevelObject": {},
+        "Transform": {},
+        "Entity": {},
+        "Visibility": {}
       },
       "propsData": {},
       "entityVersion": 3
@@ -289525,7 +290200,10 @@
             "selfValue": true,
             "valueTag": "activeValue"
           },
-          "unlockedValue": null,
+          "unlockedValue": {
+            "selfValue": true,
+            "valueTag": "unlockedValue"
+          },
           "editorLockValue": false,
           "editorVisibleValue": true,
           "position": {
@@ -289607,7 +290285,9 @@
             "FreezeRotZ": false
           },
           "ecaScripts": [],
-          "ecaProps": {},
+          "ecaProps": {
+            "MeshRender": {}
+          },
           "propsData": {},
           "entityVersion": 3
         }
@@ -289700,7 +290380,10 @@
             "selfValue": true,
             "valueTag": "activeValue"
           },
-          "unlockedValue": null,
+          "unlockedValue": {
+            "selfValue": true,
+            "valueTag": "unlockedValue"
+          },
           "editorLockValue": false,
           "editorVisibleValue": true,
           "position": {
@@ -289782,7 +290465,9 @@
             "FreezeRotZ": false
           },
           "ecaScripts": [],
-          "ecaProps": {},
+          "ecaProps": {
+            "MeshRender": {}
+          },
           "propsData": {},
           "entityVersion": 3
         }
@@ -289875,7 +290560,10 @@
             "selfValue": true,
             "valueTag": "activeValue"
           },
-          "unlockedValue": null,
+          "unlockedValue": {
+            "selfValue": true,
+            "valueTag": "unlockedValue"
+          },
           "editorLockValue": false,
           "editorVisibleValue": true,
           "position": {
@@ -289957,7 +290645,9 @@
             "FreezeRotZ": false
           },
           "ecaScripts": [],
-          "ecaProps": {},
+          "ecaProps": {
+            "MeshRender": {}
+          },
           "propsData": {},
           "entityVersion": 3
         }
@@ -290050,7 +290740,10 @@
             "selfValue": true,
             "valueTag": "activeValue"
           },
-          "unlockedValue": null,
+          "unlockedValue": {
+            "selfValue": true,
+            "valueTag": "unlockedValue"
+          },
           "editorLockValue": false,
           "editorVisibleValue": true,
           "position": {
@@ -290132,7 +290825,9 @@
             "FreezeRotZ": false
           },
           "ecaScripts": [],
-          "ecaProps": {},
+          "ecaProps": {
+            "MeshRender": {}
+          },
           "propsData": {},
           "entityVersion": 3
         }
@@ -290225,7 +290920,10 @@
             "selfValue": true,
             "valueTag": "activeValue"
           },
-          "unlockedValue": null,
+          "unlockedValue": {
+            "selfValue": true,
+            "valueTag": "unlockedValue"
+          },
           "editorLockValue": false,
           "editorVisibleValue": true,
           "position": {
@@ -290307,7 +291005,9 @@
             "FreezeRotZ": false
           },
           "ecaScripts": [],
-          "ecaProps": {},
+          "ecaProps": {
+            "MeshRender": {}
+          },
           "propsData": {},
           "entityVersion": 3
         }
@@ -290400,7 +291100,10 @@
             "selfValue": true,
             "valueTag": "activeValue"
           },
-          "unlockedValue": null,
+          "unlockedValue": {
+            "selfValue": true,
+            "valueTag": "unlockedValue"
+          },
           "editorLockValue": false,
           "editorVisibleValue": true,
           "position": {
@@ -290482,7 +291185,9 @@
             "FreezeRotZ": false
           },
           "ecaScripts": [],
-          "ecaProps": {},
+          "ecaProps": {
+            "MeshRender": {}
+          },
           "propsData": {},
           "entityVersion": 3
         }
@@ -290575,7 +291280,10 @@
             "selfValue": true,
             "valueTag": "activeValue"
           },
-          "unlockedValue": null,
+          "unlockedValue": {
+            "selfValue": true,
+            "valueTag": "unlockedValue"
+          },
           "editorLockValue": false,
           "editorVisibleValue": true,
           "position": {
@@ -290657,7 +291365,9 @@
             "FreezeRotZ": false
           },
           "ecaScripts": [],
-          "ecaProps": {},
+          "ecaProps": {
+            "MeshRender": {}
+          },
           "propsData": {},
           "entityVersion": 3
         }
@@ -290750,7 +291460,10 @@
             "selfValue": true,
             "valueTag": "activeValue"
           },
-          "unlockedValue": null,
+          "unlockedValue": {
+            "selfValue": true,
+            "valueTag": "unlockedValue"
+          },
           "editorLockValue": false,
           "editorVisibleValue": true,
           "position": {
@@ -290832,7 +291545,9 @@
             "FreezeRotZ": false
           },
           "ecaScripts": [],
-          "ecaProps": {},
+          "ecaProps": {
+            "MeshRender": {}
+          },
           "propsData": {},
           "entityVersion": 3
         }
