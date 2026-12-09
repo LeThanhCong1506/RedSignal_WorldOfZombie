@@ -1,0 +1,722 @@
+{
+  "fileId": "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg",
+  "globalscale": 1,
+  "enabletangent": false,
+  "properties": {
+    "Common": ""
+  },
+  "subDynamicResources": {},
+  "version": "1.6.4",
+  "manifest": {
+    "Meshes": [
+      {
+        "Name": "A_Dispatch.~@FFFUB",
+        "MeshName": "A_Dispatch",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "B_Reception.~@FFFUB",
+        "MeshName": "B_Reception",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "C_Facade.~@FFFUB",
+        "MeshName": "C_Facade",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "C_Lobby.~@FFFUB",
+        "MeshName": "C_Lobby",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "C_Observatory.~@FFFUB",
+        "MeshName": "C_Observatory",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "East_Platforms.~@FFFUB",
+        "MeshName": "East_Platforms",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "East_Station.~@FFFUB",
+        "MeshName": "East_Station",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "East_Waiting.~@FFFUB",
+        "MeshName": "East_Waiting",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Move01.~@FFFUB",
+        "MeshName": "Move01",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Move02.~@FFFUB",
+        "MeshName": "Move02",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "M_Retail.~@FFFUB",
+        "MeshName": "M_Retail",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RD_BusM01.~@FFFUB",
+        "MeshName": "RD_BusM01",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RD_BusM12.~@FFFUB",
+        "MeshName": "RD_BusM12",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RD_EastLamp.~@FFFUB",
+        "MeshName": "RD_EastLamp",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RD_M01.~@FFFUB",
+        "MeshName": "RD_M01",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RD_M06.~@FFFUB",
+        "MeshName": "RD_M06",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RD_V11.~@FFFUB",
+        "MeshName": "RD_V11",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RD_V12.~@FFFUB",
+        "MeshName": "RD_V12",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RD_V26.~@FFFUB",
+        "MeshName": "RD_V26",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RD_WalkEN.~@FFFUB",
+        "MeshName": "RD_WalkEN",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RD_WalkES.~@FFFUB",
+        "MeshName": "RD_WalkES",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RD_WalkWN.~@FFFUB",
+        "MeshName": "RD_WalkWN",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "RD_WalkWS.~@FFFUB",
+        "MeshName": "RD_WalkWS",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      }
+    ],
+    "BoneInfos": [],
+    "Anims": [],
+    "ManifestJSON": {
+      "FBXName": "RS35District",
+      "ImportSucceeded": true,
+      "MaterialCount": 1,
+      "MaterialDetail": [
+        {
+          "Index": 0,
+          "MaterialName": "DefaultMaterial"
+        }
+      ],
+      "MeshCount": 23,
+      "MeshDetail": [
+        {
+          "MeshName": "C_Lobby",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "C_Facade",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "C_Observatory",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "East_Station",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "East_Platforms",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "East_Waiting",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Move01",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Move02",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RD_M01",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RD_BusM01",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RD_BusM12",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RD_M06",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RD_V26",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RD_EastLamp",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RD_WalkWS",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RD_WalkWN",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RD_WalkES",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RD_WalkEN",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RD_V12",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "RD_V11",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "A_Dispatch",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "M_Retail",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "B_Reception",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "subColliderLOD": {
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-A_Dispatch.~@FFFUB": 0,
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-B_Reception.~@FFFUB": 0,
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-C_Facade.~@FFFUB": 0,
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-C_Lobby.~@FFFUB": 0,
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-C_Observatory.~@FFFUB": 0,
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-East_Platforms.~@FFFUB": 0,
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-East_Station.~@FFFUB": 0,
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-East_Waiting.~@FFFUB": 0,
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-Move01.~@FFFUB": 0,
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-Move02.~@FFFUB": 0,
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-M_Retail.~@FFFUB": 0,
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-RD_BusM01.~@FFFUB": 0,
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-RD_BusM12.~@FFFUB": 0,
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-RD_EastLamp.~@FFFUB": 0,
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-RD_M01.~@FFFUB": 0,
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-RD_M06.~@FFFUB": 0,
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-RD_V11.~@FFFUB": 0,
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-RD_V12.~@FFFUB": 0,
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-RD_V26.~@FFFUB": 0,
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-RD_WalkEN.~@FFFUB": 0,
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-RD_WalkES.~@FFFUB": 0,
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-RD_WalkWN.~@FFFUB": 0,
+    "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-RD_WalkWS.~@FFFUB": 0
+  }
+}
