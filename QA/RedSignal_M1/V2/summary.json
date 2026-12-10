@@ -1,0 +1,68 @@
+{
+  "scene_id": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+  "scene_commit": "f93628f",
+  "baseline": {
+    "objects": 2663,
+    "mesh_or_preset_active_visible": 2306,
+    "collider_shapes": 1120,
+    "attached_scripts": 6,
+    "spawns_locked": 3
+  },
+  "handoff": {
+    "objects": 2005,
+    "mesh_or_preset_active_visible": 1774,
+    "collider_shapes": 1221,
+    "attached_scripts": 6,
+    "spawns_locked": 3
+  },
+  "new_groups": {
+    "RS35Static": {
+      "groups": 69,
+      "colliders": 270,
+      "triangles_exported": 7008
+    },
+    "RS35District": {
+      "groups": 23,
+      "colliders": 119,
+      "triangles_exported": 27820
+    },
+    "RS36Finish": {
+      "groups": 7,
+      "colliders": 0,
+      "triangles_exported": 2256
+    },
+    "RS37Returns": {
+      "groups": 3,
+      "colliders": 0,
+      "triangles_exported": 5492
+    }
+  },
+  "captures": 355,
+  "unchanged_script_ids": [
+    "bBDwCtId",
+    "XyYVQJj5",
+    "gMHw3dmx",
+    "qapq6GNI",
+    "cW7Q78wN",
+    "K9DNCcCH"
+  ],
+  "extra_bounds": 64,
+  "reopened_content_identical": true,
+  "camera_restored": true,
+  "v11_repairs": 2,
+  "release_build": {
+    "success": true,
+    "outputPath": "D:\\Hoc_Tap\\Game Design\\FreeFire_Mode\\RedSignal_WorldOfZombie\\Temp\\Build\\FEUserLevelData.bytes"
+  },
+  "error_logs": {
+    "build": [],
+    "client": [],
+    "editor": [],
+    "resource": [],
+    "server": []
+  },
+  "cost_before_user_screenshot": 51045,
+  "cost_after": null,
+  "fps": null,
+  "client_playtested": false
+}

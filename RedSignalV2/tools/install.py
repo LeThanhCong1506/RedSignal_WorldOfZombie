@@ -1,0 +1,54 @@
+from studio_v2 import read,write,D,vec
+from collections import Counter
+import time, re
+def execute(s,cmd,args):
+ if cmd=='patch-v11':
+  from v11_repair import run
+  return run(s)
+ if cmd=='curb-review':
+  from curb_review import check
+  return check(s)
+ if cmd=='returns':
+  from closing import check
+  return check(s)
+ if cmd=='faces':
+  from face_check import faces
+  return faces(s)
+ if cmd=='survey':
+  from survey import survey
+  return survey(s)
+ if cmd=='final-views':
+  from final_views import capture
+  return capture(s)
+ if cmd=='reduce':
+  from reduce import reduce
+  return reduce(s)
+ if cmd=='reopen':
+  state=s.call('asset-get',assetId='current-scene',withEntities='false')
+  assert state['id']==s.id
+  print(s.call('asset-open',assetId=s.id),flush=True)
+  time.sleep(2)
+  s.scan(args[0])
+  return
+ if cmd in ['verify','review','restore']:
+  from verify_scene import go
+  return go(s,cmd,args)
+ if cmd=='probe':
+  base=read('baseline');mats=Counter(e['materials'][0] for e in base if 'Box001' in e.get('mesh','') and e.get('materials'))
+  out={}
+  for i,n in mats.most_common(18):
+   if not i:continue
+   r=s.call('asset-get',assetId=i,withEntities='false')
+   print(i[:7],r['name'],str(r.get('paramValue'))[:120],flush=True)
+   out[i]=r;write('palette',out)
+  print(s.call('scene-ground-info'))
+  return
+ if cmd=='build':
+  s.resource('game-tools')
+  res=s.call('game-build',buildConfig='release');write(args[0]+'_build',res);print(str(res)[:800],flush=True)
+  for cat in ['client','server','build','resource','editor']:
+   q=s.call('game-console-get-logs',category=cat,type='error',limit=20)
+   write(args[0]+'_log_'+cat,q);print(cat,str(q)[:350])
+  return
+ from publish import publish
+ publish(s,cmd,args)

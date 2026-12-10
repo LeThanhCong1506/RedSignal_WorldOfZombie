@@ -1,0 +1,294 @@
+{
+  "scene": "hffztsqqso7-lw7lmhnn-2mwx0ree7c5",
+  "notes": [
+    "Chỉ đối chiếu hồ sơ QA đã lưu. Chưa xác nhận scene hiện tại, màu vạch, va chạm hoặc lối đi bằng nhân vật.",
+    "Đo từ tim đến mép phần mặt đường liền nhau trên từng mesh nguồn. Bản kê chỉ chứa một phần các mesh. Thiếu mesh không đồng nghĩa thiếu mặt đường.",
+    "Tại đầu vạch thiếu mesh, tọa độ ước tính từ bề rộng ban đầu. Đối chiếu chênh mép từ 0,25 m trước khi kẻ lại vạch hoặc đặt dốc.",
+    "So tâm đồ vật với cửa mở theo CSV, sâu 2,4 m thay cho 1,16 m. Kiểm tra thực địa trước khi dời vì chưa tính kích thước và hướng đi ngang.",
+    "Rà hai phía các đỉnh đa giác trong từng đoạn, cách đỉnh 1 cm. Chỉ đếm khi cả hai mặt cắt bao trọn bề rộng ban đầu. Kiểm tra mép đổi từ 1 m trở lên. Có thể là nhánh rẽ, dốc hoặc chỗ đỗ có chủ đích."
+  ],
+  "summary": {
+    "routes": 85,
+    "routes_with_profiles": 62,
+    "segments": 234,
+    "segments_with_source_mesh": 180,
+    "crossings": 70,
+    "ends_measured": 120,
+    "prop_centers": 265,
+    "edge_differences": 12,
+    "ends_to_review": 1,
+    "sudden_changes": 11
+  },
+  "review_ends": [
+    {
+      "end": 101,
+      "route": "V23",
+      "station_m": 137.65,
+      "side": -1,
+      "x": 137.65,
+      "z": -81.5,
+      "mesh": "uMM1leQh",
+      "catalog_m": 7.0,
+      "measured_m": 7.0,
+      "edge_delta_m": 0.0,
+      "nearby": [
+        {
+          "id": "IQAfSdLJ/V23_0",
+          "name": "Đèn phố V23_0",
+          "x": 137.0,
+          "z": -83.45,
+          "depth_m": 1.95,
+          "offset_m": -0.65
+        }
+      ]
+    }
+  ],
+  "review_width": [
+    {
+      "end": 3,
+      "route": "V26",
+      "station_m": -175.15,
+      "side": -1,
+      "x": -175.15,
+      "z": 7.5,
+      "mesh": "tf9Z6iYa",
+      "catalog_m": 10.0,
+      "measured_m": 13.0,
+      "edge_delta_m": 1.5,
+      "nearby": []
+    },
+    {
+      "end": 4,
+      "route": "V26",
+      "station_m": -175.15,
+      "side": 1,
+      "x": -175.15,
+      "z": 20.5,
+      "mesh": "tf9Z6iYa",
+      "catalog_m": 10.0,
+      "measured_m": 13.0,
+      "edge_delta_m": 1.5,
+      "nearby": []
+    },
+    {
+      "end": 23,
+      "route": "V26",
+      "station_m": -148.35,
+      "side": -1,
+      "x": -148.35,
+      "z": 7.5,
+      "mesh": "tf9Z6iYa",
+      "catalog_m": 10.0,
+      "measured_m": 13.0,
+      "edge_delta_m": 1.5,
+      "nearby": []
+    },
+    {
+      "end": 24,
+      "route": "V26",
+      "station_m": -148.35,
+      "side": 1,
+      "x": -148.35,
+      "z": 20.5,
+      "mesh": "tf9Z6iYa",
+      "catalog_m": 10.0,
+      "measured_m": 13.0,
+      "edge_delta_m": 1.5,
+      "nearby": []
+    },
+    {
+      "end": 65,
+      "route": "V11",
+      "station_m": -141.35,
+      "side": -1,
+      "x": 37.0,
+      "z": -141.35,
+      "mesh": "VWyYDkzX",
+      "catalog_m": 9.0,
+      "measured_m": 12.0,
+      "edge_delta_m": 1.5,
+      "nearby": []
+    },
+    {
+      "end": 66,
+      "route": "V11",
+      "station_m": -141.35,
+      "side": 1,
+      "x": 49.0,
+      "z": -141.35,
+      "mesh": "VWyYDkzX",
+      "catalog_m": 9.0,
+      "measured_m": 12.0,
+      "edge_delta_m": 1.5,
+      "nearby": []
+    },
+    {
+      "end": 69,
+      "route": "V11",
+      "station_m": -103.35,
+      "side": -1,
+      "x": 37.0,
+      "z": -103.35,
+      "mesh": "VWyYDkzX",
+      "catalog_m": 9.0,
+      "measured_m": 12.0,
+      "edge_delta_m": 1.5,
+      "nearby": []
+    },
+    {
+      "end": 70,
+      "route": "V11",
+      "station_m": -103.35,
+      "side": 1,
+      "x": 49.0,
+      "z": -103.35,
+      "mesh": "VWyYDkzX",
+      "catalog_m": 9.0,
+      "measured_m": 12.0,
+      "edge_delta_m": 1.5,
+      "nearby": []
+    },
+    {
+      "end": 71,
+      "route": "V11",
+      "station_m": -83.35,
+      "side": -1,
+      "x": 37.0,
+      "z": -83.35,
+      "mesh": "VWyYDkzX",
+      "catalog_m": 9.0,
+      "measured_m": 12.0,
+      "edge_delta_m": 1.5,
+      "nearby": []
+    },
+    {
+      "end": 72,
+      "route": "V11",
+      "station_m": -83.35,
+      "side": 1,
+      "x": 49.0,
+      "z": -83.35,
+      "mesh": "VWyYDkzX",
+      "catalog_m": 9.0,
+      "measured_m": 12.0,
+      "edge_delta_m": 1.5,
+      "nearby": []
+    },
+    {
+      "end": 79,
+      "route": "V12",
+      "station_m": 148.65,
+      "side": -1,
+      "x": 37.0,
+      "z": 148.65,
+      "mesh": "DE9idmDQ",
+      "catalog_m": 6.0,
+      "measured_m": 12.0,
+      "edge_delta_m": 3.0,
+      "nearby": []
+    },
+    {
+      "end": 80,
+      "route": "V12",
+      "station_m": 148.65,
+      "side": 1,
+      "x": 49.0,
+      "z": 148.65,
+      "mesh": "DE9idmDQ",
+      "catalog_m": 6.0,
+      "measured_m": 12.0,
+      "edge_delta_m": 3.0,
+      "nearby": []
+    }
+  ],
+  "review_transitions": [
+    {
+      "segment": 73,
+      "route": "V11",
+      "x": 43.0,
+      "z": -160.45,
+      "before_m": 12.0,
+      "after_m": 9.0
+    },
+    {
+      "segment": 73,
+      "route": "V11",
+      "x": 43.0,
+      "z": -142.9,
+      "before_m": 9.0,
+      "after_m": 12.0
+    },
+    {
+      "segment": 74,
+      "route": "V11",
+      "x": 43.0,
+      "z": -132.52,
+      "before_m": 12.0,
+      "after_m": 9.0
+    },
+    {
+      "segment": 74,
+      "route": "V11",
+      "x": 43.0,
+      "z": -104.9,
+      "before_m": 9.0,
+      "after_m": 12.0
+    },
+    {
+      "segment": 75,
+      "route": "V11",
+      "x": 43.0,
+      "z": -94.52,
+      "before_m": 12.0,
+      "after_m": 9.105
+    },
+    {
+      "segment": 85,
+      "route": "V12",
+      "x": 43.0,
+      "z": 125.8,
+      "before_m": 12.0,
+      "after_m": 8.252
+    },
+    {
+      "segment": 85,
+      "route": "V12",
+      "x": 43.0,
+      "z": 128.4,
+      "before_m": 6.242,
+      "after_m": 12.0
+    },
+    {
+      "segment": 85,
+      "route": "V12",
+      "x": 43.0,
+      "z": 129.1,
+      "before_m": 12.0,
+      "after_m": 6.0
+    },
+    {
+      "segment": 85,
+      "route": "V12",
+      "x": 43.0,
+      "z": 139.9,
+      "before_m": 6.0,
+      "after_m": 12.0
+    },
+    {
+      "segment": 85,
+      "route": "V12",
+      "x": 43.0,
+      "z": 144.1,
+      "before_m": 12.0,
+      "after_m": 6.0
+    },
+    {
+      "segment": 85,
+      "route": "V12",
+      "x": 43.0,
+      "z": 147.13,
+      "before_m": 6.0,
+      "after_m": 12.0
+    }
+  ]
+}

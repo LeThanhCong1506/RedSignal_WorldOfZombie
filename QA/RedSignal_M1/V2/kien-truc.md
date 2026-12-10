@@ -1,0 +1,29 @@
+# Năm công trình màn 1 · Đối chiếu ảnh gốc trước đợt V2
+
+**Phạm vi** — Rà ảnh editor và số đo lưu ngày 06–07/12/2026. Mỗi dòng dưới đây là điểm cần đối chiếu trong Studio. Chưa xác nhận hiện trạng V2, va chạm nhân vật, FPS hay kết quả sửa. Các vòng xanh, cờ và chữ “All teams” là dấu hiển thị của editor, cần chụp riêng góc sạch khi có thể.
+
+## Ưu tiên đường đi và tầm nhìn
+
+| Vị trí và ảnh gốc | Điều thấy trong ảnh | Sửa nếu còn tồn tại và kiểm lại |
+|---|---|---|
+| **B1 · Sảnh Meridian Tower** · [hướng tây](../RaSoatDuongVaNoiThat/phong-sanh.jpg) · [ảnh gốc trong ZIP](../KienTrucVaViaHe/anh-kiem-tra-65-goc.zip) | Ảnh `noi-that/3-sanh_tay.png` thấy cả đế, cần cong và đầu đèn đường màu xanh dưới trần, bên trái quầy. [Đợt rà cột đèn sau đó](../CotDenVaCay/kiem-tra-141-vi-tri.csv) có dời cột, nên chưa thể kết luận cột còn trong phòng. | Chụp từ giữa sảnh sang tây, rồi từ quầy nhìn ngược. Nếu còn, đối chiếu tâm chân và cần với vách, dời đèn ra dải tiện ích phía ngoài. Giữ cửa sảnh, dốc và lối đến cầu dao thoáng. |
+| **C1 · Chân tháp** · [góc chéo trên bệ](../NhaVaMeVia/thap.jpg) | Hai đường dạo vòng bệ cao. Hai mặt trong ảnh đều kín, thiếu kết nối từ lối bộ lên sảnh ở góc này. | Đặt lối vào quay về công viên, khoét sâu mái đón, nối bậc và đường dốc vào quảng trường. Giữ hai nhánh vòng bệ. Chụp dọc trục công viên và ngược từ sảnh, kiểm hai đầu dốc và hai góc bệ. |
+| **Ga Đông** · [mặt tiền hàng trên](../ToanBanDo/03-so-tan.jpg) | Hai cánh cửa kín, rào dẫn thẳng vào cửa, ba kiện hành lý sát vỉa. Ảnh chưa chứng minh có đường xuyên qua cửa. | Mở sảnh vé và phòng chờ, đặt rào chặn ở lối lên sân ga. Thu hàng chờ vào quảng trường trước ga, giữ lối dọc vỉa và lối quay ra. Chụp từ cuối hàng và từ quầy vé. Cần đọc được “11:40 PM · CANCELED” từ ngoài. |
+| **B2 · Phòng trực và thang** · [quầy](../RaSoatDuongVaNoiThat/phong-phong.jpg) · [chiếu nghỉ](../RaSoatDuongVaNoiThat/phong-thang.jpg) | Từ quầy nhìn thấy cửa phố. Mảng tường bắc trống, biển trên chiếu nghỉ nằm sát khe nhìn. Tủ cầu dao đã được [thay ở đợt sau](../XeCuuThuongVaMatPho/bao-cao.md). | Gắn sơ đồ trực, điện thoại và sổ bàn giao phía tường đặc. Giữ ô quan sát, cầu dao và vùng cuộn cửa trống. Chụp cửa đóng, đang mở và mở hết từ cả hai bên. Kiểm đường chính và thang thoát hiểm riêng. |
+| **C2 · Thân và đỉnh** · [từ chiếu nghỉ](../KienTrucVaViaHe/chieu-nghi.jpg) · [từ sân đáp B, hàng cuối](../ToanBanDo/05-san-dap.jpg) | Thân tối với ba ô hẹp lặp mỗi tầng ở mặt chính. Vành trên và khối đỏ tạo hình nhận diện, phần sàn quanh lõi chưa rõ. Ảnh này có nắng, khác [sương hiện có trong hồ sơ](../CayDuaAmU/toan-canh-hoan-tat.png). | Tạo nhịp gân đứng, kính lùi, tầng kỹ thuật, vành có sàn, lan can và đèn bảo trì. Chừa tâm, đường vòng và hướng đáp. Từ chiếu nghỉ chỉ thấy đỉnh, từ mái phân biệt được thân và vành trong sương. Chụp thêm từ trên thẳng xuống để đo khoảng hở. |
+
+## Hoàn thiện chi tiết ở tầm mắt
+
+| Vị trí và ảnh gốc | Điều thấy trong ảnh | Thay đổi và khung hình đối chiếu |
+|---|---|---|
+| **A · Rescue Station 07** · [nội thất](../RaSoatDuongVaNoiThat/phong-gara.jpg) · [cổng](../XeCuuThuongVaMatPho/kien-truc.jpg) · [xe](../XeCuuThuongVaMatPho/xe-cuu-thuong.jpg) | Hai trục cửa và ốp cột đã có. Vách sau còn rộng, trần ít chi tiết. Biển gara ghi “Đội xe 03”, xe ghi “Cấp cứu / 115”. | Giữ cụm cửa và xe đã làm. Đồng bộ biển trạm và tem xe theo bối cảnh Mỹ. Tách bàn điều phối khỏi khu sửa xe bằng ô kính, thêm tủ dụng cụ và ống gió theo dầm. Chụp từ hai khoang nhìn bàn trực, từ bàn ra phố và qua cửa sau xe. Không che ba điểm xuất phát và đèn B. |
+| **Westside Market** · [bảy góc](../RaSoatDuongVaNoiThat/phong-cho.jpg) · [cửa giao hàng](../NhaVaMeVia/cho.jpg) | Góc tây có các hộp trơn lặp ở kệ, góc đông có dãy chai gần giống nhau. Dưới máng xối phía sau có mảng xanh chữ nhật biên thẳng. | Dùng chung một bảng texture nhãn hàng, làm khung cửa tủ mát, quầy tính tiền và kho nhỏ sát cửa bắc. Đổi mảng xanh thành vệt ẩm loang từ chân ống tới rãnh. Đối chiếu từ cửa nam qua cửa bắc, góc sát kệ và từ hẻm quay vào. Thay cả biển ngoài và nhãn “Minh An” trong tủ. |
+| **B3 · Sảnh phía đông** · [góc đông và nam](../RaSoatDuongVaNoiThat/phong-sanh.jpg) | Một ghế và thùng rác lớn sát vách, ít dấu hiệu tiếp nhận sơ tán. | Tạo bàn tiếp nhận tạm, ghế chờ, phiếu bỏ dở và cáng sát vách. Chụp từ ngưỡng cửa và từ đầu dãy ghế. Cửa vào, biển hướng phòng trực và cửa cuốn phải đọc được cùng lúc. |
+| **C3 · Nội thất và Ga Đông** · [phạm vi bộ ảnh cũ](../KienTrucVaViaHe/QA.md) | Bộ 65 ảnh không có phòng bên trong hai công trình này. Chưa đủ dữ liệu đánh giá tường, trần và đường đi. | Chụp mới sảnh C, cụm thang máy, hành lang kỹ thuật, cửa ra vành, sảnh vé và phòng chờ ga. Kiểm mặt sau khung cửa, sàn nối vách, trần và lối quay ra. Giữ ga và C là khu phụ của màn 1. |
+
+## Mốc chụp lại và kiểm hồi quy
+
+- **Mỗi công trình** chụp bốn mặt từ vỉa đối diện, chân công trình theo góc chéo và mái từ trên. Giữ cả cửa và chân nhà trong khung vì [ảnh mặt đứng cũ](../KienTrucVaViaHe/bon-mat-va-mai.jpg) chủ yếu thấy hàng cửa sổ. Mỗi phòng chụp tại ngưỡng, bốn hướng từ tâm, trần và chiều quay ra.
+- **Mỗi cặp ảnh** lưu vị trí, hướng, góc nhìn, độ phân giải, sương, trạng thái cửa và phiên bản. Nếu dời nhà, chụp thêm góc tương đối so với cửa mới và ghi rõ góc đã đổi. Trước đợt sửa cần ảnh mới từ scene đang mở để so cùng điều kiện.
+- **Mốc cũ để so lại** theo [số đo phòng](../RaSoatDuongVaNoiThat/QA.md), [mép vỉa](../NhaVaMeVia/QA.md) và [khe nhìn](../KienTrucVaViaHe/QA.md). Cửa chợ cao thông thủy 3,13 m, máng xối lùi 0,72 m khỏi vỉa. Bậc thang B cao nhất 0,20 m, khoảng trống phía trên thấp nhất 2,43 m khi cửa mở. Điểm quan sát từ chiếu nghỉ có cao độ 3,88 m. Đây là mốc của bản cũ, cần đo lại sau khi đổi kiến trúc.
+- **Chỉ nghiệm thu khi có bằng chứng mới.** Tách riêng kiểm hình học, quan sát camera và chơi bằng nhân vật. Ghi chênh lệch Cost theo cụm. Chỉ kết luận đường qua được, nhóm tránh được nhau và cầu dao hoạt động sau khi thử trên client.

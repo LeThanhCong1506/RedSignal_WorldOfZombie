@@ -1,0 +1,10 @@
+﻿key,name,id_before,id_after,x0,y0,z0,x1,y1,z1,shape_count,merged_group
+P01,Ambulance forecourt,nConrRFw,nConrRFw,-43,-0.023,-100.5,-43,0.04,-142.05,1,
+P02,West neighbourhood footpath,qZwpoIgF,aVYooZJ8,-27,0.098,5,-27,0.098,5.0,1,St020
+P03,South freight receiving platform,rIimej7Q,rIimej7Q,138,0.14,-173.5,138,0.14,-173.5,0,
+P04,North park footpath,klHMZ6eh,klHMZ6eh,12,0.151,93.5,12,0.151,93.5,1,
+P05,Station forecourt,c7jXr0vo,c7jXr0vo,157,0.072,14,157,0.072,14,1,
+P06,Garden pavilion path,dwmU0aj7,dwmU0aj7,88,0.097,86.8,88,0.097,86.8,1,
+P07,Branch corner forecourt,FOd2cBC0,FOd2cBC0,-33,0.094,-72.8,-33,0.094,-72.8,1,
+P08,Concourse stone threshold,zdm4stQH,zdm4stQH,147.95,0.19,20.1,147.95,0.131,20.1,0,
+P09,Market approach path,PiwMG6cd,PiwMG6cd,-19.45,0.015,-73.55,-31.8,0.032,-104.42,1,

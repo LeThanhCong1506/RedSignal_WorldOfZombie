@@ -1,0 +1,63 @@
+{
+  "routes": 85,
+  "segments": 234,
+  "points": 86420,
+  "unsupported": 0,
+  "archived": 207,
+  "unmatched": {},
+  "changed_road_sources": [],
+  "source_collider_unresolved": [],
+  "suppressed": [
+    "hDZ2qzQC"
+  ],
+  "crossings": 70,
+  "ends": 140,
+  "crossing_samples": 28420,
+  "unsupported_crossing": 0,
+  "approach_meshes": 11,
+  "changed_approaches": {},
+  "legacy_ramps": 19,
+  "changed_ramps": {},
+  "review_ends": {
+    "14": "Cour 5 Terrace court flats#0",
+    "17": "Cour 5 Terrace court flats#0",
+    "36": "UD Canal cottages 1 occupied floors#0",
+    "44": "Cour 6 Avenue corner flats#0",
+    "47": "Cour 6 Avenue corner flats#0",
+    "68": "UD South market homes 4 occupied floors#0",
+    "71": "UD South market homes 4 occupied floors#0",
+    "72": "UD South avenue terrace 3 occupied floors#0"
+  },
+  "minimum_setback_m": 1.6,
+  "review_within_1_16m": [],
+  "v23_lamps": [
+    [
+      133.5,
+      -83.45
+    ],
+    [
+      135.75,
+      -160.05
+    ],
+    [
+      137.4,
+      -107.5
+    ],
+    [
+      187.1,
+      -122.375
+    ]
+  ],
+  "old_kit_active": false,
+  "v23_clear": true,
+  "extra_mesh_colliders": 64,
+  "projected": false,
+  "snapshot": "handoff.json",
+  "notes": [
+    "Chỉ đo hình học trong bản kê MCP. Không xác nhận FPS, màu vạch, AI hay nhân vật đi thử.",
+    "Năm đường đo mỗi đoạn theo bề rộng gốc, lùi 0,55 m mỗi mép. Bước dọc tối đa 0,4 m. Đã cập nhật tim M04 và điểm cuối M01.",
+    "Đo 7 đường từ tim tới cách mép 0,12 m mỗi đầu vạch. So 11 mesh dốc và 19 dốc cũ với baseline. Không có đa giác cho mọi mặt dốc.",
+    "Các đầu cần xem xét có hộp bao chạm vùng tiếp cận 2,8 × 2,4 m. Không tính preset và mesh chưa rõ hình. V16 dùng nền tuyến kế bên.",
+    "Danh sách mesh ngoài bản kê là phần không thể đo lại bằng phép chiếu, không mặc định là lỗi."
+  ]
+}

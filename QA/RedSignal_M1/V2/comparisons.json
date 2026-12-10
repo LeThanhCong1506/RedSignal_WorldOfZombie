@@ -1,0 +1,163 @@
+[
+  {
+    "title": "Đại lộ Meridian",
+    "left": "before/avenue",
+    "right": "post/avenue",
+    "file": "dai-lo.jpg",
+    "seconds": 0
+  },
+  {
+    "title": "Rescue Station 07",
+    "left": "before/A",
+    "right": "final/moved_A",
+    "file": "gara.jpg",
+    "seconds": 3
+  },
+  {
+    "title": "Gara   /   khu điều phối",
+    "left": "before/Ain",
+    "right": "after/moved_Ain",
+    "file": "dieu-phoi.jpg",
+    "seconds": 6
+  },
+  {
+    "title": "Westside Market",
+    "left": "before/market",
+    "right": "survey/market",
+    "file": "cho.jpg",
+    "seconds": 9
+  },
+  {
+    "title": "Westside   /   lối nhận hàng",
+    "left": "before/marketIn",
+    "right": "final/moved_marketIn",
+    "file": "trong-cho.jpg",
+    "seconds": 12
+  },
+  {
+    "title": "Meridian Tower   /   cửa vào",
+    "left": "before/B",
+    "right": "final/B",
+    "file": "sanh.jpg",
+    "seconds": 15
+  },
+  {
+    "title": "Phòng bảo vệ   /   tủ điện",
+    "left": "before/switch",
+    "right": "survey/switch",
+    "file": "cau-dao.jpg",
+    "seconds": 18
+  },
+  {
+    "title": "East Station   /   cửa ga",
+    "left": "before/station",
+    "right": "after/station",
+    "file": "ga.jpg",
+    "seconds": 21
+  },
+  {
+    "title": "East Station   /   sân ga",
+    "left": "final/ticketsE",
+    "right": "after/concourseS",
+    "file": "noi-that-ga.jpg",
+    "seconds": 24
+  },
+  {
+    "title": "Tháp C   /   lối công viên",
+    "left": "before/C",
+    "right": "final/C",
+    "file": "thap.jpg",
+    "seconds": 27
+  },
+  {
+    "title": "Tháp C   /   vành trên cao",
+    "left": "before/ring",
+    "right": "final/ring",
+    "file": "vanh.jpg",
+    "seconds": 30
+  },
+  {
+    "title": "Hướng nhìn từ sân đáp B",
+    "left": "before/helipad",
+    "right": "final/helipad",
+    "file": "tu-mai.jpg",
+    "seconds": 33
+  },
+  {
+    "title": "Giao thông công cộng",
+    "left": "final/busEast",
+    "right": "final/busWest",
+    "file": "nha-cho.jpg",
+    "seconds": 36
+  },
+  {
+    "title": "Sửa lỗi   /   mép dốc V17",
+    "left": "reload/V17eye",
+    "right": "survey/V17eye",
+    "file": "vach.jpg",
+    "seconds": 39
+  },
+  {
+    "title": "Sửa lỗi   /   bảng cửa tiệm",
+    "left": "reload/market",
+    "right": "survey/market",
+    "file": "cot-cho.jpg",
+    "seconds": 42
+  },
+  {
+    "title": "Sửa lỗi   /   xe cứu thương",
+    "left": "reload/car",
+    "right": "survey/car",
+    "file": "xe.jpg",
+    "seconds": 45
+  },
+  {
+    "title": "Sửa lỗi   /   hình chồng giữa đại lộ",
+    "left": "after/avenue",
+    "right": "post/avenue",
+    "file": "loi-hien-thi.jpg",
+    "seconds": 48
+  },
+  {
+    "title": "Tháp C   /   nội thất và đỉnh",
+    "left": "final/lobbyC",
+    "right": "survey/towerAir",
+    "file": "thap-c.jpg",
+    "seconds": 51
+  },
+  {
+    "title": "Gara   /   mặt bên",
+    "left": "faces/A_E",
+    "right": "post/A_E",
+    "file": "hong-gara.jpg",
+    "seconds": 54
+  },
+  {
+    "title": "Westside   /   tường phía đông",
+    "left": "faces/Market_E",
+    "right": "post/Market_E",
+    "file": "hong-cho.jpg",
+    "seconds": 57
+  },
+  {
+    "title": "Meridian   /   phía công viên",
+    "left": "faces/B_N",
+    "right": "post/B_N",
+    "file": "lung-b.jpg",
+    "seconds": 60
+  },
+  {
+    "title": "V11   /   đầu vạch 71",
+    "left": "curb/end71_0",
+    "right": "aligned/end71_0",
+    "file": "v11-tay.jpg",
+    "seconds": 63
+  },
+  {
+    "title": "V11   /   đầu vạch 72",
+    "left": "curb/end72_0",
+    "right": "aligned/end72_0",
+    "file": "v11-dong.jpg",
+    "seconds": 66
+  }
+]

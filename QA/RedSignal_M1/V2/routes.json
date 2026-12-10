@@ -1,0 +1,64 @@
+{
+  "cự ly từ cổng A đến ngưỡng B": {
+    "market": {
+      "sơ đồ gốc (m)": 178.124,
+      "sau khi dời ngưỡng B tới Z 25,1 (m)": 179.824,
+      "phương án V2 (m)": 219.988,
+      "thay đổi so với ngưỡng B hiện tại (%)": 22.34,
+      "mục tiêu (m)": 220,
+      "sai lệch (m)": -0.012
+    },
+    "street": {
+      "sơ đồ gốc (m)": 190.667,
+      "sau khi dời ngưỡng B tới Z 25,1 (m)": 192.367,
+      "phương án V2 (m)": 235.436,
+      "thay đổi so với ngưỡng B hiện tại (%)": 22.39,
+      "mục tiêu (m)": 235,
+      "sai lệch (m)": 0.436
+    }
+  },
+  "đi chung đầu tuyến (m)": 42.849,
+  "đi chung cuối tuyến (m)": 37.842,
+  "điểm rẽ XZ": [
+    -35,
+    -104.5
+  ],
+  "điểm hội XZ": [
+    -19.4,
+    6.35
+  ],
+  "lưu ý": [
+    "Cự ly theo tim lối đề xuất trên XZ. Chạy cắt góc hoặc tránh đồng đội sẽ làm thay đổi kết quả.",
+    "Sơ đồ cũ kết thúc ở Z 23,4. Sau khi chỉnh vỉa hè, lối vào B ở Z 25,1, sâu hơn 1,7 m.",
+    "Kiểm riêng đường qua V17, M35 trước gara, M09 tại hai nhánh và M10 trước hẻm nhận hàng.",
+    "Ở M06, hai vệt lệch tâm của phép đo ban đầu chạm trụ biển. Dịch tim đo vào giữa phần vỉa trống 0,30 m tại hai đầu vạch. Vị trí trụ không đổi.",
+    "Sau khi dời chợ, ngả vào từ sân cũ vẫn có thể dùng để đi tắt. Chợ là nhánh tự chọn.",
+    "Chưa kiểm chứng giới hạn vùng chơi ở Z −153,2 bằng client, thời gian chạy hay co-op."
+  ],
+  "nguồn": "Bản MCP sau khi sửa • handoff.json",
+  "đối chiếu": {
+    "hộp cản cần kiểm lại": {
+      "market": [],
+      "street": []
+    },
+    "tầm nhìn đèn B": {
+      "cổng gara": {
+        "khoảng cách (m)": 170.34,
+        "hộp giữa mắt và đèn": []
+      },
+      "trong chợ": {
+        "khoảng cách (m)": 120.26,
+        "hộp giữa mắt và đèn": [
+          "South market upper masonry",
+          "South market upper flanks",
+          "UD Garage district workshop occupied floors"
+        ]
+      },
+      "điểm hội": {
+        "khoảng cách (m)": 24.33,
+        "hộp giữa mắt và đèn": []
+      }
+    },
+    "giới hạn": "Kiểm hộp thẳng đứng trong dải Y 0,4–1,98 m, mở rộng ngang 0,30 m. Tia nhìn chỉ xét khối hộp. Chưa xét va chạm mesh, preset, độ dốc, sương, vật liệu hay mặt đỡ."
+  }
+}
