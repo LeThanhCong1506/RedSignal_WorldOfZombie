@@ -2,6 +2,21 @@ from studio_v2 import read,write,D,vec
 from collections import Counter
 import time, re
 def execute(s,cmd,args):
+ if cmd=='meridian-relink':
+  from relink import mend
+  return mend(s,args[0])
+ if cmd=='meridian-retake':
+  from meridian_qa import retake
+  return retake(s,args[0])
+ if cmd=='meridian-trim':
+  from stair_finish import mount
+  return mount(s)
+ if cmd=='meridian-before':
+  from meridian_qa import start
+  return start(s)
+ if cmd=='meridian-mount':
+  from meridian_mount import run
+  return run(s,args)
  if cmd=='patch-v11':
   from v11_repair import run
   return run(s)

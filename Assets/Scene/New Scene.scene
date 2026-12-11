@@ -113740,7 +113740,7 @@
               "children": [],
               "prefabVariant": null,
               "activeValue": {
-                "selfValue": true,
+                "selfValue": false,
                 "valueTag": "activeValue"
               },
               "unlockedValue": {
@@ -114156,7 +114156,7 @@
               "children": [],
               "prefabVariant": null,
               "activeValue": {
-                "selfValue": true,
+                "selfValue": false,
                 "valueTag": "activeValue"
               },
               "unlockedValue": {
@@ -138176,13 +138176,13 @@
               "editorVisibleValue": true,
               "position": {
                 "x": -18.7,
-                "y": 16.45,
-                "z": 24.600684931506848
+                "y": 16.261,
+                "z": 24.38849315068493
               },
               "scale": {
-                "x": 2.37,
-                "y": 2.12,
-                "z": 0.068
+                "x": 2.282,
+                "y": 1.71,
+                "z": 0.045
               },
               "rotation": {
                 "x": 0,
@@ -138280,13 +138280,13 @@
               "editorVisibleValue": true,
               "position": {
                 "x": -18.7,
-                "y": 16.46,
-                "z": 24.555993150684934
+                "y": 16.261,
+                "z": 24.34849315068493
               },
               "scale": {
-                "x": 0.32,
-                "y": 1.5,
-                "z": 0.024657534246575352
+                "x": 0.339,
+                "y": 1.34,
+                "z": 0.029
               },
               "rotation": {
                 "x": 0,
@@ -138384,13 +138384,13 @@
               "editorVisibleValue": true,
               "position": {
                 "x": -18.7,
-                "y": 16.46,
-                "z": 24.552910958904107
+                "y": 16.261,
+                "z": 24.332493150684932
               },
               "scale": {
-                "x": 1.51,
-                "y": 0.33,
-                "z": 0.024657534246575352
+                "x": 1.466,
+                "y": 0.338,
+                "z": 0.027
               },
               "rotation": {
                 "x": 0,
@@ -224336,8 +224336,8 @@
         "tagPointers": []
       },
       "mesh": {
-        "fileId": "fhukd2ez8o6-mxk7pkdn-brkvzw6k3yg-B_Reception.~@FFFUB",
-        "filePath": "fab://Assets\\RedSignal\\Architecture\\V2\\RS35District.fbx\\B_Reception.mesh",
+        "fileId": "x7s2l73uc8-mxkcccze-95jfev4am6q-B_Reception.~@FFFUB",
+        "filePath": "fab://Assets\\RedSignal\\Architecture\\V2\\RS40Stair.fbx\\B_Reception.mesh",
         "_tag": {
           "type": "GFileRefer"
         },
@@ -225642,6 +225642,303 @@
           "isConvexIfMesh": false
         }
       ],
+      "IsNPC": false,
+      "isCreateAsEmpty": false,
+      "Rigidbody": {
+        "Type": 1,
+        "Mass": 1,
+        "CenterOfMass": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "UseGravity": true,
+        "Drag": 0.05,
+        "AngularDrag": 0.05,
+        "FreezePosX": false,
+        "FreezeRotX": false,
+        "FreezePosY": false,
+        "FreezeRotY": false,
+        "FreezePosZ": false,
+        "FreezeRotZ": false
+      },
+      "ecaScripts": [],
+      "ecaProps": {},
+      "propsData": {},
+      "entityVersion": 3
+    },
+    {
+      "_entityName": "RS39Meridian NorthBay",
+      "_tag": {
+        "type": "UGCSceneEntity",
+        "resourceId": ""
+      },
+      "_entityId": "Ek6BeM9G",
+      "children": [],
+      "prefabVariant": null,
+      "activeValue": {
+        "selfValue": true,
+        "valueTag": "activeValue"
+      },
+      "unlockedValue": null,
+      "editorLockValue": false,
+      "editorVisibleValue": true,
+      "position": {
+        "x": 5.94,
+        "y": 5.11,
+        "z": 40.83
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "BTPath": [
+        null
+      ],
+      "visible": true,
+      "VisibilityLayer": 0,
+      "modelOptimization": 0,
+      "streamingLayer": "",
+      "attributes": [
+        2,
+        4
+      ],
+      "isTrigger": false,
+      "collidable": false,
+      "physicalLayer": 0,
+      "aoiSetting": 0,
+      "initialTypes": {},
+      "componentList": [
+        "MeshRender",
+        "ColliderShape",
+        "Collider"
+      ],
+      "entityTagData": {
+        "tagPointers": []
+      },
+      "mesh": {
+        "fileId": "xatb5esjke-mxkc6wc8-lo6xgv958yh-NorthBay.~@FFFUB",
+        "filePath": "fab://Assets\\RedSignal\\Architecture\\V2\\RS39Meridian.fbx\\NorthBay.mesh",
+        "_tag": {
+          "type": "GFileRefer"
+        },
+        "fileType": "mesh"
+      },
+      "materials": [
+        {
+          "fileId": "24s9hum6502-mxk7pobd-v5fo79hissp",
+          "filePath": "Assets\\RedSignal\\Architecture\\V2\\RS35District_Finish.mat",
+          "_tag": {
+            "type": "GFileRefer"
+          },
+          "fileType": "material"
+        }
+      ],
+      "colliders": [],
+      "IsNPC": false,
+      "isCreateAsEmpty": false,
+      "Rigidbody": {
+        "Type": 1,
+        "Mass": 1,
+        "CenterOfMass": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "UseGravity": true,
+        "Drag": 0.05,
+        "AngularDrag": 0.05,
+        "FreezePosX": false,
+        "FreezeRotX": false,
+        "FreezePosY": false,
+        "FreezeRotY": false,
+        "FreezePosZ": false,
+        "FreezeRotZ": false
+      },
+      "ecaScripts": [],
+      "ecaProps": {},
+      "propsData": {},
+      "entityVersion": 3
+    },
+    {
+      "_entityName": "RS39Meridian MeridianStairs",
+      "_tag": {
+        "type": "UGCSceneEntity",
+        "resourceId": ""
+      },
+      "_entityId": "KZzN3iYG",
+      "children": [],
+      "prefabVariant": null,
+      "activeValue": {
+        "selfValue": true,
+        "valueTag": "activeValue"
+      },
+      "unlockedValue": null,
+      "editorLockValue": false,
+      "editorVisibleValue": true,
+      "position": {
+        "x": 4.4,
+        "y": 5,
+        "z": 33
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "BTPath": [
+        null
+      ],
+      "visible": true,
+      "VisibilityLayer": 0,
+      "modelOptimization": 0,
+      "streamingLayer": "",
+      "attributes": [
+        2,
+        4
+      ],
+      "isTrigger": false,
+      "collidable": false,
+      "physicalLayer": 0,
+      "aoiSetting": 0,
+      "initialTypes": {},
+      "componentList": [
+        "MeshRender",
+        "ColliderShape",
+        "Collider"
+      ],
+      "entityTagData": {
+        "tagPointers": []
+      },
+      "mesh": {
+        "fileId": "x7s2l73uc8-mxkcccze-95jfev4am6q-MeridianStairs.~@FFFUB",
+        "filePath": "fab://Assets\\RedSignal\\Architecture\\V2\\RS40Stair.fbx\\MeridianStairs.mesh",
+        "_tag": {
+          "type": "GFileRefer"
+        },
+        "fileType": "mesh"
+      },
+      "materials": [
+        {
+          "fileId": "24s9hum6502-mxk7pobd-v5fo79hissp",
+          "filePath": "Assets\\RedSignal\\Architecture\\V2\\RS35District_Finish.mat",
+          "_tag": {
+            "type": "GFileRefer"
+          },
+          "fileType": "material"
+        }
+      ],
+      "colliders": [],
+      "IsNPC": false,
+      "isCreateAsEmpty": false,
+      "Rigidbody": {
+        "Type": 1,
+        "Mass": 1,
+        "CenterOfMass": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "UseGravity": true,
+        "Drag": 0.05,
+        "AngularDrag": 0.05,
+        "FreezePosX": false,
+        "FreezeRotX": false,
+        "FreezePosY": false,
+        "FreezeRotY": false,
+        "FreezePosZ": false,
+        "FreezeRotZ": false
+      },
+      "ecaScripts": [],
+      "ecaProps": {},
+      "propsData": {},
+      "entityVersion": 3
+    },
+    {
+      "_entityName": "RS39Meridian NorthEscape",
+      "_tag": {
+        "type": "UGCSceneEntity",
+        "resourceId": ""
+      },
+      "_entityId": "MCBu0uMr",
+      "children": [],
+      "prefabVariant": null,
+      "activeValue": {
+        "selfValue": true,
+        "valueTag": "activeValue"
+      },
+      "unlockedValue": null,
+      "editorLockValue": false,
+      "editorVisibleValue": true,
+      "position": {
+        "x": -13.6,
+        "y": 4.6,
+        "z": 43.5
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "BTPath": [
+        null
+      ],
+      "visible": true,
+      "VisibilityLayer": 0,
+      "modelOptimization": 0,
+      "streamingLayer": "",
+      "attributes": [
+        2,
+        4
+      ],
+      "isTrigger": false,
+      "collidable": false,
+      "physicalLayer": 0,
+      "aoiSetting": 0,
+      "initialTypes": {},
+      "componentList": [
+        "MeshRender",
+        "ColliderShape",
+        "Collider"
+      ],
+      "entityTagData": {
+        "tagPointers": []
+      },
+      "mesh": {
+        "fileId": "xatb5esjke-mxkc6wc8-lo6xgv958yh-NorthEscape.~@FFFUB",
+        "filePath": "fab://Assets\\RedSignal\\Architecture\\V2\\RS39Meridian.fbx\\NorthEscape.mesh",
+        "_tag": {
+          "type": "GFileRefer"
+        },
+        "fileType": "mesh"
+      },
+      "materials": [
+        {
+          "fileId": "24s9hum6502-mxk7pobd-v5fo79hissp",
+          "filePath": "Assets\\RedSignal\\Architecture\\V2\\RS35District_Finish.mat",
+          "_tag": {
+            "type": "GFileRefer"
+          },
+          "fileType": "material"
+        }
+      ],
+      "colliders": [],
       "IsNPC": false,
       "isCreateAsEmpty": false,
       "Rigidbody": {

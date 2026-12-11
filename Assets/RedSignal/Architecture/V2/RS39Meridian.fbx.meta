@@ -1,0 +1,152 @@
+{
+  "fileId": "xatb5esjke-mxkc6wc8-lo6xgv958yh",
+  "globalscale": 1,
+  "enabletangent": false,
+  "properties": {
+    "Common": ""
+  },
+  "subDynamicResources": {},
+  "version": "1.6.4",
+  "manifest": {
+    "Meshes": [
+      {
+        "Name": "B_Reception.~@FFFUB",
+        "MeshName": "B_Reception",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "MeridianStairs.~@FFFUB",
+        "MeshName": "MeridianStairs",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "NorthBay.~@FFFUB",
+        "MeshName": "NorthBay",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "NorthEscape.~@FFFUB",
+        "MeshName": "NorthEscape",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      }
+    ],
+    "BoneInfos": [],
+    "Anims": [],
+    "ManifestJSON": {
+      "FBXName": "RS39Meridian",
+      "ImportSucceeded": true,
+      "MaterialCount": 1,
+      "MaterialDetail": [
+        {
+          "Index": 0,
+          "MaterialName": "DefaultMaterial"
+        }
+      ],
+      "MeshCount": 4,
+      "MeshDetail": [
+        {
+          "MeshName": "B_Reception",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "NorthBay",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "MeridianStairs",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "NorthEscape",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "subColliderLOD": {
+    "xatb5esjke-mxkc6wc8-lo6xgv958yh-B_Reception.~@FFFUB": 0,
+    "xatb5esjke-mxkc6wc8-lo6xgv958yh-MeridianStairs.~@FFFUB": 0,
+    "xatb5esjke-mxkc6wc8-lo6xgv958yh-NorthBay.~@FFFUB": 0,
+    "xatb5esjke-mxkc6wc8-lo6xgv958yh-NorthEscape.~@FFFUB": 0
+  }
+}

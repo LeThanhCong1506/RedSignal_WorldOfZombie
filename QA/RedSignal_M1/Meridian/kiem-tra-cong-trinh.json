@@ -1,0 +1,429 @@
+{
+  "boxes": 929,
+  "ignored": {
+    "no_explicit_collider": 570,
+    "non_box": 271,
+    "tilted_or_sheared": 20,
+    "parent_transform": 100
+  },
+  "checks": {
+    "C · tọa độ tâm đèn": {
+      "ok": true,
+      "measured": [
+        4.8,
+        35.1,
+        80.4
+      ],
+      "expected": [
+        4.8,
+        35.1,
+        80.4
+      ]
+    },
+    "C · tọa độ tâm cột ăng-ten": {
+      "ok": true,
+      "measured": [
+        4.8,
+        39.37,
+        80.4
+      ],
+      "expected": [
+        4.8,
+        39.37,
+        80.4
+      ]
+    },
+    "C · bệ từ mặt đất lên sảnh": {
+      "ok": true,
+      "measured": [
+        0.0,
+        0.18
+      ],
+      "expected": [
+        0.0,
+        0.18
+      ]
+    },
+    "C · cao độ đáy và đỉnh khối đặc": {
+      "ok": true,
+      "measured": [
+        5.75,
+        31.9
+      ],
+      "expected": [
+        5.75,
+        31.9
+      ]
+    },
+    "Ga · cao độ dưới và trên tường chính": {
+      "ok": true,
+      "measured": [
+        4.6,
+        10.113
+      ],
+      "expected": [
+        4.6,
+        10.113
+      ]
+    },
+    "Ga · cao độ dưới và trên tường bên": {
+      "ok": true,
+      "measured": [
+        4.606,
+        10.099
+      ],
+      "expected": [
+        4.606,
+        10.099
+      ]
+    },
+    "Ga · gỡ khối kín và bảng cũ": {
+      "ok": true,
+      "hits": []
+    },
+    "Ga · khe giữa hai cánh đã mở": {
+      "ok": true,
+      "measured": [
+        3.28
+      ],
+      "expected": [
+        3.28
+      ]
+    },
+    "Nhóm East_Station": {
+      "ok": true,
+      "count": 1,
+      "boxes": 8,
+      "expected": 8
+    },
+    "Nhóm East_Waiting": {
+      "ok": true,
+      "count": 1,
+      "boxes": 7,
+      "expected": 7
+    },
+    "Nhóm East_Platforms": {
+      "ok": true,
+      "count": 1,
+      "boxes": 7,
+      "expected": 7
+    },
+    "Nhóm C_Lobby": {
+      "ok": true,
+      "count": 1,
+      "boxes": 18,
+      "expected": 18
+    },
+    "Nhóm C_Facade": {
+      "ok": true,
+      "count": 1,
+      "boxes": 0,
+      "expected": 0
+    },
+    "Nhóm C_Observatory": {
+      "ok": true,
+      "count": 1,
+      "boxes": 17,
+      "expected": 17
+    },
+    "Ga · vào -0.52": {
+      "ok": true,
+      "n": 122,
+      "step": 0.043,
+      "finish": 0.199,
+      "clearance": 3.051,
+      "first": null,
+      "hits": {}
+    },
+    "Ga · ra -0.52": {
+      "ok": true,
+      "n": 122,
+      "step": 0.043,
+      "finish": 0.124,
+      "clearance": 3.051,
+      "first": null,
+      "hits": {}
+    },
+    "Ga · vào 0.52": {
+      "ok": true,
+      "n": 122,
+      "step": 0.043,
+      "finish": 0.199,
+      "clearance": 3.051,
+      "first": null,
+      "hits": {}
+    },
+    "Ga · ra 0.52": {
+      "ok": true,
+      "n": 122,
+      "step": 0.043,
+      "finish": 0.124,
+      "clearance": 3.051,
+      "first": null,
+      "hits": {}
+    },
+    "Ga · tới quầy vé": {
+      "ok": true,
+      "n": 165,
+      "step": 0.0,
+      "finish": 0.199,
+      "clearance": 4.166,
+      "first": null,
+      "hits": {}
+    },
+    "Ga · tới ghế chờ": {
+      "ok": true,
+      "n": 127,
+      "step": 0.0,
+      "finish": 0.199,
+      "clearance": 4.166,
+      "first": null,
+      "hits": {}
+    },
+    "Ga · tới máy bán vé": {
+      "ok": true,
+      "n": 63,
+      "step": 0.0,
+      "finish": 0.199,
+      "clearance": 4.166,
+      "first": null,
+      "hits": {}
+    },
+    "Ga · chặn sân ga 20.1": {
+      "ok": true,
+      "hits": [
+        "RS35District East_Platforms #1"
+      ]
+    },
+    "Ga · chặn sân ga 6.15": {
+      "ok": true,
+      "hits": [
+        "RS35District East_Platforms #3"
+      ]
+    },
+    "C · từ dốc đến thang máy 13.42": {
+      "ok": true,
+      "n": 133,
+      "step": 0.031,
+      "finish": 0.18,
+      "clearance": 5.57,
+      "first": null,
+      "hits": {}
+    },
+    "C · từ thang máy ra ngoài 13.42": {
+      "ok": true,
+      "n": 133,
+      "step": 0.031,
+      "finish": 0.09,
+      "clearance": 5.57,
+      "first": null,
+      "hits": {}
+    },
+    "C · từ dốc đến thang máy 14.58": {
+      "ok": true,
+      "n": 133,
+      "step": 0.031,
+      "finish": 0.18,
+      "clearance": 5.57,
+      "first": null,
+      "hits": {}
+    },
+    "C · từ thang máy ra ngoài 14.58": {
+      "ok": true,
+      "n": 133,
+      "step": 0.031,
+      "finish": 0.09,
+      "clearance": 5.57,
+      "first": null,
+      "hits": {}
+    },
+    "C · tới lễ tân": {
+      "ok": true,
+      "n": 63,
+      "step": 0.0,
+      "finish": 0.18,
+      "clearance": 5.57,
+      "first": null,
+      "hits": {}
+    },
+    "C · tới ghế chờ": {
+      "ok": true,
+      "n": 93,
+      "step": 0.0,
+      "finish": 0.18,
+      "clearance": 5.57,
+      "first": null,
+      "hits": {}
+    },
+    "C · nền vành ở 33,50 m": {
+      "ok": true,
+      "n": 4320,
+      "missing": 0
+    },
+    "C · chừa tâm ở bán kính 5,90 m": {
+      "ok": true,
+      "n": 360,
+      "blocked": 0
+    },
+    "C · rộng và dài vùng va chạm sân đáp": {
+      "ok": true,
+      "measured": [
+        8.7252,
+        10.26
+      ],
+      "expected": [
+        8.7252,
+        10.26
+      ]
+    },
+    "C · sân tới vòng quanh lõi": {
+      "ok": true,
+      "n": 618,
+      "step": 0.0,
+      "finish": 33.5,
+      "clearance": null,
+      "first": null,
+      "hits": {}
+    },
+    "C · hai cạnh sân đáp": {
+      "ok": true,
+      "n": 249,
+      "step": 0.0,
+      "finish": 33.5,
+      "clearance": null,
+      "first": null,
+      "hits": {}
+    },
+    "B · vỉa hè qua sảnh đến phòng bảo vệ": {
+      "ok": true,
+      "n": 111,
+      "step": 0.021,
+      "finish": 0.2,
+      "clearance": 3.565,
+      "first": null,
+      "hits": {}
+    },
+    "B · phòng bảo vệ trở ra vỉa hè": {
+      "ok": true,
+      "n": 111,
+      "step": 0.021,
+      "finish": 0.179,
+      "clearance": 3.565,
+      "first": null,
+      "hits": {}
+    },
+    "B · vị trí vùng cầu dao, chưa kích hoạt": {
+      "ok": true,
+      "measured": [
+        -4.55,
+        1.15,
+        26.83
+      ],
+      "expected": [
+        -4.55,
+        1.15,
+        26.83
+      ]
+    },
+    "B · cầu dao tới trước cửa cuốn": {
+      "ok": true,
+      "n": 77,
+      "step": 0.0,
+      "finish": 0.2,
+      "clearance": 3.33,
+      "first": null,
+      "hits": {}
+    },
+    "B · bốn vế thang lên mái": {
+      "ok": true,
+      "n": 522,
+      "step": 0.2,
+      "finish": 8.2,
+      "clearance": 2.435,
+      "first": null,
+      "hits": {}
+    },
+    "B · từ mái về sau cửa": {
+      "ok": true,
+      "n": 522,
+      "step": 0.2,
+      "finish": 0.2,
+      "clearance": 2.435,
+      "first": null,
+      "hits": {}
+    },
+    "B · cửa cuốn đóng khi lưu": {
+      "ok": true,
+      "hits": [
+        "Operable security shutter #0"
+      ]
+    },
+    "B · giả lập bỏ riêng lá cửa tại ngưỡng": {
+      "ok": true,
+      "n": 16,
+      "step": 0.0,
+      "finish": 0.2,
+      "clearance": 2.755,
+      "first": null,
+      "hits": {}
+    },
+    "B · chiếu nghỉ thấy đèn C": {
+      "ok": true,
+      "target": [
+        4.8,
+        36.3,
+        80.4
+      ],
+      "first": null
+    },
+    "B · chiếu nghỉ thấy chóp C": {
+      "ok": true,
+      "target": [
+        4.8,
+        41.7,
+        80.4
+      ],
+      "first": null
+    },
+    "B · bậu che thân C": {
+      "ok": true,
+      "target": [
+        14,
+        18.5,
+        77.8
+      ],
+      "first": "RS35Static St018 #2"
+    },
+    "B · sân đáp thấy thân C": {
+      "ok": true,
+      "target": [
+        14,
+        18.5,
+        77.8
+      ],
+      "first": null
+    },
+    "B · sân đáp thấy đèn C": {
+      "ok": true,
+      "target": [
+        4.8,
+        36.3,
+        80.4
+      ],
+      "first": null
+    },
+    "B · sân đáp thấy chóp C": {
+      "ok": true,
+      "target": [
+        4.8,
+        41.7,
+        80.4
+      ],
+      "first": null
+    }
+  },
+  "failed": [],
+  "source": "check_saved.json",
+  "projected": false,
+  "method": "Mẫu cách nhau tối đa 10 cm, bán kính 0,30 m, cao 1,78 m, bước tối đa 0,221 m. Chỉ xét collider Box không nghiêng. Không kiểm vật thể không có hộp, preset, hình ảnh, sương, giới hạn vùng chơi hay hành vi client. Tia nhìn là kiểm hình học sơ bộ."
+}

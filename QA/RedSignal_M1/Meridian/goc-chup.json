@@ -1,0 +1,336 @@
+{
+  "pairs": {
+    "mast": [
+      "meridian_pre/mast.png",
+      "check/mast.png"
+    ],
+    "user": [
+      "meridian_pre/user.png",
+      "meridian_post/user.png"
+    ],
+    "inside": [
+      "meridian_pre/inside.png",
+      "check/inside.png"
+    ],
+    "escape": [
+      "meridian_pre/escape.png",
+      "check/escape.png"
+    ],
+    "north": [
+      "meridian_pre/north.png",
+      "check/north.png"
+    ],
+    "peek": [
+      "meridian_pre/peek.png",
+      "check/peek.png"
+    ],
+    "rearMast": [
+      "meridian_pre/rearMast.png",
+      "check/rearMast.png"
+    ],
+    "landing": [
+      "meridian_pre/landing.png",
+      "check/landing.png"
+    ],
+    "roof": [
+      "meridian_pre/roof.png",
+      "check/roof.png"
+    ],
+    "roofexit": [
+      "meridian_pre/roofexit.png",
+      "trim_post/roofexit.png"
+    ],
+    "lower": [
+      "meridian_pre/lower.png",
+      "check/lower.png"
+    ],
+    "cross": [
+      "meridian_pre/cross.png",
+      "check/cross.png"
+    ],
+    "service": [
+      "meridian_pre/service.png",
+      "trim_post/service.png"
+    ],
+    "head": [
+      "meridian_pre/head.png",
+      "meridian_post/head.png"
+    ],
+    "seam": [
+      "meridian_pre/seam.png",
+      "meridian_post/seam.png"
+    ],
+    "rear": [
+      "meridian_pre/rear.png",
+      "meridian_post/rear.png"
+    ],
+    "outside": [
+      "meridian_pre/outside.png",
+      "meridian_post/outside.png"
+    ],
+    "garage": [
+      "meridian_pre/garage.png",
+      "check/garage.png"
+    ],
+    "merge": [
+      "meridian_pre/merge.png",
+      "check/merge.png"
+    ]
+  },
+  "poses": [
+    [
+      "mast",
+      [
+        -14.56,
+        14.35,
+        9.5
+      ],
+      [
+        0,
+        -10.5,
+        0
+      ],
+      610,
+      792
+    ],
+    [
+      "north",
+      [
+        -8.3,
+        6.42,
+        56.62
+      ],
+      [
+        6,
+        169.1,
+        0
+      ],
+      1420,
+      554
+    ],
+    [
+      "inside",
+      [
+        2.5,
+        1.82,
+        28.68
+      ],
+      [
+        -6,
+        0,
+        0
+      ]
+    ],
+    [
+      "outside",
+      [
+        -20,
+        1.84,
+        45.66
+      ],
+      [
+        -7,
+        105,
+        0
+      ]
+    ],
+    [
+      "peek",
+      [
+        2.5,
+        3.88,
+        37
+      ],
+      [
+        -36,
+        5,
+        0
+      ]
+    ],
+    [
+      "rear",
+      [
+        -7,
+        2.2,
+        49
+      ],
+      [
+        -14,
+        197,
+        0
+      ]
+    ],
+    [
+      "landing",
+      [
+        5.92,
+        3.84,
+        38.5
+      ],
+      [
+        1,
+        191,
+        0
+      ]
+    ],
+    [
+      "roof",
+      [
+        6.3,
+        9.86,
+        27.44
+      ],
+      [
+        20,
+        0,
+        0
+      ]
+    ],
+    [
+      "escape",
+      [
+        -7.95,
+        3.87,
+        42.4
+      ],
+      [
+        2,
+        271,
+        0
+      ]
+    ],
+    [
+      "cross",
+      [
+        -18.7,
+        12.1,
+        18
+      ],
+      [
+        -23,
+        0,
+        0
+      ],
+      680,
+      860
+    ],
+    [
+      "rearMast",
+      [
+        -15.3,
+        12.7,
+        33.8
+      ],
+      [
+        -10,
+        199,
+        0
+      ],
+      630,
+      860
+    ],
+    [
+      "service",
+      [
+        8.96,
+        4.4,
+        48.43
+      ],
+      [
+        -2,
+        208,
+        0
+      ]
+    ],
+    [
+      "head",
+      [
+        5.84,
+        11.76,
+        47
+      ],
+      [
+        10,
+        189,
+        0
+      ]
+    ],
+    [
+      "seam",
+      [
+        0.86,
+        5.4,
+        45.25
+      ],
+      [
+        3,
+        183,
+        0
+      ]
+    ],
+    [
+      "lower",
+      [
+        4.22,
+        5.88,
+        27.5
+      ],
+      [
+        0,
+        4,
+        0
+      ]
+    ],
+    [
+      "roofexit",
+      [
+        -18.42,
+        9.86,
+        38.61
+      ],
+      [
+        12,
+        0,
+        0
+      ]
+    ],
+    [
+      "garage",
+      [
+        -42.1,
+        1.82,
+        -143.3
+      ],
+      [
+        -5.4,
+        7.94,
+        0
+      ]
+    ],
+    [
+      "merge",
+      [
+        -19.4,
+        1.8,
+        6.35
+      ],
+      [
+        -24,
+        2,
+        0
+      ]
+    ]
+  ],
+  "studio": {
+    "position": {
+      "x": 0.5652642250061035,
+      "y": 10.503568649291992,
+      "z": 63.12446594238281
+    },
+    "rotation": {
+      "x": 13.300005912780762,
+      "y": 190.20130920410156,
+      "z": 1.0966298447101508e-07
+    }
+  }
+}

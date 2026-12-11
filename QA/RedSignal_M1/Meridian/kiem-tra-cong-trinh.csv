@@ -1,0 +1,49 @@
+﻿Nguồn,Phép kiểm,Kết quả hình học,Mẫu,Bậc tối đa (m),Khoảng trống (m),Điểm hoặc vật cần xem
+check_saved.json,C · tọa độ tâm đèn,Đạt,,,,"[4.8, 35.1, 80.4]"
+check_saved.json,C · tọa độ tâm cột ăng-ten,Đạt,,,,"[4.8, 39.37, 80.4]"
+check_saved.json,C · bệ từ mặt đất lên sảnh,Đạt,,,,"[0.0, 0.18]"
+check_saved.json,C · cao độ đáy và đỉnh khối đặc,Đạt,,,,"[5.75, 31.9]"
+check_saved.json,Ga · cao độ dưới và trên tường chính,Đạt,,,,"[4.6, 10.113]"
+check_saved.json,Ga · cao độ dưới và trên tường bên,Đạt,,,,"[4.606, 10.099]"
+check_saved.json,Ga · gỡ khối kín và bảng cũ,Đạt,,,,
+check_saved.json,Ga · khe giữa hai cánh đã mở,Đạt,,,,[3.28]
+check_saved.json,Nhóm East_Station,Đạt,,,,
+check_saved.json,Nhóm East_Waiting,Đạt,,,,
+check_saved.json,Nhóm East_Platforms,Đạt,,,,
+check_saved.json,Nhóm C_Lobby,Đạt,,,,
+check_saved.json,Nhóm C_Facade,Đạt,,,,
+check_saved.json,Nhóm C_Observatory,Đạt,,,,
+check_saved.json,Ga · vào -0.52,Đạt,122,0.043,3.051,
+check_saved.json,Ga · ra -0.52,Đạt,122,0.043,3.051,
+check_saved.json,Ga · vào 0.52,Đạt,122,0.043,3.051,
+check_saved.json,Ga · ra 0.52,Đạt,122,0.043,3.051,
+check_saved.json,Ga · tới quầy vé,Đạt,165,0.0,4.166,
+check_saved.json,Ga · tới ghế chờ,Đạt,127,0.0,4.166,
+check_saved.json,Ga · tới máy bán vé,Đạt,63,0.0,4.166,
+check_saved.json,Ga · chặn sân ga 20.1,Đạt,,,,['RS35District East_Platforms #1']
+check_saved.json,Ga · chặn sân ga 6.15,Đạt,,,,['RS35District East_Platforms #3']
+check_saved.json,C · từ dốc đến thang máy 13.42,Đạt,133,0.031,5.57,
+check_saved.json,C · từ thang máy ra ngoài 13.42,Đạt,133,0.031,5.57,
+check_saved.json,C · từ dốc đến thang máy 14.58,Đạt,133,0.031,5.57,
+check_saved.json,C · từ thang máy ra ngoài 14.58,Đạt,133,0.031,5.57,
+check_saved.json,C · tới lễ tân,Đạt,63,0.0,5.57,
+check_saved.json,C · tới ghế chờ,Đạt,93,0.0,5.57,
+check_saved.json,"C · nền vành ở 33,50 m",Đạt,4320,,,
+check_saved.json,"C · chừa tâm ở bán kính 5,90 m",Đạt,360,,,
+check_saved.json,C · rộng và dài vùng va chạm sân đáp,Đạt,,,,"[8.7252, 10.26]"
+check_saved.json,C · sân tới vòng quanh lõi,Đạt,618,0.0,,
+check_saved.json,C · hai cạnh sân đáp,Đạt,249,0.0,,
+check_saved.json,B · vỉa hè qua sảnh đến phòng bảo vệ,Đạt,111,0.021,3.565,
+check_saved.json,B · phòng bảo vệ trở ra vỉa hè,Đạt,111,0.021,3.565,
+check_saved.json,"B · vị trí vùng cầu dao, chưa kích hoạt",Đạt,,,,"[-4.55, 1.15, 26.83]"
+check_saved.json,B · cầu dao tới trước cửa cuốn,Đạt,77,0.0,3.33,
+check_saved.json,B · bốn vế thang lên mái,Đạt,522,0.2,2.435,
+check_saved.json,B · từ mái về sau cửa,Đạt,522,0.2,2.435,
+check_saved.json,B · cửa cuốn đóng khi lưu,Đạt,,,,['Operable security shutter #0']
+check_saved.json,B · giả lập bỏ riêng lá cửa tại ngưỡng,Đạt,16,0.0,2.755,
+check_saved.json,B · chiếu nghỉ thấy đèn C,Đạt,,,,
+check_saved.json,B · chiếu nghỉ thấy chóp C,Đạt,,,,
+check_saved.json,B · bậu che thân C,Đạt,,,,RS35Static St018 #2
+check_saved.json,B · sân đáp thấy thân C,Đạt,,,,
+check_saved.json,B · sân đáp thấy đèn C,Đạt,,,,
+check_saved.json,B · sân đáp thấy chóp C,Đạt,,,,

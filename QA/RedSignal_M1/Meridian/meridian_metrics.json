@@ -1,0 +1,51 @@
+{
+  "window_grid": 969,
+  "open_from_outside": 0,
+  "tower_peek_hits": [
+    false,
+    false
+  ],
+  "new_triangles_tested": 15187,
+  "paths": {
+    "inside_up": {
+      "ok": true,
+      "n": 522,
+      "step": 0.2,
+      "finish": 8.2,
+      "clearance": 2.435,
+      "first": null,
+      "hits": {}
+    },
+    "inside_down": {
+      "ok": true,
+      "n": 522,
+      "step": 0.2,
+      "finish": 0.2,
+      "clearance": 2.435,
+      "first": null,
+      "hits": {}
+    },
+    "outside_up": {
+      "ok": true,
+      "n": 501,
+      "step": 0.167,
+      "finish": 8.2,
+      "clearance": 2.9,
+      "first": null,
+      "hits": {}
+    },
+    "outside_down": {
+      "ok": true,
+      "n": 501,
+      "step": 0.167,
+      "finish": 0.209,
+      "clearance": 2.9,
+      "first": null,
+      "hits": {}
+    }
+  },
+  "before": 2005,
+  "after": 2008,
+  "unchanged_collision_shapes": true,
+  "unchanged_scripts": true
+}

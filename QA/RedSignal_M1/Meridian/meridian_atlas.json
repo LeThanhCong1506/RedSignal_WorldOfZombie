@@ -1,0 +1,85 @@
+{
+  "id": "24s9hum6502-mxk7pobd-v5fo79hissp",
+  "name": "RS35District_Finish.mat",
+  "assetPath": "Assets\\RedSignal\\Architecture\\V2\\RS35District_Finish.mat",
+  "assetType": "material",
+  "description": "Material asset: Assets\\RedSignal\\Architecture\\V2\\RS35District_Finish.mat. Shader: BRMobile/UGC/DiffuseColor. Parameters: 5 set",
+  "readonly": false,
+  "shader": {
+    "id": "s-64c4f071-1e93-4613-a3da-bef38339a2ec",
+    "name": "BRMobile/UGC/DiffuseColor",
+    "resId": "BRMOBILEDIFFUSECOLOR_UGC"
+  },
+  "paramValue": {
+    "_Color": {
+      "r": 255,
+      "g": 255,
+      "b": 255,
+      "a": 1
+    },
+    "_Brightness": 1.1,
+    "_MainTex": {
+      "Texture": "2xv0z1vssil-mxk7pnmb-7msryxk7i3t",
+      "Tiling": {
+        "x": 1,
+        "y": 1
+      },
+      "Offset": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    "_CullMode": 2
+  },
+  "propertyDefine": {
+    "shader": {
+      "type": "string",
+      "default": "s-64c4f071-1e93-4613-a3da-bef38339a2ec"
+    },
+    "paramValue": {
+      "type": "object",
+      "schema": {
+        "_Color": {
+          "type": "color",
+          "default": "#FFFFFFFF",
+          "description": "Main Color"
+        },
+        "_Brightness": {
+          "type": "number",
+          "default": 1,
+          "description": "Brightness"
+        },
+        "_MainTex": {
+          "type": "object",
+          "description": "Main Map",
+          "schema": {
+            "Texture": {
+              "type": "texture2d",
+              "valueType": "string"
+            },
+            "Tiling": {
+              "type": "vector2"
+            },
+            "Offset": {
+              "type": "vector2"
+            }
+          }
+        },
+        "_LIGHTING_ON_LOW": {
+          "type": "boolean",
+          "default": false,
+          "description": "Lighting On"
+        },
+        "_CullMode": {
+          "type": "number",
+          "default": 2,
+          "options": [
+            0,
+            2
+          ],
+          "description": "Cull Mode"
+        }
+      }
+    }
+  }
+}

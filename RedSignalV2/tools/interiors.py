@@ -1,6 +1,6 @@
 """Furnish the three playable blocks without moving the shutter or its trigger."""
 import math
-def build(m,a):
+def build(m,a,legacy_mast=True,landing_label=(4.42,3.64,39.461)):
  B=m.box;T=m.tube;S=m.sign
  def label(p,w,h,t,yaw,style='navy'):
   sn=math.sin(math.radians(yaw));cs=math.cos(math.radians(yaw))
@@ -142,7 +142,7 @@ def build(m,a):
  label((-1.6,2.05,27.708),2.66,1.01,'<   SECURITY|ROOF   /   STAIRS   >',180)
  label((-4.55,2.48,27.435),1.76,.485,'MAIN  BREAKER',180,'gold')
  label((-7.83,2.10,27.57),2.61,1.19,'NIGHT  SHIFT|RADIO   /   04',180,'green')
- label((4.42,3.64,39.461),1.83,.715,'TO ROOF   >',180,'green')
+ label(landing_label,1.83,.715,'TO ROOF   >',180,'green')
  label((2.5,3.37,27.495),3.45,.45,'ACCESS  B   /   HELIPAD',180,'red')
  for x in (.27,4.69):B((x,1.62,27.579),(.17,2.95,.16),'warning')
  # Do not attach anything to the moving shutter.
@@ -167,7 +167,8 @@ def build(m,a):
   B((x,4.5,25.455),(.046,.309,.046),'black')
  B((-7.45,4.708,25.924),(15.32,.086,3.45),'ceiling')
  B((2.5,.212,26.84),(3.73,.013,.34),'warning')
- # beacon support (dark base to lantern) and steel frame at antenna.
+ if not legacy_mast:return
+ # Original V2 only. RS39 has its own enclosed mast and twin-sided panel.
  B((-18.7,14.97,24.668),(.178,4.84,.153),'metal')
  for x in [-18.94,-18.46]:
   T((x,12.65,24.668),(x,17.31,24.668),.045,'chrome',6)

@@ -1,0 +1,26 @@
+[
+  {
+    "group": "B_Reception",
+    "id": "HOU0VdaY",
+    "bounds_ok": true,
+    "triangles": 1758
+  },
+  {
+    "group": "NorthBay",
+    "id": "Ek6BeM9G",
+    "bounds_ok": true,
+    "triangles": 1974
+  },
+  {
+    "group": "MeridianStairs",
+    "id": "KZzN3iYG",
+    "bounds_ok": true,
+    "triangles": 4677
+  },
+  {
+    "group": "NorthEscape",
+    "id": "MCBu0uMr",
+    "bounds_ok": true,
+    "triangles": 7622
+  }
+]
