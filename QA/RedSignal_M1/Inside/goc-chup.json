@@ -1,0 +1,1223 @@
+{
+  "angles": [
+    [
+      "board",
+      [
+        152,
+        1.87,
+        22.8
+      ],
+      [
+        -9,
+        180,
+        0
+      ]
+    ],
+    [
+      "radio",
+      [
+        -47.2,
+        1.97,
+        -152.06
+      ],
+      [
+        -4,
+        190,
+        0
+      ]
+    ],
+    [
+      "kiosk",
+      [
+        151.4,
+        1.65,
+        21.6
+      ],
+      [
+        4,
+        0,
+        0
+      ]
+    ],
+    [
+      "rearRoom",
+      [
+        -13.24,
+        1.89,
+        37.08
+      ],
+      [
+        -6,
+        180,
+        0
+      ]
+    ],
+    [
+      "rearExit",
+      [
+        -14.01,
+        1.88,
+        36.14
+      ],
+      [
+        0,
+        302,
+        0
+      ]
+    ],
+    [
+      "triage",
+      [
+        7.32,
+        1.79,
+        25.16
+      ],
+      [
+        -2,
+        5,
+        0
+      ]
+    ],
+    [
+      "shutter",
+      [
+        2.18,
+        1.86,
+        24.35
+      ],
+      [
+        -7,
+        0,
+        0
+      ]
+    ],
+    [
+      "southTurn",
+      [
+        6.31,
+        3.96,
+        33.3
+      ],
+      [
+        -9,
+        179,
+        0
+      ]
+    ],
+    [
+      "skyDoor",
+      [
+        6.12,
+        8.83,
+        33.19
+      ],
+      [
+        -9,
+        182,
+        0
+      ]
+    ],
+    [
+      "hallEast",
+      [
+        4.14,
+        1.89,
+        25.75
+      ],
+      [
+        0,
+        79,
+        0
+      ]
+    ],
+    [
+      "hallDesk",
+      [
+        -3.22,
+        1.87,
+        25.15
+      ],
+      [
+        1,
+        292,
+        0
+      ]
+    ],
+    [
+      "office",
+      [
+        -12.8,
+        1.84,
+        31.54
+      ],
+      [
+        0,
+        108,
+        0
+      ]
+    ],
+    [
+      "store",
+      [
+        -17.02,
+        1.91,
+        35.1
+      ],
+      [
+        0,
+        55,
+        0
+      ]
+    ],
+    [
+      "desk",
+      [
+        -9.8,
+        1.89,
+        31.23
+      ],
+      [
+        6,
+        181,
+        0
+      ]
+    ],
+    [
+      "arrival",
+      [
+        0.56,
+        1.85,
+        23.28
+      ],
+      [
+        -5,
+        5,
+        0
+      ]
+    ],
+    [
+      "relay",
+      [
+        -4.53,
+        1.84,
+        25.3
+      ],
+      [
+        -4,
+        0,
+        0
+      ]
+    ],
+    [
+      "turn",
+      [
+        4.24,
+        5.88,
+        27.5
+      ],
+      [
+        0,
+        4,
+        0
+      ]
+    ],
+    [
+      "steps",
+      [
+        2.5,
+        1.82,
+        28.68
+      ],
+      [
+        -6,
+        0,
+        0
+      ]
+    ],
+    [
+      "lookout",
+      [
+        2.5,
+        3.88,
+        37
+      ],
+      [
+        -36,
+        5,
+        0
+      ]
+    ],
+    [
+      "garageDesk",
+      [
+        -45.4,
+        1.84,
+        -151.25
+      ],
+      [
+        0,
+        155,
+        0
+      ]
+    ],
+    [
+      "garageMedic",
+      [
+        -39.1,
+        1.81,
+        -150.85
+      ],
+      [
+        -5,
+        83,
+        0
+      ]
+    ],
+    [
+      "garageDoor",
+      [
+        -46.2,
+        1.82,
+        -151.31
+      ],
+      [
+        -8,
+        -14,
+        0
+      ]
+    ],
+    [
+      "shopCooler",
+      [
+        -20.8,
+        1.81,
+        -96.45
+      ],
+      [
+        5,
+        47,
+        0
+      ]
+    ],
+    [
+      "shopShelf",
+      [
+        -21,
+        1.77,
+        -96.38
+      ],
+      [
+        3,
+        272,
+        0
+      ]
+    ],
+    [
+      "shopTill",
+      [
+        -21.58,
+        1.79,
+        -95.76
+      ],
+      [
+        4,
+        147,
+        0
+      ]
+    ],
+    [
+      "atriumLift",
+      [
+        14,
+        1.83,
+        82.15
+      ],
+      [
+        -4,
+        0,
+        0
+      ]
+    ],
+    [
+      "atriumDesk",
+      [
+        13.33,
+        1.76,
+        80.47
+      ],
+      [
+        5,
+        320,
+        0
+      ]
+    ],
+    [
+      "ticket",
+      [
+        153.32,
+        1.8,
+        13.0
+      ],
+      [
+        -3,
+        90,
+        0
+      ]
+    ],
+    [
+      "waiting",
+      [
+        152,
+        1.86,
+        16.9
+      ],
+      [
+        1,
+        180,
+        0
+      ]
+    ],
+    [
+      "Aentry",
+      [
+        -43.93,
+        1.84,
+        -141.91
+      ],
+      [
+        -4,
+        172,
+        0
+      ]
+    ],
+    [
+      "Mentry",
+      [
+        -21.02,
+        1.77,
+        -103.31
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      "Centry",
+      [
+        14.0,
+        1.86,
+        76.44
+      ],
+      [
+        -3,
+        0,
+        0
+      ]
+    ],
+    [
+      "Eentry",
+      [
+        146.66,
+        1.85,
+        20.1
+      ],
+      [
+        0,
+        90,
+        0
+      ]
+    ],
+    [
+      "garageN",
+      [
+        -43,
+        1.87,
+        -151
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      "garageE",
+      [
+        -43,
+        1.87,
+        -151
+      ],
+      [
+        0,
+        90,
+        0
+      ]
+    ],
+    [
+      "garageS",
+      [
+        -43,
+        1.87,
+        -151
+      ],
+      [
+        0,
+        180,
+        0
+      ]
+    ],
+    [
+      "garageW",
+      [
+        -43,
+        1.87,
+        -151
+      ],
+      [
+        0,
+        270,
+        0
+      ]
+    ],
+    [
+      "garageU",
+      [
+        -43,
+        1.87,
+        -151
+      ],
+      [
+        -72,
+        0,
+        0
+      ]
+    ],
+    [
+      "shopN",
+      [
+        -21,
+        1.84,
+        -94.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      "shopE",
+      [
+        -21,
+        1.84,
+        -94.5
+      ],
+      [
+        0,
+        90,
+        0
+      ]
+    ],
+    [
+      "shopS",
+      [
+        -21,
+        1.84,
+        -94.5
+      ],
+      [
+        0,
+        180,
+        0
+      ]
+    ],
+    [
+      "shopW",
+      [
+        -21,
+        1.84,
+        -94.5
+      ],
+      [
+        0,
+        270,
+        0
+      ]
+    ],
+    [
+      "shopU",
+      [
+        -21,
+        1.84,
+        -94.5
+      ],
+      [
+        -72,
+        0,
+        0
+      ]
+    ],
+    [
+      "securityN",
+      [
+        -9,
+        1.85,
+        29.3
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      "securityE",
+      [
+        -9,
+        1.85,
+        29.3
+      ],
+      [
+        0,
+        90,
+        0
+      ]
+    ],
+    [
+      "securityS",
+      [
+        -9,
+        1.85,
+        29.3
+      ],
+      [
+        0,
+        180,
+        0
+      ]
+    ],
+    [
+      "securityW",
+      [
+        -9,
+        1.85,
+        29.3
+      ],
+      [
+        0,
+        270,
+        0
+      ]
+    ],
+    [
+      "securityU",
+      [
+        -9,
+        1.85,
+        29.3
+      ],
+      [
+        -72,
+        0,
+        0
+      ]
+    ],
+    [
+      "hallN",
+      [
+        0,
+        1.9,
+        25.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      "hallE",
+      [
+        0,
+        1.9,
+        25.6
+      ],
+      [
+        0,
+        90,
+        0
+      ]
+    ],
+    [
+      "hallS",
+      [
+        0,
+        1.9,
+        25.6
+      ],
+      [
+        0,
+        180,
+        0
+      ]
+    ],
+    [
+      "hallW",
+      [
+        0,
+        1.9,
+        25.6
+      ],
+      [
+        0,
+        270,
+        0
+      ]
+    ],
+    [
+      "hallU",
+      [
+        0,
+        1.9,
+        25.6
+      ],
+      [
+        -72,
+        0,
+        0
+      ]
+    ],
+    [
+      "concourseN",
+      [
+        153,
+        1.86,
+        17
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      "concourseE",
+      [
+        153,
+        1.86,
+        17
+      ],
+      [
+        0,
+        90,
+        0
+      ]
+    ],
+    [
+      "concourseS",
+      [
+        153,
+        1.86,
+        17
+      ],
+      [
+        0,
+        180,
+        0
+      ]
+    ],
+    [
+      "concourseW",
+      [
+        153,
+        1.86,
+        17
+      ],
+      [
+        0,
+        270,
+        0
+      ]
+    ],
+    [
+      "concourseU",
+      [
+        153,
+        1.86,
+        17
+      ],
+      [
+        -72,
+        0,
+        0
+      ]
+    ],
+    [
+      "atriumN",
+      [
+        14,
+        1.8,
+        81
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      "atriumE",
+      [
+        14,
+        1.8,
+        81
+      ],
+      [
+        0,
+        90,
+        0
+      ]
+    ],
+    [
+      "atriumS",
+      [
+        14,
+        1.8,
+        81
+      ],
+      [
+        0,
+        180,
+        0
+      ]
+    ],
+    [
+      "atriumW",
+      [
+        14,
+        1.8,
+        81
+      ],
+      [
+        0,
+        270,
+        0
+      ]
+    ],
+    [
+      "atriumU",
+      [
+        14,
+        1.8,
+        81
+      ],
+      [
+        -72,
+        0,
+        0
+      ]
+    ]
+  ],
+  "video": [
+    "garageDesk",
+    "radio",
+    "garageMedic",
+    "shopShelf",
+    "shopCooler",
+    "shopS",
+    "hallEast",
+    "desk",
+    "securityW",
+    "rearRoom",
+    "rearExit",
+    "southTurn",
+    "skyDoor",
+    "atriumLift",
+    "atriumDesk",
+    "board",
+    "ticket",
+    "waiting"
+  ],
+  "comparisons": [
+    {
+      "key": "garageDesk",
+      "title": "Gara cứu hộ A",
+      "caption": "Bàn dụng cụ và tủ đồ",
+      "source": "fit_stable/garageDesk"
+    },
+    {
+      "key": "radio",
+      "title": "Gara cứu hộ A",
+      "caption": "Trực điều phối ca đêm",
+      "source": "fit_final/radio"
+    },
+    {
+      "key": "garageMedic",
+      "title": "Gara cứu hộ A",
+      "caption": "Tủ tiếp tế và cửa sổ",
+      "source": "fit_final/garageMedic"
+    },
+    {
+      "key": "garageDoor",
+      "title": "Gara cứu hộ A",
+      "caption": "Khoang xe và cửa ra",
+      "source": "fit_final/garageDoor"
+    },
+    {
+      "key": "Aentry",
+      "title": "Gara cứu hộ A",
+      "caption": "Từ sân nhìn vào",
+      "source": "fit_final/Aentry"
+    },
+    {
+      "key": "garageN",
+      "title": "Gara cứu hộ A",
+      "caption": "Bắc",
+      "source": "fit_final/garageN"
+    },
+    {
+      "key": "garageE",
+      "title": "Gara cứu hộ A",
+      "caption": "Đông",
+      "source": "fit_final/garageE"
+    },
+    {
+      "key": "garageS",
+      "title": "Gara cứu hộ A",
+      "caption": "Nam",
+      "source": "fit_final/garageS"
+    },
+    {
+      "key": "garageW",
+      "title": "Gara cứu hộ A",
+      "caption": "Tây",
+      "source": "fit_final/garageW"
+    },
+    {
+      "key": "garageU",
+      "title": "Gara cứu hộ A",
+      "caption": "Trần",
+      "source": "fit_final/garageU"
+    },
+    {
+      "key": "shopShelf",
+      "title": "Chợ Westside",
+      "caption": "Kệ thực phẩm và nhãn giá",
+      "source": "fit_stable/shopShelf"
+    },
+    {
+      "key": "shopN",
+      "title": "Chợ Westside",
+      "caption": "Lối nhận hàng và bảng tin",
+      "source": "fit_stable/shopN"
+    },
+    {
+      "key": "shopS",
+      "title": "Chợ Westside",
+      "caption": "Cửa ra phố và quầy thu ngân",
+      "source": "fit_stable/shopS"
+    },
+    {
+      "key": "shopCooler",
+      "title": "Chợ Westside",
+      "caption": "Tủ lạnh và quầy nhận hàng",
+      "source": "fit_stable/shopCooler"
+    },
+    {
+      "key": "shopTill",
+      "title": "Chợ Westside",
+      "caption": "Máy in hóa đơn",
+      "source": "fit_stable/shopTill"
+    },
+    {
+      "key": "Mentry",
+      "title": "Chợ Westside",
+      "caption": "Từ vỉa hè nhìn vào",
+      "source": "fit_stable/Mentry"
+    },
+    {
+      "key": "shopE",
+      "title": "Chợ Westside",
+      "caption": "Đông",
+      "source": "fit_stable/shopE"
+    },
+    {
+      "key": "shopW",
+      "title": "Chợ Westside",
+      "caption": "Tây",
+      "source": "fit_stable/shopW"
+    },
+    {
+      "key": "shopU",
+      "title": "Chợ Westside",
+      "caption": "Trần",
+      "source": "fit_stable/shopU"
+    },
+    {
+      "key": "hallEast",
+      "title": "Meridian B  /  sảnh",
+      "caption": "Đăng ký và ghế chờ",
+      "source": "fit_stable/hallEast"
+    },
+    {
+      "key": "hallDesk",
+      "title": "Meridian B  /  sảnh",
+      "caption": "Quầy trực đêm",
+      "source": "fit_final/hallDesk"
+    },
+    {
+      "key": "triage",
+      "title": "Meridian B  /  sảnh",
+      "caption": "Bảng điều phối sơ tán",
+      "source": "fit_final/triage"
+    },
+    {
+      "key": "relay",
+      "title": "Meridian B  /  sảnh",
+      "caption": "Cầu dao",
+      "source": "fit_final/relay"
+    },
+    {
+      "key": "shutter",
+      "title": "Meridian B  /  sảnh",
+      "caption": "Cửa cuốn lên sân đáp",
+      "source": "fit_final/shutter"
+    },
+    {
+      "key": "arrival",
+      "title": "Meridian B  /  sảnh",
+      "caption": "Từ cửa chính nhìn vào",
+      "source": "fit_final/arrival"
+    },
+    {
+      "key": "hallN",
+      "title": "Meridian B  /  sảnh",
+      "caption": "Bắc",
+      "source": "fit_final/hallN"
+    },
+    {
+      "key": "hallE",
+      "title": "Meridian B  /  sảnh",
+      "caption": "Đông",
+      "source": "fit_final/hallE"
+    },
+    {
+      "key": "hallS",
+      "title": "Meridian B  /  sảnh",
+      "caption": "Nam",
+      "source": "fit_final/hallS"
+    },
+    {
+      "key": "hallW",
+      "title": "Meridian B  /  sảnh",
+      "caption": "Tây",
+      "source": "fit_final/hallW"
+    },
+    {
+      "key": "hallU",
+      "title": "Meridian B  /  sảnh",
+      "caption": "Trần",
+      "source": "fit_final/hallU"
+    },
+    {
+      "key": "desk",
+      "title": "Meridian B  /  văn phòng",
+      "caption": "Ba màn hình minh họa cố định",
+      "source": "fit_stable/desk"
+    },
+    {
+      "key": "securityW",
+      "title": "Meridian B  /  văn phòng",
+      "caption": "Tủ chìa khóa và kệ vật tư",
+      "source": "fit_final/securityW"
+    },
+    {
+      "key": "office",
+      "title": "Meridian B  /  văn phòng",
+      "caption": "Phòng trực hướng về thang",
+      "source": "fit_final/office"
+    },
+    {
+      "key": "rearRoom",
+      "title": "Meridian B  /  văn phòng",
+      "caption": "Kệ hồ sơ và hộp lưu trữ",
+      "source": "fit_stable/rearRoom"
+    },
+    {
+      "key": "rearExit",
+      "title": "Meridian B  /  văn phòng",
+      "caption": "Dãy tủ khóa phía tây",
+      "source": "fit_final/rearExit"
+    },
+    {
+      "key": "store",
+      "title": "Meridian B  /  văn phòng",
+      "caption": "Lối giữa kho hồ sơ",
+      "source": "fit_final/store"
+    },
+    {
+      "key": "securityN",
+      "title": "Meridian B  /  văn phòng",
+      "caption": "Bắc",
+      "source": "fit_final/securityN"
+    },
+    {
+      "key": "securityE",
+      "title": "Meridian B  /  văn phòng",
+      "caption": "Đông",
+      "source": "fit_final/securityE"
+    },
+    {
+      "key": "securityS",
+      "title": "Meridian B  /  văn phòng",
+      "caption": "Nam",
+      "source": "fit_final/securityS"
+    },
+    {
+      "key": "securityU",
+      "title": "Meridian B  /  văn phòng",
+      "caption": "Trần",
+      "source": "fit_final/securityU"
+    },
+    {
+      "key": "southTurn",
+      "title": "Meridian B  /  thang D",
+      "caption": "Khoảng trống trên chiếu nghỉ",
+      "source": "fit_stable/southTurn"
+    },
+    {
+      "key": "skyDoor",
+      "title": "Meridian B  /  thang D",
+      "caption": "Cửa lên sân đáp",
+      "source": "fit_stable/skyDoor"
+    },
+    {
+      "key": "steps",
+      "title": "Meridian B  /  thang D",
+      "caption": "Nhìn từ chân thang",
+      "source": "fit_final/steps"
+    },
+    {
+      "key": "turn",
+      "title": "Meridian B  /  thang D",
+      "caption": "Đổi hướng giữa hai vế thang",
+      "source": "fit_final/turn"
+    },
+    {
+      "key": "lookout",
+      "title": "Meridian B  /  thang D",
+      "caption": "Tầm nhìn về tháp C",
+      "source": "fit_final/lookout"
+    },
+    {
+      "key": "atriumLift",
+      "title": "Tháp C  /  North Park",
+      "caption": "Sảnh thang máy và bảng tầng",
+      "source": "fit_stable/atriumLift"
+    },
+    {
+      "key": "atriumDesk",
+      "title": "Tháp C  /  North Park",
+      "caption": "Quầy khách đến",
+      "source": "fit_final/atriumDesk"
+    },
+    {
+      "key": "Centry",
+      "title": "Tháp C  /  North Park",
+      "caption": "Cửa công viên nhìn vào",
+      "source": "fit_final/Centry"
+    },
+    {
+      "key": "atriumN",
+      "title": "Tháp C  /  North Park",
+      "caption": "Bắc",
+      "source": "fit_final/atriumN"
+    },
+    {
+      "key": "atriumE",
+      "title": "Tháp C  /  North Park",
+      "caption": "Đông",
+      "source": "fit_final/atriumE"
+    },
+    {
+      "key": "atriumS",
+      "title": "Tháp C  /  North Park",
+      "caption": "Nam",
+      "source": "fit_final/atriumS"
+    },
+    {
+      "key": "atriumW",
+      "title": "Tháp C  /  North Park",
+      "caption": "Tây",
+      "source": "fit_final/atriumW"
+    },
+    {
+      "key": "atriumU",
+      "title": "Tháp C  /  North Park",
+      "caption": "Trần",
+      "source": "fit_final/atriumU"
+    },
+    {
+      "key": "board",
+      "title": "Ga Đông",
+      "caption": "Bảng hủy chuyến cuối",
+      "source": "fit_stable/board"
+    },
+    {
+      "key": "ticket",
+      "title": "Ga Đông",
+      "caption": "Quầy bán vé và ô chuyển vé",
+      "source": "fit_final/ticket"
+    },
+    {
+      "key": "kiosk",
+      "title": "Ga Đông",
+      "caption": "Máy bán vé ngừng hoạt động",
+      "source": "fit_final/kiosk"
+    },
+    {
+      "key": "waiting",
+      "title": "Ga Đông",
+      "caption": "Ghế chờ và bản đồ tuyến",
+      "source": "fit_final/waiting"
+    },
+    {
+      "key": "Eentry",
+      "title": "Ga Đông",
+      "caption": "Từ lối vào nhìn về sân ga",
+      "source": "fit_final/Eentry"
+    },
+    {
+      "key": "concourseN",
+      "title": "Ga Đông",
+      "caption": "Bắc",
+      "source": "fit_final/concourseN"
+    },
+    {
+      "key": "concourseE",
+      "title": "Ga Đông",
+      "caption": "Đông",
+      "source": "fit_final/concourseE"
+    },
+    {
+      "key": "concourseS",
+      "title": "Ga Đông",
+      "caption": "Nam",
+      "source": "fit_final/concourseS"
+    },
+    {
+      "key": "concourseW",
+      "title": "Ga Đông",
+      "caption": "Tây",
+      "source": "fit_final/concourseW"
+    },
+    {
+      "key": "concourseU",
+      "title": "Ga Đông",
+      "caption": "Trần",
+      "source": "fit_final/concourseU"
+    }
+  ]
+}

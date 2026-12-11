@@ -2,6 +2,15 @@ from studio_v2 import read,write,D,vec
 from collections import Counter
 import time, re
 def execute(s,cmd,args):
+ if cmd=='interior-shots':
+  from inside_qa import shoot
+  return shoot(s,*args)
+ if cmd=='interior-mount':
+  from inside_mount import mount
+  return mount(s,*args)
+ if cmd=='interior-material':
+  from inside_mount import finish
+  return finish(s,*args)
  if cmd=='meridian-relink':
   from relink import mend
   return mend(s,args[0])

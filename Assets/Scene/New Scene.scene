@@ -182062,12 +182062,12 @@
               "editorLockValue": false,
               "editorVisibleValue": true,
               "position": {
-                "x": -17.87,
+                "x": -18.235,
                 "y": 1.57,
                 "z": -101.7184
               },
               "scale": {
-                "x": 0.56,
+                "x": 0.36,
                 "y": 2.65,
                 "z": 0.11700000000000443
               },
@@ -225971,6 +225971,989 @@
         {
           "fileId": "24s9hum6502-mxk7pobd-v5fo79hissp",
           "filePath": "Assets\\RedSignal\\Architecture\\V2\\RS35District_Finish.mat",
+          "_tag": {
+            "type": "GFileRefer"
+          },
+          "fileType": "material"
+        }
+      ],
+      "colliders": [],
+      "IsNPC": false,
+      "isCreateAsEmpty": false,
+      "Rigidbody": {
+        "Type": 1,
+        "Mass": 1,
+        "CenterOfMass": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "UseGravity": true,
+        "Drag": 0.05,
+        "AngularDrag": 0.05,
+        "FreezePosX": false,
+        "FreezeRotX": false,
+        "FreezePosY": false,
+        "FreezeRotY": false,
+        "FreezePosZ": false,
+        "FreezeRotZ": false
+      },
+      "ecaScripts": [],
+      "ecaProps": {},
+      "propsData": {},
+      "entityVersion": 3
+    },
+    {
+      "_entityName": "RS42Inside RescueFit",
+      "_tag": {
+        "type": "UGCSceneEntity",
+        "resourceId": ""
+      },
+      "_entityId": "eHhK2aSf",
+      "children": [],
+      "prefabVariant": null,
+      "activeValue": {
+        "selfValue": true,
+        "valueTag": "activeValue"
+      },
+      "unlockedValue": null,
+      "editorLockValue": false,
+      "editorVisibleValue": true,
+      "position": {
+        "x": -43,
+        "y": 2.5,
+        "z": -151
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "BTPath": [
+        null
+      ],
+      "visible": true,
+      "VisibilityLayer": 0,
+      "modelOptimization": 0,
+      "streamingLayer": "",
+      "attributes": [
+        2,
+        4
+      ],
+      "isTrigger": false,
+      "collidable": false,
+      "physicalLayer": 0,
+      "aoiSetting": 0,
+      "initialTypes": {},
+      "componentList": [
+        "MeshRender",
+        "ColliderShape",
+        "Collider"
+      ],
+      "entityTagData": {
+        "tagPointers": []
+      },
+      "mesh": {
+        "fileId": "iq5drvl94md-mxkd580j-y61nbdnfhdc-RescueFit.~@FFFUB",
+        "filePath": "fab://Assets\\RedSignal\\Architecture\\V2\\RS42Inside.fbx\\RescueFit.mesh",
+        "_tag": {
+          "type": "GFileRefer"
+        },
+        "fileType": "mesh"
+      },
+      "materials": [
+        {
+          "fileId": "gs20rcfn7cj-mxkd5a6m-rlu7r7bobqe",
+          "filePath": "Assets\\RedSignal\\Architecture\\V2\\RS42Inside_Finish.mat",
+          "_tag": {
+            "type": "GFileRefer"
+          },
+          "fileType": "material"
+        }
+      ],
+      "colliders": [],
+      "IsNPC": false,
+      "isCreateAsEmpty": false,
+      "Rigidbody": {
+        "Type": 1,
+        "Mass": 1,
+        "CenterOfMass": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "UseGravity": true,
+        "Drag": 0.05,
+        "AngularDrag": 0.05,
+        "FreezePosX": false,
+        "FreezeRotX": false,
+        "FreezePosY": false,
+        "FreezeRotY": false,
+        "FreezePosZ": false,
+        "FreezeRotZ": false
+      },
+      "ecaScripts": [],
+      "ecaProps": {},
+      "propsData": {},
+      "entityVersion": 3
+    },
+    {
+      "_entityName": "RS42Inside MarketFit",
+      "_tag": {
+        "type": "UGCSceneEntity",
+        "resourceId": ""
+      },
+      "_entityId": "Vvk3C4Vk",
+      "children": [],
+      "prefabVariant": null,
+      "activeValue": {
+        "selfValue": true,
+        "valueTag": "activeValue"
+      },
+      "unlockedValue": null,
+      "editorLockValue": false,
+      "editorVisibleValue": true,
+      "position": {
+        "x": -21,
+        "y": 2.2,
+        "z": -94.5
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "BTPath": [
+        null
+      ],
+      "visible": true,
+      "VisibilityLayer": 0,
+      "modelOptimization": 0,
+      "streamingLayer": "",
+      "attributes": [
+        2,
+        4
+      ],
+      "isTrigger": false,
+      "collidable": false,
+      "physicalLayer": 0,
+      "aoiSetting": 0,
+      "initialTypes": {},
+      "componentList": [
+        "MeshRender",
+        "ColliderShape",
+        "Collider"
+      ],
+      "entityTagData": {
+        "tagPointers": []
+      },
+      "mesh": {
+        "fileId": "s5vte1se31d-mxkdgb9i-olrtvkiid4-MarketFit.~@FFFUB",
+        "filePath": "fab://Assets\\RedSignal\\Architecture\\V2\\RS43InteriorTrim.fbx\\MarketFit.mesh",
+        "_tag": {
+          "type": "GFileRefer"
+        },
+        "fileType": "mesh"
+      },
+      "materials": [
+        {
+          "fileId": "gs20rcfn7cj-mxkd5a6m-rlu7r7bobqe",
+          "filePath": "Assets\\RedSignal\\Architecture\\V2\\RS42Inside_Finish.mat",
+          "_tag": {
+            "type": "GFileRefer"
+          },
+          "fileType": "material"
+        }
+      ],
+      "colliders": [],
+      "IsNPC": false,
+      "isCreateAsEmpty": false,
+      "Rigidbody": {
+        "Type": 1,
+        "Mass": 1,
+        "CenterOfMass": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "UseGravity": true,
+        "Drag": 0.05,
+        "AngularDrag": 0.05,
+        "FreezePosX": false,
+        "FreezeRotX": false,
+        "FreezePosY": false,
+        "FreezeRotY": false,
+        "FreezePosZ": false,
+        "FreezeRotZ": false
+      },
+      "ecaScripts": [],
+      "ecaProps": {},
+      "propsData": {},
+      "entityVersion": 3
+    },
+    {
+      "_entityName": "RS42Inside TowerFit",
+      "_tag": {
+        "type": "UGCSceneEntity",
+        "resourceId": ""
+      },
+      "_entityId": "Bx0pjHKN",
+      "children": [],
+      "prefabVariant": null,
+      "activeValue": {
+        "selfValue": true,
+        "valueTag": "activeValue"
+      },
+      "unlockedValue": null,
+      "editorLockValue": false,
+      "editorVisibleValue": true,
+      "position": {
+        "x": 14,
+        "y": 2.8,
+        "z": 84
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "BTPath": [
+        null
+      ],
+      "visible": true,
+      "VisibilityLayer": 0,
+      "modelOptimization": 0,
+      "streamingLayer": "",
+      "attributes": [
+        2,
+        4
+      ],
+      "isTrigger": false,
+      "collidable": false,
+      "physicalLayer": 0,
+      "aoiSetting": 0,
+      "initialTypes": {},
+      "componentList": [
+        "MeshRender",
+        "ColliderShape",
+        "Collider"
+      ],
+      "entityTagData": {
+        "tagPointers": []
+      },
+      "mesh": {
+        "fileId": "iq5drvl94md-mxkd580j-y61nbdnfhdc-TowerFit.~@FFFUB",
+        "filePath": "fab://Assets\\RedSignal\\Architecture\\V2\\RS42Inside.fbx\\TowerFit.mesh",
+        "_tag": {
+          "type": "GFileRefer"
+        },
+        "fileType": "mesh"
+      },
+      "materials": [
+        {
+          "fileId": "gs20rcfn7cj-mxkd5a6m-rlu7r7bobqe",
+          "filePath": "Assets\\RedSignal\\Architecture\\V2\\RS42Inside_Finish.mat",
+          "_tag": {
+            "type": "GFileRefer"
+          },
+          "fileType": "material"
+        }
+      ],
+      "colliders": [],
+      "IsNPC": false,
+      "isCreateAsEmpty": false,
+      "Rigidbody": {
+        "Type": 1,
+        "Mass": 1,
+        "CenterOfMass": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "UseGravity": true,
+        "Drag": 0.05,
+        "AngularDrag": 0.05,
+        "FreezePosX": false,
+        "FreezeRotX": false,
+        "FreezePosY": false,
+        "FreezeRotY": false,
+        "FreezePosZ": false,
+        "FreezeRotZ": false
+      },
+      "ecaScripts": [],
+      "ecaProps": {},
+      "propsData": {},
+      "entityVersion": 3
+    },
+    {
+      "_entityName": "RS42Inside StationFit",
+      "_tag": {
+        "type": "UGCSceneEntity",
+        "resourceId": ""
+      },
+      "_entityId": "SEOFFkgq",
+      "children": [],
+      "prefabVariant": null,
+      "activeValue": {
+        "selfValue": true,
+        "valueTag": "activeValue"
+      },
+      "unlockedValue": null,
+      "editorLockValue": false,
+      "editorVisibleValue": true,
+      "position": {
+        "x": 155,
+        "y": 2.2,
+        "z": 14
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "BTPath": [
+        null
+      ],
+      "visible": true,
+      "VisibilityLayer": 0,
+      "modelOptimization": 0,
+      "streamingLayer": "",
+      "attributes": [
+        2,
+        4
+      ],
+      "isTrigger": false,
+      "collidable": false,
+      "physicalLayer": 0,
+      "aoiSetting": 0,
+      "initialTypes": {},
+      "componentList": [
+        "MeshRender",
+        "ColliderShape",
+        "Collider"
+      ],
+      "entityTagData": {
+        "tagPointers": []
+      },
+      "mesh": {
+        "fileId": "iq5drvl94md-mxkd580j-y61nbdnfhdc-StationFit.~@FFFUB",
+        "filePath": "fab://Assets\\RedSignal\\Architecture\\V2\\RS42Inside.fbx\\StationFit.mesh",
+        "_tag": {
+          "type": "GFileRefer"
+        },
+        "fileType": "mesh"
+      },
+      "materials": [
+        {
+          "fileId": "gs20rcfn7cj-mxkd5a6m-rlu7r7bobqe",
+          "filePath": "Assets\\RedSignal\\Architecture\\V2\\RS42Inside_Finish.mat",
+          "_tag": {
+            "type": "GFileRefer"
+          },
+          "fileType": "material"
+        }
+      ],
+      "colliders": [],
+      "IsNPC": false,
+      "isCreateAsEmpty": false,
+      "Rigidbody": {
+        "Type": 1,
+        "Mass": 1,
+        "CenterOfMass": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "UseGravity": true,
+        "Drag": 0.05,
+        "AngularDrag": 0.05,
+        "FreezePosX": false,
+        "FreezeRotX": false,
+        "FreezePosY": false,
+        "FreezeRotY": false,
+        "FreezePosZ": false,
+        "FreezeRotZ": false
+      },
+      "ecaScripts": [],
+      "ecaProps": {},
+      "propsData": {},
+      "entityVersion": 3
+    },
+    {
+      "_entityName": "RS42Inside LobbyFit",
+      "_tag": {
+        "type": "UGCSceneEntity",
+        "resourceId": ""
+      },
+      "_entityId": "tYzOlBYq",
+      "children": [],
+      "prefabVariant": null,
+      "activeValue": {
+        "selfValue": true,
+        "valueTag": "activeValue"
+      },
+      "unlockedValue": null,
+      "editorLockValue": false,
+      "editorVisibleValue": true,
+      "position": {
+        "x": -4,
+        "y": 2.5,
+        "z": 26
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "BTPath": [
+        null
+      ],
+      "visible": true,
+      "VisibilityLayer": 0,
+      "modelOptimization": 0,
+      "streamingLayer": "",
+      "attributes": [
+        2,
+        4
+      ],
+      "isTrigger": false,
+      "collidable": false,
+      "physicalLayer": 0,
+      "aoiSetting": 0,
+      "initialTypes": {},
+      "componentList": [
+        "MeshRender",
+        "ColliderShape",
+        "Collider"
+      ],
+      "entityTagData": {
+        "tagPointers": []
+      },
+      "mesh": {
+        "fileId": "s5vte1se31d-mxkdgb9i-olrtvkiid4-LobbyFit.~@FFFUB",
+        "filePath": "fab://Assets\\RedSignal\\Architecture\\V2\\RS43InteriorTrim.fbx\\LobbyFit.mesh",
+        "_tag": {
+          "type": "GFileRefer"
+        },
+        "fileType": "mesh"
+      },
+      "materials": [
+        {
+          "fileId": "gs20rcfn7cj-mxkd5a6m-rlu7r7bobqe",
+          "filePath": "Assets\\RedSignal\\Architecture\\V2\\RS42Inside_Finish.mat",
+          "_tag": {
+            "type": "GFileRefer"
+          },
+          "fileType": "material"
+        }
+      ],
+      "colliders": [],
+      "IsNPC": false,
+      "isCreateAsEmpty": false,
+      "Rigidbody": {
+        "Type": 1,
+        "Mass": 1,
+        "CenterOfMass": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "UseGravity": true,
+        "Drag": 0.05,
+        "AngularDrag": 0.05,
+        "FreezePosX": false,
+        "FreezeRotX": false,
+        "FreezePosY": false,
+        "FreezeRotY": false,
+        "FreezePosZ": false,
+        "FreezeRotZ": false
+      },
+      "ecaScripts": [],
+      "ecaProps": {},
+      "propsData": {},
+      "entityVersion": 3
+    },
+    {
+      "_entityName": "RS42Inside DutyFit",
+      "_tag": {
+        "type": "UGCSceneEntity",
+        "resourceId": ""
+      },
+      "_entityId": "ZE6lARAg",
+      "children": [],
+      "prefabVariant": null,
+      "activeValue": {
+        "selfValue": true,
+        "valueTag": "activeValue"
+      },
+      "unlockedValue": null,
+      "editorLockValue": false,
+      "editorVisibleValue": true,
+      "position": {
+        "x": -10,
+        "y": 2.06,
+        "z": 30.5
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "BTPath": [
+        null
+      ],
+      "visible": true,
+      "VisibilityLayer": 0,
+      "modelOptimization": 0,
+      "streamingLayer": "",
+      "attributes": [
+        2,
+        4
+      ],
+      "isTrigger": false,
+      "collidable": false,
+      "physicalLayer": 0,
+      "aoiSetting": 0,
+      "initialTypes": {},
+      "componentList": [
+        "MeshRender",
+        "ColliderShape",
+        "Collider"
+      ],
+      "entityTagData": {
+        "tagPointers": []
+      },
+      "mesh": {
+        "fileId": "s5vte1se31d-mxkdgb9i-olrtvkiid4-DutyFit.~@FFFUB",
+        "filePath": "fab://Assets\\RedSignal\\Architecture\\V2\\RS43InteriorTrim.fbx\\DutyFit.mesh",
+        "_tag": {
+          "type": "GFileRefer"
+        },
+        "fileType": "mesh"
+      },
+      "materials": [
+        {
+          "fileId": "gs20rcfn7cj-mxkd5a6m-rlu7r7bobqe",
+          "filePath": "Assets\\RedSignal\\Architecture\\V2\\RS42Inside_Finish.mat",
+          "_tag": {
+            "type": "GFileRefer"
+          },
+          "fileType": "material"
+        }
+      ],
+      "colliders": [],
+      "IsNPC": false,
+      "isCreateAsEmpty": false,
+      "Rigidbody": {
+        "Type": 1,
+        "Mass": 1,
+        "CenterOfMass": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "UseGravity": true,
+        "Drag": 0.05,
+        "AngularDrag": 0.05,
+        "FreezePosX": false,
+        "FreezeRotX": false,
+        "FreezePosY": false,
+        "FreezeRotY": false,
+        "FreezePosZ": false,
+        "FreezeRotZ": false
+      },
+      "ecaScripts": [],
+      "ecaProps": {},
+      "propsData": {},
+      "entityVersion": 3
+    },
+    {
+      "_entityName": "RS42Inside RecordsFit",
+      "_tag": {
+        "type": "UGCSceneEntity",
+        "resourceId": ""
+      },
+      "_entityId": "oPtVjOPT",
+      "children": [],
+      "prefabVariant": null,
+      "activeValue": {
+        "selfValue": true,
+        "valueTag": "activeValue"
+      },
+      "unlockedValue": null,
+      "editorLockValue": false,
+      "editorVisibleValue": true,
+      "position": {
+        "x": -13,
+        "y": 2.4,
+        "z": 36.9
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "BTPath": [
+        null
+      ],
+      "visible": true,
+      "VisibilityLayer": 0,
+      "modelOptimization": 0,
+      "streamingLayer": "",
+      "attributes": [
+        2,
+        4
+      ],
+      "isTrigger": false,
+      "collidable": true,
+      "physicalLayer": 0,
+      "aoiSetting": 0,
+      "initialTypes": {},
+      "componentList": [
+        "MeshRender",
+        "ColliderShape",
+        "Collider"
+      ],
+      "entityTagData": {
+        "tagPointers": []
+      },
+      "mesh": {
+        "fileId": "iq5drvl94md-mxkd580j-y61nbdnfhdc-RecordsFit.~@FFFUB",
+        "filePath": "fab://Assets\\RedSignal\\Architecture\\V2\\RS42Inside.fbx\\RecordsFit.mesh",
+        "_tag": {
+          "type": "GFileRefer"
+        },
+        "fileType": "mesh"
+      },
+      "materials": [
+        {
+          "fileId": "gs20rcfn7cj-mxkd5a6m-rlu7r7bobqe",
+          "filePath": "Assets\\RedSignal\\Architecture\\V2\\RS42Inside_Finish.mat",
+          "_tag": {
+            "type": "GFileRefer"
+          },
+          "fileType": "material"
+        }
+      ],
+      "colliders": [
+        {
+          "colliderType": "Box",
+          "position": {
+            "x": -6.823,
+            "y": -0.6399999999999999,
+            "z": 3.450000000000003
+          },
+          "size": {
+            "x": 2.98,
+            "y": 3.126,
+            "z": 0.582
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "enable": true
+        },
+        {
+          "colliderType": "Box",
+          "position": {
+            "x": -3.719999999999999,
+            "y": -0.6399999999999999,
+            "z": 3.450000000000003
+          },
+          "size": {
+            "x": 2.98,
+            "y": 3.126,
+            "z": 0.582
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "enable": true
+        },
+        {
+          "colliderType": "Box",
+          "position": {
+            "x": -0.6140000000000008,
+            "y": -0.6399999999999999,
+            "z": 3.450000000000003
+          },
+          "size": {
+            "x": 2.98,
+            "y": 3.126,
+            "z": 0.582
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "enable": true
+        },
+        {
+          "colliderType": "Box",
+          "position": {
+            "x": 2.5109999999999992,
+            "y": -0.6399999999999999,
+            "z": 3.450000000000003
+          },
+          "size": {
+            "x": 2.98,
+            "y": 3.126,
+            "z": 0.582
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "enable": true
+        },
+        {
+          "colliderType": "Box",
+          "position": {
+            "x": 5.67,
+            "y": -0.6399999999999999,
+            "z": 3.450000000000003
+          },
+          "size": {
+            "x": 2.98,
+            "y": 3.126,
+            "z": 0.582
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "enable": true
+        },
+        {
+          "colliderType": "Box",
+          "position": {
+            "x": -4.850000000000001,
+            "y": -0.6819999999999999,
+            "z": -3.3219999999999956
+          },
+          "size": {
+            "x": 3.14,
+            "y": 3.038,
+            "z": 0.796
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "enable": true
+        },
+        {
+          "colliderType": "Box",
+          "position": {
+            "x": -1.5500000000000007,
+            "y": -0.6819999999999999,
+            "z": -3.3219999999999956
+          },
+          "size": {
+            "x": 3.14,
+            "y": 3.038,
+            "z": 0.796
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "enable": true
+        },
+        {
+          "colliderType": "Box",
+          "position": {
+            "x": 1.75,
+            "y": -0.6819999999999999,
+            "z": -3.3219999999999956
+          },
+          "size": {
+            "x": 3.14,
+            "y": 3.038,
+            "z": 0.796
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "enable": true
+        },
+        {
+          "colliderType": "Box",
+          "position": {
+            "x": 5.05,
+            "y": -0.6819999999999999,
+            "z": -3.3219999999999956
+          },
+          "size": {
+            "x": 3.14,
+            "y": 3.038,
+            "z": 0.796
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "enable": true
+        },
+        {
+          "colliderType": "Box",
+          "position": {
+            "x": -8.36,
+            "y": -0.6199999999999999,
+            "z": -0.125
+          },
+          "size": {
+            "x": 0.86,
+            "y": 3.14,
+            "z": 4.88
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "enable": true
+        }
+      ],
+      "IsNPC": false,
+      "isCreateAsEmpty": false,
+      "Rigidbody": {
+        "Type": 1,
+        "Mass": 1,
+        "CenterOfMass": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "UseGravity": true,
+        "Drag": 0.05,
+        "AngularDrag": 0.05,
+        "FreezePosX": false,
+        "FreezeRotX": false,
+        "FreezePosY": false,
+        "FreezeRotY": false,
+        "FreezePosZ": false,
+        "FreezeRotZ": false
+      },
+      "ecaScripts": [],
+      "ecaProps": {},
+      "propsData": {},
+      "entityVersion": 3
+    },
+    {
+      "_entityName": "RS42Inside StairFit",
+      "_tag": {
+        "type": "UGCSceneEntity",
+        "resourceId": ""
+      },
+      "_entityId": "CnaBzjGr",
+      "children": [],
+      "prefabVariant": null,
+      "activeValue": {
+        "selfValue": true,
+        "valueTag": "activeValue"
+      },
+      "unlockedValue": null,
+      "editorLockValue": false,
+      "editorVisibleValue": true,
+      "position": {
+        "x": 4.4,
+        "y": 6.8,
+        "z": 33
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "BTPath": [
+        null
+      ],
+      "visible": true,
+      "VisibilityLayer": 0,
+      "modelOptimization": 0,
+      "streamingLayer": "",
+      "attributes": [
+        2,
+        4
+      ],
+      "isTrigger": false,
+      "collidable": false,
+      "physicalLayer": 0,
+      "aoiSetting": 0,
+      "initialTypes": {},
+      "componentList": [
+        "MeshRender",
+        "ColliderShape",
+        "Collider"
+      ],
+      "entityTagData": {
+        "tagPointers": []
+      },
+      "mesh": {
+        "fileId": "iq5drvl94md-mxkd580j-y61nbdnfhdc-StairFit.~@FFFUB",
+        "filePath": "fab://Assets\\RedSignal\\Architecture\\V2\\RS42Inside.fbx\\StairFit.mesh",
+        "_tag": {
+          "type": "GFileRefer"
+        },
+        "fileType": "mesh"
+      },
+      "materials": [
+        {
+          "fileId": "gs20rcfn7cj-mxkd5a6m-rlu7r7bobqe",
+          "filePath": "Assets\\RedSignal\\Architecture\\V2\\RS42Inside_Finish.mat",
           "_tag": {
             "type": "GFileRefer"
           },

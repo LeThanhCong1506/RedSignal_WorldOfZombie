@@ -1,0 +1,828 @@
+{
+  "summary": {
+    "active_boxes": 959,
+    "merged_boxes": 431,
+    "matched_meshes": 207,
+    "unprofiled_meshes": 64,
+    "reviewed_presets": 105,
+    "spawns": 3,
+    "movement_locked": 3,
+    "samples": 8851,
+    "unsupported": 0,
+    "box_contacts": 0,
+    "preset_contacts": 0,
+    "lamp_envelopes": 9
+  },
+  "routes": {
+    "market": {
+      "length_m": 219.988,
+      "lanes": [
+        {
+          "offset": 0,
+          "samples": 1388,
+          "matching_road_samples": 665,
+          "unsupported": 0,
+          "unsupported_xz": [],
+          "max_step_m": 0.17,
+          "high_steps_xz": [],
+          "obstructions": [],
+          "preset_review": [],
+          "lamp_overhang_review": [
+            {
+              "id": "owLAUOhb",
+              "name": "Avenue light",
+              "box": 0,
+              "first_xz": [
+                -12.562,
+                6.35
+              ],
+              "last_xz": [
+                -11.29,
+                6.35
+              ],
+              "samples": 9,
+              "tilted": false,
+              "base_xz": [
+                -12.0,
+                4.85
+              ],
+              "base_radius_m": 0.42,
+              "body_clearance_m": 0.78
+            }
+          ]
+        },
+        {
+          "offset": -0.4,
+          "samples": 1389,
+          "matching_road_samples": 670,
+          "unsupported": 0,
+          "unsupported_xz": [],
+          "max_step_m": 0.17,
+          "high_steps_xz": [],
+          "obstructions": [],
+          "preset_review": [],
+          "lamp_overhang_review": [
+            {
+              "id": "owLAUOhb",
+              "name": "Avenue light",
+              "box": 0,
+              "first_xz": [
+                -12.711,
+                6.75
+              ],
+              "last_xz": [
+                -11.286,
+                6.75
+              ],
+              "samples": 10,
+              "tilted": false,
+              "base_xz": [
+                -12.0,
+                4.85
+              ],
+              "base_radius_m": 0.42,
+              "body_clearance_m": 1.18
+            }
+          ]
+        },
+        {
+          "offset": 0.4,
+          "samples": 1388,
+          "matching_road_samples": 603,
+          "unsupported": 0,
+          "unsupported_xz": [],
+          "max_step_m": 0.175,
+          "high_steps_xz": [],
+          "obstructions": [],
+          "preset_review": [],
+          "lamp_overhang_review": [
+            {
+              "id": "owLAUOhb",
+              "name": "Avenue light",
+              "box": 0,
+              "first_xz": [
+                -12.572,
+                5.95
+              ],
+              "last_xz": [
+                -11.295,
+                5.95
+              ],
+              "samples": 9,
+              "tilted": false,
+              "base_xz": [
+                -12.0,
+                4.85
+              ],
+              "base_radius_m": 0.42,
+              "body_clearance_m": 0.38
+            }
+          ]
+        }
+      ]
+    },
+    "street": {
+      "length_m": 235.436,
+      "lanes": [
+        {
+          "offset": 0,
+          "samples": 1484,
+          "matching_road_samples": 543,
+          "unsupported": 0,
+          "unsupported_xz": [],
+          "max_step_m": 0.157,
+          "high_steps_xz": [],
+          "obstructions": [],
+          "preset_review": [],
+          "lamp_overhang_review": [
+            {
+              "id": "owLAUOhb",
+              "name": "Avenue light",
+              "box": 0,
+              "first_xz": [
+                -12.562,
+                6.35
+              ],
+              "last_xz": [
+                -11.29,
+                6.35
+              ],
+              "samples": 9,
+              "tilted": false,
+              "base_xz": [
+                -12.0,
+                4.85
+              ],
+              "base_radius_m": 0.42,
+              "body_clearance_m": 0.78
+            },
+            {
+              "id": "ej82gE8e",
+              "name": "Boulevard light south -32",
+              "box": 0,
+              "first_xz": [
+                -32.56,
+                6.35
+              ],
+              "last_xz": [
+                -31.44,
+                6.35
+              ],
+              "samples": 8,
+              "tilted": false,
+              "base_xz": [
+                -32.0,
+                4.85
+              ],
+              "base_radius_m": 0.361,
+              "body_clearance_m": 0.839
+            }
+          ]
+        },
+        {
+          "offset": -0.4,
+          "samples": 1484,
+          "matching_road_samples": 543,
+          "unsupported": 0,
+          "unsupported_xz": [],
+          "max_step_m": 0.157,
+          "high_steps_xz": [],
+          "obstructions": [],
+          "preset_review": [],
+          "lamp_overhang_review": [
+            {
+              "id": "owLAUOhb",
+              "name": "Avenue light",
+              "box": 0,
+              "first_xz": [
+                -12.563,
+                6.75
+              ],
+              "last_xz": [
+                -11.291,
+                6.75
+              ],
+              "samples": 9,
+              "tilted": false,
+              "base_xz": [
+                -12.0,
+                4.85
+              ],
+              "base_radius_m": 0.42,
+              "body_clearance_m": 1.18
+            },
+            {
+              "id": "ej82gE8e",
+              "name": "Boulevard light south -32",
+              "box": 0,
+              "first_xz": [
+                -32.533,
+                6.75
+              ],
+              "last_xz": [
+                -31.425,
+                6.75
+              ],
+              "samples": 8,
+              "tilted": false,
+              "base_xz": [
+                -32.0,
+                4.85
+              ],
+              "base_radius_m": 0.361,
+              "body_clearance_m": 1.239
+            }
+          ]
+        },
+        {
+          "offset": 0.4,
+          "samples": 1483,
+          "matching_road_samples": 474,
+          "unsupported": 0,
+          "unsupported_xz": [],
+          "max_step_m": 0.175,
+          "high_steps_xz": [],
+          "obstructions": [],
+          "preset_review": [],
+          "lamp_overhang_review": [
+            {
+              "id": "owLAUOhb",
+              "name": "Avenue light",
+              "box": 0,
+              "first_xz": [
+                -12.561,
+                5.95
+              ],
+              "last_xz": [
+                -11.289,
+                5.95
+              ],
+              "samples": 9,
+              "tilted": false,
+              "base_xz": [
+                -12.0,
+                4.85
+              ],
+              "base_radius_m": 0.42,
+              "body_clearance_m": 0.38
+            },
+            {
+              "id": "ej82gE8e",
+              "name": "Boulevard light south -32",
+              "box": 0,
+              "first_xz": [
+                -32.537,
+                5.95
+              ],
+              "last_xz": [
+                -31.427,
+                5.95
+              ],
+              "samples": 8,
+              "tilted": false,
+              "base_xz": [
+                -32.0,
+                4.85
+              ],
+              "base_radius_m": 0.361,
+              "body_clearance_m": 0.439
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "spawns": [
+    {
+      "id": "bBDwCtId",
+      "xyz": [
+        -45.8,
+        0.23,
+        -153.2
+      ],
+      "length_m": 13.6,
+      "movement_locked": true,
+      "point_count": 6,
+      "to_gate": {
+        "offset": 0,
+        "samples": 87,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.045,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      }
+    },
+    {
+      "id": "XyYVQJj5",
+      "xyz": [
+        -42.1,
+        0.23,
+        -153.2
+      ],
+      "length_m": 9.9,
+      "movement_locked": true,
+      "point_count": 6,
+      "to_gate": {
+        "offset": 0,
+        "samples": 63,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.045,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      }
+    },
+    {
+      "id": "gMHw3dmx",
+      "xyz": [
+        -38.7,
+        0.23,
+        -153.2
+      ],
+      "length_m": 13.3,
+      "movement_locked": true,
+      "point_count": 6,
+      "to_gate": {
+        "offset": 0,
+        "samples": 85,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.045,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      }
+    }
+  ],
+  "beacon": {
+    "garage": {
+      "distance_m": 170.344,
+      "start": [
+        -42.1,
+        1.83,
+        -143.3
+      ],
+      "end": [
+        -18.7,
+        17.83,
+        24.66849315068493
+      ],
+      "blockers": []
+    },
+    "market": {
+      "distance_m": 120.258,
+      "start": [
+        -20.9,
+        1.83,
+        -94.5
+      ],
+      "end": [
+        -18.7,
+        17.83,
+        24.66849315068493
+      ],
+      "blockers": [
+        {
+          "id": "PHFMCiEj",
+          "name": "South market upper masonry",
+          "box": 0,
+          "t": 0.46929,
+          "xyz": [
+            -19.868,
+            9.339,
+            -38.575
+          ]
+        },
+        {
+          "id": "BwO0HANU",
+          "name": "South market upper flanks",
+          "box": 0,
+          "t": 0.46955,
+          "xyz": [
+            -19.867,
+            9.343,
+            -38.545
+          ]
+        },
+        {
+          "id": "OQbl2dQ0",
+          "name": "UD Garage district workshop occupied floors",
+          "box": 0,
+          "t": 0.70992,
+          "xyz": [
+            -19.338,
+            13.189,
+            -9.9
+          ]
+        }
+      ]
+    },
+    "merge": {
+      "distance_m": 24.332,
+      "start": [
+        -19.4,
+        1.83,
+        6.35
+      ],
+      "end": [
+        -18.7,
+        17.83,
+        24.66849315068493
+      ],
+      "blockers": []
+    }
+  },
+  "unprofiled": [
+    {
+      "id": "N5iZlv9R",
+      "name": "Sidewalk slabs (2)",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "VLtq714M",
+      "name": "Collector sidewalk -97 0 -1",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "RO4DZDBX",
+      "name": "Block sidewalk -78 0 -1",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "oIZYqzTq",
+      "name": "Block sidewalk -78 2 -1",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "rjX4Ewg6",
+      "name": "Block sidewalk 91 1 1",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "SiblzzBn",
+      "name": "Block sidewalk 91 2 1",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "kWPKLY9v",
+      "name": "RS Pavement V02 L -74.02 -74.0 -74.02",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "ylEPf6Lj",
+      "name": "RS Pavement V02 L -45.02 -45.0 -45.02",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "ovRd1T8C",
+      "name": "RS Pavement V02 L +55.98 56.0 55.98",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "f7fNRF00",
+      "name": "RS Pavement V02 L +125.48 125.5 125.48",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "reRhCp5z",
+      "name": "RS Pavement V02 L +159.48 159.5 159.48",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "XyzrBNH6",
+      "name": "RS Pavement V04 L -177.02 -177.0 -177.02",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "tEXy7MnW",
+      "name": "RS Pavement V04 L -139.52 -139.5 -139.52",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "tWKbVqlr",
+      "name": "RS Pavement V04 L -93.52 -93.5 -93.52",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "xlhd6HwB",
+      "name": "RS Pavement V04 L +100.48 100.5 100.48",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "RJsrs7r4",
+      "name": "RS Pavement V04 L +146.48 146.5 146.48",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "weu3HW0V",
+      "name": "RS Pavement V05 L -94.52 -94.5 -94.52",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "bRShVsb7",
+      "name": "RS Pavement V05 L -74.02 -74.0 -74.02",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "wy4C51vO",
+      "name": "RS Pavement V06 L +55.98 56.0 55.98",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "d7lP7QoJ",
+      "name": "RS Pavement V06 L +125.48 125.5 125.48",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "X5BMFvtL",
+      "name": "RS Pavement V07 L -94.52 -94.5 -94.52",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "DaaXOV1W",
+      "name": "RS Pavement V07 L -74.02 -74.0 -74.02",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "BMEAypj5",
+      "name": "RS Pavement V08 L +125.48 125.5 125.48",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "qHmJQ6Ny",
+      "name": "RS Pavement V09 L -132.52 -132.5 -132.52",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "zr4AOxeX",
+      "name": "RS Pavement V09 L -94.52 -94.5 -94.52",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "Vcg3pCuY",
+      "name": "RS Pavement V10 L +125.48 125.5 125.48",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "FzKnfDRY",
+      "name": "RS Pavement V11 L -161.52 -160.5 -160.45",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "fxpOTRPR",
+      "name": "RS Pavement V11 L -132.52 -132.5 -132.52",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "yetLOv8y",
+      "name": "RS Pavement V11 L -94.52 -94.5 -94.52",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "eDmpuWC8",
+      "name": "RS Pavement V11 R -161.52 -160.5 -160.45",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "YqE6h6PU",
+      "name": "RS Pavement V13 L -132.52 -132.5 -132.52",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "ZnrOKi6w",
+      "name": "RS Pavement V13 L -94.52 -94.5 -94.52",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "r3jadeR7",
+      "name": "West extension sidewalk 14 -1",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "AVeDbwjP",
+      "name": "West extension sidewalk 14 1",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "UCjYtZ7y",
+      "name": "West extension sidewalk -49 -1",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "KVvAqPYJ",
+      "name": "West extension sidewalk -49 1",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "lCrkS3Ap",
+      "name": "West extension sidewalk 52 -1",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "knLcHgNk",
+      "name": "West extension sidewalk 52 1",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "yOEpVYoE",
+      "name": "East extension sidewalk 14 -1",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "aMMR1dRC",
+      "name": "East extension sidewalk 14 1",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "ZcQfB8Zn",
+      "name": "East extension sidewalk -49 -1",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "yS8jU1kS",
+      "name": "East extension sidewalk -49 1",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "IOrl4BpY",
+      "name": "East extension sidewalk 52 -1",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "yczcBqoo",
+      "name": "East extension sidewalk 52 1",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "TvTjbXhr",
+      "name": "Northern frontage curb -93",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "H2BG4WbA",
+      "name": "Northern frontage curb -40",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "qJCuvPaF",
+      "name": "Northern frontage curb 50",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "wUgnBPxD",
+      "name": "RS Pavement V24 L -177.02 -177.0 -177.02",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "LM3CJM1e",
+      "name": "Block sidewalk -78 1 -1 - QA 2",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "UKAzNUlP",
+      "name": "RS Pavement V28 L -177.02 -177.0 -177.02",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "PsxiWvI2",
+      "name": "RS Pavement V29 L +146.48 146.5 146.48",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "VbtJFCVv",
+      "name": "RS Pavement V32 L -177.02 -177.0 -177.02",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "zt3PbAMn",
+      "name": "RS Pavement V33 L +100.48 100.5 100.48",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "D5zDldbQ",
+      "name": "RS Crossing approaches 0 0",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "BKG6TJip",
+      "name": "RS Crossing approaches 0 1",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "r2i59TDs",
+      "name": "RS Crossing approaches 0 2",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "IMKVSmnn",
+      "name": "RS Crossing approaches 0 3",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "Y6n4xOiD",
+      "name": "RS Crossing approaches 1 0",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "CEb9uRyL",
+      "name": "RS Crossing approaches 1 2",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "zPEWl17O",
+      "name": "RS Crossing approaches 1 3",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "T1PL5UPF",
+      "name": "RS Crossing approaches 2 0",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "LRAZjhtm",
+      "name": "RS Crossing approaches 2 1",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "Uvtj0Vcn",
+      "name": "RS Crossing approaches 2 2",
+      "shape": "MeshCollider"
+    },
+    {
+      "id": "FdJRZD0T",
+      "name": "RS Crossing approaches 2 3",
+      "shape": "MeshCollider"
+    }
+  ],
+  "m06_sidewalk_review": {
+    "original_length_m": 234.837,
+    "centerline_change_m": 0.599,
+    "preflight": [
+      {
+        "offset": 0,
+        "obstructions": []
+      },
+      {
+        "offset": -0.4,
+        "obstructions": [
+          {
+            "id": "NEFo90dE",
+            "name": "RS35District RD_M06",
+            "box": 2,
+            "first_xz": [
+              -40.6,
+              -40.106
+            ],
+            "last_xz": [
+              -40.6,
+              -39.628
+            ],
+            "samples": 4,
+            "tilted": false
+          }
+        ]
+      },
+      {
+        "offset": 0.4,
+        "obstructions": [
+          {
+            "id": "NEFo90dE",
+            "name": "RS35District RD_M06",
+            "box": 3,
+            "first_xz": [
+              -49.551,
+              -32.766
+            ],
+            "last_xz": [
+              -49.556,
+              -32.446
+            ],
+            "samples": 3,
+            "tilted": false
+          }
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Phép đo XZ theo lối đi, bước tối đa 0,16 m, bán kính 0,30 m, cao 1,78 m. Ba vệt cách nhau 0,4 m.",
+    "Dò các hộp va chạm đang bật, cả vị trí tương đối trong mesh gộp. Với dốc và tay vịn nghiêng, phép mở rộng là ước lượng bảo thủ.",
+    "Đối chiếu mặt đường bằng dữ liệu QA có cùng ID mesh và phép biến đổi. Mặt đỡ bên dưới có thể che lỗ hổng ở lớp lát chưa có số đo.",
+    "preset_review là các giao cắt với hộp bao hình ảnh. Chỉ khoanh vùng để kiểm lại, chưa xác nhận va chạm vật lý.",
+    "lamp_overhang_review ghi hộp bao gồm cả tay đèn. Đối chiếu riêng đế tròn 0,42 m nhân tỷ lệ như QA cũ. Số dương là khoảng hở từ thân người tới đế.",
+    "m06_sidewalk_review giữ cảnh báo ở vệt cũ. Vệt đo mới đi giữa phần vỉa trống ở hai đầu vạch. Trụ biển vẫn ở vị trí ban đầu.",
+    "Tia nhìn chỉ xét hình hộp gốc và hộp va chạm của mesh gộp, chưa tính tán cây, vật liệu, màn sương và khối không có collider.",
+    "Tọa độ spawn mô tả vùng sinh. Chưa xác minh giới hạn di chuyển, FPS hoặc hành vi nhân vật thật trong client."
+  ],
+  "source": "fit_stable_saved.json",
+  "preview": false
+}

@@ -38,6 +38,10 @@ def atlas(signs,path):
   paste(k,i,Image.fromarray(arr),256,256,0)
  styles={'navy':('193140','e4ebdf','e2a947'),'black':('1b272c','f5e6bd','c88b41'),'green':('1c524f','fffbe9','b8d6c1'),'red':('9a3026','fff8de','ffb449'),'gold':('e6aa43','1a282c','543b23')}
  for i,(t,ratio,sty) in enumerate(signs):
+  if t.startswith('@'):
+   from inside_plates import display
+   paste('sign'+str(i),i,display(t,ratio),512,64,1024)
+   continue
   bg,fg,bar=map(rgb,styles[sty]);tile=Image.new('RGB',(512,128),bg);g=ImageDraw.Draw(tile)
   g.rounded_rectangle((9,7,502,120),radius=4,width=2,outline=bar)
   lines=t.split('|')
