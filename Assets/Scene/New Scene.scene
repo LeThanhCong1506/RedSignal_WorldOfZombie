@@ -23866,18 +23866,18 @@
               "editorLockValue": false,
               "editorVisibleValue": true,
               "position": {
-                "x": 10.1,
-                "y": 8.2,
+                "x": 0.2128867357969284,
+                "y": 8.199999809265137,
                 "z": 31
               },
               "scale": {
-                "x": 1.4,
-                "y": 1.4,
-                "z": 1.4
+                "x": 1.399999976158142,
+                "y": 1.399999976158142,
+                "z": 1.399999976158142
               },
               "rotation": {
                 "x": 0,
-                "y": 90,
+                "y": 270,
                 "z": 0
               },
               "BTPath": [
@@ -23906,7 +23906,14 @@
               "ecaScripts": [
                 null
               ],
-              "ecaProps": {},
+              "ecaProps": {
+                "DummyLevelObject": {},
+                "LevelObject": {},
+                "Transform": {},
+                "Entity": {},
+                "Visibility": {},
+                "Collider": {}
+              },
               "_performanceConfigData": {
                 "ItemID": 90,
                 "MeshCount": 408,
@@ -23922,12 +23929,12 @@
               }
             },
             {
-              "_entityName": "Condenser two",
+              "_entityName": "Condenser one (1)",
               "_tag": {
                 "type": "SceneEditEntity",
                 "resourceId": "Primitive/Empty"
               },
-              "_entityId": "CxKr1mli",
+              "_entityId": "pTym8pYR",
               "children": [],
               "prefabVariant": null,
               "activeValue": {
@@ -23938,21 +23945,19 @@
                 "selfValue": true,
                 "valueTag": "unlockedValue"
               },
-              "editorLockValue": false,
-              "editorVisibleValue": true,
               "position": {
-                "x": 10.1,
-                "y": 8.2,
-                "z": 34
+                "x": 0.21299999952316284,
+                "y": 8.199999809265137,
+                "z": 33.005210876464844
               },
               "scale": {
-                "x": 1.4,
-                "y": 1.4,
-                "z": 1.4
+                "x": 1.399999976158142,
+                "y": 1.399999976158142,
+                "z": 1.399999976158142
               },
               "rotation": {
                 "x": 0,
-                "y": 90,
+                "y": 270,
                 "z": 0
               },
               "BTPath": [
@@ -23975,13 +23980,20 @@
               "entityTagData": {
                 "tagPointers": []
               },
-              "tempIndex": 62,
+              "tempIndex": 366,
               "itemID": 90,
               "seParent": null,
               "ecaScripts": [
                 null
               ],
-              "ecaProps": {},
+              "ecaProps": {
+                "DummyLevelObject": {},
+                "LevelObject": {},
+                "Transform": {},
+                "Entity": {},
+                "Visibility": {},
+                "Collider": {}
+              },
               "_performanceConfigData": {
                 "ItemID": 90,
                 "MeshCount": 408,
@@ -23994,7 +24006,9 @@
                 "TextureMemory": 175032,
                 "ModelMemory": 5860,
                 "AudioMemory": 0
-              }
+              },
+              "editorLockValue": false,
+              "editorVisibleValue": true
             },
             {
               "_entityName": "Solar service panel",
@@ -134852,7 +134866,14 @@
               },
               "ecaScripts": [],
               "ecaProps": {
-                "MeshRender": {}
+                "MeshRender": {},
+                "CustomLevelObject": {},
+                "LevelObject": {},
+                "Transform": {},
+                "Entity": {},
+                "Visibility": {},
+                "ColliderShape": {},
+                "Collider": {}
               },
               "propsData": {},
               "entityVersion": 3
@@ -214068,7 +214089,16 @@
         "FreezeRotZ": false
       },
       "ecaScripts": [],
-      "ecaProps": {},
+      "ecaProps": {
+        "CustomLevelObject": {},
+        "LevelObject": {},
+        "Transform": {},
+        "Entity": {},
+        "Visibility": {},
+        "MeshRender": {},
+        "ColliderShape": {},
+        "Collider": {}
+      },
       "propsData": {},
       "entityVersion": 3
     },
@@ -225762,7 +225792,16 @@
         "FreezeRotZ": false
       },
       "ecaScripts": [],
-      "ecaProps": {},
+      "ecaProps": {
+        "CustomLevelObject": {},
+        "LevelObject": {},
+        "Transform": {},
+        "Entity": {},
+        "Visibility": {},
+        "MeshRender": {},
+        "ColliderShape": {},
+        "Collider": {}
+      },
       "propsData": {},
       "entityVersion": 3
     },
