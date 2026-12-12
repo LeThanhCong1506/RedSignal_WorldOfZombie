@@ -2,6 +2,9 @@ from studio_v2 import read,write,D,vec
 from collections import Counter
 import time, re
 def execute(s,cmd,args):
+ if cmd=='apron':
+  from apron_studio import run
+  return run(s,*args)
  if cmd=='interior-shots':
   from inside_qa import shoot
   return shoot(s,*args)

@@ -1,0 +1,444 @@
+{
+  "areas_before": {
+    "former_lot": {
+      "total": 154584,
+      "below_surface": 89197,
+      "examples": [
+        [
+          -73.988,
+          -128.738
+        ],
+        [
+          -73.888,
+          -128.738
+        ],
+        [
+          -73.789,
+          -128.738
+        ]
+      ]
+    },
+    "public_road": {
+      "total": 31842,
+      "below_surface": 5464,
+      "examples": [
+        [
+          -49.404,
+          -106.888
+        ],
+        [
+          -49.305,
+          -106.888
+        ],
+        [
+          -49.206,
+          -106.888
+        ]
+      ]
+    },
+    "door_to_v17": {
+      "total": 7462,
+      "below_surface": 364,
+      "examples": [
+        [
+          -51.988,
+          -143.988
+        ],
+        [
+          -51.889,
+          -143.988
+        ],
+        [
+          -51.789,
+          -143.988
+        ]
+      ]
+    },
+    "office_to_v17": {
+      "total": 18320,
+      "below_surface": 18320,
+      "examples": [
+        [
+          -38.388,
+          -131.928
+        ],
+        [
+          -38.288,
+          -131.928
+        ],
+        [
+          -38.188,
+          -131.928
+        ]
+      ]
+    },
+    "east_branch": {
+      "total": 5565,
+      "below_surface": 2510,
+      "examples": [
+        [
+          -38.988,
+          -106.888
+        ],
+        [
+          -38.888,
+          -106.888
+        ],
+        [
+          -38.788,
+          -106.888
+        ]
+      ]
+    },
+    "goods_receiving": {
+      "total": 12810,
+      "below_surface": 12810,
+      "examples": [
+        [
+          -38.988,
+          -94.988
+        ],
+        [
+          -38.888,
+          -94.988
+        ],
+        [
+          -38.788,
+          -94.988
+        ]
+      ]
+    },
+    "supply_bay": {
+      "total": 27084,
+      "below_surface": 2440,
+      "examples": [
+        [
+          -73.988,
+          -94.988
+        ],
+        [
+          -73.889,
+          -94.988
+        ],
+        [
+          -73.789,
+          -94.988
+        ]
+      ]
+    }
+  },
+  "areas_after": {
+    "former_lot": {
+      "total": 154584,
+      "below_surface": 0,
+      "examples": []
+    },
+    "public_road": {
+      "total": 31842,
+      "below_surface": 0,
+      "examples": []
+    },
+    "door_to_v17": {
+      "total": 7462,
+      "below_surface": 0,
+      "examples": []
+    },
+    "office_to_v17": {
+      "total": 18320,
+      "below_surface": 0,
+      "examples": []
+    },
+    "east_branch": {
+      "total": 5565,
+      "below_surface": 0,
+      "examples": []
+    },
+    "goods_receiving": {
+      "total": 12810,
+      "below_surface": 0,
+      "examples": []
+    },
+    "supply_bay": {
+      "total": 27084,
+      "below_surface": 0,
+      "examples": []
+    }
+  },
+  "changed": [
+    "w75zrh0z",
+    "eTORya3o",
+    "TmCNKWLQ",
+    "WJqrMFHa",
+    "JEFC2tRx",
+    "TqJwbv6T",
+    "QgacYa5U",
+    "Z5mQ2Tim",
+    "lK14vsbR",
+    "mzSrpmJM",
+    "nConrRFw",
+    "MHPG1vjW",
+    "PiwMG6cd",
+    "Rc7Zcdfg",
+    "wuDiCiuz",
+    "e7THEBzg",
+    "zDIU2bV4",
+    "JbXan9Tu",
+    "rvtt09St",
+    "NRBC54ME"
+  ],
+  "review": [],
+  "local": {
+    "bay_to_V17 0.0": {
+      "offset": 0.0,
+      "samples": 105,
+      "matching_road_samples": 71,
+      "unsupported": 0,
+      "unsupported_xz": [],
+      "max_step_m": 0.081,
+      "high_steps_xz": [],
+      "obstructions": [],
+      "preset_review": [],
+      "lamp_overhang_review": []
+    },
+    "bay_to_V17 -0.36": {
+      "offset": -0.36,
+      "samples": 105,
+      "matching_road_samples": 71,
+      "unsupported": 0,
+      "unsupported_xz": [],
+      "max_step_m": 0.081,
+      "high_steps_xz": [],
+      "obstructions": [],
+      "preset_review": [],
+      "lamp_overhang_review": []
+    },
+    "bay_to_V17 0.36": {
+      "offset": 0.36,
+      "samples": 105,
+      "matching_road_samples": 71,
+      "unsupported": 0,
+      "unsupported_xz": [],
+      "max_step_m": 0.081,
+      "high_steps_xz": [],
+      "obstructions": [],
+      "preset_review": [],
+      "lamp_overhang_review": []
+    },
+    "stretcher 0.0": {
+      "offset": 0.0,
+      "samples": 143,
+      "matching_road_samples": 0,
+      "unsupported": 0,
+      "unsupported_xz": [],
+      "max_step_m": 0.075,
+      "high_steps_xz": [],
+      "obstructions": [],
+      "preset_review": [],
+      "lamp_overhang_review": []
+    },
+    "stretcher -0.36": {
+      "offset": -0.36,
+      "samples": 149,
+      "matching_road_samples": 0,
+      "unsupported": 0,
+      "unsupported_xz": [],
+      "max_step_m": 0.075,
+      "high_steps_xz": [],
+      "obstructions": [],
+      "preset_review": [],
+      "lamp_overhang_review": []
+    },
+    "stretcher 0.36": {
+      "offset": 0.36,
+      "samples": 139,
+      "matching_road_samples": 0,
+      "unsupported": 0,
+      "unsupported_xz": [],
+      "max_step_m": 0.075,
+      "high_steps_xz": [],
+      "obstructions": [],
+      "preset_review": [],
+      "lamp_overhang_review": []
+    },
+    "north_lane 0.0": {
+      "offset": 0.0,
+      "samples": 291,
+      "matching_road_samples": 0,
+      "unsupported": 0,
+      "unsupported_xz": [],
+      "max_step_m": 0.0,
+      "high_steps_xz": [],
+      "obstructions": [],
+      "preset_review": [],
+      "lamp_overhang_review": []
+    },
+    "north_lane -0.95": {
+      "offset": -0.95,
+      "samples": 290,
+      "matching_road_samples": 0,
+      "unsupported": 0,
+      "unsupported_xz": [],
+      "max_step_m": 0.0,
+      "high_steps_xz": [],
+      "obstructions": [],
+      "preset_review": [],
+      "lamp_overhang_review": []
+    },
+    "north_lane 0.95": {
+      "offset": 0.95,
+      "samples": 291,
+      "matching_road_samples": 0,
+      "unsupported": 0,
+      "unsupported_xz": [],
+      "max_step_m": 0.0,
+      "high_steps_xz": [],
+      "obstructions": [],
+      "preset_review": [],
+      "lamp_overhang_review": []
+    },
+    "west_walk 0.0": {
+      "offset": 0.0,
+      "samples": 154,
+      "matching_road_samples": 0,
+      "unsupported": 0,
+      "unsupported_xz": [],
+      "max_step_m": 0.0,
+      "high_steps_xz": [],
+      "obstructions": [],
+      "preset_review": [],
+      "lamp_overhang_review": []
+    },
+    "west_walk -0.36": {
+      "offset": -0.36,
+      "samples": 154,
+      "matching_road_samples": 0,
+      "unsupported": 0,
+      "unsupported_xz": [],
+      "max_step_m": 0.0,
+      "high_steps_xz": [],
+      "obstructions": [],
+      "preset_review": [],
+      "lamp_overhang_review": []
+    },
+    "west_walk 0.36": {
+      "offset": 0.36,
+      "samples": 154,
+      "matching_road_samples": 0,
+      "unsupported": 0,
+      "unsupported_xz": [],
+      "max_step_m": 0.0,
+      "high_steps_xz": [],
+      "obstructions": [],
+      "preset_review": [],
+      "lamp_overhang_review": []
+    },
+    "east_walk 0.0": {
+      "offset": 0.0,
+      "samples": 154,
+      "matching_road_samples": 0,
+      "unsupported": 0,
+      "unsupported_xz": [],
+      "max_step_m": 0.0,
+      "high_steps_xz": [],
+      "obstructions": [],
+      "preset_review": [],
+      "lamp_overhang_review": []
+    },
+    "east_walk -0.36": {
+      "offset": -0.36,
+      "samples": 154,
+      "matching_road_samples": 0,
+      "unsupported": 0,
+      "unsupported_xz": [],
+      "max_step_m": 0.0,
+      "high_steps_xz": [],
+      "obstructions": [],
+      "preset_review": [],
+      "lamp_overhang_review": []
+    },
+    "east_walk 0.36": {
+      "offset": 0.36,
+      "samples": 154,
+      "matching_road_samples": 0,
+      "unsupported": 0,
+      "unsupported_xz": [],
+      "max_step_m": 0.0,
+      "high_steps_xz": [],
+      "obstructions": [],
+      "preset_review": [],
+      "lamp_overhang_review": []
+    },
+    "frontage 0.0": {
+      "offset": 0.0,
+      "samples": 180,
+      "matching_road_samples": 0,
+      "unsupported": 0,
+      "unsupported_xz": [],
+      "max_step_m": 0.002,
+      "high_steps_xz": [],
+      "obstructions": [],
+      "preset_review": [],
+      "lamp_overhang_review": []
+    },
+    "frontage -0.36": {
+      "offset": -0.36,
+      "samples": 182,
+      "matching_road_samples": 0,
+      "unsupported": 0,
+      "unsupported_xz": [],
+      "max_step_m": 0.002,
+      "high_steps_xz": [],
+      "obstructions": [],
+      "preset_review": [],
+      "lamp_overhang_review": []
+    },
+    "frontage 0.36": {
+      "offset": 0.36,
+      "samples": 178,
+      "matching_road_samples": 0,
+      "unsupported": 0,
+      "unsupported_xz": [],
+      "max_step_m": 0.002,
+      "high_steps_xz": [],
+      "obstructions": [],
+      "preset_review": [],
+      "lamp_overhang_review": []
+    },
+    "depot 0.0": {
+      "offset": 0.0,
+      "samples": 126,
+      "matching_road_samples": 0,
+      "unsupported": 0,
+      "unsupported_xz": [],
+      "max_step_m": 0.037,
+      "high_steps_xz": [],
+      "obstructions": [],
+      "preset_review": [],
+      "lamp_overhang_review": []
+    },
+    "depot -0.36": {
+      "offset": -0.36,
+      "samples": 121,
+      "matching_road_samples": 0,
+      "unsupported": 0,
+      "unsupported_xz": [],
+      "max_step_m": 0.037,
+      "high_steps_xz": [],
+      "obstructions": [],
+      "preset_review": [],
+      "lamp_overhang_review": []
+    },
+    "depot 0.36": {
+      "offset": 0.36,
+      "samples": 130,
+      "matching_road_samples": 0,
+      "unsupported": 0,
+      "unsupported_xz": [],
+      "max_step_m": 0.037,
+      "high_steps_xz": [],
+      "obstructions": [],
+      "preset_review": [],
+      "lamp_overhang_review": []
+    }
+  }
+}
