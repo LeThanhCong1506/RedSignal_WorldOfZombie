@@ -2,6 +2,24 @@ from studio_v2 import read,write,D,vec
 from collections import Counter
 import time, re
 def execute(s,cmd,args):
+ if cmd=='district56':
+  from round56_studio import run
+  return run(s,*args)
+ if cmd=='streetside':
+  from side_studio import run
+  return run(s,*args)
+ if cmd=='outbreak':
+  from outbreak_studio import run
+  return run(s,*args)
+ if cmd=='lots':
+  from lots_studio import run
+  return run(s,*args)
+ if cmd=='till':
+  from till_studio import run
+  return run(s,*args)
+ if cmd=='arcade':
+  from arcade_studio import run
+  return run(s,*args)
  if cmd=='garden':
   from planter_studio import run
   return run(s,*args)

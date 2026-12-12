@@ -1,0 +1,1870 @@
+{
+  "results": {
+    "entities": 2103,
+    "triangles": 62441,
+    "plots": {
+      "Westridge": {
+        "position": [
+          -111,
+          -64
+        ],
+        "size": [
+          13.6,
+          13.2
+        ],
+        "grade": [
+          -0.0085,
+          -0.0085
+        ],
+        "samples": 961,
+        "hits": []
+      },
+      "RailSide": {
+        "position": [
+          130,
+          -64
+        ],
+        "size": [
+          12.6,
+          12.2
+        ],
+        "grade": [
+          -0.0085,
+          -0.0085
+        ],
+        "samples": 961,
+        "hits": []
+      },
+      "Lantern": {
+        "position": [
+          -8.6,
+          -65
+        ],
+        "size": [
+          9.5,
+          10.4
+        ],
+        "grade": [
+          0.1155,
+          0.1155
+        ],
+        "samples": 961,
+        "hits": []
+      },
+      "Foundry": {
+        "position": [
+          -108.45,
+          -6
+        ],
+        "size": [
+          9.3,
+          13.5
+        ],
+        "grade": [
+          0.1115,
+          0.1115
+        ],
+        "samples": 961,
+        "hits": []
+      },
+      "Union": {
+        "position": [
+          -131.9,
+          33
+        ],
+        "size": [
+          9.7,
+          13.2
+        ],
+        "grade": [
+          0.1115,
+          0.1115
+        ],
+        "samples": 961,
+        "hits": []
+      },
+      "ParkWest": {
+        "position": [
+          -7.2,
+          106
+        ],
+        "size": [
+          14.4,
+          13.4
+        ],
+        "grade": [
+          0.1145,
+          0.1145
+        ],
+        "samples": 961,
+        "hits": []
+      },
+      "ParkEast": {
+        "position": [
+          27.1,
+          106
+        ],
+        "size": [
+          10.4,
+          12.4
+        ],
+        "grade": [
+          0.1145,
+          0.1145
+        ],
+        "samples": 961,
+        "hits": []
+      },
+      "Signal": {
+        "position": [
+          130.4,
+          109.3
+        ],
+        "size": [
+          11.6,
+          10.8
+        ],
+        "grade": [
+          -0.0085,
+          -0.0085
+        ],
+        "samples": 961,
+        "hits": []
+      }
+    },
+    "perimeter": {
+      "Westridge": {
+        "offset": 0,
+        "samples": 377,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "RailSide": {
+        "offset": 0,
+        "samples": 353,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "Lantern": {
+        "offset": 0,
+        "samples": 291,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "Foundry": {
+        "offset": 0,
+        "samples": 327,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "Union": {
+        "offset": 0,
+        "samples": 329,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "ParkWest": {
+        "offset": 0,
+        "samples": 391,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "ParkEast": {
+        "offset": 0,
+        "samples": 329,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "Signal": {
+        "offset": 0,
+        "samples": 323,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      }
+    },
+    "roof": [
+      {
+        "ok": true,
+        "n": 212,
+        "step": 0.051,
+        "finish": 8.354,
+        "clearance": 2.435,
+        "first": null,
+        "hits": {}
+      },
+      {
+        "ok": true,
+        "n": 212,
+        "step": 0.051,
+        "finish": 8.2,
+        "clearance": 2.435,
+        "first": null,
+        "hits": {}
+      },
+      {
+        "ok": true,
+        "n": 212,
+        "step": 0.049,
+        "finish": 8.354,
+        "clearance": 2.435,
+        "first": null,
+        "hits": {}
+      },
+      {
+        "ok": true,
+        "n": 212,
+        "step": 0.049,
+        "finish": 8.2,
+        "clearance": 2.435,
+        "first": null,
+        "hits": {}
+      },
+      {
+        "ok": true,
+        "n": 212,
+        "step": 0.051,
+        "finish": 8.354,
+        "clearance": 2.435,
+        "first": null,
+        "hits": {}
+      },
+      {
+        "ok": true,
+        "n": 212,
+        "step": 0.051,
+        "finish": 8.2,
+        "clearance": 2.435,
+        "first": null,
+        "hits": {}
+      }
+    ],
+    "building_checks": 48,
+    "team": {
+      "active_boxes": 1197,
+      "merged_boxes": 666,
+      "matched_meshes": 207,
+      "unprofiled_meshes": 64,
+      "reviewed_presets": 105,
+      "spawns": 3,
+      "movement_locked": 3,
+      "samples": 8851,
+      "unsupported": 0,
+      "box_contacts": 0,
+      "preset_contacts": 0,
+      "lamp_envelopes": 9
+    },
+    "beacon": {
+      "garage": 0,
+      "market": 3,
+      "merge": 0
+    },
+    "failed": []
+  },
+  "cameras": {
+    "atriumDesk": [
+      [
+        13.33,
+        1.76,
+        80.47
+      ],
+      [
+        5,
+        320,
+        0
+      ]
+    ],
+    "ticket": [
+      [
+        153.32,
+        1.8,
+        13.0
+      ],
+      [
+        -3,
+        90,
+        0
+      ]
+    ],
+    "waiting": [
+      [
+        152,
+        1.86,
+        16.9
+      ],
+      [
+        1,
+        180,
+        0
+      ]
+    ],
+    "hallDesk": [
+      [
+        -3.22,
+        1.87,
+        25.15
+      ],
+      [
+        1,
+        292,
+        0
+      ]
+    ],
+    "desk": [
+      [
+        -9.8,
+        1.89,
+        31.23
+      ],
+      [
+        6,
+        181,
+        0
+      ]
+    ],
+    "office": [
+      [
+        -12.8,
+        1.84,
+        31.54
+      ],
+      [
+        0,
+        108,
+        0
+      ]
+    ],
+    "turn": [
+      [
+        4.24,
+        5.88,
+        27.5
+      ],
+      [
+        0,
+        4,
+        0
+      ]
+    ],
+    "skyDoor": [
+      [
+        6.12,
+        8.83,
+        33.19
+      ],
+      [
+        -9,
+        182,
+        0
+      ]
+    ],
+    "marketentry": [
+      [
+        -20.22,
+        1.8,
+        -99.48
+      ],
+      [
+        15,
+        42,
+        0
+      ]
+    ],
+    "marketback": [
+      [
+        -20.55,
+        1.84,
+        -90.26
+      ],
+      [
+        10,
+        38,
+        0
+      ]
+    ],
+    "dispatch": [
+      [
+        -47.54,
+        2.08,
+        -153.9
+      ],
+      [
+        26,
+        215,
+        0
+      ]
+    ],
+    "workbay": [
+      [
+        -40.15,
+        1.89,
+        -154
+      ],
+      [
+        8,
+        180,
+        0
+      ]
+    ],
+    "westLot": [
+      [
+        -120,
+        44,
+        -64
+      ],
+      [
+        89.998,
+        0,
+        0
+      ]
+    ],
+    "eastLot": [
+      [
+        120,
+        44,
+        -64
+      ],
+      [
+        89.998,
+        0,
+        0
+      ]
+    ],
+    "northLot": [
+      [
+        7,
+        56,
+        105
+      ],
+      [
+        89.998,
+        0,
+        0
+      ]
+    ],
+    "westPost": [
+      [
+        -119,
+        52,
+        14
+      ],
+      [
+        89.998,
+        90,
+        0
+      ]
+    ],
+    "southLot": [
+      [
+        -9,
+        48,
+        -64
+      ],
+      [
+        89.998,
+        0,
+        0
+      ]
+    ],
+    "railLot": [
+      [
+        121,
+        43,
+        105
+      ],
+      [
+        89.998,
+        0,
+        0
+      ]
+    ],
+    "annex": [
+      [
+        -87,
+        1.81,
+        16
+      ],
+      [
+        -8,
+        22,
+        0
+      ]
+    ],
+    "offices": [
+      [
+        17,
+        1.83,
+        11.5
+      ],
+      [
+        -6,
+        131,
+        0
+      ]
+    ],
+    "terrace": [
+      [
+        -77.5,
+        1.9,
+        -77
+      ],
+      [
+        -9,
+        31,
+        0
+      ]
+    ],
+    "shops": [
+      [
+        -76.5,
+        1.81,
+        11.6
+      ],
+      [
+        -6,
+        152,
+        0
+      ]
+    ],
+    "streetW": [
+      [
+        -102,
+        1.85,
+        -49
+      ],
+      [
+        -7,
+        211,
+        0
+      ]
+    ],
+    "streetS": [
+      [
+        -18.65,
+        1.87,
+        -78.7
+      ],
+      [
+        -7,
+        34,
+        0
+      ]
+    ],
+    "streetN": [
+      [
+        1.5,
+        1.92,
+        91
+      ],
+      [
+        -8,
+        327,
+        0
+      ]
+    ],
+    "high": [
+      [
+        -53,
+        55,
+        -84
+      ],
+      [
+        23,
+        4,
+        0
+      ]
+    ],
+    "towers": [
+      [
+        -145,
+        49,
+        -23
+      ],
+      [
+        25,
+        143,
+        0
+      ]
+    ],
+    "padPlan": [
+      [
+        -8.1,
+        30.2,
+        31.65
+      ],
+      [
+        89.998,
+        0,
+        0
+      ]
+    ],
+    "padWalk": [
+      [
+        5.95,
+        9.9,
+        26.4
+      ],
+      [
+        15,
+        291,
+        0
+      ]
+    ],
+    "padApproach": [
+      [
+        -19.8,
+        12.2,
+        36.65
+      ],
+      [
+        14,
+        108,
+        0
+      ]
+    ],
+    "padOblique": [
+      [
+        -26.8,
+        19.8,
+        13.5
+      ],
+      [
+        27,
+        46,
+        0
+      ]
+    ],
+    "padGate": [
+      [
+        -2.8,
+        9.9,
+        26.45
+      ],
+      [
+        10,
+        81,
+        0
+      ]
+    ],
+    "courWide": [
+      [
+        -149,
+        30,
+        -137
+      ],
+      [
+        86,
+        0,
+        0
+      ]
+    ],
+    "canal": [
+      [
+        -126,
+        1.8,
+        -136
+      ],
+      [
+        1,
+        177,
+        0
+      ]
+    ],
+    "postStreet": [
+      [
+        -136.8,
+        1.82,
+        16
+      ],
+      [
+        -8,
+        26,
+        0
+      ]
+    ],
+    "eastStreet": [
+      [
+        136,
+        1.81,
+        -49
+      ],
+      [
+        -7,
+        202,
+        0
+      ]
+    ],
+    "railStreet": [
+      [
+        133,
+        1.81,
+        122
+      ],
+      [
+        -9,
+        201,
+        0
+      ]
+    ],
+    "parkSide": [
+      [
+        23,
+        1.88,
+        90
+      ],
+      [
+        -9,
+        18,
+        0
+      ]
+    ],
+    "districtHigh": [
+      [
+        -108,
+        61,
+        -92
+      ],
+      [
+        26,
+        18,
+        0
+      ]
+    ],
+    "padSight": [
+      [
+        -7.8,
+        9.96,
+        32
+      ],
+      [
+        -19,
+        23,
+        0
+      ]
+    ]
+  },
+  "catalog": {
+    "sites": [
+      {
+        "name": "Westridge",
+        "center": [
+          -111,
+          -64
+        ],
+        "width": 13.6,
+        "depth": 13.2,
+        "height": 37.33,
+        "grade": -0.0085,
+        "storeys": 11
+      },
+      {
+        "name": "RailSide",
+        "center": [
+          130,
+          -64
+        ],
+        "width": 12.6,
+        "depth": 12.2,
+        "height": 30.91,
+        "grade": -0.0085,
+        "storeys": 9
+      },
+      {
+        "name": "Lantern",
+        "center": [
+          -8.6,
+          -65
+        ],
+        "width": 9.5,
+        "depth": 10.4,
+        "height": 27.69,
+        "grade": 0.1155,
+        "storeys": 8
+      },
+      {
+        "name": "Foundry",
+        "center": [
+          -108.45,
+          -6
+        ],
+        "width": 9.3,
+        "depth": 13.5,
+        "height": 34.1,
+        "grade": 0.1115,
+        "storeys": 10
+      },
+      {
+        "name": "Union",
+        "center": [
+          -131.9,
+          33
+        ],
+        "width": 9.7,
+        "depth": 13.2,
+        "height": 30.89,
+        "grade": 0.1115,
+        "storeys": 9
+      },
+      {
+        "name": "ParkWest",
+        "center": [
+          -7.2,
+          106
+        ],
+        "width": 14.4,
+        "depth": 13.4,
+        "height": 37.31,
+        "grade": 0.1145,
+        "storeys": 11
+      },
+      {
+        "name": "ParkEast",
+        "center": [
+          27.1,
+          106
+        ],
+        "width": 10.4,
+        "depth": 12.4,
+        "height": 27.68,
+        "grade": 0.1145,
+        "storeys": 8
+      },
+      {
+        "name": "Signal",
+        "center": [
+          130.4,
+          109.3
+        ],
+        "width": 11.6,
+        "depth": 10.8,
+        "height": 30.91,
+        "grade": -0.0085,
+        "storeys": 9
+      }
+    ],
+    "existing": [
+      {
+        "id": "MEUgg6eG",
+        "name": "UD South terrace 1",
+        "front": true,
+        "center": [
+          -69,
+          -64
+        ],
+        "cap": 50.160000000000004
+      },
+      {
+        "id": "uWcTAQ4O",
+        "name": "UD West shops 0",
+        "front": true,
+        "center": [
+          -85,
+          -4
+        ],
+        "cap": 28.32
+      },
+      {
+        "id": "aO1idlAI",
+        "name": "UD West terraces 0",
+        "front": true,
+        "center": [
+          -85,
+          -35
+        ],
+        "cap": 37.68
+      },
+      {
+        "id": "M7S3sDdz",
+        "name": "UD West shops 1",
+        "front": true,
+        "center": [
+          -71,
+          -4
+        ],
+        "cap": 28.32
+      },
+      {
+        "id": "MtM0XZaa",
+        "name": "UD West terraces 1",
+        "front": true,
+        "center": [
+          -71,
+          -35
+        ],
+        "cap": 50.160000000000004
+      },
+      {
+        "id": "v40wN7l6",
+        "name": "UD West shops 2",
+        "front": true,
+        "center": [
+          -57.5,
+          -4
+        ],
+        "cap": 28.32
+      },
+      {
+        "id": "leYPOIkh",
+        "name": "UD West terraces 2",
+        "front": true,
+        "center": [
+          -57,
+          -35
+        ],
+        "cap": 37.68
+      },
+      {
+        "id": "PkrSTdGK",
+        "name": "UD Corner grocer",
+        "front": true,
+        "center": [
+          -33.677760557053006,
+          -3
+        ],
+        "cap": 28.32
+      },
+      {
+        "id": "OQbl2dQ0",
+        "name": "UD Garage district workshop",
+        "front": true,
+        "center": [
+          -15.067228464419475,
+          -4
+        ],
+        "cap": 50.160000000000004
+      },
+      {
+        "id": "KnYxd5aW",
+        "name": "UD Clinic annex",
+        "front": true,
+        "center": [
+          -32.769774826789835,
+          33
+        ],
+        "cap": 28.32
+      },
+      {
+        "id": "HrDylqOd",
+        "name": "UD Garage district store",
+        "front": true,
+        "center": [
+          26,
+          -34
+        ],
+        "cap": 37.68
+      },
+      {
+        "id": "nU8BQTr0",
+        "name": "UD South terrace 0",
+        "front": true,
+        "center": [
+          -85,
+          -64
+        ],
+        "cap": 28.32
+      },
+      {
+        "id": "WG5caV4l",
+        "name": "UD South terrace 2",
+        "front": true,
+        "center": [
+          -57.2,
+          -64
+        ],
+        "cap": 28.32
+      },
+      {
+        "id": "u6pSyIDY",
+        "name": "UD South terrace 4",
+        "front": true,
+        "center": [
+          12,
+          -35
+        ],
+        "cap": 37.68
+      },
+      {
+        "id": "f0aZXRmU",
+        "name": "UD South terrace 5",
+        "front": true,
+        "center": [
+          5,
+          -64
+        ],
+        "cap": 28.32
+      },
+      {
+        "id": "i3DO2rCZ",
+        "name": "UD South terrace 6",
+        "front": true,
+        "center": [
+          23,
+          -64
+        ],
+        "cap": 50.16
+      },
+      {
+        "id": "OfcUeU9x",
+        "name": "UD South terrace 7",
+        "front": true,
+        "center": [
+          58,
+          -64
+        ],
+        "cap": 28.32
+      },
+      {
+        "id": "Mky9NMkY",
+        "name": "UD South terrace 8",
+        "front": true,
+        "center": [
+          73,
+          -64
+        ],
+        "cap": 37.68
+      },
+      {
+        "id": "O396q6Zn",
+        "name": "UD Rescue fleet stores",
+        "front": true,
+        "center": [
+          -63,
+          -88
+        ],
+        "cap": 28.3
+      },
+      {
+        "id": "xHF7ZZ1L",
+        "name": "UD Fleet maintenance office",
+        "front": true,
+        "center": [
+          -24,
+          -116
+        ],
+        "cap": 37.660000000000004
+      },
+      {
+        "id": "SG3y6PTu",
+        "name": "Cour 4 Garden flats",
+        "front": true,
+        "center": [
+          -130,
+          -109
+        ],
+        "cap": 12.646
+      },
+      {
+        "id": "gGxL1XHw",
+        "name": "Cour 5 Canal walk",
+        "front": true,
+        "center": [
+          -170,
+          -88.24584973373464
+        ],
+        "cap": 12.646
+      },
+      {
+        "id": "fz6rBEEu",
+        "name": "Cour 5 Terrace court",
+        "front": true,
+        "center": [
+          -154.35,
+          -88
+        ],
+        "cap": 18.886
+      },
+      {
+        "id": "Ek4jqh49",
+        "name": "UD West terrace 4",
+        "front": true,
+        "center": [
+          -165,
+          -64
+        ],
+        "cap": 28.217
+      },
+      {
+        "id": "RjU4FQOc",
+        "name": "UD West terrace 5",
+        "front": true,
+        "center": [
+          -165,
+          -31
+        ],
+        "cap": 37.577
+      },
+      {
+        "id": "UbnfPYcj",
+        "name": "UD West terrace 6",
+        "front": true,
+        "center": [
+          -165,
+          -10
+        ],
+        "cap": 28.217
+      },
+      {
+        "id": "l8uYyt5Z",
+        "name": "UD West terrace 7",
+        "front": true,
+        "center": [
+          -165,
+          30
+        ],
+        "cap": 28.217
+      },
+      {
+        "id": "nrOHBL9q",
+        "name": "UD West terrace 8",
+        "front": true,
+        "center": [
+          -165,
+          70
+        ],
+        "cap": 37.577
+      },
+      {
+        "id": "vnkEs4HX",
+        "name": "UD West terrace 9",
+        "front": true,
+        "center": [
+          -165,
+          108
+        ],
+        "cap": 28.217
+      },
+      {
+        "id": "EJ6SZjMr",
+        "name": "UD West terrace 10",
+        "front": true,
+        "center": [
+          -165,
+          137
+        ],
+        "cap": 37.577
+      },
+      {
+        "id": "bRZdQsPS",
+        "name": "Cour 6 East court",
+        "front": true,
+        "center": [
+          -131.55,
+          -87.85
+        ],
+        "cap": 18.857
+      },
+      {
+        "id": "OgwfP644",
+        "name": "Cour 6 Avenue corner",
+        "front": true,
+        "center": [
+          -110.8,
+          -88.29940379717527
+        ],
+        "cap": 28.217
+      },
+      {
+        "id": "qqOH3C6G",
+        "name": "UD Western courtyard 3",
+        "front": true,
+        "center": [
+          -121,
+          72
+        ],
+        "cap": 37.577
+      },
+      {
+        "id": "w5IhTotf",
+        "name": "UD Western courtyard 4",
+        "front": true,
+        "center": [
+          -121,
+          107
+        ],
+        "cap": 28.217
+      },
+      {
+        "id": "oWS54heY",
+        "name": "UD Western courtyard 5",
+        "front": true,
+        "center": [
+          -121,
+          137
+        ],
+        "cap": 37.577
+      },
+      {
+        "id": "nTsNyhcm",
+        "name": "UD South market homes 1",
+        "front": true,
+        "center": [
+          11,
+          -119
+        ],
+        "cap": 50.057
+      },
+      {
+        "id": "FlFKroci",
+        "name": "UD South market homes 2",
+        "front": true,
+        "center": [
+          29,
+          -119
+        ],
+        "cap": 28.217
+      },
+      {
+        "id": "dJxYxv4t",
+        "name": "UD South market homes 3",
+        "front": true,
+        "center": [
+          11,
+          -88.5
+        ],
+        "cap": 37.577
+      },
+      {
+        "id": "yOFiIEIJ",
+        "name": "UD South market homes 4",
+        "front": true,
+        "center": [
+          28.74,
+          -88.5
+        ],
+        "cap": 28.217
+      },
+      {
+        "id": "tXWrqADe",
+        "name": "UD South avenue terrace 1",
+        "front": true,
+        "center": [
+          59,
+          -117
+        ],
+        "cap": 50.057
+      },
+      {
+        "id": "HtBCJtyK",
+        "name": "UD South avenue terrace 2",
+        "front": true,
+        "center": [
+          81,
+          -117
+        ],
+        "cap": 28.217
+      },
+      {
+        "id": "TVY9Sq9T",
+        "name": "UD South avenue terrace 3",
+        "front": true,
+        "center": [
+          59,
+          -88.5
+        ],
+        "cap": 37.577
+      },
+      {
+        "id": "QWWiZGOp",
+        "name": "UD South avenue terrace 4",
+        "front": true,
+        "center": [
+          81,
+          -88.5
+        ],
+        "cap": 28.217
+      },
+      {
+        "id": "EGIs6fsj",
+        "name": "UD East station cottages 1",
+        "front": true,
+        "center": [
+          160,
+          -63
+        ],
+        "cap": 28.217
+      },
+      {
+        "id": "Yz1YoNmb",
+        "name": "UD East station cottages 2",
+        "front": true,
+        "center": [
+          160,
+          -30
+        ],
+        "cap": 28.217
+      },
+      {
+        "id": "FjmxlXWB",
+        "name": "UD East station cottages 3",
+        "front": true,
+        "center": [
+          160,
+          -8
+        ],
+        "cap": 37.577
+      },
+      {
+        "id": "v0PkeUNX",
+        "name": "UD East station cottages 4",
+        "front": true,
+        "center": [
+          160,
+          69
+        ],
+        "cap": 28.217
+      },
+      {
+        "id": "HEu8QFFB",
+        "name": "UD East station cottages 5",
+        "front": true,
+        "center": [
+          160,
+          108
+        ],
+        "cap": 37.577
+      },
+      {
+        "id": "fUPNBKSB",
+        "name": "UD East station cottages 6",
+        "front": true,
+        "center": [
+          160,
+          136
+        ],
+        "cap": 28.217
+      },
+      {
+        "id": "prUOEIAA",
+        "name": "UD Eastern rail court 1",
+        "front": true,
+        "center": [
+          126,
+          73
+        ],
+        "cap": 28.217
+      },
+      {
+        "id": "hhJmWeMx",
+        "name": "UD Eastern rail court 2",
+        "front": true,
+        "center": [
+          126,
+          134
+        ],
+        "cap": 37.577
+      },
+      {
+        "id": "ZzqbY2dT",
+        "name": "UD East maintenance terrace 1",
+        "front": true,
+        "center": [
+          157,
+          36
+        ],
+        "cap": 28.217
+      },
+      {
+        "id": "eoBOaFRd",
+        "name": "UD East maintenance terrace 2",
+        "front": true,
+        "center": [
+          171,
+          36
+        ],
+        "cap": 37.577
+      },
+      {
+        "id": "N7IyieVg",
+        "name": "UD Canal cottages 1",
+        "front": true,
+        "center": [
+          -157,
+          166.5
+        ],
+        "cap": 28.217
+      },
+      {
+        "id": "S7SYkFyW",
+        "name": "UD Canal cottages 2",
+        "front": true,
+        "center": [
+          -119,
+          166.5
+        ],
+        "cap": 28.217
+      },
+      {
+        "id": "CMfUi4mw",
+        "name": "UD Canal cottages 3",
+        "front": true,
+        "center": [
+          109,
+          166.5
+        ],
+        "cap": 37.577
+      },
+      {
+        "id": "E87lqQMx",
+        "name": "UD Canal cottages 4",
+        "front": true,
+        "center": [
+          157,
+          166.5
+        ],
+        "cap": 28.217
+      },
+      {
+        "id": "lueTEfrr",
+        "name": "UD West coach office",
+        "front": true,
+        "center": [
+          -188,
+          -111
+        ],
+        "cap": 28.217
+      },
+      {
+        "id": "hTvIoQa1",
+        "name": "UD East service office",
+        "front": true,
+        "center": [
+          189,
+          105
+        ],
+        "cap": 28.217
+      },
+      {
+        "id": "yy4CTApt",
+        "name": "UD Northern lock office",
+        "front": true,
+        "center": [
+          -190,
+          166
+        ],
+        "cap": 28.217
+      },
+      {
+        "id": "XeenpK3E",
+        "name": "UD Civic Archive upper tower",
+        "front": false,
+        "center": [
+          25.814999999999994,
+          -2.894614003590666
+        ],
+        "cap": 43.043
+      },
+      {
+        "id": "Qa8IT1H9",
+        "name": "UD Exchange upper tower",
+        "front": false,
+        "center": [
+          62,
+          34.5
+        ],
+        "cap": 86.40299999999999
+      },
+      {
+        "id": "toGNqsji",
+        "name": "UD Telecom upper tower",
+        "front": false,
+        "center": [
+          62,
+          -6
+        ],
+        "cap": 71.04299999999999
+      },
+      {
+        "id": "XKhVU1pc",
+        "name": "UD Eastgate Offices upper tower",
+        "front": false,
+        "center": [
+          82.5,
+          33
+        ],
+        "cap": 54.043
+      },
+      {
+        "id": "OXREYl5N",
+        "name": "UD Insurance House upper tower",
+        "front": false,
+        "center": [
+          83,
+          -5
+        ],
+        "cap": 44.803
+      },
+      {
+        "id": "j8mHFJ1G",
+        "name": "UD Herald upper tower",
+        "front": false,
+        "center": [
+          26.314999999999998,
+          31.438532934131736
+        ],
+        "cap": 49.043
+      },
+      {
+        "id": "VPYXYGsi",
+        "name": "UD Westgate upper tower",
+        "front": false,
+        "center": [
+          -63,
+          33.5
+        ],
+        "cap": 54.043
+      },
+      {
+        "id": "C5i6WUw8",
+        "name": "UD Municipal Works upper tower",
+        "front": false,
+        "center": [
+          -63,
+          68
+        ],
+        "cap": 42.803
+      },
+      {
+        "id": "gPcIJ3lZ",
+        "name": "UD West Annex upper tower",
+        "front": false,
+        "center": [
+          -83.5,
+          33
+        ],
+        "cap": 32.803
+      },
+      {
+        "id": "YAkXrgJl",
+        "name": "UD Technical College upper tower",
+        "front": false,
+        "center": [
+          -83,
+          69
+        ],
+        "cap": 41.043
+      },
+      {
+        "id": "AeTdqHCR",
+        "name": "UD Civic Hall upper tower",
+        "front": false,
+        "center": [
+          -30,
+          67
+        ],
+        "cap": 31.803
+      },
+      {
+        "id": "ZVhxTZqT",
+        "name": "UD Freight House upper tower",
+        "front": false,
+        "center": [
+          62,
+          -30
+        ],
+        "cap": 33.778
+      },
+      {
+        "id": "ulclhWDH",
+        "name": "UD Transit Works upper tower",
+        "front": false,
+        "center": [
+          82.5,
+          -30
+        ],
+        "cap": 38.043
+      },
+      {
+        "id": "uXPNadcl",
+        "name": "UD Waterworks upper tower",
+        "front": false,
+        "center": [
+          68,
+          68
+        ],
+        "cap": 31.803
+      },
+      {
+        "id": "ND7MgKDs",
+        "name": "UD Transit hotel upper tower",
+        "front": false,
+        "center": [
+          129,
+          34
+        ],
+        "cap": 35.803
+      },
+      {
+        "id": "EYWcoQNF",
+        "name": "UD Depot offices upper tower",
+        "front": false,
+        "center": [
+          129,
+          -2.5
+        ],
+        "cap": 39.043
+      },
+      {
+        "id": "QtkGDdZY",
+        "name": "UD East rail terminus upper tower",
+        "front": false,
+        "center": [
+          133,
+          -26
+        ],
+        "cap": 29.778
+      },
+      {
+        "id": "Hp98cHNR",
+        "name": "UD Western Post upper tower",
+        "front": false,
+        "center": [
+          -115,
+          32
+        ],
+        "cap": 40.043
+      },
+      {
+        "id": "niZyXXP8",
+        "name": "UD West warehouses upper tower",
+        "front": false,
+        "center": [
+          -127,
+          -8
+        ],
+        "cap": 28.803
+      },
+      {
+        "id": "VrHvPe5U",
+        "name": "UD West infirmary upper tower",
+        "front": false,
+        "center": [
+          -117,
+          -30
+        ],
+        "cap": 30.778
+      },
+      {
+        "id": "k5C02KSC",
+        "name": "UD Northwest court upper tower",
+        "front": false,
+        "center": [
+          -74,
+          106
+        ],
+        "cap": 39.043
+      },
+      {
+        "id": "zzyFIl7S",
+        "name": "UD North printing works upper tower",
+        "front": false,
+        "center": [
+          -27,
+          106
+        ],
+        "cap": 29.803
+      },
+      {
+        "id": "bnUHvMn3",
+        "name": "UD North apartments upper tower",
+        "front": false,
+        "center": [
+          60.5,
+          107
+        ],
+        "cap": 35.778
+      },
+      {
+        "id": "kVMdy4y8",
+        "name": "UD North studios upper tower",
+        "front": false,
+        "center": [
+          82,
+          106
+        ],
+        "cap": 36.043
+      },
+      {
+        "id": "MiUVSNFV",
+        "name": "UD South Market Court",
+        "front": false,
+        "center": [
+          -20,
+          -34
+        ],
+        "cap": 37.83
+      },
+      {
+        "id": "YpeAZoot",
+        "name": "UD South logistics hall offices",
+        "front": false,
+        "center": [
+          -63.4,
+          -153
+        ],
+        "cap": 44.747
+      },
+      {
+        "id": "VamlxtK7",
+        "name": "UD Relief fleet store offices",
+        "front": false,
+        "center": [
+          -20,
+          -153
+        ],
+        "cap": 33.787
+      },
+      {
+        "id": "nFRTL5zK",
+        "name": "UD Fire brigade service shed offices",
+        "front": false,
+        "center": [
+          -86,
+          -115
+        ],
+        "cap": 33.387
+      },
+      {
+        "id": "x2gQLTJC",
+        "name": "UD South bus works offices",
+        "front": false,
+        "center": [
+          21,
+          -151
+        ],
+        "cap": 44.747
+      },
+      {
+        "id": "gJg1pt2n",
+        "name": "UD Municipal supply garage offices",
+        "front": false,
+        "center": [
+          72,
+          -151
+        ],
+        "cap": 34.487
+      },
+      {
+        "id": "jP5aYM0f",
+        "name": "UD Rail cart repair bays offices",
+        "front": false,
+        "center": [
+          162,
+          -148
+        ],
+        "cap": 45.247
+      },
+      {
+        "id": "r0u3dOxx",
+        "name": "UD Engine spares offices",
+        "front": false,
+        "center": [
+          122,
+          -153
+        ],
+        "cap": 33.987
+      },
+      {
+        "id": "oAjk5Qdm",
+        "name": "UD Western boathouse offices",
+        "front": false,
+        "center": [
+          -135,
+          176
+        ],
+        "cap": 33.387
+      },
+      {
+        "id": "gtW6WGcL",
+        "name": "UD Waterworks pump station offices",
+        "front": false,
+        "center": [
+          153,
+          176
+        ],
+        "cap": 43.747
+      },
+      {
+        "id": "HwGYtHqz",
+        "name": "North rail control",
+        "front": false,
+        "center": [
+          113,
+          107
+        ],
+        "cap": 38.15
+      }
+    ],
+    "homes": [
+      "LktKoSRP",
+      "XNfPrPvu",
+      "YYPDYFUx",
+      "RYuqabAK",
+      "kO62tDnI",
+      "VMnpqV34",
+      "iHOml0ks",
+      "cy3wTos2",
+      "iSDEFo6A",
+      "pET6Xn5Q",
+      "uKQEnE9G",
+      "kl5x6xub",
+      "uDBOaAbx",
+      "xD8iIlV3",
+      "AZTJJ1jL"
+    ]
+  },
+  "release": true,
+  "errors": {
+    "editor": [],
+    "client": [],
+    "server": [],
+    "resource": [],
+    "build": []
+  }
+}

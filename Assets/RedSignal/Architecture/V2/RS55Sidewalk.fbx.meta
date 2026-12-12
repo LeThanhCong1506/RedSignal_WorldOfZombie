@@ -1,0 +1,722 @@
+{
+  "fileId": "hd1jn3jh2us-mxklz4ct-03fco43qmrmr",
+  "globalscale": 1,
+  "enabletangent": false,
+  "properties": {
+    "Common": ""
+  },
+  "subDynamicResources": {},
+  "version": "1.6.4",
+  "manifest": {
+    "Meshes": [
+      {
+        "Name": "Damage55Foundry.~@FFFUB",
+        "MeshName": "Damage55Foundry",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Damage55Lantern.~@FFFUB",
+        "MeshName": "Damage55Lantern",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Damage55ParkEast.~@FFFUB",
+        "MeshName": "Damage55ParkEast",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Damage55ParkWest.~@FFFUB",
+        "MeshName": "Damage55ParkWest",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Damage55RailSide.~@FFFUB",
+        "MeshName": "Damage55RailSide",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Damage55Signal.~@FFFUB",
+        "MeshName": "Damage55Signal",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Damage55Union.~@FFFUB",
+        "MeshName": "Damage55Union",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Damage55Westridge.~@FFFUB",
+        "MeshName": "Damage55Westridge",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "DockCage.~@FFFUB",
+        "MeshName": "DockCage",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "DockSpill.~@FFFUB",
+        "MeshName": "DockSpill",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Front55Annex.~@FFFUB",
+        "MeshName": "Front55Annex",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Front55Clinic.~@FFFUB",
+        "MeshName": "Front55Clinic",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Front55Garage.~@FFFUB",
+        "MeshName": "Front55Garage",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Front55Print.~@FFFUB",
+        "MeshName": "Front55Print",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Front55Terrace.~@FFFUB",
+        "MeshName": "Front55Terrace",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "OverflowBed.~@FFFUB",
+        "MeshName": "OverflowBed",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "ParkAid.~@FFFUB",
+        "MeshName": "ParkAid",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "ReliefFly.~@FFFUB",
+        "MeshName": "ReliefFly",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Shop54Foundry.~@FFFUB",
+        "MeshName": "Shop54Foundry",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Shop54ParkEast.~@FFFUB",
+        "MeshName": "Shop54ParkEast",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Shop54Westridge.~@FFFUB",
+        "MeshName": "Shop54Westridge",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "WaitCivic.~@FFFUB",
+        "MeshName": "WaitCivic",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "WaitMeridian.~@FFFUB",
+        "MeshName": "WaitMeridian",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      }
+    ],
+    "BoneInfos": [],
+    "Anims": [],
+    "ManifestJSON": {
+      "FBXName": "RS55Sidewalk",
+      "ImportSucceeded": true,
+      "MaterialCount": 1,
+      "MaterialDetail": [
+        {
+          "Index": 0,
+          "MaterialName": "DefaultMaterial"
+        }
+      ],
+      "MeshCount": 23,
+      "MeshDetail": [
+        {
+          "MeshName": "Damage55Westridge",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Damage55RailSide",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Damage55Lantern",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Damage55Foundry",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Damage55Union",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Damage55ParkWest",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Damage55ParkEast",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Damage55Signal",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Front55Clinic",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Front55Garage",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Front55Print",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Front55Annex",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Front55Terrace",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "DockCage",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "DockSpill",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "ReliefFly",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "OverflowBed",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "WaitMeridian",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "WaitCivic",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "ParkAid",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Shop54Westridge",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Shop54Foundry",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Shop54ParkEast",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "subColliderLOD": {
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-Damage55Foundry.~@FFFUB": 0,
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-Damage55Lantern.~@FFFUB": 0,
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-Damage55ParkEast.~@FFFUB": 0,
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-Damage55ParkWest.~@FFFUB": 0,
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-Damage55RailSide.~@FFFUB": 0,
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-Damage55Signal.~@FFFUB": 0,
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-Damage55Union.~@FFFUB": 0,
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-Damage55Westridge.~@FFFUB": 0,
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-DockCage.~@FFFUB": 0,
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-DockSpill.~@FFFUB": 0,
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-Front55Annex.~@FFFUB": 0,
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-Front55Clinic.~@FFFUB": 0,
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-Front55Garage.~@FFFUB": 0,
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-Front55Print.~@FFFUB": 0,
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-Front55Terrace.~@FFFUB": 0,
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-OverflowBed.~@FFFUB": 0,
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-ParkAid.~@FFFUB": 0,
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-ReliefFly.~@FFFUB": 0,
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-Shop54Foundry.~@FFFUB": 0,
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-Shop54ParkEast.~@FFFUB": 0,
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-Shop54Westridge.~@FFFUB": 0,
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-WaitCivic.~@FFFUB": 0,
+    "hd1jn3jh2us-mxklz4ct-03fco43qmrmr-WaitMeridian.~@FFFUB": 0
+  }
+}

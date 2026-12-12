@@ -1,0 +1,667 @@
+{
+  "results": {
+    "floor": {
+      "return": {
+        "samples": 83300,
+        "bad": 0,
+        "min": 0.1425,
+        "max": 0.17737500000000003
+      },
+      "landing": {
+        "samples": 1029,
+        "bad": 0,
+        "step": 0.011660000000000031
+      },
+      "forecourt": {
+        "samples": 87204,
+        "bad": 0,
+        "min": 0.1425,
+        "max": 0.182
+      },
+      "east": {
+        "samples": 61740,
+        "bad": 0,
+        "min": 0.1425,
+        "max": 0.182
+      },
+      "west": {
+        "samples": 33120,
+        "bad": 0,
+        "min": 0.179,
+        "max": 0.182
+      },
+      "back": {
+        "samples": 7995,
+        "bad": 0,
+        "min": 0.179,
+        "max": 0.18
+      }
+    },
+    "local": {
+      "exterior_-0.5": {
+        "offset": -0.5,
+        "samples": 185,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0079,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "exterior_0.0": {
+        "offset": 0.0,
+        "samples": 184,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0079,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "exterior_0.5": {
+        "offset": 0.5,
+        "samples": 184,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0079,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "entry_-0.5": {
+        "offset": -0.5,
+        "samples": 236,
+        "matching_road_samples": 18,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.09,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "entry_0.0": {
+        "offset": 0.0,
+        "samples": 242,
+        "matching_road_samples": 18,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.09,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "entry_0.5": {
+        "offset": 0.5,
+        "samples": 248,
+        "matching_road_samples": 18,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.09,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "rear_-0.5": {
+        "offset": -0.5,
+        "samples": 212,
+        "matching_road_samples": 8,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.02,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "rear_0.0": {
+        "offset": 0.0,
+        "samples": 218,
+        "matching_road_samples": 8,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.02,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "rear_0.5": {
+        "offset": 0.5,
+        "samples": 224,
+        "matching_road_samples": 8,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.02,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "side_-0.5": {
+        "offset": -0.5,
+        "samples": 183,
+        "matching_road_samples": 55,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.001,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "side_0.0": {
+        "offset": 0.0,
+        "samples": 177,
+        "matching_road_samples": 49,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.001,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "side_0.5": {
+        "offset": 0.5,
+        "samples": 171,
+        "matching_road_samples": 43,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.001,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "east_-0.5": {
+        "offset": -0.5,
+        "samples": 235,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.02,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "east_0.0": {
+        "offset": 0.0,
+        "samples": 223,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.02,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "east_0.5": {
+        "offset": 0.5,
+        "samples": 211,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.02,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "reverse_-0.5": {
+        "offset": -0.5,
+        "samples": 166,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0079,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "reverse_0.0": {
+        "offset": 0.0,
+        "samples": 165,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0079,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "reverse_0.5": {
+        "offset": 0.5,
+        "samples": 166,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0079,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "corner_-0.5": {
+        "offset": -0.5,
+        "samples": 230,
+        "matching_road_samples": 1,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0093,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "corner_0.0": {
+        "offset": 0.0,
+        "samples": 237,
+        "matching_road_samples": 1,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0093,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "corner_0.5": {
+        "offset": 0.5,
+        "samples": 243,
+        "matching_road_samples": 1,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0093,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "ramp_-0.5": {
+        "offset": -0.5,
+        "samples": 131,
+        "matching_road_samples": 37,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0233,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "ramp_0.0": {
+        "offset": 0.0,
+        "samples": 131,
+        "matching_road_samples": 37,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0233,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "ramp_0.5": {
+        "offset": 0.5,
+        "samples": 131,
+        "matching_road_samples": 37,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0233,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "wrap_-0.5": {
+        "offset": -0.5,
+        "samples": 352,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0102,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "wrap_0.0": {
+        "offset": 0.0,
+        "samples": 358,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0056,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "wrap_0.5": {
+        "offset": 0.5,
+        "samples": 365,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0135,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      }
+    },
+    "errors": [],
+    "clearance": [
+      {
+        "facade": 6.593,
+        "canopy": 4.8706,
+        "post": 6.008
+      },
+      {
+        "facade": 8.593,
+        "canopy": 6.8706,
+        "post": 8.008
+      }
+    ],
+    "team": {
+      "active_boxes": 1146,
+      "merged_boxes": 616,
+      "matched_meshes": 207,
+      "unprofiled_meshes": 64,
+      "reviewed_presets": 105,
+      "spawns": 3,
+      "movement_locked": 3,
+      "samples": 8851,
+      "unsupported": 0,
+      "box_contacts": 0,
+      "preset_contacts": 0,
+      "lamp_envelopes": 9
+    },
+    "building_checks": 48,
+    "building_review": [],
+    "views": {
+      "garage": 0,
+      "market": 3,
+      "merge": 0
+    }
+  },
+  "cameras": {
+    "user": [
+      [
+        -65.0362777709961,
+        19.618173599243164,
+        -99.29336547851562
+      ],
+      [
+        28.600013732910156,
+        91.20097351074219,
+        9.72426391854242e-07
+      ]
+    ],
+    "oblique": [
+      [
+        -58,
+        13,
+        -96
+      ],
+      [
+        19,
+        90,
+        0
+      ]
+    ],
+    "front": [
+      [
+        -33,
+        1.82,
+        -104.5
+      ],
+      [
+        4,
+        90,
+        0
+      ]
+    ],
+    "port": [
+      [
+        -12,
+        2,
+        -104.5
+      ],
+      [
+        7,
+        270,
+        0
+      ]
+    ],
+    "shop": [
+      [
+        -21,
+        1.86,
+        -106.4
+      ],
+      [
+        5,
+        0,
+        0
+      ]
+    ],
+    "inside": [
+      [
+        -21,
+        1.86,
+        -95.8
+      ],
+      [
+        6,
+        179,
+        0
+      ]
+    ],
+    "rear": [
+      [
+        -21,
+        1.83,
+        -81.3
+      ],
+      [
+        5,
+        179,
+        0
+      ]
+    ],
+    "dock": [
+      [
+        -31.3,
+        2,
+        -82.8
+      ],
+      [
+        11,
+        111,
+        0
+      ]
+    ],
+    "link": [
+      [
+        -4.75,
+        2,
+        -104.25
+      ],
+      [
+        5,
+        270,
+        0
+      ]
+    ],
+    "far": [
+      [
+        -11,
+        18,
+        -104
+      ],
+      [
+        89.999,
+        90,
+        0
+      ]
+    ],
+    "tower": [
+      [
+        -65,
+        19,
+        -102
+      ],
+      [
+        7,
+        80,
+        0
+      ]
+    ],
+    "plan": [
+      [
+        -22,
+        75,
+        -99
+      ],
+      [
+        89.999,
+        90,
+        0
+      ]
+    ],
+    "walk": [
+      [
+        -19,
+        12,
+        -104
+      ],
+      [
+        89.999,
+        90,
+        0
+      ]
+    ],
+    "end": [
+      [
+        -4,
+        14,
+        -103.35
+      ],
+      [
+        89.999,
+        90,
+        0
+      ]
+    ],
+    "approach": [
+      [
+        -21,
+        1.89,
+        -103.36
+      ],
+      [
+        7,
+        90,
+        0
+      ]
+    ],
+    "landing": [
+      [
+        -2,
+        1.5,
+        -104
+      ],
+      [
+        15,
+        276,
+        0
+      ]
+    ],
+    "west": [
+      [
+        -32,
+        14,
+        -93
+      ],
+      [
+        89.999,
+        90,
+        0
+      ]
+    ],
+    "side": [
+      [
+        -11,
+        2,
+        -89
+      ],
+      [
+        9,
+        196,
+        0
+      ]
+    ],
+    "frontage": [
+      [
+        -27,
+        2.1,
+        -107.85
+      ],
+      [
+        7,
+        38,
+        0
+      ]
+    ],
+    "corner": [
+      [
+        -11.35,
+        22,
+        -120.4
+      ],
+      [
+        89.999,
+        90,
+        0
+      ]
+    ],
+    "return": [
+      [
+        -10,
+        1.89,
+        -130.3
+      ],
+      [
+        7,
+        358,
+        0
+      ]
+    ],
+    "kerb": [
+      [
+        -9.1,
+        1.3,
+        -103.35
+      ],
+      [
+        24,
+        90,
+        0
+      ]
+    ]
+  }
+}

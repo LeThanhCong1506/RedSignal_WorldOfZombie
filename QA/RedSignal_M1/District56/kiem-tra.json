@@ -1,0 +1,4696 @@
+{
+  "entities": 2201,
+  "navigation": {
+    "active_boxes": 1311,
+    "merged_boxes": 756,
+    "matched_meshes": 207,
+    "unprofiled_meshes": 64,
+    "reviewed_presets": 101,
+    "spawns": 3,
+    "movement_locked": 3,
+    "samples": 8851,
+    "unsupported": 0,
+    "box_contacts": 0,
+    "preset_contacts": 0,
+    "lamp_envelopes": 9
+  },
+  "buildings": 48,
+  "issues": [],
+  "failed": [],
+  "beacon": {
+    "garage": 0,
+    "market": 3,
+    "merge": 0
+  },
+  "meshes": 51,
+  "signs": 16,
+  "low_vertices": {
+    "DistrictBakery": {
+      "vertices": 792,
+      "min_gap": -0.06,
+      "suspect": 19
+    },
+    "DistrictDental": {
+      "vertices": 229,
+      "min_gap": -0.06,
+      "suspect": 19
+    },
+    "DistrictTerrace": {
+      "vertices": 691,
+      "min_gap": -0.06,
+      "suspect": 19
+    },
+    "DistrictFleet": {
+      "vertices": 526,
+      "min_gap": -0.057,
+      "suspect": 13
+    },
+    "DistrictStore": {
+      "vertices": 294,
+      "min_gap": -0.057,
+      "suspect": 6
+    },
+    "DistrictPrint": {
+      "vertices": 295,
+      "min_gap": -0.135,
+      "suspect": 6
+    },
+    "DistrictOptics": {
+      "vertices": 267,
+      "min_gap": -0.135,
+      "suspect": 6
+    },
+    "DistrictCanal": {
+      "vertices": 234,
+      "min_gap": 0.014,
+      "suspect": 14
+    },
+    "DistrictTrade": {
+      "vertices": 84,
+      "min_gap": 0.0165,
+      "suspect": 0
+    },
+    "DistrictTerminal": {
+      "vertices": 548,
+      "min_gap": -0.135,
+      "suspect": 28
+    },
+    "DistrictDepot": {
+      "vertices": 195,
+      "min_gap": -0.067,
+      "suspect": 15
+    },
+    "DistrictArchive": {
+      "vertices": 64,
+      "min_gap": -0.05825,
+      "suspect": 22
+    },
+    "DistrictSupply": {
+      "vertices": 36,
+      "min_gap": 0.0,
+      "suspect": 0
+    },
+    "East56South": {
+      "vertices": 141,
+      "min_gap": 0.0,
+      "suspect": 0
+    },
+    "East56Station": {
+      "vertices": 147,
+      "min_gap": 0.0145,
+      "suspect": 2
+    },
+    "East56East": {
+      "vertices": 275,
+      "min_gap": 0.0145,
+      "suspect": 30
+    },
+    "East56Rail": {
+      "vertices": 123,
+      "min_gap": 0.0145,
+      "suspect": 2
+    },
+    "East56Canal": {
+      "vertices": 163,
+      "min_gap": 0.0145,
+      "suspect": 3
+    },
+    "East56West": {
+      "vertices": 246,
+      "min_gap": 0.0145,
+      "suspect": 4
+    },
+    "P56Court": {
+      "vertices": 260,
+      "min_gap": 0.0,
+      "suspect": 56
+    },
+    "P56Water": {
+      "vertices": 61,
+      "min_gap": -0.0,
+      "suspect": 0
+    },
+    "P56Supply": {
+      "vertices": 244,
+      "min_gap": 0.0,
+      "suspect": 0
+    },
+    "P56Works": {
+      "vertices": 233,
+      "min_gap": -0.0,
+      "suspect": 76
+    },
+    "Gate56East": {
+      "vertices": 592,
+      "min_gap": -0.154,
+      "suspect": 26
+    },
+    "Court56West": {
+      "vertices": 509,
+      "min_gap": 0.0145,
+      "suspect": 0
+    },
+    "Court56South": {
+      "vertices": 392,
+      "min_gap": 0.0145,
+      "suspect": 0
+    },
+    "Court56East": {
+      "vertices": 519,
+      "min_gap": 0.0145,
+      "suspect": 0
+    },
+    "Court56Rail": {
+      "vertices": 190,
+      "min_gap": 0.0145,
+      "suspect": 0
+    },
+    "Curb56V02": {
+      "vertices": 280,
+      "min_gap": 0.0,
+      "suspect": 4
+    },
+    "Curb56V06": {
+      "vertices": 223,
+      "min_gap": 0.0,
+      "suspect": 20
+    },
+    "Curb56V07": {
+      "vertices": 260,
+      "min_gap": 0.0,
+      "suspect": 30
+    },
+    "Curb56V13": {
+      "vertices": 222,
+      "min_gap": 0.0,
+      "suspect": 48
+    },
+    "Curb56V15": {
+      "vertices": 186,
+      "min_gap": 0.0,
+      "suspect": 6
+    },
+    "Curb56V20": {
+      "vertices": 120,
+      "min_gap": 0.0,
+      "suspect": 20
+    },
+    "Curb56V21a": {
+      "vertices": 223,
+      "min_gap": 0.0,
+      "suspect": 28
+    },
+    "TrafficV22": {
+      "vertices": 96,
+      "min_gap": 0.0,
+      "suspect": 4
+    },
+    "TrafficV24": {
+      "vertices": 94,
+      "min_gap": 0.0,
+      "suspect": 15
+    },
+    "TrafficM12": {
+      "vertices": 152,
+      "min_gap": -0.0,
+      "suspect": 0
+    },
+    "TrafficV31": {
+      "vertices": 107,
+      "min_gap": -0.01038,
+      "suspect": 12
+    },
+    "TrafficM08": {
+      "vertices": 76,
+      "min_gap": 0.0,
+      "suspect": 4
+    },
+    "TrafficM21": {
+      "vertices": 87,
+      "min_gap": 0.0,
+      "suspect": 11
+    },
+    "TrafficM24": {
+      "vertices": 102,
+      "min_gap": 0.0,
+      "suspect": 3
+    },
+    "TrafficV35": {
+      "vertices": 76,
+      "min_gap": 0.0,
+      "suspect": 4
+    },
+    "TrafficM30": {
+      "vertices": 81,
+      "min_gap": -0.0,
+      "suspect": 2
+    }
+  },
+  "triangles": 45454,
+  "colliders": 53,
+  "fleet": {
+    "clusters": 23,
+    "vehicles": 58,
+    "kinds": {
+      "van": 18,
+      "sedan": 34,
+      "taxi": 6
+    },
+    "damage": {
+      "1": 22,
+      "2": 19,
+      "3": 17
+    },
+    "doors": 21,
+    "tire_samples": 464,
+    "road_samples": 15138,
+    "crossings_and_bays": 89,
+    "clearance_lower_bounds_m": {
+      "zebra": 1.0378,
+      "path": 1.4518,
+      "vehicle": 0.2647,
+      "prop": 0.1675,
+      "curb": 0.1675
+    },
+    "max_tire_gap_m": 1.3877787807814457e-17
+  },
+  "road_checks": {
+    "before": {
+      "routes": 85,
+      "sections": 234,
+      "route_samples": 86755,
+      "unsupported": 0,
+      "matched_surfaces": 207,
+      "unprofiled_mesh_colliders": 64,
+      "crossing_samples": 28420,
+      "unsupported_crossing": 0,
+      "ends": 140,
+      "short_slots": 0,
+      "clipped_crossings": 79,
+      "special_crossings": 3,
+      "paint_samples": 12649,
+      "paint_review": 13,
+      "gate": {
+        "present": false
+      },
+      "raised_over_road": [
+        "xjCjH4Vl",
+        "uUmFuCWN",
+        "bqj0GmGe",
+        "JR7LhBmJ",
+        "c7jXr0vo"
+      ],
+      "old_lane_dashes": 3,
+      "changed_bindings": [],
+      "roots": 170,
+      "root_samples": 3546,
+      "center_in_lane": [],
+      "approach_obstructions": [],
+      "crowns_at_ends": {}
+    },
+    "saved": {
+      "routes": 85,
+      "sections": 234,
+      "route_samples": 86755,
+      "unsupported": 0,
+      "matched_surfaces": 207,
+      "unprofiled_mesh_colliders": 64,
+      "crossing_samples": 28420,
+      "unsupported_crossing": 0,
+      "ends": 140,
+      "short_slots": 0,
+      "clipped_crossings": 79,
+      "special_crossings": 3,
+      "paint_samples": 12649,
+      "paint_review": 11,
+      "gate": {
+        "present": true,
+        "binding_ok": true,
+        "apron_paint_samples": 63,
+        "missing_paint": 0,
+        "transition_samples": 840,
+        "transition_errors": 0
+      },
+      "raised_over_road": [
+        "c7jXr0vo"
+      ],
+      "old_lane_dashes": 0,
+      "changed_bindings": [],
+      "roots": 170,
+      "root_samples": 3546,
+      "center_in_lane": [],
+      "approach_obstructions": [],
+      "crowns_at_ends": {}
+    },
+    "reopen": {
+      "routes": 85,
+      "sections": 234,
+      "route_samples": 86755,
+      "unsupported": 0,
+      "matched_surfaces": 207,
+      "unprofiled_mesh_colliders": 64,
+      "crossing_samples": 28420,
+      "unsupported_crossing": 0,
+      "ends": 140,
+      "short_slots": 0,
+      "clipped_crossings": 79,
+      "special_crossings": 3,
+      "paint_samples": 12649,
+      "paint_review": 11,
+      "gate": {
+        "present": true,
+        "binding_ok": true,
+        "apron_paint_samples": 63,
+        "missing_paint": 0,
+        "transition_samples": 840,
+        "transition_errors": 0
+      },
+      "raised_over_road": [
+        "c7jXr0vo"
+      ],
+      "old_lane_dashes": 0,
+      "changed_bindings": [],
+      "roots": 170,
+      "root_samples": 3546,
+      "center_in_lane": [],
+      "approach_obstructions": [],
+      "crowns_at_ends": {}
+    },
+    "second": {
+      "routes": 85,
+      "sections": 234,
+      "route_samples": 86755,
+      "unsupported": 0,
+      "matched_surfaces": 207,
+      "unprofiled_mesh_colliders": 64,
+      "crossing_samples": 28420,
+      "unsupported_crossing": 0,
+      "ends": 140,
+      "short_slots": 0,
+      "clipped_crossings": 79,
+      "special_crossings": 3,
+      "paint_samples": 12649,
+      "paint_review": 11,
+      "gate": {
+        "present": true,
+        "binding_ok": true,
+        "apron_paint_samples": 63,
+        "missing_paint": 0,
+        "transition_samples": 840,
+        "transition_errors": 0
+      },
+      "raised_over_road": [
+        "c7jXr0vo"
+      ],
+      "old_lane_dashes": 0,
+      "changed_bindings": [],
+      "roots": 170,
+      "root_samples": 3546,
+      "center_in_lane": [],
+      "approach_obstructions": [],
+      "crowns_at_ends": {}
+    },
+    "final": {
+      "routes": 85,
+      "sections": 234,
+      "route_samples": 86755,
+      "unsupported": 0,
+      "matched_surfaces": 207,
+      "unprofiled_mesh_colliders": 64,
+      "crossing_samples": 28420,
+      "unsupported_crossing": 0,
+      "ends": 140,
+      "short_slots": 0,
+      "clipped_crossings": 79,
+      "special_crossings": 3,
+      "paint_samples": 12649,
+      "paint_review": 11,
+      "gate": {
+        "present": true,
+        "binding_ok": true,
+        "apron_paint_samples": 63,
+        "missing_paint": 0,
+        "transition_samples": 840,
+        "transition_errors": 0
+      },
+      "raised_over_road": [
+        "c7jXr0vo"
+      ],
+      "old_lane_dashes": 0,
+      "changed_bindings": [],
+      "roots": 170,
+      "root_samples": 3546,
+      "center_in_lane": [],
+      "approach_obstructions": [],
+      "crowns_at_ends": {}
+    },
+    "release": {
+      "routes": 85,
+      "sections": 234,
+      "route_samples": 86755,
+      "unsupported": 0,
+      "matched_surfaces": 207,
+      "unprofiled_mesh_colliders": 64,
+      "crossing_samples": 28420,
+      "unsupported_crossing": 0,
+      "ends": 140,
+      "short_slots": 0,
+      "clipped_crossings": 79,
+      "special_crossings": 3,
+      "paint_samples": 12649,
+      "paint_review": 11,
+      "gate": {
+        "present": true,
+        "binding_ok": true,
+        "apron_paint_samples": 63,
+        "missing_paint": 0,
+        "transition_samples": 840,
+        "transition_errors": 0
+      },
+      "raised_over_road": [
+        "c7jXr0vo"
+      ],
+      "old_lane_dashes": 0,
+      "changed_bindings": [],
+      "roots": 170,
+      "root_samples": 3546,
+      "center_in_lane": [],
+      "approach_obstructions": [],
+      "crowns_at_ends": {}
+    }
+  },
+  "road_details": {
+    "V01": {
+      "segments": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "unsupported": 0,
+      "ends": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "axis": "Z",
+      "center": -181.0,
+      "width_basis": 7.0
+    },
+    "V02": {
+      "segments": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "unsupported": 0,
+      "ends": [
+        119,
+        120,
+        123,
+        124,
+        127,
+        128,
+        131,
+        132,
+        135,
+        136,
+        139,
+        140
+      ],
+      "axis": "Z",
+      "center": 181.0,
+      "width_basis": 7.0
+    },
+    "V03": {
+      "segments": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": -166.0,
+      "width_basis": 8.0
+    },
+    "V04": {
+      "segments": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "unsupported": 0,
+      "ends": [
+        35,
+        36,
+        55,
+        56,
+        77,
+        78,
+        93,
+        94,
+        113,
+        114,
+        137,
+        138
+      ],
+      "axis": "X",
+      "center": 155.0,
+      "width_basis": 8.0
+    },
+    "V05": {
+      "segments": [
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "unsupported": 0,
+      "ends": [
+        15,
+        16,
+        21,
+        22
+      ],
+      "axis": "Z",
+      "center": -143.0,
+      "width_basis": 6.0
+    },
+    "V06": {
+      "segments": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "unsupported": 0,
+      "ends": [
+        33,
+        34,
+        37,
+        38
+      ],
+      "axis": "Z",
+      "center": -143.0,
+      "width_basis": 6.0
+    },
+    "V07": {
+      "segments": [
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "unsupported": 0,
+      "ends": [
+        99,
+        100,
+        103,
+        104,
+        105,
+        106
+      ],
+      "axis": "Z",
+      "center": 143.0,
+      "width_basis": 6.0
+    },
+    "V08": {
+      "segments": [
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "unsupported": 0,
+      "ends": [
+        111,
+        112,
+        115,
+        116
+      ],
+      "axis": "Z",
+      "center": 143.0,
+      "width_basis": 6.0
+    },
+    "V09": {
+      "segments": [
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "unsupported": 0,
+      "ends": [
+        41,
+        42,
+        45,
+        46,
+        49,
+        50
+      ],
+      "axis": "Z",
+      "center": -97.0,
+      "width_basis": 7.0
+    },
+    "V10": {
+      "segments": [
+        70,
+        71
+      ],
+      "unsupported": 0,
+      "ends": [
+        57,
+        58
+      ],
+      "axis": "Z",
+      "center": -97.0,
+      "width_basis": 6.0
+    },
+    "V11": {
+      "segments": [
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "unsupported": 0,
+      "ends": [
+        65,
+        66,
+        69,
+        70,
+        71,
+        72
+      ],
+      "axis": "Z",
+      "center": 43.0,
+      "width_basis": 9.0
+    },
+    "V12": {
+      "segments": [
+        84,
+        85
+      ],
+      "unsupported": 0,
+      "ends": [
+        79,
+        80
+      ],
+      "axis": "Z",
+      "center": 43.0,
+      "width_basis": 6.0
+    },
+    "V13": {
+      "segments": [
+        86,
+        87,
+        88,
+        89,
+        90,
+        91
+      ],
+      "unsupported": 0,
+      "ends": [
+        83,
+        84,
+        87,
+        88,
+        89,
+        90
+      ],
+      "axis": "Z",
+      "center": 97.0,
+      "width_basis": 7.0
+    },
+    "V14": {
+      "segments": [
+        99,
+        100
+      ],
+      "unsupported": 0,
+      "ends": [
+        95,
+        96
+      ],
+      "axis": "Z",
+      "center": 97.0,
+      "width_basis": 6.0
+    },
+    "V15": {
+      "segments": [
+        101,
+        102,
+        103
+      ],
+      "unsupported": 0,
+      "ends": [
+        61,
+        62
+      ],
+      "axis": "Z",
+      "center": -3.0,
+      "width_basis": 6.0
+    },
+    "V16": {
+      "segments": [
+        104,
+        105,
+        106,
+        107
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "Z",
+      "center": -77.0,
+      "width_basis": 5.0
+    },
+    "V17": {
+      "segments": [
+        111
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": -136.0,
+      "width_basis": 6.0
+    },
+    "V18": {
+      "segments": [
+        108,
+        109,
+        110
+      ],
+      "unsupported": 0,
+      "ends": [
+        39,
+        40
+      ],
+      "axis": "X",
+      "center": -136.0,
+      "width_basis": 6.0
+    },
+    "V19": {
+      "segments": [
+        112,
+        113,
+        114,
+        115
+      ],
+      "unsupported": 0,
+      "ends": [
+        63,
+        64,
+        81,
+        82
+      ],
+      "axis": "X",
+      "center": -136.0,
+      "width_basis": 6.0
+    },
+    "V20": {
+      "segments": [
+        116,
+        117,
+        118
+      ],
+      "unsupported": 0,
+      "ends": [
+        13,
+        14,
+        43,
+        44
+      ],
+      "axis": "X",
+      "center": -98.0,
+      "width_basis": 6.0
+    },
+    "V21a": {
+      "segments": [
+        119,
+        120,
+        121
+      ],
+      "unsupported": 0,
+      "ends": [
+        67,
+        68,
+        85,
+        86
+      ],
+      "axis": "X",
+      "center": -98.0,
+      "width_basis": 6.0
+    },
+    "V21b": {
+      "segments": [
+        124
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "Z",
+      "center": 103.0,
+      "width_basis": 4.0
+    },
+    "V21c": {
+      "segments": [
+        130
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": -107.85,
+      "width_basis": 4.0
+    },
+    "V21d": {
+      "segments": [
+        131
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "Z",
+      "center": 130.0,
+      "width_basis": 4.0
+    },
+    "V21e": {
+      "segments": [
+        122,
+        123
+      ],
+      "unsupported": 0,
+      "ends": [
+        97,
+        98
+      ],
+      "axis": "X",
+      "center": -98.0,
+      "width_basis": 6.0
+    },
+    "V22": {
+      "segments": [
+        132,
+        133,
+        134
+      ],
+      "unsupported": 0,
+      "ends": [
+        17,
+        18,
+        47,
+        48
+      ],
+      "axis": "X",
+      "center": -78.0,
+      "width_basis": 7.0
+    },
+    "V23": {
+      "segments": [
+        140,
+        141,
+        142,
+        143
+      ],
+      "unsupported": 0,
+      "ends": [
+        101,
+        102,
+        117,
+        118
+      ],
+      "axis": "X",
+      "center": -78.0,
+      "width_basis": 7.0
+    },
+    "V24": {
+      "segments": [
+        144,
+        145,
+        146,
+        147
+      ],
+      "unsupported": 0,
+      "ends": [
+        19,
+        20
+      ],
+      "axis": "X",
+      "center": -49.0,
+      "width_basis": 7.0
+    },
+    "V25": {
+      "segments": [
+        152,
+        153,
+        154,
+        155
+      ],
+      "unsupported": 0,
+      "ends": [
+        121,
+        122
+      ],
+      "axis": "X",
+      "center": -49.0,
+      "width_basis": 7.0
+    },
+    "V26": {
+      "segments": [
+        156,
+        157,
+        158,
+        159
+      ],
+      "unsupported": 0,
+      "ends": [
+        3,
+        4,
+        23,
+        24
+      ],
+      "axis": "X",
+      "center": 14.0,
+      "width_basis": 10.0
+    },
+    "V27": {
+      "segments": [
+        167
+      ],
+      "unsupported": 0,
+      "ends": [
+        125,
+        126
+      ],
+      "axis": "X",
+      "center": 14.0,
+      "width_basis": 6.0
+    },
+    "V28": {
+      "segments": [
+        168,
+        169,
+        170,
+        171
+      ],
+      "unsupported": 0,
+      "ends": [
+        27,
+        28
+      ],
+      "axis": "X",
+      "center": 52.0,
+      "width_basis": 7.0
+    },
+    "V29": {
+      "segments": [
+        175,
+        176,
+        177,
+        178
+      ],
+      "unsupported": 0,
+      "ends": [
+        129,
+        130
+      ],
+      "axis": "X",
+      "center": 52.0,
+      "width_basis": 7.0
+    },
+    "V30": {
+      "segments": [
+        179,
+        180,
+        181
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": 91.0,
+      "width_basis": 6.0
+    },
+    "V31": {
+      "segments": [
+        186,
+        187,
+        188,
+        189
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": 91.0,
+      "width_basis": 6.0
+    },
+    "V32": {
+      "segments": [
+        190,
+        191,
+        192
+      ],
+      "unsupported": 0,
+      "ends": [
+        31,
+        32,
+        51,
+        52
+      ],
+      "axis": "X",
+      "center": 122.0,
+      "width_basis": 6.0
+    },
+    "V33": {
+      "segments": [
+        196,
+        197,
+        198
+      ],
+      "unsupported": 0,
+      "ends": [
+        109,
+        110,
+        133,
+        134
+      ],
+      "axis": "X",
+      "center": 122.0,
+      "width_basis": 6.0
+    },
+    "V34": {
+      "segments": [
+        199
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": 183.0,
+      "width_basis": 5.0
+    },
+    "V35": {
+      "segments": [
+        200
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": 183.0,
+      "width_basis": 5.0
+    },
+    "V36": {
+      "segments": [
+        72
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "Z",
+      "center": -97.0,
+      "width_basis": 5.0
+    },
+    "V37": {
+      "segments": [
+        201
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "Z",
+      "center": 132.0,
+      "width_basis": 5.0
+    },
+    "M01": {
+      "segments": [
+        203,
+        204
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "Z",
+      "center": 0.0,
+      "width_basis": 12.0
+    },
+    "M02": {
+      "segments": [
+        205
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": -50.9,
+      "width_basis": 4.2
+    },
+    "M03": {
+      "segments": [
+        206,
+        207
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "Z",
+      "center": -24.0,
+      "width_basis": 3.5
+    },
+    "M04": {
+      "segments": [
+        208
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": 43.485,
+      "width_basis": 5.03
+    },
+    "M05": {
+      "segments": [
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "Z",
+      "center": -97.0,
+      "width_basis": 6.0
+    },
+    "M06": {
+      "segments": [
+        210,
+        211,
+        212,
+        213,
+        214,
+        215
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "Z",
+      "center": -45.0,
+      "width_basis": 8.0
+    },
+    "M07": {
+      "segments": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "Z",
+      "center": 43.0,
+      "width_basis": 12.0
+    },
+    "M08": {
+      "segments": [
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "Z",
+      "center": 97.0,
+      "width_basis": 6.0
+    },
+    "M09": {
+      "segments": [
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": -78.0,
+      "width_basis": 6.0
+    },
+    "M10": {
+      "segments": [
+        147,
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": -49.0,
+      "width_basis": 8.0
+    },
+    "M11": {
+      "segments": [
+        159,
+        160,
+        161,
+        162,
+        163,
+        164
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": 14.0,
+      "width_basis": 13.0
+    },
+    "M12": {
+      "segments": [
+        171,
+        172,
+        173,
+        174,
+        175
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": 52.0,
+      "width_basis": 8.0
+    },
+    "M13": {
+      "segments": [
+        181,
+        182,
+        183
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": 91.0,
+      "width_basis": 6.0
+    },
+    "M14": {
+      "segments": [
+        184,
+        185,
+        186
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": 91.0,
+      "width_basis": 6.0
+    },
+    "M15": {
+      "segments": [
+        217
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": -19.0,
+      "width_basis": 3.5
+    },
+    "M16": {
+      "segments": [
+        218
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": -17.6,
+      "width_basis": 3.3
+    },
+    "M17": {
+      "segments": [
+        219
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": -20.0,
+      "width_basis": 3.3
+    },
+    "M18": {
+      "segments": [
+        157,
+        158
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": 14.0,
+      "width_basis": 13.0
+    },
+    "M19": {
+      "segments": [
+        145,
+        146
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": -49.0,
+      "width_basis": 7.0
+    },
+    "M20": {
+      "segments": [
+        169,
+        170
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": 52.0,
+      "width_basis": 7.0
+    },
+    "M21": {
+      "segments": [
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "unsupported": 0,
+      "ends": [
+        25,
+        26,
+        29,
+        30
+      ],
+      "axis": "Z",
+      "center": -143.0,
+      "width_basis": 6.0
+    },
+    "M22": {
+      "segments": [
+        165,
+        166
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": 14.0,
+      "width_basis": 13.0
+    },
+    "M23": {
+      "segments": [
+        153,
+        154
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": -49.0,
+      "width_basis": 7.0
+    },
+    "M24": {
+      "segments": [
+        176,
+        177
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": 52.0,
+      "width_basis": 7.0
+    },
+    "M25": {
+      "segments": [
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "unsupported": 0,
+      "ends": [
+        107,
+        108
+      ],
+      "axis": "Z",
+      "center": 143.0,
+      "width_basis": 6.0
+    },
+    "M26": {
+      "segments": [
+        69
+      ],
+      "unsupported": 0,
+      "ends": [
+        53,
+        54
+      ],
+      "axis": "Z",
+      "center": -97.0,
+      "width_basis": 6.0
+    },
+    "M27": {
+      "segments": [
+        216
+      ],
+      "unsupported": 0,
+      "ends": [
+        59,
+        60
+      ],
+      "axis": "Z",
+      "center": -45.0,
+      "width_basis": 8.0
+    },
+    "M28": {
+      "segments": [
+        83
+      ],
+      "unsupported": 0,
+      "ends": [
+        73,
+        74,
+        75,
+        76
+      ],
+      "axis": "Z",
+      "center": 43.0,
+      "width_basis": 12.0
+    },
+    "M29": {
+      "segments": [
+        98
+      ],
+      "unsupported": 0,
+      "ends": [
+        91,
+        92
+      ],
+      "axis": "Z",
+      "center": 97.0,
+      "width_basis": 6.0
+    },
+    "M30": {
+      "segments": [
+        192,
+        193,
+        194,
+        195,
+        196
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": 122.0,
+      "width_basis": 6.0
+    },
+    "M31": {
+      "segments": [
+        125,
+        126,
+        127
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "Z",
+      "center": 103.0,
+      "width_basis": 3.4
+    },
+    "M32": {
+      "segments": [
+        128,
+        129
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "Z",
+      "center": 103.0,
+      "width_basis": 3.4
+    },
+    "M33": {
+      "segments": [
+        209
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "Z",
+      "center": -45.0,
+      "width_basis": 6.0
+    },
+    "M34": {
+      "segments": [
+        105,
+        106,
+        107
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "Z",
+      "center": -77.0,
+      "width_basis": 6.0
+    },
+    "M35": {
+      "segments": [
+        220,
+        221
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": -131.5,
+      "width_basis": 5.5
+    },
+    "M36": {
+      "segments": [
+        202
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "Z",
+      "center": 0.0,
+      "width_basis": 8.0
+    },
+    "M37": {
+      "segments": [
+        222,
+        223
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": -27.2,
+      "width_basis": 2.2
+    },
+    "M38": {
+      "segments": [
+        224
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": -52.1,
+      "width_basis": 2.2
+    },
+    "M39": {
+      "segments": [
+        225
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": -51.6,
+      "width_basis": 2.3
+    },
+    "M40": {
+      "segments": [
+        226
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "Z",
+      "center": -30.25,
+      "width_basis": 3.5
+    },
+    "M41": {
+      "segments": [
+        227,
+        228,
+        229
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": -15.7,
+      "width_basis": 4.2
+    },
+    "M42": {
+      "segments": [
+        230
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "Z",
+      "center": -23.35,
+      "width_basis": 3.5
+    },
+    "M43": {
+      "segments": [
+        231,
+        232
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": -77.5,
+      "width_basis": 3.5
+    },
+    "M44": {
+      "segments": [
+        233,
+        234
+      ],
+      "unsupported": 0,
+      "ends": [],
+      "axis": "X",
+      "center": 93.4,
+      "width_basis": 3.5
+    }
+  },
+  "delta": {
+    "added": [
+      "AZfkHVtc",
+      "BVosvrbW",
+      "DxSgrtJB",
+      "G2Ma16aQ",
+      "H0JPObgD",
+      "IB23WwJn",
+      "IGAZ80wB",
+      "KI8SvcEq",
+      "KsYhuBH0",
+      "LAoznRqZ",
+      "Lu4DWDR3",
+      "PGeqQFYe",
+      "QANSm1NQ",
+      "TFAex3Jp",
+      "V9SXWiVo",
+      "Vwcrv6lF",
+      "Xs1BCyik",
+      "Y23Apt1W",
+      "Z54smA2n",
+      "ZB7qoPti",
+      "bp7DEAdM",
+      "c5gmQX6Q",
+      "cW8WBlNz",
+      "dCZ28vM9",
+      "dK0vpAAq",
+      "dap7ycmj",
+      "e4b1mLiE",
+      "eYr4RAEW",
+      "fbBtzYdO",
+      "gVKluqh5",
+      "iBkMtW2g",
+      "jaEzLBnP",
+      "jmm6UfiH",
+      "kNj0IoDw",
+      "kUgVSeg8",
+      "kXIJuDAO",
+      "lHijlkJ5",
+      "ltunEuXZ",
+      "p9AAZjby",
+      "pgCH7bs4",
+      "pjyqvanm",
+      "qL8NxCCS",
+      "r20rI8Fg",
+      "skfqioW9",
+      "uuX6eKM7",
+      "vdBPuyFK",
+      "vogujXsz",
+      "wzEOM4rp",
+      "xAKZuHbp",
+      "xToJwS49",
+      "yoLuEiR6"
+    ],
+    "removed": [],
+    "modified": [
+      "JR7LhBmJ",
+      "bqj0GmGe",
+      "q7P3tSKR",
+      "uUmFuCWN",
+      "xjCjH4Vl"
+    ]
+  },
+  "release_builds": 3,
+  "errors": {
+    "client": {
+      "existing": 0,
+      "new": []
+    },
+    "server": {
+      "existing": 0,
+      "new": []
+    },
+    "build": {
+      "existing": 0,
+      "new": []
+    },
+    "resource": {
+      "existing": 10,
+      "new": []
+    },
+    "editor": {
+      "existing": 0,
+      "new": []
+    }
+  },
+  "client_playtested": false,
+  "cost": null,
+  "fps": null,
+  "paired": 124,
+  "views": {
+    "west0": {
+      "left": "pre",
+      "right": "finish",
+      "pose": [
+        [
+          -83.5,
+          1.89,
+          10.13
+        ],
+        [
+          4,
+          190,
+          0
+        ]
+      ],
+      "mean_abs_delta": 6.58
+    },
+    "van22": {
+      "left": "more",
+      "right": "post",
+      "pose": [
+        [
+          -171,
+          1.82,
+          -77.24
+        ],
+        [
+          4,
+          103,
+          0
+        ]
+      ],
+      "mean_abs_delta": 3.851
+    },
+    "records56": {
+      "left": "extra",
+      "right": "finish",
+      "pose": [
+        [
+          158.54,
+          1.82,
+          46.9
+        ],
+        [
+          2,
+          193,
+          0
+        ]
+      ],
+      "mean_abs_delta": 7.323
+    },
+    "upperWest": {
+      "left": "mid",
+      "right": "finish",
+      "pose": [
+        [
+          -88.6,
+          5.62,
+          -53.22
+        ],
+        [
+          -8,
+          16,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.885
+    },
+    "m10Old": {
+      "left": "extra",
+      "right": "post",
+      "pose": [
+        [
+          -10,
+          11,
+          -49
+        ],
+        [
+          89.999,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.111
+    },
+    "clinicLane": {
+      "left": "extra",
+      "right": "post",
+      "pose": [
+        [
+          -24,
+          1.8,
+          21
+        ],
+        [
+          11,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.928
+    },
+    "railEnd": {
+      "left": "more",
+      "right": "post",
+      "pose": [
+        [
+          176.6,
+          3.5,
+          14.5
+        ],
+        [
+          12,
+          271,
+          0
+        ]
+      ],
+      "mean_abs_delta": 2.238
+    },
+    "flat2": {
+      "left": "pre",
+      "right": "finish",
+      "pose": [
+        [
+          -56.33,
+          1.88,
+          -76.9
+        ],
+        [
+          1,
+          354,
+          0
+        ]
+      ],
+      "mean_abs_delta": 7.361
+    },
+    "west2": {
+      "left": "pre",
+      "right": "finish",
+      "pose": [
+        [
+          -57.92,
+          1.88,
+          11.23
+        ],
+        [
+          3,
+          174,
+          0
+        ]
+      ],
+      "mean_abs_delta": 4.265
+    },
+    "cornerW": {
+      "left": "pre",
+      "right": "finish",
+      "pose": [
+        [
+          -72.76,
+          1.87,
+          -48.1
+        ],
+        [
+          1,
+          14,
+          0
+        ]
+      ],
+      "mean_abs_delta": 6.438
+    },
+    "flat1": {
+      "left": "pre",
+      "right": "finish",
+      "pose": [
+        [
+          -69.67,
+          1.86,
+          -77.23
+        ],
+        [
+          5,
+          4,
+          0
+        ]
+      ],
+      "mean_abs_delta": 6.24
+    },
+    "cars12": {
+      "left": "more",
+      "right": "post",
+      "pose": [
+        [
+          -87.51,
+          1.8,
+          51.12
+        ],
+        [
+          4,
+          74,
+          0
+        ]
+      ],
+      "mean_abs_delta": 2.02
+    },
+    "court56": {
+      "left": "extra",
+      "right": "post",
+      "pose": [
+        [
+          -157.2,
+          1.66,
+          -134.45
+        ],
+        [
+          9,
+          320,
+          0
+        ]
+      ],
+      "mean_abs_delta": 2.357
+    },
+    "lawn56": {
+      "left": "extra",
+      "right": "post",
+      "pose": [
+        [
+          -64.61,
+          1.67,
+          152.24
+        ],
+        [
+          8,
+          199,
+          0
+        ]
+      ],
+      "mean_abs_delta": 6.486
+    },
+    "stores56": {
+      "left": "extra",
+      "right": "post",
+      "pose": [
+        [
+          121.08,
+          1.71,
+          121.65
+        ],
+        [
+          9,
+          186,
+          0
+        ]
+      ],
+      "mean_abs_delta": 2.953
+    },
+    "works56": {
+      "left": "extra",
+      "right": "post",
+      "pose": [
+        [
+          131.07,
+          1.68,
+          -135.11
+        ],
+        [
+          7,
+          35,
+          0
+        ]
+      ],
+      "mean_abs_delta": 7.884
+    },
+    "clinicTop": {
+      "left": "extra",
+      "right": "post",
+      "pose": [
+        [
+          -25.5,
+          21,
+          34
+        ],
+        [
+          89.99,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.381
+    },
+    "terminus": {
+      "left": "extra",
+      "right": "post",
+      "pose": [
+        [
+          173,
+          3.4,
+          14
+        ],
+        [
+          16,
+          270,
+          0
+        ]
+      ],
+      "mean_abs_delta": 3.064
+    },
+    "endplan": {
+      "left": "extra",
+      "right": "post",
+      "pose": [
+        [
+          166,
+          20,
+          14
+        ],
+        [
+          89.99,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.668
+    },
+    "angleW": {
+      "left": "pre",
+      "right": "finish",
+      "pose": [
+        [
+          -91.29,
+          2.25,
+          6.9
+        ],
+        [
+          3,
+          118,
+          0
+        ]
+      ],
+      "mean_abs_delta": 6.748
+    },
+    "highW": {
+      "left": "pre",
+      "right": "finish",
+      "pose": [
+        [
+          -78,
+          12,
+          -55
+        ],
+        [
+          9,
+          4,
+          0
+        ]
+      ],
+      "mean_abs_delta": 1.511
+    },
+    "terrace": {
+      "left": "pre",
+      "right": "finish",
+      "pose": [
+        [
+          -87.1,
+          1.93,
+          -48.01
+        ],
+        [
+          1,
+          15,
+          0
+        ]
+      ],
+      "mean_abs_delta": 3.007
+    },
+    "flat0": {
+      "left": "pre",
+      "right": "finish",
+      "pose": [
+        [
+          -84,
+          1.82,
+          -77.7
+        ],
+        [
+          2,
+          356,
+          0
+        ]
+      ],
+      "mean_abs_delta": 5.671
+    },
+    "alongS": {
+      "left": "pre",
+      "right": "finish",
+      "pose": [
+        [
+          -74.3,
+          1.89,
+          -74.88
+        ],
+        [
+          1,
+          75,
+          0
+        ]
+      ],
+      "mean_abs_delta": 4.473
+    },
+    "flat5": {
+      "left": "pre",
+      "right": "post",
+      "pose": [
+        [
+          4.38,
+          1.83,
+          -77.6
+        ],
+        [
+          2,
+          6,
+          0
+        ]
+      ],
+      "mean_abs_delta": 6.483
+    },
+    "flat6": {
+      "left": "pre",
+      "right": "post",
+      "pose": [
+        [
+          22.3,
+          1.87,
+          -77.8
+        ],
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "mean_abs_delta": 4.028
+    },
+    "stores": {
+      "left": "pre",
+      "right": "door_after",
+      "pose": [
+        [
+          -61.34,
+          1.94,
+          -76.81
+        ],
+        [
+          5,
+          195,
+          0
+        ]
+      ],
+      "mean_abs_delta": 3.278
+    },
+    "dispatch": {
+      "left": "pre",
+      "right": "post",
+      "pose": [
+        [
+          -23.74,
+          1.83,
+          -101.36
+        ],
+        [
+          3,
+          182,
+          0
+        ]
+      ],
+      "mean_abs_delta": 2.188
+    },
+    "westcourt": {
+      "left": "pre",
+      "right": "post",
+      "pose": [
+        [
+          -164.32,
+          1.84,
+          -77.36
+        ],
+        [
+          3,
+          356,
+          0
+        ]
+      ],
+      "mean_abs_delta": 4.367
+    },
+    "low": {
+      "left": "pre",
+      "right": "post",
+      "pose": [
+        [
+          -163.76,
+          1.92,
+          14.73
+        ],
+        [
+          1,
+          356,
+          0
+        ]
+      ],
+      "mean_abs_delta": 1.391
+    },
+    "service": {
+      "left": "pre",
+      "right": "post",
+      "pose": [
+        [
+          25.46,
+          1.87,
+          -47.95
+        ],
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "mean_abs_delta": 4.503
+    },
+    "eastS": {
+      "left": "extra",
+      "right": "post",
+      "pose": [
+        [
+          10.53,
+          1.89,
+          -77
+        ],
+        [
+          3,
+          184,
+          0
+        ]
+      ],
+      "mean_abs_delta": 2.668
+    },
+    "rightS": {
+      "left": "more",
+      "right": "post",
+      "pose": [
+        [
+          29.42,
+          1.87,
+          -76.72
+        ],
+        [
+          3,
+          178,
+          0
+        ]
+      ],
+      "mean_abs_delta": 3.017
+    },
+    "optics": {
+      "left": "extra",
+      "right": "post",
+      "pose": [
+        [
+          -164,
+          1.94,
+          -46
+        ],
+        [
+          2,
+          355,
+          0
+        ]
+      ],
+      "mean_abs_delta": 6.577
+    },
+    "living": {
+      "left": "extra",
+      "right": "post",
+      "pose": [
+        [
+          -167,
+          1.91,
+          3.6
+        ],
+        [
+          3,
+          165,
+          0
+        ]
+      ],
+      "mean_abs_delta": 5.141
+    },
+    "maple10": {
+      "left": "extra",
+      "right": "post",
+      "pose": [
+        [
+          11.73,
+          1.83,
+          -131.51
+        ],
+        [
+          3,
+          355,
+          0
+        ]
+      ],
+      "mean_abs_delta": 4.699
+    },
+    "lower29": {
+      "left": "extra",
+      "right": "post",
+      "pose": [
+        [
+          29.54,
+          1.82,
+          -131.6
+        ],
+        [
+          3,
+          358,
+          0
+        ]
+      ],
+      "mean_abs_delta": 3.925
+    },
+    "stationInside": {
+      "left": "more",
+      "right": "post",
+      "pose": [
+        [
+          158.08,
+          1.754,
+          0.527
+        ],
+        [
+          8,
+          185,
+          0
+        ]
+      ],
+      "mean_abs_delta": 10.004
+    },
+    "stationSide": {
+      "left": "more",
+      "right": "post",
+      "pose": [
+        [
+          154.92,
+          1.72,
+          -0.15
+        ],
+        [
+          6,
+          118,
+          0
+        ]
+      ],
+      "mean_abs_delta": 7.753
+    },
+    "aurora56": {
+      "left": "extra",
+      "right": "post",
+      "pose": [
+        [
+          74.55,
+          1.82,
+          -76.29
+        ],
+        [
+          3,
+          347,
+          0
+        ]
+      ],
+      "mean_abs_delta": 5.139
+    },
+    "dusk56": {
+      "left": "extra",
+      "right": "finish",
+      "pose": [
+        [
+          168.62,
+          1.77,
+          46.8
+        ],
+        [
+          3,
+          161,
+          0
+        ]
+      ],
+      "mean_abs_delta": 6.099
+    },
+    "bake56": {
+      "left": "extra",
+      "right": "finish",
+      "pose": [
+        [
+          127.85,
+          1.77,
+          85.35
+        ],
+        [
+          3,
+          194,
+          0
+        ]
+      ],
+      "mean_abs_delta": 7.196
+    },
+    "dental56": {
+      "left": "extra",
+      "right": "post",
+      "pose": [
+        [
+          124.56,
+          1.81,
+          122.2
+        ],
+        [
+          3,
+          12,
+          0
+        ]
+      ],
+      "mean_abs_delta": 7.079
+    },
+    "canal56": {
+      "left": "extra",
+      "right": "post",
+      "pose": [
+        [
+          110.9,
+          1.79,
+          154.49
+        ],
+        [
+          3,
+          344,
+          0
+        ]
+      ],
+      "mean_abs_delta": 3.935
+    },
+    "rx56": {
+      "left": "extra",
+      "right": "finish",
+      "pose": [
+        [
+          -167.42,
+          1.81,
+          121.3
+        ],
+        [
+          3,
+          162,
+          0
+        ]
+      ],
+      "mean_abs_delta": 6.85
+    },
+    "ward56": {
+      "left": "extra",
+      "right": "finish",
+      "pose": [
+        [
+          -163.22,
+          1.83,
+          124.06
+        ],
+        [
+          3,
+          346,
+          0
+        ]
+      ],
+      "mean_abs_delta": 7.663
+    },
+    "m10Stripe": {
+      "left": "extra",
+      "right": "post",
+      "pose": [
+        [
+          20,
+          19,
+          -49
+        ],
+        [
+          89.999,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 1.29
+    },
+    "m10Eye": {
+      "left": "extra",
+      "right": "post",
+      "pose": [
+        [
+          7,
+          1.55,
+          -49.45
+        ],
+        [
+          10,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.11
+    },
+    "courier": {
+      "left": "pre",
+      "right": "post",
+      "pose": [
+        [
+          12.16,
+          1.89,
+          -104.56
+        ],
+        [
+          4,
+          186,
+          0
+        ]
+      ],
+      "mean_abs_delta": 4.373
+    },
+    "kiosk": {
+      "left": "pre",
+      "right": "post",
+      "pose": [
+        [
+          29.21,
+          1.85,
+          -104.62
+        ],
+        [
+          4,
+          182,
+          0
+        ]
+      ],
+      "mean_abs_delta": 4.299
+    },
+    "westway": {
+      "left": "pre",
+      "right": "post",
+      "pose": [
+        [
+          -166.21,
+          1.86,
+          -17.9
+        ],
+        [
+          4,
+          176,
+          0
+        ]
+      ],
+      "mean_abs_delta": 3.237
+    },
+    "yard": {
+      "left": "pre",
+      "right": "post",
+      "pose": [
+        [
+          -167.12,
+          1.87,
+          -21.19
+        ],
+        [
+          3,
+          5,
+          0
+        ]
+      ],
+      "mean_abs_delta": 1.442
+    },
+    "rightA": {
+      "left": "pre",
+      "right": "post",
+      "pose": [
+        [
+          -29.4,
+          1.87,
+          -141.08
+        ],
+        [
+          4,
+          214,
+          0
+        ]
+      ],
+      "mean_abs_delta": 3.208
+    },
+    "southcourt": {
+      "left": "pre",
+      "right": "post",
+      "pose": [
+        [
+          -2.36,
+          2.19,
+          -137.85
+        ],
+        [
+          4,
+          87,
+          0
+        ]
+      ],
+      "mean_abs_delta": 3.114
+    },
+    "pier": {
+      "left": "extra",
+      "right": "post",
+      "pose": [
+        [
+          -30,
+          1.84,
+          -104
+        ],
+        [
+          1,
+          124,
+          0
+        ]
+      ],
+      "mean_abs_delta": 1.667
+    },
+    "tileA": {
+      "left": "more",
+      "right": "post",
+      "pose": [
+        [
+          -37,
+          95,
+          -117
+        ],
+        [
+          89.999,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.704
+    },
+    "shopElev": {
+      "left": "more",
+      "right": "finish",
+      "pose": [
+        [
+          -83.64,
+          6.257,
+          -80.87
+        ],
+        [
+          13,
+          42,
+          0
+        ]
+      ],
+      "mean_abs_delta": 3.895
+    },
+    "roofsW": {
+      "left": "more",
+      "right": "finish",
+      "pose": [
+        [
+          -74.11,
+          7.15,
+          -52.8
+        ],
+        [
+          12,
+          5,
+          0
+        ]
+      ],
+      "mean_abs_delta": 3.631
+    },
+    "upperCafe": {
+      "left": "mid",
+      "right": "finish",
+      "pose": [
+        [
+          -76.57,
+          8.2,
+          -52.33
+        ],
+        [
+          2,
+          22,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.909
+    },
+    "upperBakery": {
+      "left": "mid",
+      "right": "finish",
+      "pose": [
+        [
+          -78.82,
+          5.15,
+          13.87
+        ],
+        [
+          -4,
+          206,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.673
+    },
+    "upperSouth": {
+      "left": "mid",
+      "right": "finish",
+      "pose": [
+        [
+          -76.83,
+          5,
+          -82.4
+        ],
+        [
+          -6,
+          24,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.492
+    },
+    "upperEast": {
+      "left": "mid",
+      "right": "finish",
+      "pose": [
+        [
+          153,
+          7.45,
+          53
+        ],
+        [
+          1,
+          157,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.421
+    },
+    "upperRail": {
+      "left": "mid",
+      "right": "finish",
+      "pose": [
+        [
+          121.1,
+          6.4,
+          88.56
+        ],
+        [
+          -3,
+          160,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.632
+    },
+    "upperNight": {
+      "left": "mid",
+      "right": "finish",
+      "pose": [
+        [
+          -171.85,
+          5.41,
+          125.78
+        ],
+        [
+          -11,
+          145,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.642
+    },
+    "upperCivic": {
+      "left": "mid",
+      "right": "finish",
+      "pose": [
+        [
+          -155.58,
+          7.96,
+          120.93
+        ],
+        [
+          2,
+          313,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.165
+    },
+    "returns": {
+      "left": "mid",
+      "right": "finish",
+      "pose": [
+        [
+          -78,
+          8.19,
+          -47.11
+        ],
+        [
+          4,
+          2,
+          0
+        ]
+      ],
+      "mean_abs_delta": 4.227
+    },
+    "bakeryWalk": {
+      "left": "mid",
+      "right": "finish",
+      "pose": [
+        [
+          -89.56,
+          1.79,
+          6.42
+        ],
+        [
+          1,
+          124,
+          0
+        ]
+      ],
+      "mean_abs_delta": 1.243
+    },
+    "sideDoor": {
+      "left": "door_before",
+      "right": "door_after",
+      "pose": [
+        [
+          -67.15,
+          1.78,
+          -80.71
+        ],
+        [
+          1,
+          123,
+          0
+        ]
+      ],
+      "mean_abs_delta": 2.737
+    },
+    "dripEdge": {
+      "left": "door_before",
+      "right": "door_after",
+      "pose": [
+        [
+          -61.34,
+          1.94,
+          -76.81
+        ],
+        [
+          5,
+          195,
+          0
+        ]
+      ],
+      "mean_abs_delta": 2.311
+    },
+    "moveLamp": {
+      "left": "post",
+      "right": "finish",
+      "pose": [
+        [
+          -83.5,
+          1.89,
+          10.13
+        ],
+        [
+          4,
+          190,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.654
+    },
+    "V01": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -181.0,
+          1.85,
+          -159.7
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "V02": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          181.0,
+          1.85,
+          -159.7
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.978
+    },
+    "V03": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -174.7,
+          1.85,
+          -166.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "V04": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          -174.7,
+          1.85,
+          155.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 1.453
+    },
+    "V05": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -143.0,
+          1.85,
+          -159.7
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "V06": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          -143.0,
+          1.85,
+          57.3
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 3.235
+    },
+    "V07": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          143.0,
+          1.85,
+          -159.7
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 2.754
+    },
+    "V08": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          143.0,
+          1.85,
+          57.3
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "V09": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -97.0,
+          1.85,
+          -159.7
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "V10": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -97.0,
+          1.85,
+          126.44
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "V11": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          43.0,
+          1.85,
+          -159.7
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "V12": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          43.0,
+          1.85,
+          126.44
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "V13": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          97.0,
+          1.85,
+          -159.7
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 2.769
+    },
+    "V14": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          97.0,
+          1.85,
+          126.44
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "V15": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          -3.0,
+          1.85,
+          -159.7
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 2.396
+    },
+    "V16": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -77.0,
+          1.85,
+          -129.7
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "V17": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -70.7,
+          1.85,
+          -136.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "V18": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          -174.7,
+          1.85,
+          -136.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.319
+    },
+    "V19": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          3.3,
+          1.85,
+          -136.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 1.816
+    },
+    "V20": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          -174.7,
+          1.85,
+          -98.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.327
+    },
+    "V21a": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          3.3,
+          1.85,
+          -98.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.762
+    },
+    "V21b": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          103.0,
+          1.85,
+          -106.274
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "V21c": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          107.32,
+          1.85,
+          -107.85
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "V21d": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          130.0,
+          1.85,
+          -106.274
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "V21e": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          136.3,
+          1.85,
+          -98.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "V22": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          -174.7,
+          1.85,
+          -78.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 2.152
+    },
+    "V23": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          103.3,
+          1.85,
+          -78.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.029
+    },
+    "V24": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          -174.7,
+          1.85,
+          -49.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 2.414
+    },
+    "V25": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          103.3,
+          1.85,
+          -49.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "V26": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -174.7,
+          1.85,
+          14.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "V27": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          165.88,
+          1.85,
+          14.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 1.629
+    },
+    "V28": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          -174.7,
+          1.85,
+          52.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 3.843
+    },
+    "V29": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          103.3,
+          1.85,
+          52.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.935
+    },
+    "V30": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          -174.7,
+          1.85,
+          91.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 3.839
+    },
+    "V31": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          103.3,
+          1.85,
+          91.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 1.271
+    },
+    "V32": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          -174.7,
+          1.85,
+          122.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 2.268
+    },
+    "V33": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          103.3,
+          1.85,
+          122.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.495
+    },
+    "V34": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -174.7,
+          1.85,
+          183.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "V35": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          138.3,
+          1.85,
+          183.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 1.443
+    },
+    "V36": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -97.0,
+          1.85,
+          159.48
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "V37": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          132.0,
+          1.85,
+          159.48
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M01": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          0.0,
+          1.85,
+          -20.7
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M02": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -24.4,
+          1.85,
+          -50.9
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M03": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          -24.0,
+          1.85,
+          24.48
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.811
+    },
+    "M04": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -21.12,
+          1.85,
+          43.485
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M05": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -97.0,
+          1.85,
+          -74.7
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M06": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          -45.0,
+          1.85,
+          -74.7
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.312
+    },
+    "M07": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          43.0,
+          1.85,
+          -74.7
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M08": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          97.0,
+          1.85,
+          -74.7
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 1.73
+    },
+    "M09": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          -93.7,
+          1.85,
+          -78.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.669
+    },
+    "M10": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          -93.7,
+          1.85,
+          -49.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.555
+    },
+    "M11": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          -93.7,
+          1.85,
+          14.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.143
+    },
+    "M12": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          -93.7,
+          1.85,
+          52.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.57
+    },
+    "M13": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -93.7,
+          1.85,
+          91.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M14": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          38.3,
+          1.85,
+          91.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M15": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -87.7,
+          1.85,
+          -19.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M16": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          55.3,
+          1.85,
+          -17.6
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M17": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          19.36,
+          1.85,
+          -20.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M18": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          -137.7,
+          1.85,
+          14.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.053
+    },
+    "M19": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          -137.7,
+          1.85,
+          -49.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.043
+    },
+    "M20": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          -137.7,
+          1.85,
+          52.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 1.351
+    },
+    "M21": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          -143.0,
+          1.85,
+          -46.2
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 3.054
+    },
+    "M22": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          106.3,
+          1.85,
+          14.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.0
+    },
+    "M23": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          106.3,
+          1.85,
+          -49.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M24": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          106.3,
+          1.85,
+          52.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 1.275
+    },
+    "M25": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          143.0,
+          1.85,
+          -46.2
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.513
+    },
+    "M26": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -97.0,
+          1.85,
+          98.32
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M27": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -45.0,
+          1.85,
+          98.32
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M28": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          43.0,
+          1.85,
+          98.32
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M29": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          97.0,
+          1.85,
+          98.32
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M30": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          -93.7,
+          1.85,
+          122.0
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 1.689
+    },
+    "M31": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          103.0,
+          1.85,
+          -93.3
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M32": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          103.0,
+          1.85,
+          94.24
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M33": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          -45.0,
+          1.85,
+          -98.80799999999999
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.238
+    },
+    "M34": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -77.0,
+          1.85,
+          -128.7
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M35": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -72.2,
+          1.85,
+          -131.5
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M36": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          0.0,
+          1.85,
+          -43.12
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M37": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -3.06,
+          1.85,
+          -27.2
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M38": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -19.92,
+          1.85,
+          -52.1
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M39": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -25.868000000000002,
+          1.85,
+          -51.6
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M40": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -30.25,
+          1.85,
+          -42.54
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M41": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -30.06,
+          1.85,
+          -15.7
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M42": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          -23.35,
+          1.85,
+          -11.271999999999998
+        ],
+        [
+          8,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M43": {
+      "left": "roads",
+      "right": null,
+      "pose": [
+        [
+          100.24,
+          1.85,
+          -77.5
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": null
+    },
+    "M44": {
+      "left": "roads",
+      "right": "again",
+      "pose": [
+        [
+          100.24,
+          1.85,
+          93.4
+        ],
+        [
+          8,
+          90,
+          0
+        ]
+      ],
+      "mean_abs_delta": 1.069
+    },
+    "tile00": {
+      "left": "aerial",
+      "right": "over",
+      "pose": [
+        [
+          -139,
+          103,
+          144
+        ],
+        [
+          89.995,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.804
+    },
+    "tile01": {
+      "left": "aerial",
+      "right": "over",
+      "pose": [
+        [
+          -47,
+          103,
+          144
+        ],
+        [
+          89.995,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.228
+    },
+    "tile02": {
+      "left": "aerial",
+      "right": "over",
+      "pose": [
+        [
+          47,
+          103,
+          144
+        ],
+        [
+          89.995,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.146
+    },
+    "tile03": {
+      "left": "aerial",
+      "right": "over",
+      "pose": [
+        [
+          139,
+          103,
+          144
+        ],
+        [
+          89.995,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.688
+    },
+    "tile04": {
+      "left": "aerial",
+      "right": "over",
+      "pose": [
+        [
+          -139,
+          103,
+          54
+        ],
+        [
+          89.995,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.938
+    },
+    "tile05": {
+      "left": "aerial",
+      "right": "over",
+      "pose": [
+        [
+          -47,
+          103,
+          54
+        ],
+        [
+          89.995,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.081
+    },
+    "tile06": {
+      "left": "aerial",
+      "right": "over",
+      "pose": [
+        [
+          47,
+          103,
+          54
+        ],
+        [
+          89.995,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.118
+    },
+    "tile07": {
+      "left": "aerial",
+      "right": "over",
+      "pose": [
+        [
+          139,
+          103,
+          54
+        ],
+        [
+          89.995,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.701
+    },
+    "tile08": {
+      "left": "aerial",
+      "right": "over",
+      "pose": [
+        [
+          -139,
+          103,
+          -36
+        ],
+        [
+          89.995,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.362
+    },
+    "tile09": {
+      "left": "aerial",
+      "right": "over",
+      "pose": [
+        [
+          -47,
+          103,
+          -36
+        ],
+        [
+          89.995,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.007
+    },
+    "tile10": {
+      "left": "aerial",
+      "right": "over",
+      "pose": [
+        [
+          47,
+          103,
+          -36
+        ],
+        [
+          89.995,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.03
+    },
+    "tile11": {
+      "left": "aerial",
+      "right": "over",
+      "pose": [
+        [
+          139,
+          103,
+          -36
+        ],
+        [
+          89.995,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.435
+    },
+    "tile12": {
+      "left": "aerial",
+      "right": "over",
+      "pose": [
+        [
+          -139,
+          103,
+          -126
+        ],
+        [
+          89.995,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.1
+    },
+    "tile13": {
+      "left": "aerial",
+      "right": "over",
+      "pose": [
+        [
+          -47,
+          103,
+          -126
+        ],
+        [
+          89.995,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 0.518
+    },
+    "tile14": {
+      "left": "aerial",
+      "right": "over",
+      "pose": [
+        [
+          47,
+          103,
+          -126
+        ],
+        [
+          89.995,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 1.044
+    },
+    "tile15": {
+      "left": "aerial",
+      "right": "over",
+      "pose": [
+        [
+          139,
+          103,
+          -126
+        ],
+        [
+          89.995,
+          0,
+          0
+        ]
+      ],
+      "mean_abs_delta": 1.405
+    }
+  },
+  "photos": 321,
+  "court_area_m2": 18273.8
+}

@@ -1,0 +1,468 @@
+{
+  "results": {
+    "objects": 2067,
+    "edited": [
+      "yIhuzeoK",
+      "AfVDreUL",
+      "r43AZKe8",
+      "qjs3p06U",
+      "DfJ6DCt9",
+      "hPff2S6T",
+      "D5M3sMLu",
+      "Vvk3C4Vk"
+    ],
+    "terminal_gap_mm": 0.0,
+    "display_xz": [
+      -18.499,
+      -18.055,
+      -98.504,
+      -97.446
+    ],
+    "cartons": {
+      "yIhuzeoK": [
+        [
+          -24.6358,
+          0.2,
+          -96.15227
+        ],
+        [
+          -23.9402,
+          0.51042,
+          -95.44773
+        ]
+      ],
+      "AfVDreUL": [
+        [
+          -24.6358,
+          0.2,
+          -91.23627
+        ],
+        [
+          -23.9402,
+          0.51042,
+          -90.53173
+        ]
+      ],
+      "r43AZKe8": [
+        [
+          -24.6358,
+          0.2,
+          -88.30106
+        ],
+        [
+          -23.9402,
+          0.51042,
+          -87.59652
+        ]
+      ],
+      "DfJ6DCt9": [
+        [
+          -18.52269,
+          0.2,
+          -86.98419
+        ],
+        [
+          -17.58731,
+          0.55963,
+          -86.04041
+        ]
+      ],
+      "hPff2S6T": [
+        [
+          -24.90368,
+          0.2,
+          -86.01171
+        ],
+        [
+          -24.09632,
+          0.49338,
+          -85.19837
+        ]
+      ]
+    },
+    "local": {
+      "through_-0.35": {
+        "offset": -0.35,
+        "samples": 117,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.02,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "through_0": {
+        "offset": 0,
+        "samples": 117,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.02,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "through_0.35": {
+        "offset": 0.35,
+        "samples": 117,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.02,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "register_-0.35": {
+        "offset": -0.35,
+        "samples": 40,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "register_0": {
+        "offset": 0,
+        "samples": 45,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "register_0.35": {
+        "offset": 0.35,
+        "samples": 49,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "stock_-0.35": {
+        "offset": -0.35,
+        "samples": 91,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "stock_0": {
+        "offset": 0,
+        "samples": 97,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "stock_0.35": {
+        "offset": 0.35,
+        "samples": 102,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.0,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "return_-0.35": {
+        "offset": -0.35,
+        "samples": 117,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.02,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "return_0": {
+        "offset": 0,
+        "samples": 117,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.02,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      },
+      "return_0.35": {
+        "offset": 0.35,
+        "samples": 117,
+        "matching_road_samples": 0,
+        "unsupported": 0,
+        "unsupported_xz": [],
+        "max_step_m": 0.02,
+        "high_steps_xz": [],
+        "obstructions": [],
+        "preset_review": [],
+        "lamp_overhang_review": []
+      }
+    },
+    "failed": [],
+    "routes": {
+      "active_boxes": 1147,
+      "merged_boxes": 618,
+      "matched_meshes": 207,
+      "unprofiled_meshes": 64,
+      "reviewed_presets": 105,
+      "spawns": 3,
+      "movement_locked": 3,
+      "samples": 8851,
+      "unsupported": 0,
+      "box_contacts": 0,
+      "preset_contacts": 0,
+      "lamp_envelopes": 9
+    },
+    "building_checks": 48,
+    "building_failures": []
+  },
+  "cameras": [
+    [
+      "user",
+      [
+        -20.53980255126953,
+        3.7271738052368164,
+        -94.29930114746094
+      ],
+      [
+        33.4000244140625,
+        132.90093994140625,
+        -1.022669948724797e-06
+      ]
+    ],
+    [
+      "plan",
+      [
+        -18.15,
+        3.64,
+        -97
+      ],
+      [
+        89.999,
+        90,
+        0
+      ]
+    ],
+    [
+      "side",
+      [
+        -21.32,
+        1.73,
+        -97.04
+      ],
+      [
+        12,
+        90,
+        0
+      ]
+    ],
+    [
+      "north",
+      [
+        -19.86,
+        1.82,
+        -94.33
+      ],
+      [
+        17,
+        146,
+        0
+      ]
+    ],
+    [
+      "till",
+      [
+        -17.04,
+        1.92,
+        -97.11
+      ],
+      [
+        34,
+        279,
+        0
+      ]
+    ],
+    [
+      "entry",
+      [
+        -20.22,
+        1.8,
+        -99.48
+      ],
+      [
+        15,
+        42,
+        0
+      ]
+    ],
+    [
+      "low",
+      [
+        -19.85,
+        0.91,
+        -96.39
+      ],
+      [
+        2,
+        104,
+        0
+      ]
+    ],
+    [
+      "door",
+      [
+        -20.8,
+        1.79,
+        -101.9
+      ],
+      [
+        5,
+        8,
+        0
+      ]
+    ],
+    [
+      "aisle",
+      [
+        -20.68,
+        1.78,
+        -93.02
+      ],
+      [
+        8,
+        180,
+        0
+      ]
+    ],
+    [
+      "wall",
+      [
+        -21.43,
+        1.87,
+        -94.5
+      ],
+      [
+        9,
+        270,
+        0
+      ]
+    ],
+    [
+      "shelf",
+      [
+        -23.14,
+        1.33,
+        -97.76
+      ],
+      [
+        8,
+        273,
+        0
+      ]
+    ],
+    [
+      "cooler",
+      [
+        -20.9,
+        1.73,
+        -91.56
+      ],
+      [
+        8,
+        92,
+        0
+      ]
+    ],
+    [
+      "back",
+      [
+        -20.55,
+        1.84,
+        -90.26
+      ],
+      [
+        10,
+        38,
+        0
+      ]
+    ]
+  ],
+  "checkout": {
+    "x": -18.15,
+    "z": -97.0,
+    "width": 0.8271824717521667,
+    "length": 3.205106258392334,
+    "desk_top": 1.1643869698047637,
+    "top": 1.1883869698047638,
+    "packets": [
+      [
+        -18.281,
+        1.2283869698047638,
+        -98.365,
+        0.217
+      ],
+      [
+        -18.281,
+        1.2283869698047638,
+        -98.17,
+        0.196
+      ],
+      [
+        -18.281,
+        1.2283869698047638,
+        -97.975,
+        0.246
+      ],
+      [
+        -18.281,
+        1.2283869698047638,
+        -97.78,
+        0.234
+      ],
+      [
+        -18.281,
+        1.2283869698047638,
+        -97.585,
+        0.206
+      ]
+    ],
+    "rack_start": -95.39744687080383,
+    "rack_end": -94.79144687080384
+  },
+  "release": true,
+  "errors": {
+    "editor": [],
+    "client": [],
+    "server": [],
+    "resource": [],
+    "build": []
+  }
+}

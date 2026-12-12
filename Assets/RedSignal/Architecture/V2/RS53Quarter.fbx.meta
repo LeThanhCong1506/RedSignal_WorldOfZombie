@@ -1,0 +1,1112 @@
+{
+  "fileId": "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl",
+  "globalscale": 1,
+  "enabletangent": false,
+  "properties": {
+    "Common": ""
+  },
+  "subDynamicResources": {},
+  "version": "1.6.4",
+  "manifest": {
+    "Meshes": [
+      {
+        "Name": "Court53.~@FFFUB",
+        "MeshName": "Court53",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "DQ53Civic.~@FFFUB",
+        "MeshName": "DQ53Civic",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "DQ53Exchange.~@FFFUB",
+        "MeshName": "DQ53Exchange",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "DQ53North.~@FFFUB",
+        "MeshName": "DQ53North",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "DQ53Park.~@FFFUB",
+        "MeshName": "DQ53Park",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "DQ53Rail.~@FFFUB",
+        "MeshName": "DQ53Rail",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "DQ53West.~@FFFUB",
+        "MeshName": "DQ53West",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "In53Dispatch.~@FFFUB",
+        "MeshName": "In53Dispatch",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "In53Office.~@FFFUB",
+        "MeshName": "In53Office",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "In53Station.~@FFFUB",
+        "MeshName": "In53Station",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "In53Tower.~@FFFUB",
+        "MeshName": "In53Tower",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "New53Foundry.~@FFFUB",
+        "MeshName": "New53Foundry",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "New53Lantern.~@FFFUB",
+        "MeshName": "New53Lantern",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "New53ParkEast.~@FFFUB",
+        "MeshName": "New53ParkEast",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "New53ParkWest.~@FFFUB",
+        "MeshName": "New53ParkWest",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "New53RailSide.~@FFFUB",
+        "MeshName": "New53RailSide",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "New53Signal.~@FFFUB",
+        "MeshName": "New53Signal",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "New53Union.~@FFFUB",
+        "MeshName": "New53Union",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "New53Westridge.~@FFFUB",
+        "MeshName": "New53Westridge",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Pad53.~@FFFUB",
+        "MeshName": "Pad53",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Row5300.~@FFFUB",
+        "MeshName": "Row5300",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Row5301.~@FFFUB",
+        "MeshName": "Row5301",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Row5302.~@FFFUB",
+        "MeshName": "Row5302",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Row5303.~@FFFUB",
+        "MeshName": "Row5303",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Row5310.~@FFFUB",
+        "MeshName": "Row5310",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Row5311.~@FFFUB",
+        "MeshName": "Row5311",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Row5312.~@FFFUB",
+        "MeshName": "Row5312",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Row5313.~@FFFUB",
+        "MeshName": "Row5313",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Row5320.~@FFFUB",
+        "MeshName": "Row5320",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Row5321.~@FFFUB",
+        "MeshName": "Row5321",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Row5322.~@FFFUB",
+        "MeshName": "Row5322",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Row5323.~@FFFUB",
+        "MeshName": "Row5323",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Row5330.~@FFFUB",
+        "MeshName": "Row5330",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Row5331.~@FFFUB",
+        "MeshName": "Row5331",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Row5332.~@FFFUB",
+        "MeshName": "Row5332",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Row5333.~@FFFUB",
+        "MeshName": "Row5333",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      }
+    ],
+    "BoneInfos": [],
+    "Anims": [],
+    "ManifestJSON": {
+      "FBXName": "RS53Quarter",
+      "ImportSucceeded": true,
+      "MaterialCount": 1,
+      "MaterialDetail": [
+        {
+          "Index": 0,
+          "MaterialName": "DefaultMaterial"
+        }
+      ],
+      "MeshCount": 36,
+      "MeshDetail": [
+        {
+          "MeshName": "In53Dispatch",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "In53Office",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "In53Tower",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "In53Station",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Pad53",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "DQ53Civic",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "DQ53Exchange",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "DQ53West",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "DQ53Park",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "DQ53Rail",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "DQ53North",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "New53Westridge",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "New53RailSide",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "New53Lantern",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "New53Foundry",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "New53Union",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "New53ParkWest",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "New53ParkEast",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "New53Signal",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Court53",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Row5311",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Row5312",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Row5321",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Row5310",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Row5300",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Row5301",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Row5302",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Row5303",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Row5320",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Row5331",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Row5332",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Row5333",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Row5322",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Row5313",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Row5323",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Row5330",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "subColliderLOD": {
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-Court53.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-DQ53Civic.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-DQ53Exchange.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-DQ53North.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-DQ53Park.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-DQ53Rail.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-DQ53West.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-In53Dispatch.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-In53Office.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-In53Station.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-In53Tower.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-New53Foundry.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-New53Lantern.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-New53ParkEast.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-New53ParkWest.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-New53RailSide.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-New53Signal.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-New53Union.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-New53Westridge.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-Pad53.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-Row5300.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-Row5301.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-Row5302.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-Row5303.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-Row5310.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-Row5311.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-Row5312.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-Row5313.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-Row5320.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-Row5321.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-Row5322.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-Row5323.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-Row5330.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-Row5331.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-Row5332.~@FFFUB": 0,
+    "qsqaxvsb3yp-mxkk4d5h-azxqmjuuwfl-Row5333.~@FFFUB": 0
+  }
+}

@@ -1,0 +1,452 @@
+{
+  "fileId": "jwrsfjt23o-mxklfogw-1eyh5nrr0n7",
+  "globalscale": 1,
+  "enabletangent": false,
+  "properties": {
+    "Common": ""
+  },
+  "subDynamicResources": {},
+  "version": "1.6.4",
+  "manifest": {
+    "Meshes": [
+      {
+        "Name": "Jam5400.~@FFFUB",
+        "MeshName": "Jam5400",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Jam5401.~@FFFUB",
+        "MeshName": "Jam5401",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Jam5402.~@FFFUB",
+        "MeshName": "Jam5402",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Jam5403.~@FFFUB",
+        "MeshName": "Jam5403",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Jam5404.~@FFFUB",
+        "MeshName": "Jam5404",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Jam5405.~@FFFUB",
+        "MeshName": "Jam5405",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Jam5406.~@FFFUB",
+        "MeshName": "Jam5406",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Jam5407.~@FFFUB",
+        "MeshName": "Jam5407",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Jam5408.~@FFFUB",
+        "MeshName": "Jam5408",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Jam5409.~@FFFUB",
+        "MeshName": "Jam5409",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Jam5410.~@FFFUB",
+        "MeshName": "Jam5410",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Jam5411.~@FFFUB",
+        "MeshName": "Jam5411",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Jam5412.~@FFFUB",
+        "MeshName": "Jam5412",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Jam5413.~@FFFUB",
+        "MeshName": "Jam5413",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      }
+    ],
+    "BoneInfos": [],
+    "Anims": [],
+    "ManifestJSON": {
+      "FBXName": "RS54Fleet",
+      "ImportSucceeded": true,
+      "MaterialCount": 1,
+      "MaterialDetail": [
+        {
+          "Index": 0,
+          "MaterialName": "DefaultMaterial"
+        }
+      ],
+      "MeshCount": 14,
+      "MeshDetail": [
+        {
+          "MeshName": "Jam5400",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Jam5401",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Jam5402",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Jam5403",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Jam5404",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Jam5405",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Jam5406",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Jam5407",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Jam5408",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Jam5409",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Jam5410",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Jam5411",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Jam5412",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Jam5413",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "subColliderLOD": {
+    "jwrsfjt23o-mxklfogw-1eyh5nrr0n7-Jam5400.~@FFFUB": 0,
+    "jwrsfjt23o-mxklfogw-1eyh5nrr0n7-Jam5401.~@FFFUB": 0,
+    "jwrsfjt23o-mxklfogw-1eyh5nrr0n7-Jam5402.~@FFFUB": 0,
+    "jwrsfjt23o-mxklfogw-1eyh5nrr0n7-Jam5403.~@FFFUB": 0,
+    "jwrsfjt23o-mxklfogw-1eyh5nrr0n7-Jam5404.~@FFFUB": 0,
+    "jwrsfjt23o-mxklfogw-1eyh5nrr0n7-Jam5405.~@FFFUB": 0,
+    "jwrsfjt23o-mxklfogw-1eyh5nrr0n7-Jam5406.~@FFFUB": 0,
+    "jwrsfjt23o-mxklfogw-1eyh5nrr0n7-Jam5407.~@FFFUB": 0,
+    "jwrsfjt23o-mxklfogw-1eyh5nrr0n7-Jam5408.~@FFFUB": 0,
+    "jwrsfjt23o-mxklfogw-1eyh5nrr0n7-Jam5409.~@FFFUB": 0,
+    "jwrsfjt23o-mxklfogw-1eyh5nrr0n7-Jam5410.~@FFFUB": 0,
+    "jwrsfjt23o-mxklfogw-1eyh5nrr0n7-Jam5411.~@FFFUB": 0,
+    "jwrsfjt23o-mxklfogw-1eyh5nrr0n7-Jam5412.~@FFFUB": 0,
+    "jwrsfjt23o-mxklfogw-1eyh5nrr0n7-Jam5413.~@FFFUB": 0
+  }
+}

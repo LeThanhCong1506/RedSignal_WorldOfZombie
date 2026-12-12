@@ -1,0 +1,911 @@
+{
+  "entities": 2150,
+  "navigation": {
+    "active_boxes": 1261,
+    "merged_boxes": 718,
+    "matched_meshes": 207,
+    "unprofiled_meshes": 64,
+    "reviewed_presets": 101,
+    "spawns": 3,
+    "movement_locked": 3,
+    "samples": 8851,
+    "unsupported": 0,
+    "box_contacts": 0,
+    "preset_contacts": 0,
+    "lamp_envelopes": 9
+  },
+  "buildings": 48,
+  "issues": [],
+  "failed": [],
+  "beacon": {
+    "garage": 0,
+    "market": 3,
+    "merge": 0
+  },
+  "meshes": 23,
+  "signs": 13,
+  "low_vertices": {
+    "Damage55Westridge": {
+      "vertices": 142,
+      "min_gap": 0.006,
+      "suspect": 0
+    },
+    "Damage55RailSide": {
+      "vertices": 261,
+      "min_gap": -0.0035,
+      "suspect": 0
+    },
+    "Damage55Lantern": {
+      "vertices": 326,
+      "min_gap": 0.0,
+      "suspect": 0
+    },
+    "Damage55Foundry": {
+      "vertices": 166,
+      "min_gap": 0.006,
+      "suspect": 0
+    },
+    "Damage55Union": {
+      "vertices": 233,
+      "min_gap": 0.0005,
+      "suspect": 0
+    },
+    "Damage55ParkWest": {
+      "vertices": 142,
+      "min_gap": 0.006,
+      "suspect": 0
+    },
+    "Damage55ParkEast": {
+      "vertices": 112,
+      "min_gap": 0.0005,
+      "suspect": 0
+    },
+    "Damage55Signal": {
+      "vertices": 175,
+      "min_gap": 0.006,
+      "suspect": 0
+    },
+    "Front55Garage": {
+      "vertices": 24,
+      "min_gap": -0.001,
+      "suspect": 20
+    },
+    "Front55Print": {
+      "vertices": 8,
+      "min_gap": 0.0725,
+      "suspect": 0
+    },
+    "Front55Terrace": {
+      "vertices": 8,
+      "min_gap": 0.0665,
+      "suspect": 0
+    },
+    "DockCage": {
+      "vertices": 44,
+      "min_gap": 0.0,
+      "suspect": 0
+    },
+    "DockSpill": {
+      "vertices": 182,
+      "min_gap": 0.0,
+      "suspect": 0
+    },
+    "ReliefFly": {
+      "vertices": 60,
+      "min_gap": 0.0,
+      "suspect": 0
+    },
+    "OverflowBed": {
+      "vertices": 279,
+      "min_gap": 0.0,
+      "suspect": 0
+    },
+    "WaitMeridian": {
+      "vertices": 88,
+      "min_gap": 0.0,
+      "suspect": 0
+    },
+    "WaitCivic": {
+      "vertices": 113,
+      "min_gap": -0.0,
+      "suspect": 0
+    },
+    "ParkAid": {
+      "vertices": 262,
+      "min_gap": -0.00045,
+      "suspect": 41
+    },
+    "Shop54Westridge": {
+      "vertices": 301,
+      "min_gap": 0.0,
+      "suspect": 0
+    },
+    "Shop54Foundry": {
+      "vertices": 240,
+      "min_gap": 0.0,
+      "suspect": 0
+    },
+    "Shop54ParkEast": {
+      "vertices": 142,
+      "min_gap": 0.0,
+      "suspect": 0
+    }
+  },
+  "triangles": 20413,
+  "colliders": 33,
+  "views": {
+    "patrol": {
+      "pose": [
+        [
+          -38.9,
+          2.63,
+          15.25
+        ],
+        [
+          16,
+          50,
+          0
+        ]
+      ],
+      "change": 11.07,
+      "before": "outbreak_pre",
+      "after": "side_hero"
+    },
+    "broad": {
+      "pose": [
+        [
+          -8.22,
+          8.5,
+          7.8
+        ],
+        [
+          24,
+          294,
+          0
+        ]
+      ],
+      "change": 5.709,
+      "before": "outbreak_pre",
+      "after": "side_hero"
+    },
+    "jamTop": {
+      "pose": [
+        [
+          -22,
+          24,
+          14
+        ],
+        [
+          89.998,
+          0,
+          0
+        ]
+      ],
+      "change": 4.843,
+      "before": "outbreak_pre",
+      "after": "side_hero"
+    },
+    "close": {
+      "pose": [
+        [
+          -45.8,
+          2.33,
+          -97.58
+        ],
+        [
+          17,
+          38,
+          0
+        ]
+      ],
+      "change": 18.071,
+      "before": "outbreak_pre",
+      "after": "side_hero"
+    },
+    "railWide": {
+      "pose": [
+        [
+          121.5,
+          7.12,
+          18.19
+        ],
+        [
+          26,
+          116,
+          0
+        ]
+      ],
+      "change": 7.041,
+      "before": "outbreak_pre",
+      "after": "side_hero"
+    },
+    "marketTurn": {
+      "pose": [
+        [
+          -22.7,
+          2.66,
+          -80.84
+        ],
+        [
+          13,
+          297,
+          0
+        ]
+      ],
+      "change": 7.564,
+      "before": "outbreak_pre",
+      "after": "side_hero"
+    },
+    "evac": {
+      "pose": [
+        [
+          -44.9,
+          2.05,
+          -72
+        ],
+        [
+          7,
+          2,
+          0
+        ]
+      ],
+      "change": 6.844,
+      "before": "outbreak_pre",
+      "after": "side_hero"
+    },
+    "rx": {
+      "pose": [
+        [
+          -111.82,
+          1.823,
+          -50.62
+        ],
+        [
+          4,
+          173,
+          0
+        ]
+      ],
+      "change": 5.367,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "rxSide": {
+      "pose": [
+        [
+          -106.4,
+          1.862,
+          -53.11
+        ],
+        [
+          9,
+          230,
+          0
+        ]
+      ],
+      "change": 4.309,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "press": {
+      "pose": [
+        [
+          -107.8,
+          1.852,
+          7.27
+        ],
+        [
+          5,
+          186,
+          0
+        ]
+      ],
+      "change": 6.36,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "court": {
+      "pose": [
+        [
+          26.54,
+          1.826,
+          93.46
+        ],
+        [
+          5,
+          5,
+          0
+        ]
+      ],
+      "change": 2.487,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "lantern": {
+      "pose": [
+        [
+          -7.6,
+          1.83,
+          -78.13
+        ],
+        [
+          2,
+          352,
+          0
+        ]
+      ],
+      "change": 3.111,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "hotelWide": {
+      "pose": [
+        [
+          -5.86,
+          2.46,
+          -80.47
+        ],
+        [
+          -4,
+          343,
+          0
+        ]
+      ],
+      "change": 2.063,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "glass": {
+      "pose": [
+        [
+          -7.36,
+          1.87,
+          -73.25
+        ],
+        [
+          14,
+          18,
+          0
+        ]
+      ],
+      "change": 4.604,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "drip": {
+      "pose": [
+        [
+          -16.1,
+          1.85,
+          -56.47
+        ],
+        [
+          12,
+          137,
+          0
+        ]
+      ],
+      "change": 2.667,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "louver": {
+      "pose": [
+        [
+          -10.15,
+          1.46,
+          -55.78
+        ],
+        [
+          12,
+          204,
+          0
+        ]
+      ],
+      "change": 5.377,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "lanternRear": {
+      "pose": [
+        [
+          -9.3,
+          2.3,
+          -52.12
+        ],
+        [
+          -7,
+          175,
+          0
+        ]
+      ],
+      "change": 3.295,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "lanternWest": {
+      "pose": [
+        [
+          -17.6,
+          2.53,
+          -61.97
+        ],
+        [
+          -5,
+          119,
+          0
+        ]
+      ],
+      "change": 0.0,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "lanternEast": {
+      "pose": [
+        [
+          -0.2,
+          2.21,
+          -67.14
+        ],
+        [
+          -8,
+          299,
+          0
+        ]
+      ],
+      "change": 1.603,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "hotelSide": {
+      "pose": [
+        [
+          -14.37,
+          1.84,
+          -74.4
+        ],
+        [
+          4,
+          53,
+          0
+        ]
+      ],
+      "change": 2.651,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "upper": {
+      "pose": [
+        [
+          -8.48,
+          14.3,
+          -77.34
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "change": 0.467,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "postBack": {
+      "pose": [
+        [
+          129.48,
+          1.86,
+          -75.42
+        ],
+        [
+          -3,
+          6,
+          0
+        ]
+      ],
+      "change": 0.471,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "eastPost": {
+      "pose": [
+        [
+          131.3,
+          1.78,
+          -50.5
+        ],
+        [
+          5,
+          191,
+          0
+        ]
+      ],
+      "change": 1.914,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "queueClose": {
+      "pose": [
+        [
+          127.1,
+          1.95,
+          -54.8
+        ],
+        [
+          12,
+          132,
+          0
+        ]
+      ],
+      "change": 4.626,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "bank": {
+      "pose": [
+        [
+          -132.48,
+          1.82,
+          18.31
+        ],
+        [
+          2,
+          4,
+          0
+        ]
+      ],
+      "change": 1.761,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "bankTop": {
+      "pose": [
+        [
+          -134.71,
+          7.6,
+          11.6
+        ],
+        [
+          -5,
+          8,
+          0
+        ]
+      ],
+      "change": 0.411,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "bankBack": {
+      "pose": [
+        [
+          -128.6,
+          2.63,
+          46.22
+        ],
+        [
+          -8,
+          206,
+          0
+        ]
+      ],
+      "change": 0.951,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "westFront": {
+      "pose": [
+        [
+          -56.2,
+          1.84,
+          -47.71
+        ],
+        [
+          3,
+          354,
+          0
+        ]
+      ],
+      "change": 3.306,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "clinicDetail": {
+      "pose": [
+        [
+          -36.27,
+          1.83,
+          21.95
+        ],
+        [
+          3,
+          37,
+          0
+        ]
+      ],
+      "change": 11.166,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "workshop": {
+      "pose": [
+        [
+          -15.6,
+          1.89,
+          8.41
+        ],
+        [
+          -5,
+          175,
+          0
+        ]
+      ],
+      "change": 7.719,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "grocer": {
+      "pose": [
+        [
+          -34.04,
+          1.83,
+          10.46
+        ],
+        [
+          -4,
+          183,
+          0
+        ]
+      ],
+      "change": 3.431,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "relay": {
+      "pose": [
+        [
+          11.23,
+          2.1,
+          -48.19
+        ],
+        [
+          -4,
+          5,
+          0
+        ]
+      ],
+      "change": 3.91,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "m01Wait": {
+      "pose": [
+        [
+          5.87,
+          1.74,
+          -6.02
+        ],
+        [
+          9,
+          80,
+          0
+        ]
+      ],
+      "change": 3.014,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "m12Wait": {
+      "pose": [
+        [
+          -14.32,
+          1.77,
+          56.43
+        ],
+        [
+          9,
+          340,
+          0
+        ]
+      ],
+      "change": 3.192,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "cAid": {
+      "pose": [
+        [
+          13.75,
+          1.71,
+          64.41
+        ],
+        [
+          6,
+          296,
+          0
+        ]
+      ],
+      "change": 19.985,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "parkClose": {
+      "pose": [
+        [
+          11.61,
+          1.83,
+          64.23
+        ],
+        [
+          8,
+          314,
+          0
+        ]
+      ],
+      "change": 33.715,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "parkLine": {
+      "pose": [
+        [
+          15.2,
+          1.87,
+          60.32
+        ],
+        [
+          4,
+          318,
+          0
+        ]
+      ],
+      "change": 7.071,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "backdock": {
+      "pose": [
+        [
+          -29.84,
+          1.78,
+          -82.4
+        ],
+        [
+          12,
+          152,
+          0
+        ]
+      ],
+      "change": 3.14,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "dockclose": {
+      "pose": [
+        [
+          -27.3,
+          1.71,
+          -84.09
+        ],
+        [
+          17,
+          177,
+          0
+        ]
+      ],
+      "change": 7.676,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "servicecourt": {
+      "pose": [
+        [
+          -63.4,
+          1.77,
+          -106.05
+        ],
+        [
+          11,
+          210,
+          0
+        ]
+      ],
+      "change": 7.211,
+      "before": "side_pre",
+      "after": "side_final"
+    },
+    "reliefclose": {
+      "pose": [
+        [
+          -69.8,
+          1.55,
+          -108.15
+        ],
+        [
+          13,
+          132,
+          0
+        ]
+      ],
+      "change": 9.933,
+      "before": "side_pre",
+      "after": "side_final"
+    }
+  },
+  "release": true,
+  "logs": {
+    "first_cache_errors": [
+      {
+        "id": 9506,
+        "resource": "Front55Print.~@FFMC"
+      },
+      {
+        "id": 9510,
+        "resource": "Front55Terrace.~@FFMC"
+      },
+      {
+        "id": 9514,
+        "resource": "ReliefFly.~@FFMC"
+      },
+      {
+        "id": 9518,
+        "resource": "OverflowBed.~@FFMC"
+      },
+      {
+        "id": 9522,
+        "resource": "WaitMeridian.~@FFMC"
+      },
+      {
+        "id": 9526,
+        "resource": "WaitCivic.~@FFMC"
+      },
+      {
+        "id": 9530,
+        "resource": "ParkAid.~@FFMC"
+      },
+      {
+        "id": 9534,
+        "resource": "Shop54Westridge.~@FFMC"
+      },
+      {
+        "id": 9538,
+        "resource": "Shop54Foundry.~@FFMC"
+      },
+      {
+        "id": 9542,
+        "resource": "Shop54ParkEast.~@FFMC"
+      }
+    ],
+    "new_resource_errors": [],
+    "second_release_build": true
+  },
+  "playtested": false,
+  "cost": null,
+  "fps": null,
+  "traffic": {
+    "clusters": 14,
+    "vehicles": 48,
+    "kinds": {
+      "van": 15,
+      "sedan": 28,
+      "taxi": 5
+    },
+    "damage": {
+      "1": 18,
+      "2": 16,
+      "3": 14
+    },
+    "doors": 17,
+    "tire_samples": 384,
+    "road_samples": 12528,
+    "crossings_and_bays": 89,
+    "clearance_lower_bounds_m": {
+      "zebra": 1.0378,
+      "path": 1.4518,
+      "vehicle": 0.2647,
+      "prop": 0.1675,
+      "curb": 0.1675
+    },
+    "max_tire_gap_m": 1.3877787807814457e-17
+  }
+}

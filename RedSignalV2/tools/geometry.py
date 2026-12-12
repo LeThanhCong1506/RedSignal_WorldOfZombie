@@ -67,14 +67,14 @@ class Model:
   t=orient(yaw);w=t[:,0]*width/2;h=t[:,1]*height/2;p=np.array(p)
   # The viewer looking towards -Z sees world -X to their right.
   self.quad([p+w-h,p-w-h,p-w+h,p+w+h],'sign'+str(self.signs.index(sig)),t[:,2])
- def save(self,name,reuse=False,face_uv=None):
+ def save(self,name,reuse=False,face_uv=None,atlas_fn=None):
   if reuse:
    from finishes import PALETTE
    assert not self.signs
    uv={k:((i%8*256+5)/2048,1-(i//8*256+251)/2048,(i%8*256+251)/2048,1-(i//8*256+5)/2048) for i,k in enumerate(PALETTE)}
   elif self.signs or any(g['material'] is None for g in self.groups.values()):
    from finishes import atlas
-   uv=atlas(self.signs,D/(name+'.png'))
+   uv=(atlas_fn or atlas)(self.signs,D/(name+'.png'))
   else:uv={}
   lines=[];idx=1;out=[]
   for k,meta in self.groups.items():
