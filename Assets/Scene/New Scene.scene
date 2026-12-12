@@ -5200,7 +5200,14 @@
                   "fileType": "eca"
                 }
               ],
-              "ecaProps": {},
+              "ecaProps": {
+                "SpawnBox": {},
+                "SpawnPos": {},
+                "LevelObject": {},
+                "Transform": {},
+                "Entity": {},
+                "Visibility": {}
+              },
               "propsData": {
                 "spawnPointCount": 6,
                 "teamID": 0,
@@ -5331,14 +5338,14 @@
               "editorLockValue": false,
               "editorVisibleValue": true,
               "position": {
-                "x": -59.0085,
-                "y": 0.017000000000000015,
+                "x": -59.458736419677734,
+                "y": 0.017000000923871994,
                 "z": -114
               },
               "scale": {
-                "x": 0.85,
-                "y": 0.85,
-                "z": 0.85
+                "x": 0.8500000238418579,
+                "y": 0.8500000238418579,
+                "z": 0.8500000238418579
               },
               "rotation": {
                 "x": 0,
@@ -5371,7 +5378,14 @@
               "ecaScripts": [
                 null
               ],
-              "ecaProps": {},
+              "ecaProps": {
+                "DummyLevelObject": {},
+                "LevelObject": {},
+                "Transform": {},
+                "Entity": {},
+                "Visibility": {},
+                "Collider": {}
+              },
               "_performanceConfigData": {
                 "ItemID": 37,
                 "MeshCount": 894,
@@ -5656,7 +5670,14 @@
               },
               "ecaScripts": [],
               "ecaProps": {
-                "MeshRender": {}
+                "MeshRender": {},
+                "CustomLevelObject": {},
+                "LevelObject": {},
+                "Transform": {},
+                "Entity": {},
+                "Visibility": {},
+                "ColliderShape": {},
+                "Collider": {}
               },
               "propsData": {},
               "entityVersion": 3
@@ -31657,7 +31678,14 @@
               },
               "ecaScripts": [],
               "ecaProps": {
-                "MeshRender": {}
+                "MeshRender": {},
+                "CustomLevelObject": {},
+                "LevelObject": {},
+                "Transform": {},
+                "Entity": {},
+                "Visibility": {},
+                "ColliderShape": {},
+                "Collider": {}
               },
               "propsData": {},
               "entityVersion": 3
@@ -226098,7 +226126,16 @@
         "FreezeRotZ": false
       },
       "ecaScripts": [],
-      "ecaProps": {},
+      "ecaProps": {
+        "CustomLevelObject": {},
+        "LevelObject": {},
+        "Transform": {},
+        "Entity": {},
+        "Visibility": {},
+        "MeshRender": {},
+        "ColliderShape": {},
+        "Collider": {}
+      },
       "propsData": {},
       "entityVersion": 3
     },
