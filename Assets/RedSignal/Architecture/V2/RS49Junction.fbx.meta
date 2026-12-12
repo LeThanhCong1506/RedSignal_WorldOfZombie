@@ -1,0 +1,182 @@
+{
+  "fileId": "5342y6gyf3u-mxkh94pm-8fgggxh2vd6",
+  "globalscale": 1,
+  "enabletangent": false,
+  "properties": {
+    "Common": ""
+  },
+  "subDynamicResources": {},
+  "version": "1.6.4",
+  "manifest": {
+    "Meshes": [
+      {
+        "Name": "A49Campus.~@FFFUB",
+        "MeshName": "A49Campus",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "A49CrossingRise.~@FFFUB",
+        "MeshName": "A49CrossingRise",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "A49Move02.~@FFFUB",
+        "MeshName": "A49Move02",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "A49Paint00.~@FFFUB",
+        "MeshName": "A49Paint00",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "A49Paint10.~@FFFUB",
+        "MeshName": "A49Paint10",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      }
+    ],
+    "BoneInfos": [],
+    "Anims": [],
+    "ManifestJSON": {
+      "FBXName": "RS49Junction",
+      "ImportSucceeded": true,
+      "MaterialCount": 1,
+      "MaterialDetail": [
+        {
+          "Index": 0,
+          "MaterialName": "DefaultMaterial"
+        }
+      ],
+      "MeshCount": 5,
+      "MeshDetail": [
+        {
+          "MeshName": "A49Campus",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "A49Move02",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "A49CrossingRise",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "A49Paint00",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "A49Paint10",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "subColliderLOD": {
+    "5342y6gyf3u-mxkh94pm-8fgggxh2vd6-A49Campus.~@FFFUB": 0,
+    "5342y6gyf3u-mxkh94pm-8fgggxh2vd6-A49CrossingRise.~@FFFUB": 0,
+    "5342y6gyf3u-mxkh94pm-8fgggxh2vd6-A49Move02.~@FFFUB": 0,
+    "5342y6gyf3u-mxkh94pm-8fgggxh2vd6-A49Paint00.~@FFFUB": 0,
+    "5342y6gyf3u-mxkh94pm-8fgggxh2vd6-A49Paint10.~@FFFUB": 0
+  }
+}

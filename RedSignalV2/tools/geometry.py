@@ -67,7 +67,7 @@ class Model:
   t=orient(yaw);w=t[:,0]*width/2;h=t[:,1]*height/2;p=np.array(p)
   # The viewer looking towards -Z sees world -X to their right.
   self.quad([p+w-h,p-w-h,p-w+h,p+w+h],'sign'+str(self.signs.index(sig)),t[:,2])
- def save(self,name,reuse=False):
+ def save(self,name,reuse=False,face_uv=None):
   if reuse:
    from finishes import PALETTE
    assert not self.signs
@@ -80,11 +80,14 @@ class Model:
   for k,meta in self.groups.items():
    lines.append('o '+k);allpoints=[];count=0
    for vs,key,ns in self.faces[k]:
-    rect=uv[key] if meta['material'] is None else (0.,0.,1.,1.)
-    l,b,r,t=rect
-    # OBJ position and normals mirrored, FBX plugin imports centimetres.
-    coords=[(l,b),(r,b),(r,t),(l,t)]
-    if key.startswith('sign'):coords=coords[::-1]
+    if face_uv is not None and key in face_uv:
+     coords=face_uv[key]
+     assert len(coords)==len(vs)
+    else:
+     l,b,r,t=uv[key] if meta['material'] is None else (0.,0.,1.,1.)
+     # OBJ position and normals mirrored, FBX plugin imports centimetres.
+     coords=[(l,b),(r,b),(r,t),(l,t)]
+     if key.startswith('sign'):coords=coords[::-1]
     for v,n,(s,q) in zip(vs,ns,coords):
      x,y,z=v;nx,ny,nz=n
      lines.extend(('v %.6f %.6f %.6f'%(-100*x,100*y,100*z),'vt %.7f %.7f'%(s,q),'vn %.7f %.7f %.7f'%(-nx,ny,nz)))

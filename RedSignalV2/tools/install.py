@@ -2,6 +2,15 @@ from studio_v2 import read,write,D,vec
 from collections import Counter
 import time, re
 def execute(s,cmd,args):
+ if cmd=='garden':
+  from planter_studio import run
+  return run(s,*args)
+ if cmd=='junction':
+  from junction_studio import run
+  return run(s,*args)
+ if cmd=='ultra':
+  from ultra_studio import run
+  return run(s,*args)
  if cmd=='apron':
   from apron_studio import run
   return run(s,*args)

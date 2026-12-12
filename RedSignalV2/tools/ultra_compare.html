@@ -1,0 +1,24 @@
+<!doctype html><html lang="vi"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>RedSignal • Đối chiếu đường phố</title>
+<style>
+*{box-sizing:border-box}body{background:#111d23;color:#f5f3e9;margin:auto;max-width:1800px;padding:3vw;font:16px/1.5 system-ui,sans-serif}b{letter-spacing:.15em;font-size:13px;color:#ff886c}h1{font-size:clamp(25px,3.5vw,56px);line-height:1.12;letter-spacing:-.04em;margin:.3em 0}p{color:#bfcdd0;margin:.65em 0}nav{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:24px 0 12px}button,select{padding:9px 12px;background:#20333e;color:#f9fafa;border:1px solid #435865;font:inherit;cursor:pointer;border-radius:6px}button:hover,button:focus,select:focus{background:#325565}select{max-width:70vw}section{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:14px 0}figure{margin:0;min-width:0}img{display:block;width:100%;height:auto;border-radius:4px}figcaption{font-size:14px;letter-spacing:.09em;color:#ffc678;font-weight:650;margin:5px 0 9px}figure+figure figcaption{color:#81e6bd}small{color:#b5c9d3}#meter{margin-left:auto;color:#9edfc5}aside{margin-top:22px;border-top:1px solid #35525c;padding-top:16px}#strip{max-width:960px;margin:auto}label{display:flex;align-items:center;gap:1em;margin:16px 0}input{flex:1;accent-color:#6ceab4}#box{position:relative}#before{position:absolute;inset:0;clip-path:inset(0 50% 0 0)}#divider{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#fed186} [hidden]{display:none!important}@media(max-width:760px){section{grid-template-columns:1fr}#meter{margin-left:0}}
+</style>
+<b>REDSIGNAL &nbsp; / &nbsp; MÀN 1</b>
+<h1>Đối chiếu đường phố</h1><p>85 tuyến và 69 góc kiểm tra bổ sung trong Craftland Studio. Dùng phím ← hoặc → để đổi góc.</p>
+<nav><button id="prev" aria-label="Góc trước">←</button><select id="pick" aria-label="Chọn góc"></select><button id="next" aria-label="Góc tiếp theo">→</button><button id="mode">Kéo so sánh</button><span id="meter"></span></nav>
+<strong id="title"></strong>
+<section id="pair"><figure><figcaption>TRƯỚC KHI SỬA ĐIỂM NÀY</figcaption><img id="a" alt="Trước"></figure><figure><figcaption>SAU KHI SỬA</figcaption><img id="b" alt="Sau"></figure></section>
+<div hidden id="strip"><label>Trước<input type="range" id="slider" aria-label="So sánh" value="50" min="0" max="100">Sau</label><div id="box"><img id="after" alt="Sau"><img id="before" alt="Trước"><div id="divider"></div></div></div>
+<small id="pose"></small>
+<aside><strong>Đọc ảnh đúng bối cảnh</strong><p>Các cặp dùng cùng vị trí, hướng và kích thước. Ảnh tuyến đường được chụp trước đợt sửa và sau khi cập nhật khu vực. Một số góc cận so sánh hai lượt sửa liên tiếp. Lưới, mũi tên thao tác và đường viền màu là ký hiệu của editor. Màn sương làm giảm độ tương phản khi nhìn xa.</p><p>Mỗi tuyến có một góc đại diện. Độ dài là chiều dài trục trong danh mục, không phải quãng đường nhân vật đã chạy. Các ảnh này không đo FPS hay xác nhận va chạm trong client.</p></aside>
+<script>
+const pictures=/*PHOTOS*/,rows=/*POSES*/;
+const $=x=>document.getElementById(x),pick=$('pick');
+rows.forEach((item,i)=>pick.add(new Option(item.n+'   ·   '+item.note,i)));
+function select(i){i=(i+rows.length)%rows.length;pick.selectedIndex=i;let item=rows[i],[a,b]=pictures[item.n];$('a').src=$('before').src=a;$('b').src=$('after').src=b;$('title').textContent=item.n+'   /   '+item.note;$('meter').textContent=(i+1)+' / '+rows.length;$('pose').textContent='Vị trí XYZ (m)    '+item.p.map(v=>v.toFixed(2)).join('   /   ')+'      •      Góc XYZ (°)    '+item.r.join('   /   ');history.replaceState(null,'','#'+item.n)}
+$('prev').onclick=()=>select(pick.selectedIndex-1);$('next').onclick=()=>select(pick.selectedIndex+1);pick.onchange=()=>select(pick.selectedIndex);
+$('mode').onclick=()=>{$('strip').hidden=!$('strip').hidden;$('pair').hidden=!$('pair').hidden;$('mode').textContent=$('strip').hidden?'Kéo so sánh':'Đặt cạnh nhau'};
+$('slider').oninput=e=>{$('before').style.clipPath='inset(0 '+(100-e.target.value)+'% 0 0)';$('divider').style.left=e.target.value+'%'};
+document.onkeydown=e=>{if(['INPUT','SELECT'].includes(e.target.tagName))return;if(e.key=='ArrowRight')select(pick.selectedIndex+1);if(e.key=='ArrowLeft')select(pick.selectedIndex-1)};
+const pos=rows.findIndex(r=>r.n==location.hash.slice(1));select(pos<0?rows.findIndex(r=>r.n=='evac'):pos);
+</script></html>
