@@ -1,0 +1,147 @@
+{
+  "_entityName": "",
+  "_tag": {
+    "type": "ParticleSystem"
+  },
+  "_entityId": "acTmec5s",
+  "children": [],
+  "prefabVariant": null,
+  "activeValue": null,
+  "unlockedValue": null,
+  "editorLockValue": false,
+  "editorVisibleValue": true,
+  "Duration": 4,
+  "Loop": true,
+  "Lifetime": 0.38,
+  "LifetimeRandomness": 0,
+  "SimulationSpace": 0,
+  "SimulationSpeed": 1,
+  "MaxParticles": 1,
+  "RateOverTime": 1,
+  "StartSpeed": 0,
+  "StartSpeedRandomness": 0,
+  "Velocity": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "VelocityRandomness": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "VelocityCurve": {
+    "x": "0, 0, 0.1, 0, 0.9, 0, 1, 0",
+    "y": "0, 0, 0.1, 0, 0.9, 0, 1, 0",
+    "z": "0, 0, 0.1, 0, 0.9, 0, 1, 0"
+  },
+  "Size": 1,
+  "SizeRandomness": 0,
+  "SizeSeparateAxes": false,
+  "Size3D": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "StartSizeCurve": "0, 0, 0.1, 0, 0.9, 0, 1, 0",
+  "SizeOverLifetimeCurve": "0, 0, 0.1, 0, 0.9, 0, 1, 0",
+  "SizeOverLifetimeSeparateAxes": false,
+  "SizeOverLifetimeVectorCurve": {
+    "x": "0, 0, 0.1, 0, 0.9, 0, 1, 0",
+    "y": "0, 0, 0.1, 0, 0.9, 0, 1, 0",
+    "z": "0, 0, 0.1, 0, 0.9, 0, 1, 0"
+  },
+  "Angle": 0,
+  "AngleRandomness": 0,
+  "AngleCurve": "0, 0, 0.1, 0, 0.9, 0, 1, 0",
+  "AngularVelocity": 0,
+  "AngularVelocityRandomness": 0,
+  "AngularVelocityCurve": "0, 0, 0.1, 0, 0.9, 0, 1, 0",
+  "Acceleration": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "AccelerationRandomness": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "AccelerationCurve": {
+    "x": "0, 0, 0.1, 0, 0.9, 0, 1, 0",
+    "y": "0, 0, 0.1, 0, 0.9, 0, 1, 0",
+    "z": "0, 0, 0.1, 0, 0.9, 0, 1, 0"
+  },
+  "Damping": 0,
+  "DampingRandomness": 0,
+  "Color": {
+    "r": 255,
+    "g": 255,
+    "b": 255,
+    "a": 1
+  },
+  "GradientStart": {
+    "r": 255,
+    "g": 255,
+    "b": 255,
+    "a": 1
+  },
+  "GradientEnd": {
+    "r": 255,
+    "g": 255,
+    "b": 255,
+    "a": 1
+  },
+  "Shape": 0,
+  "Radius": 0,
+  "ConeAngle": 25,
+  "ShapePosition": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "ShapeRotation": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "ShapeScale": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "AlignToDirection": false,
+  "Mode": 0,
+  "Texture": null,
+  "ShapeMesh": null,
+  "RenderMode": 4,
+  "RenderMesh": {
+    "fileId": "fttrqc2vtaf-mxlqr36y-y38be9cr1f-Pulse64.~@FFFUB",
+    "filePath": "fab://Assets\\RedSignal\\Architecture\\V2\\RS64Fresnel.fbx\\Pulse64.mesh",
+    "_tag": {
+      "type": "GFileRefer"
+    },
+    "fileType": "mesh"
+  },
+  "Material": {
+    "fileId": "iuge9ko1ir-mxlqr2x7-q2ws8tdxgc8",
+    "filePath": "Assets\\RedSignal\\Architecture\\V2\\RS64Fresnel_Glow.mat",
+    "_tag": {
+      "type": "GFileRefer"
+    },
+    "fileType": "material"
+  },
+  "RenderSortMode": 0,
+  "StretchedBillboardCameraScale": 0,
+  "StretchedBillboardVelocityScale": 0,
+  "StretchedBillboardLengthScale": 2,
+  "StretchedBillboardFreeformStretching": false,
+  "StretchedBillboardRotateWithStretch": true,
+  "TextureSheetEnabled": false,
+  "TextureSheetRows": 1,
+  "TextureSheetColumns": 1,
+  "TextureSheetStartFrame": 0,
+  "TextureSheetTimeMode": 0,
+  "TextureSheetAnimationSpeed": 1
+}
+//"{FE:{"v":"1.19.4689915","c":{"FF":5001},"s":100}

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RedSignal · Đèn hiệu sân đáp D2</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#10181b;--card:#1b262a;--text:#f3f5ef;--muted:#aebec4;--mint:#83e5c3;--line:#35464a;--amber:#ffbf7a}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.47 "Segoe UI",system-ui,sans-serif}
+main{max-width:1620px;width:92%;margin:2.35rem auto}
+header,nav,.line,.actions,.brand{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+header,.line{justify-content:space-between}header{margin:.9rem 0 1.45rem}
+.brand,small{font-size:.79rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--mint)}
+.brand:before{content:"";width:.82rem;height:.82rem;background:#ef634e}
+h1,h2,p{margin:0}h1{font-size:clamp(2rem,4vw,3.6rem);line-height:1.12;letter-spacing:-.042em}
+h2{font-size:clamp(1.32rem,2.55vw,2rem);line-height:1.23}
+p,#count,.hint{color:var(--muted)}header p{margin-top:.66rem}
+button,input,a{font:inherit;color:inherit}
+button,a,input[type=search]{background:var(--card);border:1px solid var(--line);padding:.48rem .87rem;border-radius:8px;text-decoration:none}
+button,a{cursor:pointer}button:hover,a:hover{border-color:var(--mint)}
+button[aria-pressed=true]{color:#0f2724;background:var(--mint);border-color:var(--mint)}
+input[type=search]{width:min(100%,22rem);padding:.75rem 1rem}
+nav{margin:1rem 0}nav button{font-size:.92rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+#count{border-top:1px solid var(--line);padding:1rem 0;font-size:.95rem}
+#cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(322px,100%),1fr));gap:1rem}
+.card{display:flex;flex-direction:column;padding:0;text-align:left;overflow:hidden}
+.card img{width:100%;aspect-ratio:1.49;object-fit:contain;background:#080e10}
+.body{display:grid;gap:.46rem;padding:.98rem;width:100%}
+.body strong{font-size:1.11rem}.body span{font-size:.94rem;color:var(--muted)}.body small{letter-spacing:.035em}
+.card b{margin:auto 1rem 1rem;color:var(--amber);font-size:.92rem}
+dialog{background:var(--bg);border:0;color:inherit;width:100%;max-width:100%;height:100dvh;max-height:100dvh;padding:1.1rem 2.6vw;overflow:auto}
+body:has(dialog[open]){overflow:hidden}
+dialog::backdrop{background:#000}dialog p{margin:.67rem 0}
+.actions{font-size:.95rem}.actions a{color:var(--mint)}
+#stage{position:relative;overflow:hidden;background:#071112;margin:.88rem auto;aspect-ratio:var(--ratio);width:min(100%,calc(66dvh * var(--ratio)));isolation:isolate}
+#stage.wide{width:100%}
+#stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;user-select:none;pointer-events:none}
+#before{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+#rule{position:absolute;top:0;bottom:0;left:var(--split);border-left:2px solid white;filter:drop-shadow(1px 0 4px #10181b);pointer-events:none}
+#rule:after{content:"↔";background:white;color:#182323;position:absolute;top:50%;transform:translate(-50%,-50%);font-size:1.24rem;border-radius:30px;padding:4px 9px}
+#slider{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:ew-resize;touch-action:none}
+.stamp{position:absolute;top:10px;padding:4px 10px;color:var(--amber);background:#071215ed;border-radius:5px;font-weight:700;pointer-events:none}
+#leftLabel{left:10px}#rightLabel{right:10px;color:var(--mint)}
+#stage:focus-within{outline:2px solid var(--amber)}.hint{text-align:center;font-size:.91rem}
+[hidden]{display:none!important}
+@media(max-width:650px){main{margin:1.45rem auto}button,a{padding:.43rem .62rem}nav,.actions{gap:.4rem}.actions{font-size:.88rem}input[type=search]{margin-top:.43rem;width:100%}#stage{width:100%}dialog{padding:1rem 3.2vw}}
+</style>
+<main>
+<div class="brand">RedSignal &nbsp; / &nbsp; Màn 1 &nbsp; / &nbsp; Craftland Studio</div>
+<header><div><h1>Đèn hiệu sân đáp D2</h1>
+<p>Chọn một góc máy rồi kéo vạch chia. Ảnh thu nhỏ hiển thị lần chụp sau.</p></div>
+<input id="query" type="search" placeholder="Tìm góc máy…" aria-label="Tìm góc máy"></header>
+<p>Ảnh chụp từ trình biên tập. Hai lượt dùng cùng vị trí và hướng nhìn. Ánh sáng và sương có thể khác nhau.</p>
+<nav id="filters" aria-label="Lọc theo khu vực"></nav>
+<div id="count" aria-live="polite"></div><section id="cards" aria-label="Các cặp ảnh"></section>
+</main>
+<dialog id="viewer" aria-labelledby="title">
+<div class="line"><div><small id="location"></small><h2 id="title"></h2></div>
+<div class="actions"><button id="prev">← Góc trước</button><button id="next">Góc sau →</button><button id="close">Đóng ✕</button></div></div>
+<p id="note"></p>
+<div class="line">
+<div class="actions"><button id="split">So sánh</button><button id="old">Trước</button><button id="new">Sau</button><button id="size">Toàn chiều rộng</button></div>
+<div class="actions"><a id="sheet" target="_blank" rel="noopener">Xem ảnh ghép ↗</a><span id="coords" class="hint"></span></div></div>
+<div id="stage"><img id="after" alt="Sau chỉnh sửa"><img id="before" alt="Trước chỉnh sửa">
+<span id="rule"></span><input id="slider" type="range" min="0" max="100" step=".1" value="50" aria-label="Tỷ lệ ảnh trước">
+<span class="stamp" id="leftLabel">Trước</span><span class="stamp" id="rightLabel">Sau</span></div>
+<p class="hint">Ảnh từ Studio. Ánh sáng và sương có thể khác nhau. Kéo vạch giữa ảnh hoặc chọn thanh trượt và dùng phím mũi tên.</p>
+</dialog>
+<script>
+const pages=[{"id":"padOrbit62","group":"Sân đáp D2","title":"Sân đáp tháp D","note":"Hai đèn cảnh báo đỏ trên nóc cabin và đèn xanh dọc tám cạnh sân.","pose":[[9.3,45,89.6],[25,40,0]],"board":"padOrbit62.jpg","width":1024,"height":640,"left":"views/padOrbit62-left.jpg","thumb":"views/padOrbit62-thumb.jpg","right":"views/padOrbit62-right.jpg"},{"id":"doors","group":"Sân đáp D2","title":"Từ ngưỡng cabin","note":"Đèn vàng hai bên và sáu vạch ngang ở cuối lối ra.","pose":[[25.3,35.18,116.85],[24,180,0]],"board":"doors.jpg","width":1024,"height":640,"left":"views/doors-left.jpg","thumb":"views/doors-thumb.jpg","right":"views/doors-right.jpg"},{"id":"lamp","group":"Sân đáp D2","title":"Cận cảnh đèn cảnh báo","note":"Thân đèn, chân bắt vít, nắp và ống kính. Ảnh tĩnh không xác nhận nhịp chớp.","pose":[[22.06,37.94,113.81],[17,30,0]],"board":"lamp.jpg","width":1024,"height":640,"left":"views/lamp-left.jpg","thumb":"views/lamp-thumb.jpg","right":"views/lamp-right.jpg"},{"id":"padLift62","group":"Sân đáp D2","title":"Nhìn ngược về thang máy","note":"Hai đèn đỏ trên nóc cabin và lối về cửa thang máy.","pose":[[25.3,35.16,101.05999999999999],[4,0,0]],"board":"padLift62.jpg","width":1024,"height":640,"left":"views/padLift62-left.jpg","thumb":"views/padLift62-thumb.jpg","right":"views/padLift62-right.jpg"},{"id":"park","group":"Sân đáp D2","title":"Từ đường qua công viên","note":"Từ dưới thấp, vành sân che nóc cabin.","pose":[[15.9,1.8,70.8],[-39,14,0]],"board":"park.jpg","width":1024,"height":640,"left":"views/park-left.jpg","thumb":"views/park-thumb.jpg","right":"views/park-right.jpg"},{"id":"approach","group":"Sân đáp D2","title":"Từ phía nam","note":"Nhìn qua sương tới tháp D và sân đáp.","pose":[[27,40,87],[11,354,0]],"board":"approach.jpg","width":1024,"height":640,"left":"views/approach-left.jpg","thumb":"views/approach-thumb.jpg","right":"views/approach-right.jpg"},{"id":"padHigh62","group":"Sân đáp D2","title":"Nhìn thẳng xuống sân","note":"Kiểm tra vòng đáp, chữ H và khoảng trống dẫn vào cabin.","pose":[[25.3,57,108.6],[89.99,0,0]],"board":null,"width":1024,"height":640,"left":"views/padHigh62-left.jpg","thumb":"views/padHigh62-thumb.jpg","right":"views/padHigh62-right.jpg"},{"id":"padRoof62","group":"Sân đáp D2","title":"Nhìn về tâm sân","note":"Hai hàng đèn vàng bên lối đi dẫn đến mũi tên.","pose":[[25.3,35.15,116.47],[13,180,0]],"board":null,"width":1024,"height":640,"left":"views/padRoof62-left.jpg","thumb":"views/padRoof62-thumb.jpg","right":"views/padRoof62-right.jpg"},{"id":"edge","group":"Sân đáp D2","title":"Cạnh phía tây","note":"Đèn xanh nằm trên các đế có sẵn, ngoài vùng đáp.","pose":[[19.76,34.46,104.14],[13,200,0]],"board":null,"width":1024,"height":640,"left":"views/edge-left.jpg","thumb":"views/edge-thumb.jpg","right":"views/edge-right.jpg"}], el=id=>document.getElementById(id)
+const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replaceAll('đ','d')
+const groups=['Tất cả','Tiêu biểu',...new Set(pages.map(p=>p.group))]
+const belongs=(p,i)=>i===0||(i===1?!!p.board:p.group===groups[i])
+function add(parent,tag,text){const node=document.createElement(tag);node.textContent=text;parent.append(node);return node}
+function press(node,value){node.setAttribute('aria-pressed',String(value))}
+let group=0,visible=[],index=0,mode='split'
+groups.forEach((g,i)=>{
+ const count=pages.filter(p=>belongs(p,i)).length
+ const b=add(el('filters'),'button',g+' · '+count)
+ b.disabled=count===0
+ b.onclick=()=>{group=i;list()}
+})
+function list(){
+ const words=fold(el('query').value).trim().split(/\s+/)
+ visible=pages.filter(p=>belongs(p,group)&&words.every(w=>fold([p.title,p.id,p.group,p.note].join(' ')).includes(w)))
+ Array.from(el('filters').children).forEach((b,i)=>press(b,i===group))
+ el('count').textContent=visible.length?visible.length+' / '+pages.length+' cặp ảnh · '+groups[group]:'Không tìm thấy góc máy. Hãy đổi nhóm hoặc từ khóa.'
+ el('cards').replaceChildren()
+ visible.forEach((p,i)=>{
+  const card=add(el('cards'),'button','');card.className='card'
+  const img=add(card,'img','');img.alt='';img.loading='lazy';img.src=p.thumb
+  const body=add(card,'span','');body.className='body'
+  add(body,'small',p.group+(p.board?' · Tiêu biểu':''))
+  add(body,'strong',p.title);add(body,'span',p.note)
+  add(card,'b','So sánh trước và sau →')
+  card.onclick=()=>{mode='split';el('slider').value=50;view(i)}
+ })
+}
+function cut(n){
+ el('stage').style.setProperty('--split',n+'%')
+ el('leftLabel').hidden=n<18;el('rightLabel').hidden=n>82
+}
+function show(which){
+ mode=which
+ for(const id of ['split','old','new'])press(el(id),id===mode)
+ el('rule').hidden=el('slider').hidden=which!=='split'
+ cut(mode==='split'?Number(el('slider').value):mode==='old'?100:0)
+}
+function view(i){
+ index=(i+visible.length)%visible.length
+ const p=visible[index],pos=p.pose[0]
+ el('location').textContent=p.group+'   /   '+(index+1)+' trên '+visible.length
+ el('title').textContent=p.title;el('note').textContent=p.note
+ el('coords').textContent=pos.map((v,i)=>'XYZ'[i]+' '+Number(v.toFixed(2))+' m').join('  ·  ')
+ el('before').src=p.left;el('after').src=p.right
+ el('sheet').hidden=!p.board;if(p.board)el('sheet').href=p.board
+ el('stage').style.setProperty('--ratio',p.width/p.height)
+ show(mode)
+ if(!el('viewer').open)el('viewer').showModal()
+ el('viewer').scrollTop=0
+}
+for(const id of ['split','old','new'])el(id).onclick=()=>show(id)
+el('query').oninput=list
+el('slider').oninput=e=>cut(Number(e.target.value))
+el('size').onclick=()=>{el('size').textContent=el('stage').classList.toggle('wide')?'Vừa màn hình':'Toàn chiều rộng'}
+el('prev').onclick=()=>view(index-1);el('next').onclick=()=>view(index+1)
+el('close').onclick=()=>el('viewer').close()
+el('viewer').onkeydown=e=>{
+ if(e.target===el('slider'))return
+ if(e.key==='ArrowLeft')view(index-1)
+ if(e.key==='ArrowRight')view(index+1)
+}
+list()
+</script>
+</html>

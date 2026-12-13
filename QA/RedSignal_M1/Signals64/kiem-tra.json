@@ -1,0 +1,152 @@
+{
+  "scene": [
+    2066,
+    2071
+  ],
+  "build": true,
+  "cost": null,
+  "playtest": false,
+  "green": 21,
+  "amber": 8,
+  "amber_crossbars": 6,
+  "roof_lights": 2,
+  "configured_pulses_per_sec": 1,
+  "lifetime": 0.38,
+  "pad": {
+    "deck_width": 15.64,
+    "clear_width": 14.0,
+    "deck_center": [
+      25.3,
+      33.58,
+      107.6
+    ],
+    "area_m2": 239.866,
+    "access_width": 1.92,
+    "max_step": 0.025,
+    "headroom": 2.4365,
+    "deck_samples": 32308,
+    "clear_samples": 19600,
+    "access_samples": 16482,
+    "points": 48790
+  },
+  "door_checks": 120,
+  "path_checks": 19579,
+  "path_errors": {},
+  "door_errors": [],
+  "pairs": 9,
+  "static_editor_samples": [
+    {
+      "shot": 0,
+      "received": 5.66,
+      "rgb": [
+        [
+          245.84,
+          19.83,
+          0.63
+        ],
+        [
+          252.32,
+          20.1,
+          0.25
+        ]
+      ]
+    },
+    {
+      "shot": 1,
+      "received": 10.58,
+      "rgb": [
+        [
+          245.84,
+          19.83,
+          0.63
+        ],
+        [
+          252.32,
+          20.1,
+          0.25
+        ]
+      ]
+    },
+    {
+      "shot": 2,
+      "received": 15.73,
+      "rgb": [
+        [
+          245.84,
+          19.83,
+          0.63
+        ],
+        [
+          252.32,
+          20.1,
+          0.25
+        ]
+      ]
+    },
+    {
+      "shot": 3,
+      "received": 20.76,
+      "rgb": [
+        [
+          245.84,
+          19.83,
+          0.63
+        ],
+        [
+          252.32,
+          20.1,
+          0.25
+        ]
+      ]
+    },
+    {
+      "shot": 4,
+      "received": 26.89,
+      "rgb": [
+        [
+          245.84,
+          19.83,
+          0.63
+        ],
+        [
+          252.32,
+          20.1,
+          0.25
+        ]
+      ]
+    },
+    {
+      "shot": 5,
+      "received": 32.48,
+      "rgb": [
+        [
+          245.84,
+          19.83,
+          0.63
+        ],
+        [
+          252.32,
+          20.1,
+          0.25
+        ]
+      ]
+    },
+    {
+      "shot": 6,
+      "received": 38.28,
+      "rgb": [
+        [
+          245.84,
+          19.83,
+          0.63
+        ],
+        [
+          252.32,
+          20.1,
+          0.25
+        ]
+      ]
+    }
+  ],
+  "observed_lens_change": false
+}

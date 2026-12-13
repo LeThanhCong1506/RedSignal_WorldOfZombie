@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RedSignal · Công viên giữa Meridian và tháp D</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#10181b;--card:#1b262a;--text:#f3f5ef;--muted:#aebec4;--mint:#83e5c3;--line:#35464a;--amber:#ffbf7a}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.47 "Segoe UI",system-ui,sans-serif}
+main{max-width:1620px;width:92%;margin:2.35rem auto}
+header,nav,.line,.actions,.brand{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+header,.line{justify-content:space-between}header{margin:.9rem 0 1.45rem}
+.brand,small{font-size:.79rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--mint)}
+.brand:before{content:"";width:.82rem;height:.82rem;background:#ef634e}
+h1,h2,p{margin:0}h1{font-size:clamp(2rem,4vw,3.6rem);line-height:1.12;letter-spacing:-.042em}
+h2{font-size:clamp(1.32rem,2.55vw,2rem);line-height:1.23}
+p,#count,.hint{color:var(--muted)}header p{margin-top:.66rem}
+button,input,a{font:inherit;color:inherit}
+button,a,input[type=search]{background:var(--card);border:1px solid var(--line);padding:.48rem .87rem;border-radius:8px;text-decoration:none}
+button,a{cursor:pointer}button:hover,a:hover{border-color:var(--mint)}
+button[aria-pressed=true]{color:#0f2724;background:var(--mint);border-color:var(--mint)}
+input[type=search]{width:min(100%,22rem);padding:.75rem 1rem}
+nav{margin:1rem 0}nav button{font-size:.92rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+#count{border-top:1px solid var(--line);padding:1rem 0;font-size:.95rem}
+#cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(322px,100%),1fr));gap:1rem}
+.card{display:flex;flex-direction:column;padding:0;text-align:left;overflow:hidden}
+.card img{width:100%;aspect-ratio:1.49;object-fit:contain;background:#080e10}
+.body{display:grid;gap:.46rem;padding:.98rem;width:100%}
+.body strong{font-size:1.11rem}.body span{font-size:.94rem;color:var(--muted)}.body small{letter-spacing:.035em}
+.card b{margin:auto 1rem 1rem;color:var(--amber);font-size:.92rem}
+dialog{background:var(--bg);border:0;color:inherit;width:100%;max-width:100%;height:100dvh;max-height:100dvh;padding:1.1rem 2.6vw;overflow:auto}
+body:has(dialog[open]){overflow:hidden}
+dialog::backdrop{background:#000}dialog p{margin:.67rem 0}
+.actions{font-size:.95rem}.actions a{color:var(--mint)}
+#stage{position:relative;overflow:hidden;background:#071112;margin:.88rem auto;aspect-ratio:var(--ratio);width:min(100%,calc(66dvh * var(--ratio)));isolation:isolate}
+#stage.wide{width:100%}
+#stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;user-select:none;pointer-events:none}
+#before{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+#rule{position:absolute;top:0;bottom:0;left:var(--split);border-left:2px solid white;filter:drop-shadow(1px 0 4px #10181b);pointer-events:none}
+#rule:after{content:"↔";background:white;color:#182323;position:absolute;top:50%;transform:translate(-50%,-50%);font-size:1.24rem;border-radius:30px;padding:4px 9px}
+#slider{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:ew-resize;touch-action:none}
+.stamp{position:absolute;top:10px;padding:4px 10px;color:var(--amber);background:#071215ed;border-radius:5px;font-weight:700;pointer-events:none}
+#leftLabel{left:10px}#rightLabel{right:10px;color:var(--mint)}
+#stage:focus-within{outline:2px solid var(--amber)}.hint{text-align:center;font-size:.91rem}
+[hidden]{display:none!important}
+@media(max-width:650px){main{margin:1.45rem auto}button,a{padding:.43rem .62rem}nav,.actions{gap:.4rem}.actions{font-size:.88rem}input[type=search]{margin-top:.43rem;width:100%}#stage{width:100%}dialog{padding:1rem 3.2vw}}
+</style>
+<main>
+<div class="brand">RedSignal &nbsp; / &nbsp; Màn 1 &nbsp; / &nbsp; Craftland Studio</div>
+<header><div><h1>Công viên giữa Meridian và tháp D</h1>
+<p>Chọn một góc máy rồi kéo vạch chia. Ảnh thu nhỏ hiển thị lần chụp sau.</p></div>
+<input id="query" type="search" placeholder="Tìm theo cây, bồn hoa hoặc góc máy…" aria-label="Tìm góc máy"></header><div class="actions"><a href="doi-chieu.mp4">Video đối chiếu</a><a href="kiem-tra.json">Kết quả kiểm tra</a></div>
+<p>Ảnh chụp từ trình biên tập. Hai lượt dùng cùng vị trí và hướng nhìn. Ánh sáng và sương có thể khác nhau.</p>
+<nav id="filters" aria-label="Lọc theo khu vực"></nav>
+<div id="count" aria-live="polite"></div><section id="cards" aria-label="Các cặp ảnh"></section>
+</main>
+<dialog id="viewer" aria-labelledby="title">
+<div class="line"><div><small id="location"></small><h2 id="title"></h2></div>
+<div class="actions"><button id="prev">← Góc trước</button><button id="next">Góc sau →</button><button id="close">Đóng ✕</button></div></div>
+<p id="note"></p>
+<div class="line">
+<div class="actions"><button id="split">So sánh</button><button id="old">Trước</button><button id="new">Sau</button><button id="size">Toàn chiều rộng</button></div>
+<div class="actions"><a id="sheet" target="_blank" rel="noopener">Xem ảnh ghép ↗</a><span id="coords" class="hint"></span></div></div>
+<div id="stage"><img id="after" alt="Sau chỉnh sửa"><img id="before" alt="Trước chỉnh sửa">
+<span id="rule"></span><input id="slider" type="range" min="0" max="100" step=".1" value="50" aria-label="Tỷ lệ ảnh trước">
+<span class="stamp" id="leftLabel">Trước</span><span class="stamp" id="rightLabel">Sau</span></div>
+<p class="hint">Ảnh từ Studio. Ánh sáng và sương có thể khác nhau. Kéo vạch giữa ảnh hoặc chọn thanh trượt và dùng phím mũi tên.</p>
+</dialog>
+<script>
+const pages=[{"id":"corridor","group":"Lối vào từ Meridian","title":"Lối qua công viên đến D","note":"Đối chiếu hai bên lối đi, biển sơ tán và tầm nhìn về cửa tháp D.","pose":[[13.95,1.78,64.87],[-4,0,0]],"board":"corridor.jpg","width":1120,"height":700,"left":"views/corridor-left.jpg","thumb":"views/corridor-thumb.jpg","right":"views/corridor-right.jpg"},{"id":"crown","group":"Vườn tưởng niệm","title":"Hai tầng tán xanh và vàng","note":"Nhìn lên cành phân nhánh và mép tán từ đường dẫn vào hồ.","pose":[[10.3,1.78,75.92],[-14,315,0]],"board":"crown.jpg","width":1120,"height":700,"left":"views/crown-left.jpg","thumb":"views/crown-thumb.jpg","right":"views/crown-right.jpg"},{"id":"gold","group":"Vườn tưởng niệm","title":"Dưới tán cây lá vàng","note":"Quan sát mặt dưới tán, chỗ chia cành và những chùm lá rủ.","pose":[[9.24,1.7,80.2],[-23,241,0]],"board":"gold.jpg","width":1120,"height":700,"left":"views/gold-left.jpg","thumb":"views/gold-thumb.jpg","right":"views/gold-right.jpg"},{"id":"grass","group":"Vườn tưởng niệm","title":"Bồn hoa bên lối đi","note":"Cánh hoa trắng, tím, lá cong và những cụm cỏ đan xen.","pose":[[16.41,1.55,78.2],[19,115,0]],"board":"grass.jpg","width":1120,"height":700,"left":"views/grass-left.jpg","thumb":"views/grass-thumb.jpg","right":"views/grass-right.jpg"},{"id":"bed","group":"Bãi cỏ phía đông","title":"Bồn cây lá đỏ","note":"Nhìn gần từ rìa bồn về phía đường xe chạy.","pose":[[26.44,1.56,90.04],[18,89,0]],"board":"bed.jpg","width":1120,"height":700,"left":"views/bed-left.jpg","thumb":"views/bed-thumb.jpg","right":"views/bed-right.jpg"},{"id":"flower","group":"Bãi cỏ phía đông","title":"Gốc cọ trên bãi cỏ","note":"So chỗ rễ chạm đất và lớp cỏ thấp sát gốc.","pose":[[22.82,1.69,84.3],[20,139,0]],"board":"flower.jpg","width":1120,"height":700,"left":"views/flower-left.jpg","thumb":"views/flower-thumb.jpg","right":"views/flower-right.jpg"},{"id":"palmLeaf","group":"Bãi cỏ phía đông","title":"Tàu cọ phía đông","note":"Đối chiếu lá chét, độ võng tàu lá, đốt thân và bẹ khô.","pose":[[17.8,4.82,74.42],[-14,131,0]],"board":"palmLeaf.jpg","width":1120,"height":700,"left":"views/palmLeaf-left.jpg","thumb":"views/palmLeaf-thumb.jpg","right":"views/palmLeaf-right.jpg"},{"id":"deadwood","group":"Bãi cỏ phía đông","title":"Cây khô ở rìa công viên","note":"So cành khô, các nhánh nhỏ và những lá cuối mùa.","pose":[[24.12,1.8,67.6],[-18,57,0]],"board":"deadwood.jpg","width":1120,"height":700,"left":"views/deadwood-left.jpg","thumb":"views/deadwood-thumb.jpg","right":"views/deadwood-right.jpg"},{"id":"hedge","group":"Lối vào từ Meridian","title":"Bồn cạnh ghế nghỉ","note":"So dáng bụi thấp, cỏ mọc xen và khoảng đất giữa các cụm hoa.","pose":[[0.13,1.63,63.45],[22,336,0]],"board":"hedge.jpg","width":1120,"height":700,"left":"views/hedge-left.jpg","thumb":"views/hedge-thumb.jpg","right":"views/hedge-right.jpg"},{"id":"canopy","group":"Lối vào từ Meridian","title":"Dưới tán cây phía nam","note":"Nhìn từ lối đi lên qua các nhánh bên cột đèn.","pose":[[3.52,1.73,63.7],[-17,10,0]],"board":"canopy.jpg","width":1120,"height":700,"left":"views/canopy-left.jpg","thumb":"views/canopy-thumb.jpg","right":"views/canopy-right.jpg"},{"id":"rear","group":"Sân tháp D","title":"Phía sau điểm hẹn","note":"Nhìn ngược lên tán sát góc tòa nhà.","pose":[[10.08,1.73,109.9],[-12,65,0]],"board":"rear.jpg","width":1120,"height":700,"left":"views/rear-left.jpg","thumb":"views/rear-thumb.jpg","right":"views/rear-right.jpg"},{"id":"court","group":"Sân tháp D","title":"Sân bên tháp D","note":"Lớp cây thấp dưới thân cây và khoảng trống cạnh ghế.","pose":[[9.28,1.7,99.74],[4,77,0]],"board":"court.jpg","width":1120,"height":700,"left":"views/court-left.jpg","thumb":"views/court-thumb.jpg","right":"views/court-right.jpg"},{"id":"park62Sky","group":"Toàn cảnh","title":"Dải vườn nhìn về D","note":"Góc cao cho thấy mối liên hệ giữa khu tưởng niệm, nhà chờ và sảnh.","pose":[[28,17,67],[24,330,0]],"board":"park62Sky.jpg","width":1120,"height":700,"left":"views/park62Sky-left.jpg","thumb":"views/park62Sky-thumb.jpg","right":"views/park62Sky-right.jpg"},{"id":"south","group":"Lối vào từ Meridian","title":"Cạnh hồ tưởng niệm","note":"Tán cây sau hồ và điểm chuyển từ hàng cây sang lối vào sảnh.","pose":[[13.9,1.8,72.43],[2,15,0]],"board":null,"width":1120,"height":700,"left":"views/south-left.jpg","thumb":"views/south-thumb.jpg","right":"views/south-right.jpg"},{"id":"park62Plan","group":"Toàn cảnh","title":"Nhìn thẳng xuống hồ","note":"Kiểm tra độ phủ tán và lối đi chính xuyên qua công viên.","pose":[[17,31,85],[89.99,0,0]],"board":null,"width":1120,"height":700,"left":"views/park62Plan-left.jpg","thumb":"views/park62Plan-thumb.jpg","right":"views/park62Plan-right.jpg"},{"id":"west","group":"Toàn cảnh","title":"Nhìn từ phía tây","note":"Quan sát khoảng trống giữa các tầng cây và vỉa hè.","pose":[[3.85,13,112.4],[24,146,0]],"board":null,"width":1120,"height":700,"left":"views/west-left.jpg","thumb":"views/west-thumb.jpg","right":"views/west-right.jpg"},{"id":"town","group":"Toàn cảnh","title":"Công viên trong toàn cảnh khu phố","note":"Kiểm tra dáng cây khi nhìn từ xa qua lớp sương.","pose":[[50,49,38],[23,328,0]],"board":null,"width":1120,"height":700,"left":"views/town-left.jpg","thumb":"views/town-thumb.jpg","right":"views/town-right.jpg"},{"id":"park62Entry","group":"Vườn tưởng niệm","title":"Khúc rẽ vào vườn","note":"Nhìn theo dải cây bên phải lối đi từ Meridian.","pose":[[14,1.75,73.18],[2,29,0]],"board":null,"width":1120,"height":700,"left":"views/park62Entry-left.jpg","thumb":"views/park62Entry-thumb.jpg","right":"views/park62Entry-right.jpg"},{"id":"park62Ribbon","group":"Vườn tưởng niệm","title":"Băng qua vườn","note":"Đối chiếu hoa bên đường, hàng cây và tầm nhìn tới sảnh tháp.","pose":[[14,1.82,77.4],[7,45,0]],"board":null,"width":1120,"height":700,"left":"views/park62Ribbon-left.jpg","thumb":"views/park62Ribbon-thumb.jpg","right":"views/park62Ribbon-right.jpg"},{"id":"park62Pool","group":"Vườn tưởng niệm","title":"Mép hồ và hàng ghế","note":"Tán cây và bồn sau mặt nước.","pose":[[16,1.84,80],[7,345,0]],"board":null,"width":1120,"height":700,"left":"views/park62Pool-left.jpg","thumb":"views/park62Pool-thumb.jpg","right":"views/park62Pool-right.jpg"},{"id":"reverse","group":"Sân tháp D","title":"Từ cửa D nhìn về Meridian","note":"Đối chiếu khung nhìn giữa các cây dọc lối về.","pose":[[25.3,1.86,97.64],[4,203,0]],"board":null,"width":1120,"height":700,"left":"views/reverse-left.jpg","thumb":"views/reverse-thumb.jpg","right":"views/reverse-right.jpg"},{"id":"shelter","group":"Sân tháp D","title":"Cạnh điểm đoàn tụ","note":"So các bồn quanh khu vực chờ và lối đi trước bảng tin.","pose":[[6.23,1.8,96.51],[1,24,0]],"board":null,"width":1120,"height":700,"left":"views/shelter-left.jpg","thumb":"views/shelter-thumb.jpg","right":"views/shelter-right.jpg"},{"id":"cascade","group":"Vườn tưởng niệm","title":"Nhìn chéo qua hồ","note":"So chiều cao và khoảng cách giữa tán cây, đường đi và biển chỉ dẫn.","pose":[[5.49,9.58,67.26],[17,35,0]],"board":null,"width":1120,"height":700,"left":"views/cascade-left.jpg","thumb":"views/cascade-thumb.jpg","right":"views/cascade-right.jpg"},{"id":"Dusk","group":"Vườn tưởng niệm","title":"Lối đi cạnh đèn thấp","note":"Giữ lối đi mở ở đoạn đổi hướng.","pose":[[14.41,1.78,76.9],[3,27,0]],"board":null,"width":1120,"height":700,"left":"views/Dusk-left.jpg","thumb":"views/Dusk-thumb.jpg","right":"views/Dusk-right.jpg"},{"id":"refuge","group":"Vườn tưởng niệm","title":"Hồ và điểm hẹn","note":"Đối chiếu nền cây ở phía sau khu tưởng niệm.","pose":[[18,2.42,77],[3,350,0]],"board":null,"width":1120,"height":700,"left":"views/refuge-left.jpg","thumb":"views/refuge-thumb.jpg","right":"views/refuge-right.jpg"},{"id":"skyward","group":"Bãi cỏ phía đông","title":"Tán xanh nhìn từ dưới","note":"Đối chiếu nhánh chính và khoảng trời giữa hai tòa.","pose":[[25.53,1.82,86.12],[-24,122,0]],"board":null,"width":1120,"height":700,"left":"views/skyward-left.jpg","thumb":"views/skyward-thumb.jpg","right":"views/skyward-right.jpg"},{"id":"bank","group":"Vườn tưởng niệm","title":"Bờ hồ phía bắc","note":"Đối chiếu mép bồn và mặt nước từ lối về.","pose":[[14.34,1.74,90.83],[6,211,0]],"board":null,"width":1120,"height":700,"left":"views/bank-left.jpg","thumb":"views/bank-thumb.jpg","right":"views/bank-right.jpg"},{"id":"cross","group":"Lối vào từ Meridian","title":"Từ lối qua đường","note":"Nhìn qua dải cây phía nam đến lều cứu hộ.","pose":[[-7,1.74,56.4],[2,40,0]],"board":null,"width":1120,"height":700,"left":"views/cross-left.jpg","thumb":"views/cross-thumb.jpg","right":"views/cross-right.jpg"},{"id":"southWalk","group":"Lối vào từ Meridian","title":"Hàng ghế phía nam","note":"Mép bồn dọc ghế nghỉ và khoảng trống trước lều.","pose":[[-5.48,1.8,62.82],[0,71,0]],"board":null,"width":1120,"height":700,"left":"views/southWalk-left.jpg","thumb":"views/southWalk-thumb.jpg","right":"views/southWalk-right.jpg"},{"id":"palms","group":"Lối vào từ Meridian","title":"Từ hàng ghế nhìn ra bãi cỏ","note":"So gốc cọ, cụm hoa quanh cây khô và đường chân trời giữa hai tòa.","pose":[[14,1.74,67.13],[0,95,0]],"board":null,"width":1120,"height":700,"left":"views/palms-left.jpg","thumb":"views/palms-thumb.jpg","right":"views/palms-right.jpg"},{"id":"southPlan","group":"Lối vào từ Meridian","title":"Dải vườn phía nam","note":"Góc thẳng đứng để kiểm tra khoảng cách với các lối đi.","pose":[[5,34,68],[89.99,0,0]],"board":null,"width":1120,"height":700,"left":"views/southPlan-left.jpg","thumb":"views/southPlan-thumb.jpg","right":"views/southPlan-right.jpg"},{"id":"eastPlan","group":"Bãi cỏ phía đông","title":"Dải cây phía đông","note":"Mép bồn dọc đoạn đường chéo và hai tán cây sát lối phụ.","pose":[[26,21,84],[89.99,0,0]],"board":null,"width":1120,"height":700,"left":"views/eastPlan-left.jpg","thumb":"views/eastPlan-thumb.jpg","right":"views/eastPlan-right.jpg"},{"id":"westPlan","group":"Vườn tưởng niệm","title":"Vườn phía tây","note":"Hai cây cọ trên thảm cỏ và mép bồn cạnh khu tưởng niệm.","pose":[[-11,36,77],[89.99,0,0]],"board":null,"width":1120,"height":700,"left":"views/westPlan-left.jpg","thumb":"views/westPlan-thumb.jpg","right":"views/westPlan-right.jpg"},{"id":"eastLawn","group":"Bãi cỏ phía đông","title":"Bãi cỏ nhìn về tây","note":"Quan sát khoảng trống giữa cây khô và ghế nghỉ.","pose":[[30,1.76,74],[-6,254,0]],"board":null,"width":1120,"height":700,"left":"views/eastLawn-left.jpg","thumb":"views/eastLawn-thumb.jpg","right":"views/eastLawn-right.jpg"},{"id":"palmRoot","group":"Bãi cỏ phía đông","title":"Chân cây và viền đất","note":"Kiểm tra độ cao chân cọ và lá rụng trong bồn tròn.","pose":[[23.63,1.42,83.21],[24,143,0]],"board":null,"width":1120,"height":700,"left":"views/palmRoot-left.jpg","thumb":"views/palmRoot-thumb.jpg","right":"views/palmRoot-right.jpg"}], el=id=>document.getElementById(id)
+const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replaceAll('đ','d')
+const groups=['Tất cả','Tiêu biểu',...new Set(pages.map(p=>p.group))]
+const belongs=(p,i)=>i===0||(i===1?!!p.board:p.group===groups[i])
+function add(parent,tag,text){const node=document.createElement(tag);node.textContent=text;parent.append(node);return node}
+function press(node,value){node.setAttribute('aria-pressed',String(value))}
+let group=0,visible=[],index=0,mode='split'
+groups.forEach((g,i)=>{
+ const count=pages.filter(p=>belongs(p,i)).length
+ const b=add(el('filters'),'button',g+' · '+count)
+ b.disabled=count===0
+ b.onclick=()=>{group=i;list()}
+})
+function list(){
+ const words=fold(el('query').value).trim().split(/\s+/)
+ visible=pages.filter(p=>belongs(p,group)&&words.every(w=>fold([p.title,p.id,p.group,p.note].join(' ')).includes(w)))
+ Array.from(el('filters').children).forEach((b,i)=>press(b,i===group))
+ el('count').textContent=visible.length?visible.length+' / '+pages.length+' cặp ảnh · '+groups[group]:'Không tìm thấy góc máy. Hãy đổi nhóm hoặc từ khóa.'
+ el('cards').replaceChildren()
+ visible.forEach((p,i)=>{
+  const card=add(el('cards'),'button','');card.className='card'
+  const img=add(card,'img','');img.alt='';img.loading='lazy';img.src=p.thumb
+  const body=add(card,'span','');body.className='body'
+  add(body,'small',p.group+(p.board?' · Tiêu biểu':''))
+  add(body,'strong',p.title);add(body,'span',p.note)
+  add(card,'b','So sánh trước và sau →')
+  card.onclick=()=>{mode='split';el('slider').value=50;view(i)}
+ })
+}
+function cut(n){
+ el('stage').style.setProperty('--split',n+'%')
+ el('leftLabel').hidden=n<18;el('rightLabel').hidden=n>82
+}
+function show(which){
+ mode=which
+ for(const id of ['split','old','new'])press(el(id),id===mode)
+ el('rule').hidden=el('slider').hidden=which!=='split'
+ cut(mode==='split'?Number(el('slider').value):mode==='old'?100:0)
+}
+function view(i){
+ index=(i+visible.length)%visible.length
+ const p=visible[index],pos=p.pose[0]
+ el('location').textContent=p.group+'   /   '+(index+1)+' trên '+visible.length
+ el('title').textContent=p.title;el('note').textContent=p.note
+ el('coords').textContent=pos.map((v,i)=>'XYZ'[i]+' '+Number(v.toFixed(2))+' m').join('  ·  ')
+ el('before').src=p.left;el('after').src=p.right
+ el('sheet').hidden=!p.board;if(p.board)el('sheet').href=p.board
+ el('stage').style.setProperty('--ratio',p.width/p.height)
+ show(mode)
+ if(!el('viewer').open)el('viewer').showModal()
+ el('viewer').scrollTop=0
+}
+for(const id of ['split','old','new'])el(id).onclick=()=>show(id)
+el('query').oninput=list
+el('slider').oninput=e=>cut(Number(e.target.value))
+el('size').onclick=()=>{el('size').textContent=el('stage').classList.toggle('wide')?'Vừa màn hình':'Toàn chiều rộng'}
+el('prev').onclick=()=>view(index-1);el('next').onclick=()=>view(index+1)
+el('close').onclick=()=>el('viewer').close()
+el('viewer').onkeydown=e=>{
+ if(e.target===el('slider'))return
+ if(e.key==='ArrowLeft')view(index-1)
+ if(e.key==='ArrowRight')view(index+1)
+}
+list()
+</script>
+</html>
