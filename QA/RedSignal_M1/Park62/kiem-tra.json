@@ -1,0 +1,799 @@
+{
+  "roads": {
+    "routes": 85,
+    "sections": 234,
+    "route_samples": 86755,
+    "unsupported": 0,
+    "matched_surfaces": 207,
+    "unprofiled_mesh_colliders": 64,
+    "crossing_samples": 28420,
+    "unsupported_crossing": 0,
+    "ends": 140,
+    "short_slots": 0,
+    "clipped_crossings": 79,
+    "special_crossings": 3,
+    "paint_samples": 12649,
+    "paint_review": 14,
+    "gate": {
+      "present": true,
+      "binding_ok": true,
+      "apron_paint_samples": 63,
+      "missing_paint": 0,
+      "transition_samples": 840,
+      "transition_errors": 0
+    },
+    "raised_over_road": [
+      "c7jXr0vo",
+      "G2Ma16aQ",
+      "GNIY2SVX"
+    ],
+    "old_lane_dashes": 0,
+    "changed_bindings": [],
+    "roots": 170,
+    "root_samples": 3546,
+    "center_in_lane": [],
+    "approach_obstructions": [],
+    "crowns_at_ends": {}
+  },
+  "old_navigation": {
+    "active_boxes": 1500,
+    "merged_boxes": 1011,
+    "matched_meshes": 207,
+    "unprofiled_meshes": 64,
+    "reviewed_presets": 101,
+    "spawns": 3,
+    "movement_locked": 3,
+    "samples": 8851,
+    "unsupported": 0,
+    "box_contacts": 0,
+    "preset_contacts": 0,
+    "lamp_envelopes": 9
+  },
+  "old_formations": 10,
+  "lengths_m": {
+    "market": 219.9884,
+    "street": 235.4362
+  },
+  "formations": {
+    "market": 5,
+    "street": 5
+  },
+  "beacon_blocked": {
+    "garage": false,
+    "market": true,
+    "merge": false
+  },
+  "buildings": {
+    "retained_bindings": 24,
+    "checks": 24,
+    "walk_samples": 2202,
+    "excluded_old_tower_checks": 24,
+    "escape": {
+      "Meridian 0": {
+        "points": 1901,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.1667,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Meridian 0.22": {
+        "points": 1908,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.1667,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Meridian -0.22": {
+        "points": 1886,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.1667,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      }
+    }
+  },
+  "fleet": {
+    "clusters": 38,
+    "vehicles": 82,
+    "kinds": {
+      "van": 23,
+      "sedan": 49,
+      "taxi": 10
+    },
+    "damage": {
+      "1": 32,
+      "2": 27,
+      "3": 23
+    },
+    "doors": 34,
+    "tire_samples": 656,
+    "road_samples": 21402,
+    "crossings_and_bays": 89,
+    "clearance_lower_bounds_m": {
+      "zebra": 1.0378,
+      "path": 1.4518,
+      "vehicle": 0.2647,
+      "prop": 0.1675,
+      "curb": 0.1585
+    },
+    "max_tire_gap_m": 1.3877787807814457e-17,
+    "before": {
+      "AB": 5,
+      "BC": 21,
+      "CD": 2,
+      "total": 28
+    },
+    "added": {
+      "AB": 1,
+      "BC": 5,
+      "CD": 1,
+      "total": 7
+    },
+    "after": {
+      "AB": 6,
+      "BC": 26,
+      "CD": 3,
+      "total": 35
+    },
+    "city_before": 84,
+    "city_after": 91,
+    "new_kinds": {
+      "sedan": 5,
+      "van": 1,
+      "taxi": 1
+    },
+    "new_doors": 4,
+    "extra_clearance_m": {
+      "decoration": 0.35541,
+      "raised_crossing": 0.79131,
+      "park_path": 4.62131
+    }
+  },
+  "decor": {
+    "counts": {
+      "before": {
+        "paper": 635,
+        "chip": 867,
+        "trim": 17,
+        "film": 37,
+        "skid_strips": 154,
+        "posts": 31,
+        "scenes": 20,
+        "file": 5,
+        "repair": 9
+      },
+      "added": {
+        "skid_strips": 62,
+        "paper": 254,
+        "film": 15,
+        "chip": 347,
+        "trim": 7,
+        "repair": 4,
+        "file": 2,
+        "scenes": 8,
+        "posts": 12
+      },
+      "after": {
+        "paper": 889,
+        "chip": 1214,
+        "trim": 24,
+        "film": 52,
+        "skid_strips": 216,
+        "posts": 43,
+        "scenes": 28,
+        "file": 7,
+        "repair": 13
+      }
+    },
+    "coverage": {
+      "before": {
+        "AB": {
+          "paper": 156,
+          "chip": 146,
+          "trim": 3,
+          "film": 3,
+          "skid_strips": 13,
+          "posts": 8,
+          "scenes": 5
+        },
+        "BC": {
+          "chip": 678,
+          "paper": 407,
+          "film": 28,
+          "skid_strips": 133,
+          "trim": 14,
+          "file": 4,
+          "posts": 17,
+          "scenes": 5,
+          "repair": 5
+        },
+        "CD": {
+          "chip": 43,
+          "paper": 72,
+          "film": 6,
+          "file": 1,
+          "skid_strips": 8,
+          "scenes": 10,
+          "posts": 6,
+          "repair": 4
+        }
+      },
+      "added": {
+        "CD": {
+          "skid_strips": 10,
+          "chip": 18,
+          "repair": 2,
+          "paper": 29,
+          "film": 2,
+          "scenes": 4,
+          "posts": 2
+        },
+        "BC": {
+          "paper": 163,
+          "film": 12,
+          "chip": 271,
+          "trim": 6,
+          "repair": 2,
+          "skid_strips": 52,
+          "file": 2,
+          "scenes": 2,
+          "posts": 7
+        },
+        "AB": {
+          "chip": 58,
+          "paper": 62,
+          "trim": 1,
+          "film": 1,
+          "scenes": 2,
+          "posts": 3
+        }
+      }
+    },
+    "checks": {
+      "ground_samples": 5724,
+      "prop_samples": 900,
+      "min_clearances": {
+        "built": 0.158,
+        "vehicle": 0.2812,
+        "route": 1.9862,
+        "crossing": 0.978
+      }
+    }
+  },
+  "entities": [
+    2056,
+    2065
+  ],
+  "active": [
+    2032,
+    2030
+  ],
+  "geometry": {
+    "instance_triangles": [
+      392626,
+      398817
+    ],
+    "unique_triangles": [
+      392626,
+      398817
+    ],
+    "known_atlases": [
+      10,
+      11
+    ],
+    "materials": [
+      215,
+      216
+    ],
+    "matched_instances": [
+      417,
+      419
+    ],
+    "unmeasured_instances": [
+      1221,
+      1217
+    ],
+    "mesh_instances": [
+      1638,
+      1636
+    ],
+    "preset_instances": [
+      161,
+      161
+    ]
+  },
+  "triangle_delta": 6191,
+  "changes": {
+    "added": [
+      "A1JdOIh5",
+      "DctsLZkh",
+      "LXnBQqqv",
+      "UlwraPDm",
+      "cNvVmGTz",
+      "dIlix9vi",
+      "g8NwZw25",
+      "jDgATF0p",
+      "kpscEVC1"
+    ],
+    "removed": [],
+    "modified": [
+      "A06h3ZKb",
+      "AINrrWzH",
+      "AuWIoo5C",
+      "BBFQl7a2",
+      "BQHnUFJW",
+      "E8mZTIKO",
+      "EF0S1KTd",
+      "EQiTm7wo",
+      "EW8HLzRK",
+      "Ej81jEG4",
+      "Ep4sUoYs",
+      "EvWYYdvt",
+      "FNcLNY8S",
+      "FStrB6YV",
+      "FbKpPRpG",
+      "FbtwZWeC",
+      "G0tfw1JP",
+      "G2Ma16aQ",
+      "G2d3n9Pw",
+      "GNIY2SVX",
+      "GrmXyGpd",
+      "Gt0a3wqR",
+      "H32Ih6l1",
+      "H7CSnNwu",
+      "HAGvjSFE",
+      "HK8xBhyV",
+      "HLbUrICv",
+      "HfMgYFjr",
+      "Hl1gNRxQ",
+      "HmRFpSmo",
+      "IQN8IkJA",
+      "IYvI1LJF",
+      "JD2Sp9qs",
+      "JZWF6kEj",
+      "JcheXq9e",
+      "KOpOC9yB",
+      "KcdrqoRC",
+      "LBeKZvyO",
+      "LLMw9Ck8",
+      "MVWG0xT6",
+      "Monabsf9",
+      "NEFo90dE",
+      "NGHCBgKf",
+      "Nc9LIc1j",
+      "NvOJXvAy",
+      "OAzW9P6d",
+      "OLT3ieGa",
+      "OMgB8vCW",
+      "OYh2mabg",
+      "OvQRTWJO",
+      "Oz20LrK0",
+      "PEeLvmd5",
+      "PGO8LtNO",
+      "PSrZzYQG",
+      "PU4lI2v7",
+      "PVnfWc9R",
+      "Pcq8l1f8",
+      "QX5BtKst",
+      "QZ56hHOR",
+      "QfKf1sgd",
+      "QhxYoEKh",
+      "QpIrp0Fv",
+      "RPxhTJS5",
+      "RVgivyk3",
+      "RlCg2QUt",
+      "RxE75QHH",
+      "S55FlfZS",
+      "SJnoG0Fn",
+      "SOpd6k8W",
+      "SQHYxvrm",
+      "SgSEGJAq",
+      "Sgsm5gXc",
+      "SmpKJB9G",
+      "TYMypxVe",
+      "Tc8tIrgN",
+      "Uiw2vXEc",
+      "VRWTJhsz",
+      "VgilMPPM",
+      "W6slEoBe",
+      "WTqpsW7y",
+      "WdoS77WN",
+      "Wi9inWrB",
+      "X1eo7eY1",
+      "XmXSn4ax",
+      "YriPE5Za",
+      "Z2d0YQ2r",
+      "ZGCnqmd3",
+      "ajgXdMHj",
+      "bTp5mgw5",
+      "bxPxqi45",
+      "cl0ZzWtQ",
+      "cxDNU1C5",
+      "dFBH2y7G",
+      "daTakNiB",
+      "dpaXNfwb",
+      "e3CUKSKc",
+      "eNRERq3q",
+      "eXM0boR3",
+      "eazF3kdK",
+      "fDr02IaP",
+      "fWHMOMTv",
+      "foWNH15O",
+      "gG8VRLO5",
+      "gOrYm8Lj",
+      "gR3lQMtv",
+      "gVJIxYll",
+      "gaQJI2AF",
+      "hgdo6oa2",
+      "i6TX9bRV",
+      "iR8Wl5i5",
+      "jBDoAsjj",
+      "jjFuqWmx",
+      "jpbVNrAe",
+      "kh7k7t57",
+      "lSvcx7RZ",
+      "lltllH4F",
+      "lux4x4cu",
+      "m7oYw96P",
+      "mMv30Sx3",
+      "n5QP13jO",
+      "nAc6z1lb",
+      "nMtiJv8t",
+      "ofBAN9jw",
+      "ojKD7t8k",
+      "oqsDa8Rl",
+      "pd6Wiao6",
+      "phdfJl0D",
+      "qBxD2HpB",
+      "rapTScto",
+      "sRiGvSVH",
+      "scbDfENR",
+      "sl1HmZPd",
+      "tAVCoYNE",
+      "tPyCnC4L",
+      "tci8KHb4",
+      "tgvYD8ro",
+      "tlnTigKX",
+      "uaSupNsn",
+      "uydUv0AG",
+      "veWUxOSW",
+      "wNCpSvaY",
+      "wzUoeIEJ",
+      "xaJwS77i",
+      "xcKU1T3v",
+      "xyrQv61J",
+      "y0mfKGA2",
+      "y1UX1D11",
+      "y5UCYtRg",
+      "z7FZzbXI",
+      "znse8U2P",
+      "zrNizh87",
+      "ztx8A7RQ"
+    ]
+  },
+  "compact61_matches": {
+    "roads": true,
+    "navigation": true,
+    "formations": true,
+    "escape": true,
+    "fleet": true,
+    "decor": true
+  },
+  "walks": {
+    "routes": {
+      "Meridian 0": {
+        "points": 1901,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.1667,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Meridian 0.22": {
+        "points": 1908,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.1667,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Meridian -0.22": {
+        "points": 1886,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.1667,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Cross 0": {
+        "points": 1223,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.0405,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Cross 0.52": {
+        "points": 1244,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.0405,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Cross -0.52": {
+        "points": 1202,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.0405,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Garden 0": {
+        "points": 592,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.067,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Garden 0.52": {
+        "points": 592,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.067,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Garden -0.52": {
+        "points": 592,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.067,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Garden 1.0": {
+        "points": 591,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.107,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Garden -1.0": {
+        "points": 592,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.067,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Garden 1.5": {
+        "points": 592,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.067,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Garden -1.5": {
+        "points": 592,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.067,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Lobby 0": {
+        "points": 315,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.031,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Lobby 0.57": {
+        "points": 315,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.031,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Lobby -0.57": {
+        "points": 315,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.031,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Roof 0": {
+        "points": 203,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.025,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Roof 0.57": {
+        "points": 203,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.025,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Roof -0.57": {
+        "points": 203,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.025,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "West 0": {
+        "points": 446,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.027,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "West 0.4": {
+        "points": 436,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.027,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "West -0.4": {
+        "points": 456,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.027,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "East 0": {
+        "points": 197,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.028,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "East 0.4": {
+        "points": 197,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.028,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "East -0.4": {
+        "points": 197,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.028,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Reunion 0": {
+        "points": 863,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.0555,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Reunion 0.54": {
+        "points": 882,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.0745,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      },
+      "Reunion -0.54": {
+        "points": 844,
+        "gap_count": 0,
+        "step_count": 0,
+        "peak_step": 0.0555,
+        "gaps": [],
+        "steps": [],
+        "blocked": {}
+      }
+    },
+    "length": {
+      "Meridian": 90.362,
+      "Cross": 58.442,
+      "Garden": 28.285,
+      "Lobby": 14.964,
+      "Roof": 9.601,
+      "West": 21.282,
+      "East": 9.4,
+      "Reunion": 41.237
+    },
+    "failed": {},
+    "door_errors": [],
+    "door_checks": 120,
+    "door_max_step": 0.025,
+    "door_headroom": 2.437,
+    "total": 19579,
+    "pad": {
+      "deck_width": 15.64,
+      "clear_width": 14.0,
+      "deck_center": [
+        25.3,
+        33.58,
+        107.6
+      ],
+      "area_m2": 239.866,
+      "access_width": 1.92,
+      "max_step": 0.025,
+      "headroom": 2.4365,
+      "deck_samples": 32308,
+      "clear_samples": 19600,
+      "access_samples": 16482,
+      "points": 48790
+    }
+  },
+  "rays": {
+    "RS62NorthPark Pad62": 625,
+    "Tower precinct footway": 3,
+    "RS62NorthPark Garden62Walk": 436,
+    "RS59Airbridge Lift59Lobby": 1,
+    "RS62NorthPark Garden62East": 4
+  },
+  "builds": 2,
+  "camera": "Craftland Studio",
+  "live_client": false,
+  "measured_cost": null,
+  "floor_distance_m": [
+    73.406,
+    101.691
+  ],
+  "tower_translation_m": [
+    11.3,
+    0.08,
+    23.6
+  ],
+  "park_batch": 5,
+  "vertex_check": "triangles on matched visible custom mesh instances only"
+}

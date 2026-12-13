@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RedSignal · Từ Meridian đến tháp D</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#10181b;--card:#1b262a;--text:#f3f5ef;--muted:#aebec4;--mint:#83e5c3;--line:#35464a;--amber:#ffbf7a}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.47 "Segoe UI",system-ui,sans-serif}
+main{max-width:1620px;width:92%;margin:2.35rem auto}
+header,nav,.line,.actions,.brand{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+header,.line{justify-content:space-between}header{margin:.9rem 0 1.45rem}
+.brand,small{font-size:.79rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--mint)}
+.brand:before{content:"";width:.82rem;height:.82rem;background:#ef634e}
+h1,h2,p{margin:0}h1{font-size:clamp(2rem,4vw,3.6rem);line-height:1.12;letter-spacing:-.042em}
+h2{font-size:clamp(1.32rem,2.55vw,2rem);line-height:1.23}
+p,#count,.hint{color:var(--muted)}header p{margin-top:.66rem}
+button,input,a{font:inherit;color:inherit}
+button,a,input[type=search]{background:var(--card);border:1px solid var(--line);padding:.48rem .87rem;border-radius:8px;text-decoration:none}
+button,a{cursor:pointer}button:hover,a:hover{border-color:var(--mint)}
+button[aria-pressed=true]{color:#0f2724;background:var(--mint);border-color:var(--mint)}
+input[type=search]{width:min(100%,22rem);padding:.75rem 1rem}
+nav{margin:1rem 0}nav button{font-size:.92rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+#count{border-top:1px solid var(--line);padding:1rem 0;font-size:.95rem}
+#cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(322px,100%),1fr));gap:1rem}
+.card{display:flex;flex-direction:column;padding:0;text-align:left;overflow:hidden}
+.card img{width:100%;aspect-ratio:1.49;object-fit:contain;background:#080e10}
+.body{display:grid;gap:.46rem;padding:.98rem;width:100%}
+.body strong{font-size:1.11rem}.body span{font-size:.94rem;color:var(--muted)}.body small{letter-spacing:.035em}
+.card b{margin:auto 1rem 1rem;color:var(--amber);font-size:.92rem}
+dialog{background:var(--bg);border:0;color:inherit;width:100%;max-width:100%;height:100dvh;max-height:100dvh;padding:1.1rem 2.6vw;overflow:auto}
+body:has(dialog[open]){overflow:hidden}
+dialog::backdrop{background:#000}dialog p{margin:.67rem 0}
+.actions{font-size:.95rem}.actions a{color:var(--mint)}
+#stage{position:relative;overflow:hidden;background:#071112;margin:.88rem auto;aspect-ratio:var(--ratio);width:min(100%,calc(66dvh * var(--ratio)));isolation:isolate}
+#stage.wide{width:100%}
+#stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;user-select:none;pointer-events:none}
+#before{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+#rule{position:absolute;top:0;bottom:0;left:var(--split);border-left:2px solid white;filter:drop-shadow(1px 0 4px #10181b);pointer-events:none}
+#rule:after{content:"↔";background:white;color:#182323;position:absolute;top:50%;transform:translate(-50%,-50%);font-size:1.24rem;border-radius:30px;padding:4px 9px}
+#slider{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:ew-resize;touch-action:none}
+.stamp{position:absolute;top:10px;padding:4px 10px;color:var(--amber);background:#071215ed;border-radius:5px;font-weight:700;pointer-events:none}
+#leftLabel{left:10px}#rightLabel{right:10px;color:var(--mint)}
+#stage:focus-within{outline:2px solid var(--amber)}.hint{text-align:center;font-size:.91rem}
+[hidden]{display:none!important}
+@media(max-width:650px){main{margin:1.45rem auto}button,a{padding:.43rem .62rem}nav,.actions{gap:.4rem}.actions{font-size:.88rem}input[type=search]{margin-top:.43rem;width:100%}#stage{width:100%}dialog{padding:1rem 3.2vw}}
+</style>
+<main>
+<div class="brand">RedSignal &nbsp; / &nbsp; Màn 1 &nbsp; / &nbsp; Craftland Studio</div>
+<header><div><h1>Từ Meridian đến tháp D</h1>
+<p>Chọn một góc máy rồi kéo vạch chia. Ảnh thu nhỏ hiển thị lần chụp sau.</p></div>
+<input id="query" type="search" placeholder="Tìm khu vực, địa điểm hoặc mã đường…" aria-label="Tìm góc máy"></header><details style="margin:1.35rem 0"><summary style="cursor:pointer;color:#83e5c3">Xem đường C → D trên ảnh toàn cảnh</summary>
+    <p>Đường xanh dài 101,7 m từ chân thang C đến cabin D theo tim lối đi. Màu vàng chỉ phần trên mái và thang thoát hiểm. Nét đứt biểu thị chuyển tầng dự kiến.</p>
+    <svg viewBox="0 0 1120 700" style="display:block;width:100%;max-width:1120px;margin:auto" text-anchor="middle" role="img" aria-label="Bản đồ đường đi từ sân Meridian đến D2">
+    <image href="allRoute.jpg" width="1120" height="700"/><polyline points="460.6,569.3 425.0,541.7 418.6,537.0 418.4,524.2 416.2,518.8 416.2,509.9 420.1,509.9 466.8,507.9 472.2,507.9 472.2,496.5 466.8,496.5 423.6,494.7 418.2,494.7 418.2,505.9 423.6,505.9 469.1,504.0 474.4,504.0 474.4,492.9 469.1,492.9 426.8,491.3 425.8,491.2 420.0,491.2 413.5,491.1 413.5,487.2 413.5,480.8 416.9,477.9 431.0,477.9" stroke="#06181d" fill="none" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><polyline points="460.6,569.3 425.0,541.7 418.6,537.0 418.4,524.2 416.2,518.8 416.2,509.9 420.1,509.9 466.8,507.9 472.2,507.9 472.2,496.5 466.8,496.5 423.6,494.7 418.2,494.7 418.2,505.9 423.6,505.9 469.1,504.0 474.4,504.0 474.4,492.9 469.1,492.9 426.8,491.3 425.8,491.2 420.0,491.2 413.5,491.1 413.5,487.2 413.5,480.8 416.9,477.9 431.0,477.9" stroke="#ffc67a" fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><polyline points="431.0,477.9 482.6,477.9 482.6,453.2 482.6,425.8 482.6,399.3 590.9,399.3 590.9,387.9 590.9,336.4 591.0,322.1 649.2,263.8 649.2,226.2 649.2,214.7 649.3,207.1 649.3,146.0 649.3,143.8 649.3,137.3" stroke="#06181d" fill="none" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><polyline points="431.0,477.9 482.6,477.9 482.6,453.2 482.6,425.8 482.6,399.3 590.9,399.3 590.9,387.9 590.9,336.4 591.0,322.1 649.2,263.8 649.2,226.2 649.2,214.7 649.3,207.1 649.3,146.0 649.3,143.8 649.3,137.3" stroke="#7dffe4" fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><polyline points="649.3,137.3 672.1,57.1" stroke="#f6ce88" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 5"/><polyline points="672.1,57.1 672.1,65.2 672.1,66.9 672.1,119.3" stroke="#f6ce88" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none"/><path d="M460.6495509039744 569.3310460917724 L339 582.3310460917724" stroke="#faf6df" stroke-width="1.6"/><rect x="91" y="564.3310460917724" width="248" height="36" rx="5" fill="#0d1c20"/><text x="215" y="588.3310460917724" fill="#f3f0da" font-weight="600" font-size="18">Sân đáp Meridian</text><circle cx="460.6495509039744" cy="569.3310460917724" r="12" fill="#0b161b" stroke="#aaffeb" stroke-width="2"/><text x="460.6495509039744" y="574.9310460917724" font-weight="700" font-size="15" fill="white">C</text><path d="M431.04827830375837 477.92010792267166 L339 463.92010792267166" stroke="#faf6df" stroke-width="1.6"/><rect x="91" y="445.92010792267166" width="248" height="36" rx="5" fill="#0d1c20"/><text x="215" y="469.92010792267166" fill="#f3f0da" font-weight="600" font-size="18">Chân thang thoát hiểm</text><circle cx="431.04827830375837" cy="477.92010792267166" r="12" fill="#0b161b" stroke="#aaffeb" stroke-width="2"/><text x="431.04827830375837" y="483.5201079226717" font-weight="700" font-size="15" fill="white">1</text><path d="M590.9433133147795 399.25144035935745 L339 399.25144035935745" stroke="#faf6df" stroke-width="1.6"/><rect x="91" y="381.25144035935745" width="248" height="36" rx="5" fill="#0d1c20"/><text x="215" y="405.25144035935745" fill="#f3f0da" font-weight="600" font-size="18">Trạm sơ tán</text><circle cx="590.9433133147795" cy="399.25144035935745" r="12" fill="#0b161b" stroke="#aaffeb" stroke-width="2"/><text x="590.9433133147795" y="404.85144035935747" font-weight="700" font-size="15" fill="white">2</text><path d="M610.0418210790449 303.05354929697853 L795 303.05354929697853" stroke="#faf6df" stroke-width="1.6"/><rect x="795" y="285.05354929697853" width="248" height="36" rx="5" fill="#0d1c20"/><text x="919" y="309.05354929697853" fill="#f3f0da" font-weight="600" font-size="18">Công viên tưởng niệm</text><circle cx="610.0418210790449" cy="303.05354929697853" r="12" fill="#0b161b" stroke="#aaffeb" stroke-width="2"/><text x="610.0418210790449" y="308.65354929697855" font-weight="700" font-size="15" fill="white">3</text><path d="M649.2923678343462 137.34996793207713 L339 137.34996793207713" stroke="#faf6df" stroke-width="1.6"/><rect x="91" y="119.34996793207713" width="248" height="36" rx="5" fill="#0d1c20"/><text x="215" y="143.34996793207713" fill="#f3f0da" font-weight="600" font-size="18">Cabin tầng trệt</text><circle cx="649.2923678343462" cy="137.34996793207713" r="12" fill="#0b161b" stroke="#aaffeb" stroke-width="2"/><text x="649.2923678343462" y="142.94996793207713" font-weight="700" font-size="15" fill="white">4</text><path d="M672.0878699585953 119.34519245514497 L795 99.34519245514497" stroke="#faf6df" stroke-width="1.6"/><rect x="795" y="81.34519245514497" width="248" height="36" rx="5" fill="#0d1c20"/><text x="919" y="105.34519245514497" fill="#f3f0da" font-weight="600" font-size="18">Sân đáp D2</text><circle cx="672.0878699585953" cy="119.34519245514497" r="12" fill="#0b161b" stroke="#aaffeb" stroke-width="2"/><text x="672.0878699585953" y="124.94519245514496" font-weight="700" font-size="15" fill="white">D</text></svg></details>
+<p>Ảnh chụp từ trình biên tập. Hai lượt dùng cùng vị trí và hướng nhìn. Ánh sáng và sương có thể khác nhau.</p>
+<nav id="filters" aria-label="Lọc theo khu vực"></nav>
+<div id="count" aria-live="polite"></div><section id="cards" aria-label="Các cặp ảnh"></section>
+</main>
+<dialog id="viewer" aria-labelledby="title">
+<div class="line"><div><small id="location"></small><h2 id="title"></h2></div>
+<div class="actions"><button id="prev">← Góc trước</button><button id="next">Góc sau →</button><button id="close">Đóng ✕</button></div></div>
+<p id="note"></p>
+<div class="line">
+<div class="actions"><button id="split">So sánh</button><button id="old">Trước</button><button id="new">Sau</button><button id="size">Toàn chiều rộng</button></div>
+<div class="actions"><a id="sheet" target="_blank" rel="noopener">Xem ảnh ghép ↗</a><span id="coords" class="hint"></span></div></div>
+<div id="stage"><img id="after" alt="Sau chỉnh sửa"><img id="before" alt="Trước chỉnh sửa">
+<span id="rule"></span><input id="slider" type="range" min="0" max="100" step=".1" value="50" aria-label="Tỷ lệ ảnh trước">
+<span class="stamp" id="leftLabel">Trước</span><span class="stamp" id="rightLabel">Sau</span></div>
+<p class="hint">Ảnh từ Studio. Ánh sáng và sương có thể khác nhau. Kéo vạch giữa ảnh hoặc chọn thanh trượt và dùng phím mũi tên.</p>
+</dialog>
+<script>
+const pages=[{"id":"town","group":"Từ Meridian tới tháp D","title":"Một sân đáp trên đỉnh tháp D","note":"Tòa D dịch 26,2 m về phía đông bắc. Nền tháp cũ và phần bên dưới sân nhô ra đã mở thành khoảng xanh.","pose":[[50,49,38],[23,328,0]],"board":"town.jpg","width":1120,"height":700,"left":"views/town-left.jpg","thumb":"views/town-thumb.jpg","right":"views/town-right.jpg"},{"id":"oldD","group":"Từ Meridian tới tháp D","title":"Công viên trên nền tháp cũ","note":"Hồ dài nằm chéo cạnh đường đi. Lối qua công viên dẫn tới mái đón của D ở góc trên bên phải.","pose":[[14,61,84],[89.99,0,0]],"board":"oldD.jpg","width":1120,"height":700,"left":"views/oldD-left.jpg","thumb":"views/oldD-thumb.jpg","right":"views/oldD-right.jpg"},{"id":"park62Sky","group":"Công viên tưởng niệm","title":"Công viên và sân trước","note":"Mái che bên trái, cổng D bên phải. Cạnh trên của công viên nối vào cả hai sân.","pose":[[28,17,67],[24,330,0]],"board":"park62Sky.jpg","width":1120,"height":700,"left":"views/park62Sky-left.jpg","thumb":"views/park62Sky-thumb.jpg","right":"views/park62Sky-right.jpg"},{"id":"corridor","group":"Công viên tưởng niệm","title":"Hết lối đi của trạm sơ tán","note":"Trước đây sảnh tháp ở ngay cuối hành lang. Bây giờ biển chỉ hướng dẫn đội qua công viên.","pose":[[13.95,1.78,64.87],[-4,0,0]],"board":"corridor.jpg","width":1120,"height":700,"left":"views/corridor-left.jpg","thumb":"views/corridor-thumb.jpg","right":"views/corridor-right.jpg"},{"id":"south","group":"Công viên tưởng niệm","title":"Lối vào công viên","note":"Ghế gỗ dọc hồ, đèn thấp và biển ở bên phải. Lối chính rộng 4,4 m tính cả dải viền.","pose":[[13.9,1.8,72.43],[2,15,0]],"board":"south.jpg","width":1120,"height":700,"left":"views/south-left.jpg","thumb":"views/south-thumb.jpg","right":"views/south-right.jpg"},{"id":"park62Pool","group":"Công viên tưởng niệm","title":"Hồ tưởng niệm","note":"Tượng thép gấp trên bệ đá, ghế nan và mép mặt nước nhìn từ đường đi chính.","pose":[[16,1.84,80],[7,345,0]],"board":"park62Pool.jpg","width":1120,"height":700,"left":"views/park62Pool-left.jpg","thumb":"views/park62Pool-thumb.jpg","right":"views/park62Pool-right.jpg"},{"id":"park62Ribbon","group":"Công viên tưởng niệm","title":"Dọc lối lát đá","note":"Cùng điểm đứng trước đây nằm trong sảnh. Lối chéo dẫn qua hồ và hai cụm cây thấp.","pose":[[14,1.82,77.4],[7,45,0]],"board":"park62Ribbon.jpg","width":1120,"height":700,"left":"views/park62Ribbon-left.jpg","thumb":"views/park62Ribbon-thumb.jpg","right":"views/park62Ribbon-right.jpg"},{"id":"shelter","group":"Tầng trệt tháp D","title":"Điểm tìm người thân số 02","note":"Dưới mái nan là bảng thông báo, dãy ghế và những chiếc vali bị bỏ lại.","pose":[[6.23,1.8,96.51],[1,24,0]],"board":"shelter.jpg","width":1120,"height":700,"left":"views/shelter-left.jpg","thumb":"views/shelter-thumb.jpg","right":"views/shelter-right.jpg"},{"id":"gate","group":"Tầng trệt tháp D","title":"Lối vào mới","note":"Cửa hàng còn sót và rào cũ đã được gỡ khỏi đường vào tháp. Mái che dẫn thẳng đến sảnh.","pose":[[25.3,1.84,93.33],[0,0,0]],"board":"gate.jpg","width":1120,"height":700,"left":"views/gate-left.jpg","thumb":"views/gate-thumb.jpg","right":"views/gate-right.jpg"},{"id":"approach","group":"Tầng trệt tháp D","title":"Từ bậc thềm tới thang máy","note":"Giữ quầy trực bên trái, ghế chờ bên phải và lối đi thẳng tới cabin.","pose":[[25.3,1.79,98.98],[2,0,0]],"board":"approach.jpg","width":1120,"height":700,"left":"views/approach-left.jpg","thumb":"views/approach-thumb.jpg","right":"views/approach-right.jpg"},{"id":"cabin","group":"Tầng trệt tháp D","title":"Trong cửa thang máy tầng trệt","note":"Cùng vị trí trước đây nằm ngoài nhà. Kiểm tra tay vịn, bảng chỉ dẫn và đường ghép vách.","pose":[[25.3,1.88,110.66],[1,0,0]],"board":"cabin.jpg","width":1120,"height":700,"left":"views/cabin-left.jpg","thumb":"views/cabin-thumb.jpg","right":"views/cabin-right.jpg"},{"id":"exit","group":"Sân đáp D2","title":"Bước ra khỏi cabin tầng 09","note":"Từ giữa cabin tới tâm chữ H khoảng 9,6 m. Lối ra không cần đi vòng quanh lõi tháp.","pose":[[25.3,35.19,117.51],[7,180,0]],"board":"exit.jpg","width":1120,"height":700,"left":"views/exit-left.jpg","thumb":"views/exit-thumb.jpg","right":"views/exit-right.jpg"},{"id":"roof","group":"Sân đáp D2","title":"Sân đáp nằm giữa thân tháp","note":"Cabin mở thẳng ra sân D2. Vòng vàng là vạch sơn quanh chữ H. Kết cấu tròn cũ đã được gỡ.","pose":[[42,43,86],[24,319,0]],"board":"roof.jpg","width":1120,"height":700,"left":"views/roof-left.jpg","thumb":"views/roof-thumb.jpg","right":"views/roof-right.jpg"},{"id":"padHigh62","group":"Sân đáp D2","title":"Nhìn thẳng xuống D2","note":"Mặt sàn rộng 15,64 m, hai trục sơn cân qua tâm. Phần lõi thoáng rộng 14 m.","pose":[[25.3,57,108.6],[89.99,0,0]],"board":"padHigh62.jpg","width":1120,"height":700,"left":"views/padHigh62-left.jpg","thumb":"views/padHigh62-thumb.jpg","right":"views/padHigh62-right.jpg"},{"id":"park62Plan","group":"Công viên tưởng niệm","title":"Bố cục công viên","note":"Ở cùng cao độ, máy quay cũ nằm trong thân tháp. Sau khi dời D có thể nhìn xuống mặt hồ và các lối đi.","pose":[[17,31,85],[89.99,0,0]],"board":null,"width":1120,"height":700,"left":"views/park62Plan-left.jpg","thumb":"views/park62Plan-thumb.jpg","right":"views/park62Plan-right.jpg"},{"id":"west","group":"Từ Meridian tới tháp D","title":"Nhìn ngược về Meridian","note":"Đường nhánh vòng sau hồ gặp lối chính ở phía bắc. Đối chiếu vị trí các đèn thấp sát lối đi.","pose":[[3.85,13,112.4],[24,146,0]],"board":null,"width":1120,"height":700,"left":"views/west-left.jpg","thumb":"views/west-thumb.jpg","right":"views/west-right.jpg"},{"id":"parkTop","group":"Từ Meridian tới tháp D","title":"Trục đi bộ mới","note":"Lối lát đá nối trạm sơ tán ở phía nam với sảnh D trên lô vừa dọn ở phía bắc.","pose":[[14,79,84],[89.99,0,0]],"board":null,"width":1120,"height":700,"left":"views/parkTop-left.jpg","thumb":"views/parkTop-thumb.jpg","right":"views/parkTop-right.jpg"},{"id":"link","group":"Từ Meridian tới tháp D","title":"Hai đầu hành trình","note":"Sân đáp C ở phía nam. Công viên tách điểm phòng thủ đầu tiên khỏi tháp đón D.","pose":[[7,108,71],[89.99,0,0]],"board":null,"width":1120,"height":700,"left":"views/link-left.jpg","thumb":"views/link-thumb.jpg","right":"views/link-right.jpg"},{"id":"towerView","group":"Từ Meridian tới tháp D","title":"Nhìn qua hàng cây tới tháp D","note":"Từ phía Meridian, nhìn qua hồ, mái che và mặt đứng chính của tháp.","pose":[[-1,17,58],[4,28,0]],"board":null,"width":1120,"height":700,"left":"views/towerView-left.jpg","thumb":"views/towerView-thumb.jpg","right":"views/towerView-right.jpg"},{"id":"garden","group":"Công viên tưởng niệm","title":"Góc cao phía tây nam","note":"So chiều sâu của bồn cây và khoảng trống trước sảnh ở hai vị trí.","pose":[[1.9,7,69.8],[15,39,0]],"board":null,"width":1120,"height":700,"left":"views/garden-left.jpg","thumb":"views/garden-thumb.jpg","right":"views/garden-right.jpg"},{"id":"park62Entry","group":"Công viên tưởng niệm","title":"Khúc rẽ đầu tiên","note":"Đội rẽ chếch sang phải. Dải viền và mũi tên vàng dẫn tới thang máy.","pose":[[14,1.75,73.18],[2,29,0]],"board":null,"width":1120,"height":700,"left":"views/park62Entry-left.jpg","thumb":"views/park62Entry-thumb.jpg","right":"views/park62Entry-right.jpg"},{"id":"reverse","group":"Công viên tưởng niệm","title":"Từ thềm tháp nhìn về C","note":"Lối quay về trạm sơ tán. Các đường xanh lục quanh điểm tương tác thuộc lớp hiển thị của Studio.","pose":[[25.3,1.86,97.64],[4,203,0]],"board":null,"width":1120,"height":700,"left":"views/reverse-left.jpg","thumb":"views/reverse-thumb.jpg","right":"views/reverse-right.jpg"},{"id":"street","group":"Tầng trệt tháp D","title":"Vỉa hè phía đông","note":"Nhìn ngang tường kính tầng trệt, hướng về lối vào bên dưới mái đón.","pose":[[38.64,1.73,96.7],[-9,301,0]],"board":null,"width":1120,"height":700,"left":"views/street-left.jpg","thumb":"views/street-thumb.jpg","right":"views/street-right.jpg"},{"id":"plaza","group":"Tầng trệt tháp D","title":"Mặt sau mái che","note":"Ghế dài, cột chống và khoảng đi vòng từ đường phía bắc.","pose":[[6,2,111],[4,131,0]],"board":null,"width":1120,"height":700,"left":"views/plaza-left.jpg","thumb":"views/plaza-thumb.jpg","right":"views/plaza-right.jpg"}], el=id=>document.getElementById(id)
+const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replaceAll('đ','d')
+const groups=['Tất cả','Tiêu biểu',...new Set(pages.map(p=>p.group))]
+const belongs=(p,i)=>i===0||(i===1?!!p.board:p.group===groups[i])
+function add(parent,tag,text){const node=document.createElement(tag);node.textContent=text;parent.append(node);return node}
+function press(node,value){node.setAttribute('aria-pressed',String(value))}
+let group=0,visible=[],index=0,mode='split'
+groups.forEach((g,i)=>{
+ const count=pages.filter(p=>belongs(p,i)).length
+ const b=add(el('filters'),'button',g+' · '+count)
+ b.disabled=count===0
+ b.onclick=()=>{group=i;list()}
+})
+function list(){
+ const words=fold(el('query').value).trim().split(/\s+/)
+ visible=pages.filter(p=>belongs(p,group)&&words.every(w=>fold([p.title,p.id,p.group,p.note].join(' ')).includes(w)))
+ Array.from(el('filters').children).forEach((b,i)=>press(b,i===group))
+ el('count').textContent=visible.length?visible.length+' / '+pages.length+' cặp ảnh · '+groups[group]:'Không tìm thấy góc máy. Hãy đổi nhóm hoặc từ khóa.'
+ el('cards').replaceChildren()
+ visible.forEach((p,i)=>{
+  const card=add(el('cards'),'button','');card.className='card'
+  const img=add(card,'img','');img.alt='';img.loading='lazy';img.src=p.thumb
+  const body=add(card,'span','');body.className='body'
+  add(body,'small',p.group+(p.board?' · Tiêu biểu':''))
+  add(body,'strong',p.title);add(body,'span',p.note)
+  add(card,'b','So sánh trước và sau →')
+  card.onclick=()=>{mode='split';el('slider').value=50;view(i)}
+ })
+}
+function cut(n){
+ el('stage').style.setProperty('--split',n+'%')
+ el('leftLabel').hidden=n<18;el('rightLabel').hidden=n>82
+}
+function show(which){
+ mode=which
+ for(const id of ['split','old','new'])press(el(id),id===mode)
+ el('rule').hidden=el('slider').hidden=which!=='split'
+ cut(mode==='split'?Number(el('slider').value):mode==='old'?100:0)
+}
+function view(i){
+ index=(i+visible.length)%visible.length
+ const p=visible[index],pos=p.pose[0]
+ el('location').textContent=p.group+'   /   '+(index+1)+' trên '+visible.length
+ el('title').textContent=p.title;el('note').textContent=p.note
+ el('coords').textContent=pos.map((v,i)=>'XYZ'[i]+' '+Number(v.toFixed(2))+' m').join('  ·  ')
+ el('before').src=p.left;el('after').src=p.right
+ el('sheet').hidden=!p.board;if(p.board)el('sheet').href=p.board
+ el('stage').style.setProperty('--ratio',p.width/p.height)
+ show(mode)
+ if(!el('viewer').open)el('viewer').showModal()
+ el('viewer').scrollTop=0
+}
+for(const id of ['split','old','new'])el(id).onclick=()=>show(id)
+el('query').oninput=list
+el('slider').oninput=e=>cut(Number(e.target.value))
+el('size').onclick=()=>{el('size').textContent=el('stage').classList.toggle('wide')?'Vừa màn hình':'Toàn chiều rộng'}
+el('prev').onclick=()=>view(index-1);el('next').onclick=()=>view(index+1)
+el('close').onclick=()=>el('viewer').close()
+el('viewer').onkeydown=e=>{
+ if(e.target===el('slider'))return
+ if(e.key==='ArrowLeft')view(index-1)
+ if(e.key==='ArrowRight')view(index+1)
+}
+list()
+</script>
+</html>
