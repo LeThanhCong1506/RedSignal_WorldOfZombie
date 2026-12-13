@@ -41,6 +41,9 @@ def _inventory(scene):
         archive = json.load(stream)
     road_ids = {i for r in roads.load_roads(nav.QA, archive).values() for i in r.mesh.split()}
     matched = {i:e for i,e in archive['surfaces'].items() if verify.surface_ok(e, live.get(i))}
+    if 'N5iZlv9R' in live and 'N5iZlv9R' not in matched:
+        from all57_collision import joint_profile
+        matched.update(joint_profile(scene))
     boxes, visual, _, _, _, unknown = nav.collect(live.values(), matched)
     parts = []
     for i, rec in matched.items():

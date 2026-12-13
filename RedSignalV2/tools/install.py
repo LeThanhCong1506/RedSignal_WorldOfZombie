@@ -2,6 +2,12 @@ from studio_v2 import read,write,D,vec
 from collections import Counter
 import time, re
 def execute(s,cmd,args):
+ if cmd=='density58':
+  from density58_studio import run
+  return run(s,*args)
+ if cmd=='all57':
+  from all57_studio import run
+  return run(s,*args)
  if cmd=='district56':
   from round56_studio import run
   return run(s,*args)

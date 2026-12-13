@@ -1,0 +1,4357 @@
+{
+  "build": true,
+  "client_playtested": false,
+  "cost": null,
+  "fps": null,
+  "error_log_counts": {
+    "client": 0,
+    "server": 0,
+    "build": 0,
+    "resource": 0,
+    "editor": 0
+  },
+  "summary": {
+    "entities": 2245,
+    "active": 2228,
+    "roads": 85,
+    "sections": 234,
+    "route_samples": 86755,
+    "crossing_ends": 140,
+    "crossing_samples": 28420,
+    "paint_samples": 12649,
+    "tree_lamp_samples": 3546,
+    "building_checks": 48,
+    "nav_samples": 8851,
+    "fleet_vehicles": 58,
+    "formations": 10,
+    "passed_formations": 10,
+    "formation_samples": 51176,
+    "profiles": 208,
+    "remaining_profiles": 63,
+    "rays": 6552,
+    "confirmed_meshes": 64,
+    "transition_samples": 4819
+  },
+  "failed": [],
+  "review": [
+    "Historical lower V27 markings are reported separately from the upper paint check.",
+    "7 grouped lamp proxies start below the pavement. Review visible bases.",
+    "near_centers = 3",
+    "SpawnBox IsMovementLocked is set. Actual match movement needs a client test.",
+    "Only in-bounds unique topmost mesh hits count as ray confirmations."
+  ],
+  "party": {
+    "routes": {
+      "market": {
+        "length_m": 219.9884,
+        "lane_samples": 24715,
+        "trials": {
+          "single": {
+            "pairs": 28,
+            "closest": {
+              "pair": [
+                "P1",
+                "P2"
+              ],
+              "xz": [
+                -34.275,
+                -104.5
+              ],
+              "distance_m": 1.0253,
+              "gap_m": 0.4253,
+              "overlap": false
+            },
+            "collisions": [],
+            "review_offsets_m": [],
+            "clear": true
+          },
+          "staggered": {
+            "pairs": 28,
+            "closest": {
+              "pair": [
+                "T1",
+                "T2"
+              ],
+              "xz": [
+                -34.275,
+                -104.5
+              ],
+              "distance_m": 1.0253,
+              "gap_m": 0.4253,
+              "overlap": false
+            },
+            "collisions": [],
+            "review_offsets_m": [],
+            "clear": true
+          },
+          "pair80": {
+            "pairs": 28,
+            "closest": {
+              "pair": [
+                "P1",
+                "P2"
+              ],
+              "xz": [
+                -21.31,
+                -101.794
+              ],
+              "distance_m": 0.8,
+              "gap_m": 0.2,
+              "overlap": false
+            },
+            "collisions": [],
+            "review_offsets_m": [],
+            "clear": true
+          },
+          "pair100": {
+            "pairs": 28,
+            "closest": {
+              "pair": [
+                "P1",
+                "P3"
+              ],
+              "xz": [
+                -21.543,
+                -103.278
+              ],
+              "distance_m": 0.96632,
+              "gap_m": 0.36632,
+              "overlap": false
+            },
+            "collisions": [],
+            "review_offsets_m": [],
+            "clear": true
+          },
+          "pair130": {
+            "pairs": 28,
+            "closest": {
+              "pair": [
+                "P1",
+                "P3"
+              ],
+              "xz": [
+                -21.681,
+                -103.135
+              ],
+              "distance_m": 0.92924,
+              "gap_m": 0.32924,
+              "overlap": false
+            },
+            "collisions": [],
+            "review_offsets_m": [],
+            "clear": true
+          }
+        },
+        "lanes": {
+          "-0.65": {
+            "samples": 3532,
+            "unsupported": 0,
+            "max_neighbor_m": 0.17,
+            "possible_high_steps": 0,
+            "contacts": []
+          },
+          "-0.5": {
+            "samples": 3533,
+            "unsupported": 0,
+            "max_neighbor_m": 0.17,
+            "possible_high_steps": 0,
+            "contacts": []
+          },
+          "-0.4": {
+            "samples": 3533,
+            "unsupported": 0,
+            "max_neighbor_m": 0.17,
+            "possible_high_steps": 0,
+            "contacts": []
+          },
+          "0.0": {
+            "samples": 3530,
+            "unsupported": 0,
+            "max_neighbor_m": 0.17,
+            "possible_high_steps": 0,
+            "contacts": []
+          },
+          "0.4": {
+            "samples": 3531,
+            "unsupported": 0,
+            "max_neighbor_m": 0.175,
+            "possible_high_steps": 0,
+            "contacts": []
+          },
+          "0.5": {
+            "samples": 3528,
+            "unsupported": 0,
+            "max_neighbor_m": 0.175,
+            "possible_high_steps": 0,
+            "contacts": []
+          },
+          "0.65": {
+            "samples": 3528,
+            "unsupported": 0,
+            "max_neighbor_m": 0.175,
+            "possible_high_steps": 0,
+            "contacts": []
+          }
+        }
+      },
+      "street": {
+        "length_m": 235.4362,
+        "lane_samples": 26461,
+        "trials": {
+          "single": {
+            "pairs": 28,
+            "closest": {
+              "pair": [
+                "P1",
+                "P2"
+              ],
+              "xz": [
+                -40.625,
+                -36.2
+              ],
+              "distance_m": 1.0253,
+              "gap_m": 0.4253,
+              "overlap": false
+            },
+            "collisions": [],
+            "review_offsets_m": [],
+            "clear": true
+          },
+          "staggered": {
+            "pairs": 28,
+            "closest": {
+              "pair": [
+                "T1",
+                "T2"
+              ],
+              "xz": [
+                -50.2,
+                -35.475
+              ],
+              "distance_m": 1.0253,
+              "gap_m": 0.4253,
+              "overlap": false
+            },
+            "collisions": [],
+            "review_offsets_m": [],
+            "clear": true
+          },
+          "pair80": {
+            "pairs": 28,
+            "closest": {
+              "pair": [
+                "P1",
+                "P2"
+              ],
+              "xz": [
+                -42.5,
+                -143.3
+              ],
+              "distance_m": 0.8,
+              "gap_m": 0.2,
+              "overlap": false
+            },
+            "collisions": [],
+            "review_offsets_m": [],
+            "clear": true
+          },
+          "pair100": {
+            "pairs": 28,
+            "closest": {
+              "pair": [
+                "P1",
+                "P3"
+              ],
+              "xz": [
+                -41.087,
+                -36.7
+              ],
+              "distance_m": 0.9477,
+              "gap_m": 0.3477,
+              "overlap": false
+            },
+            "collisions": [],
+            "review_offsets_m": [],
+            "clear": true
+          },
+          "pair130": {
+            "pairs": 28,
+            "closest": {
+              "pair": [
+                "P1",
+                "P3"
+              ],
+              "xz": [
+                -41.225,
+                -36.85
+              ],
+              "distance_m": 0.92403,
+              "gap_m": 0.32403,
+              "overlap": false
+            },
+            "collisions": [],
+            "review_offsets_m": [],
+            "clear": true
+          }
+        },
+        "lanes": {
+          "-0.65": {
+            "samples": 3780,
+            "unsupported": 0,
+            "max_neighbor_m": 0.139,
+            "possible_high_steps": 0,
+            "contacts": []
+          },
+          "-0.5": {
+            "samples": 3781,
+            "unsupported": 0,
+            "max_neighbor_m": 0.139,
+            "possible_high_steps": 0,
+            "contacts": []
+          },
+          "-0.4": {
+            "samples": 3782,
+            "unsupported": 0,
+            "max_neighbor_m": 0.139,
+            "possible_high_steps": 0,
+            "contacts": []
+          },
+          "0.0": {
+            "samples": 3780,
+            "unsupported": 0,
+            "max_neighbor_m": 0.139,
+            "possible_high_steps": 0,
+            "contacts": []
+          },
+          "0.4": {
+            "samples": 3778,
+            "unsupported": 0,
+            "max_neighbor_m": 0.175,
+            "possible_high_steps": 0,
+            "contacts": []
+          },
+          "0.5": {
+            "samples": 3780,
+            "unsupported": 0,
+            "max_neighbor_m": 0.175,
+            "possible_high_steps": 0,
+            "contacts": []
+          },
+          "0.65": {
+            "samples": 3780,
+            "unsupported": 0,
+            "max_neighbor_m": 0.175,
+            "possible_high_steps": 0,
+            "contacts": []
+          }
+        }
+      }
+    },
+    "profiles": 208,
+    "unprofiled": 63,
+    "static_radius_m": 0.3,
+    "static_height_m": 1.78,
+    "step_m": 0.0625,
+    "player_count": 4,
+    "trailing_proxies": 4,
+    "row_lag_m": 1.45,
+    "tail_lag_m": 2.25,
+    "notes": [
+      "Sampled static envelope and support only. The order and speed of actors in Play are unknown.",
+      "Pairwise distances are exact for the selected piecewise-linear tracks and synchronized station offsets.",
+      "No pathfinding, dynamic doors, character controller, network or actual enemy behavior tested.",
+      "street_option is a candidate line shifted within the current sidewalk near two posts, not a scene edit."
+    ]
+  },
+  "baseline_formation_failures": {
+    "market": [],
+    "street": [
+      "pair100",
+      "pair130"
+    ]
+  },
+  "joint": {
+    "present": true,
+    "rectangles_xz": [
+      [
+        -6.11,
+        -6.059581,
+        -43.0,
+        -23.996666
+      ],
+      [
+        -6.11,
+        -6.0,
+        -23.996666,
+        -23.0
+      ]
+    ],
+    "top_m": 0.209,
+    "area_m2": 1.067762,
+    "max_west_seam_m": 0.0,
+    "max_north_seam_m": 0.0,
+    "max_frontage_curb_m": 0.134,
+    "no_overlap_detected": true,
+    "adjacent_samples": 806,
+    "entity": "Hl1gNRxQ",
+    "box_samples": 2821
+  },
+  "gate": {
+    "ok": true,
+    "errors": [],
+    "entity": "G2Ma16aQ",
+    "collider": 2,
+    "samples": 4819,
+    "width_m": 6.0,
+    "grade_percent": 8.012821,
+    "corners_xyz": [
+      [
+        167.9,
+        0.1245,
+        11.0
+      ],
+      [
+        167.9,
+        0.1245,
+        17.0
+      ],
+      [
+        168.68,
+        0.062,
+        11.0
+      ],
+      [
+        168.68,
+        0.062,
+        17.0
+      ]
+    ],
+    "max_corner_error_m": 0.0,
+    "max_height_error_m": 0.0,
+    "outside": 0,
+    "contacts": {
+      "apron": {
+        "vertical_m": 0.0,
+        "horizontal_m": 0.0
+      },
+      "road": {
+        "vertical_m": 0.0,
+        "horizontal_m": 0.0
+      }
+    },
+    "tolerance_m": 0.00025
+  },
+  "road": {
+    "routes": 85,
+    "sections": 234,
+    "route_samples": 86755,
+    "unsupported": 0,
+    "matched_surfaces": 207,
+    "unprofiled_mesh_colliders": 64,
+    "crossing_samples": 28420,
+    "unsupported_crossing": 0,
+    "ends": 140,
+    "short_slots": 0,
+    "clipped_crossings": 79,
+    "special_crossings": 3,
+    "paint_samples": 12649,
+    "paint_review": 11,
+    "gate": {
+      "present": true,
+      "binding_ok": true,
+      "apron_paint_samples": 63,
+      "missing_paint": 0,
+      "transition_samples": 840,
+      "transition_errors": 0
+    },
+    "raised_over_road": [
+      "c7jXr0vo",
+      "G2Ma16aQ"
+    ],
+    "old_lane_dashes": 0,
+    "changed_bindings": [],
+    "roots": 170,
+    "root_samples": 3546,
+    "center_in_lane": [],
+    "approach_obstructions": [],
+    "crowns_at_ends": {}
+  },
+  "beacon": {
+    "garage": {
+      "distance_m": 170.344,
+      "start": [
+        -42.1,
+        1.83,
+        -143.3
+      ],
+      "end": [
+        -18.7,
+        17.83,
+        24.66849315068493
+      ],
+      "blockers": []
+    },
+    "market": {
+      "distance_m": 120.258,
+      "start": [
+        -20.9,
+        1.83,
+        -94.5
+      ],
+      "end": [
+        -18.7,
+        17.83,
+        24.66849315068493
+      ],
+      "blockers": [
+        {
+          "id": "PHFMCiEj",
+          "name": "South market upper masonry",
+          "box": 0,
+          "t": 0.46929,
+          "xyz": [
+            -19.868,
+            9.339,
+            -38.575
+          ]
+        },
+        {
+          "id": "BwO0HANU",
+          "name": "South market upper flanks",
+          "box": 0,
+          "t": 0.46955,
+          "xyz": [
+            -19.867,
+            9.343,
+            -38.545
+          ]
+        },
+        {
+          "id": "OQbl2dQ0",
+          "name": "UD Garage district workshop occupied floors",
+          "box": 0,
+          "t": 0.70992,
+          "xyz": [
+            -19.338,
+            13.189,
+            -9.9
+          ]
+        }
+      ]
+    },
+    "merge": {
+      "distance_m": 24.332,
+      "start": [
+        -19.4,
+        1.83,
+        6.35
+      ],
+      "end": [
+        -18.7,
+        17.83,
+        24.66849315068493
+      ],
+      "blockers": []
+    }
+  },
+  "raycast": {
+    "requested": 6552,
+    "received": 6552,
+    "named_samples": 5128,
+    "confirmed_meshes": 64,
+    "unconfirmed": [],
+    "rejected": {
+      "other_topmost_or_ambiguous": 1424
+    },
+    "measurements": {
+      "AVeDbwjP": {
+        "name": "West extension sidewalk 14 1",
+        "samples": 78,
+        "min_y": 0.182000011205673,
+        "max_y": 0.182000011205673
+      },
+      "BMEAypj5": {
+        "name": "RS Pavement V08 L +125.48 125.5 125.48",
+        "samples": 48,
+        "min_y": 0.142499998211861,
+        "max_y": 0.142499998211861
+      },
+      "DaaXOV1W": {
+        "name": "RS Pavement V07 L -74.02 -74.0 -74.02",
+        "samples": 39,
+        "min_y": 0.142499983310699,
+        "max_y": 0.142499998211861
+      },
+      "FzKnfDRY": {
+        "name": "RS Pavement V11 L -161.52 -160.5 -160.45",
+        "samples": 24,
+        "min_y": 0.142499998211861,
+        "max_y": 0.142499998211861
+      },
+      "H2BG4WbA": {
+        "name": "Northern frontage curb -40",
+        "samples": 156,
+        "min_y": 0.17399999499321,
+        "max_y": 0.17399999499321
+      },
+      "IOrl4BpY": {
+        "name": "East extension sidewalk 52 -1",
+        "samples": 67,
+        "min_y": 0.182000011205673,
+        "max_y": 0.182000011205673
+      },
+      "KVvAqPYJ": {
+        "name": "West extension sidewalk -49 1",
+        "samples": 78,
+        "min_y": 0.182000011205673,
+        "max_y": 0.182000011205673
+      },
+      "LM3CJM1e": {
+        "name": "Block sidewalk -78 1 -1 - QA 2",
+        "samples": 67,
+        "min_y": 0.178999990224838,
+        "max_y": 0.179000005125999
+      },
+      "N5iZlv9R": {
+        "name": "Sidewalk slabs (2)",
+        "samples": 42,
+        "min_y": 0.189999997615814,
+        "max_y": 0.189999997615814
+      },
+      "PsxiWvI2": {
+        "name": "RS Pavement V29 L +146.48 146.5 146.48",
+        "samples": 57,
+        "min_y": 0.142499998211861,
+        "max_y": 0.142499998211861
+      },
+      "RJsrs7r4": {
+        "name": "RS Pavement V04 L +146.48 146.5 146.48",
+        "samples": 56,
+        "min_y": 0.142499983310699,
+        "max_y": 0.142499998211861
+      },
+      "RO4DZDBX": {
+        "name": "Block sidewalk -78 0 -1",
+        "samples": 29,
+        "min_y": 0.178999990224838,
+        "max_y": 0.179000005125999
+      },
+      "SiblzzBn": {
+        "name": "Block sidewalk 91 2 1",
+        "samples": 91,
+        "min_y": 0.179000005125999,
+        "max_y": 0.179000005125999
+      },
+      "TvTjbXhr": {
+        "name": "Northern frontage curb -93",
+        "samples": 90,
+        "min_y": 0.17399999499321,
+        "max_y": 0.17399999499321
+      },
+      "UCjYtZ7y": {
+        "name": "West extension sidewalk -49 -1",
+        "samples": 76,
+        "min_y": 0.181999996304512,
+        "max_y": 0.182000011205673
+      },
+      "UKAzNUlP": {
+        "name": "RS Pavement V28 L -177.02 -177.0 -177.02",
+        "samples": 57,
+        "min_y": 0.142499998211861,
+        "max_y": 0.142499998211861
+      },
+      "VLtq714M": {
+        "name": "Collector sidewalk -97 0 -1",
+        "samples": 46,
+        "min_y": 0.181999996304512,
+        "max_y": 0.182000011205673
+      },
+      "VbtJFCVv": {
+        "name": "RS Pavement V32 L -177.02 -177.0 -177.02",
+        "samples": 57,
+        "min_y": 0.142499998211861,
+        "max_y": 0.142499998211861
+      },
+      "Vcg3pCuY": {
+        "name": "RS Pavement V10 L +125.48 125.5 125.48",
+        "samples": 48,
+        "min_y": 0.142499983310699,
+        "max_y": 0.142499998211861
+      },
+      "X5BMFvtL": {
+        "name": "RS Pavement V07 L -94.52 -94.5 -94.52",
+        "samples": 21,
+        "min_y": 0.142499983310699,
+        "max_y": 0.142499998211861
+      },
+      "XyzrBNH6": {
+        "name": "RS Pavement V04 L -177.02 -177.0 -177.02",
+        "samples": 55,
+        "min_y": 0.142499983310699,
+        "max_y": 0.142499998211861
+      },
+      "YqE6h6PU": {
+        "name": "RS Pavement V13 L -132.52 -132.5 -132.52",
+        "samples": 60,
+        "min_y": 0.142499983310699,
+        "max_y": 0.142499998211861
+      },
+      "ZcQfB8Zn": {
+        "name": "East extension sidewalk -49 -1",
+        "samples": 67,
+        "min_y": 0.182000011205673,
+        "max_y": 0.182000011205673
+      },
+      "ZnrOKi6w": {
+        "name": "RS Pavement V13 L -94.52 -94.5 -94.52",
+        "samples": 17,
+        "min_y": 0.142499983310699,
+        "max_y": 0.142499998211861
+      },
+      "aMMR1dRC": {
+        "name": "East extension sidewalk 14 1",
+        "samples": 68,
+        "min_y": 0.182000011205673,
+        "max_y": 0.182000011205673
+      },
+      "bRShVsb7": {
+        "name": "RS Pavement V05 L -74.02 -74.0 -74.02",
+        "samples": 39,
+        "min_y": 0.142499983310699,
+        "max_y": 0.142499998211861
+      },
+      "d7lP7QoJ": {
+        "name": "RS Pavement V06 L +125.48 125.5 125.48",
+        "samples": 48,
+        "min_y": 0.142499983310699,
+        "max_y": 0.142499998211861
+      },
+      "eDmpuWC8": {
+        "name": "RS Pavement V11 R -161.52 -160.5 -160.45",
+        "samples": 24,
+        "min_y": 0.142499998211861,
+        "max_y": 0.142499998211861
+      },
+      "f7fNRF00": {
+        "name": "RS Pavement V02 L +125.48 125.5 125.48",
+        "samples": 47,
+        "min_y": 0.142499983310699,
+        "max_y": 0.142499998211861
+      },
+      "fxpOTRPR": {
+        "name": "RS Pavement V11 L -132.52 -132.5 -132.52",
+        "samples": 38,
+        "min_y": 0.142499998211861,
+        "max_y": 0.142499998211861
+      },
+      "kWPKLY9v": {
+        "name": "RS Pavement V02 L -74.02 -74.0 -74.02",
+        "samples": 38,
+        "min_y": 0.142499983310699,
+        "max_y": 0.142499998211861
+      },
+      "knLcHgNk": {
+        "name": "West extension sidewalk 52 1",
+        "samples": 78,
+        "min_y": 0.182000011205673,
+        "max_y": 0.182000011205673
+      },
+      "lCrkS3Ap": {
+        "name": "West extension sidewalk 52 -1",
+        "samples": 76,
+        "min_y": 0.181999996304512,
+        "max_y": 0.182000011205673
+      },
+      "oIZYqzTq": {
+        "name": "Block sidewalk -78 2 -1",
+        "samples": 80,
+        "min_y": 0.179000005125999,
+        "max_y": 0.179000005125999
+      },
+      "ovRd1T8C": {
+        "name": "RS Pavement V02 L +55.98 56.0 55.98",
+        "samples": 65,
+        "min_y": 0.142499998211861,
+        "max_y": 0.142499998211861
+      },
+      "qHmJQ6Ny": {
+        "name": "RS Pavement V09 L -132.52 -132.5 -132.52",
+        "samples": 60,
+        "min_y": 0.142499983310699,
+        "max_y": 0.142499998211861
+      },
+      "qJCuvPaF": {
+        "name": "Northern frontage curb 50",
+        "samples": 90,
+        "min_y": 0.17399999499321,
+        "max_y": 0.17399999499321
+      },
+      "r3jadeR7": {
+        "name": "West extension sidewalk 14 -1",
+        "samples": 76,
+        "min_y": 0.181999996304512,
+        "max_y": 0.182000011205673
+      },
+      "reRhCp5z": {
+        "name": "RS Pavement V02 L +159.48 159.5 159.48",
+        "samples": 44,
+        "min_y": 0.142499983310699,
+        "max_y": 0.142499998211861
+      },
+      "rjX4Ewg6": {
+        "name": "Block sidewalk 91 1 1",
+        "samples": 147,
+        "min_y": 0.178999990224838,
+        "max_y": 0.179000005125999
+      },
+      "tEXy7MnW": {
+        "name": "RS Pavement V04 L -139.52 -139.5 -139.52",
+        "samples": 74,
+        "min_y": 0.142499983310699,
+        "max_y": 0.142499998211861
+      },
+      "tWKbVqlr": {
+        "name": "RS Pavement V04 L -93.52 -93.5 -93.52",
+        "samples": 263,
+        "min_y": 0.142499983310699,
+        "max_y": 0.142499998211861
+      },
+      "wUgnBPxD": {
+        "name": "RS Pavement V24 L -177.02 -177.0 -177.02",
+        "samples": 57,
+        "min_y": 0.142499998211861,
+        "max_y": 0.142499998211861
+      },
+      "weu3HW0V": {
+        "name": "RS Pavement V05 L -94.52 -94.5 -94.52",
+        "samples": 27,
+        "min_y": 0.142499998211861,
+        "max_y": 0.142499998211861
+      },
+      "wy4C51vO": {
+        "name": "RS Pavement V06 L +55.98 56.0 55.98",
+        "samples": 66,
+        "min_y": 0.142499998211861,
+        "max_y": 0.142499998211861
+      },
+      "xlhd6HwB": {
+        "name": "RS Pavement V04 L +100.48 100.5 100.48",
+        "samples": 73,
+        "min_y": 0.142499983310699,
+        "max_y": 0.142499998211861
+      },
+      "yOEpVYoE": {
+        "name": "East extension sidewalk 14 -1",
+        "samples": 65,
+        "min_y": 0.182000011205673,
+        "max_y": 0.182000011205673
+      },
+      "yS8jU1kS": {
+        "name": "East extension sidewalk -49 1",
+        "samples": 69,
+        "min_y": 0.182000011205673,
+        "max_y": 0.182000011205673
+      },
+      "yczcBqoo": {
+        "name": "East extension sidewalk 52 1",
+        "samples": 69,
+        "min_y": 0.182000011205673,
+        "max_y": 0.182000011205673
+      },
+      "yetLOv8y": {
+        "name": "RS Pavement V11 L -94.52 -94.5 -94.52",
+        "samples": 15,
+        "min_y": 0.142499983310699,
+        "max_y": 0.142499998211861
+      },
+      "ylEPf6Lj": {
+        "name": "RS Pavement V02 L -45.02 -45.0 -45.02",
+        "samples": 107,
+        "min_y": 0.142499983310699,
+        "max_y": 0.142499998211861
+      },
+      "zr4AOxeX": {
+        "name": "RS Pavement V09 L -94.52 -94.5 -94.52",
+        "samples": 17,
+        "min_y": 0.142499998211861,
+        "max_y": 0.142499998211861
+      },
+      "zt3PbAMn": {
+        "name": "RS Pavement V33 L +100.48 100.5 100.48",
+        "samples": 75,
+        "min_y": 0.142499998211861,
+        "max_y": 0.142499998211861
+      },
+      "BKG6TJip": {
+        "name": "RS Crossing approaches 0 1",
+        "samples": 172,
+        "min_y": 0.00104007869958878,
+        "max_y": 0.178098544478416
+      },
+      "r2i59TDs": {
+        "name": "RS Crossing approaches 0 2",
+        "samples": 202,
+        "min_y": 0.00104032270610332,
+        "max_y": 0.178098320960999
+      },
+      "IMKVSmnn": {
+        "name": "RS Crossing approaches 0 3",
+        "samples": 113,
+        "min_y": 0.00115869881119579,
+        "max_y": 0.13909900188446
+      },
+      "D5zDldbQ": {
+        "name": "RS Crossing approaches 0 0",
+        "samples": 223,
+        "min_y": 0.00103937834501266,
+        "max_y": 0.178160861134529
+      },
+      "CEb9uRyL": {
+        "name": "RS Crossing approaches 1 2",
+        "samples": 118,
+        "min_y": 0.0216482616961002,
+        "max_y": 0.175599992275238
+      },
+      "Y6n4xOiD": {
+        "name": "RS Crossing approaches 1 0",
+        "samples": 133,
+        "min_y": 0.000599834136664867,
+        "max_y": 0.164502054452896
+      },
+      "zPEWl17O": {
+        "name": "RS Crossing approaches 1 3",
+        "samples": 30,
+        "min_y": 0.00104110653046519,
+        "max_y": 0.143299996852875
+      },
+      "T1PL5UPF": {
+        "name": "RS Crossing approaches 2 0",
+        "samples": 254,
+        "min_y": 0.00153942964971066,
+        "max_y": 0.174742937088013
+      },
+      "Uvtj0Vcn": {
+        "name": "RS Crossing approaches 2 2",
+        "samples": 205,
+        "min_y": 0.00104031153023243,
+        "max_y": 0.178098306059837
+      },
+      "FdJRZD0T": {
+        "name": "RS Crossing approaches 2 3",
+        "samples": 147,
+        "min_y": 0.00103934656362981,
+        "max_y": 0.1391591578722
+      },
+      "LRAZjhtm": {
+        "name": "RS Crossing approaches 2 1",
+        "samples": 110,
+        "min_y": 0.00103995576500893,
+        "max_y": 0.178098544478416
+      }
+    }
+  },
+  "vehicles": {
+    "clusters": 23,
+    "vehicles": 58,
+    "kinds": {
+      "van": 18,
+      "sedan": 34,
+      "taxi": 6
+    },
+    "damage": {
+      "1": 22,
+      "2": 19,
+      "3": 17
+    },
+    "doors": 21,
+    "tire_samples": 464,
+    "road_samples": 15138,
+    "crossings_and_bays": 89,
+    "clearance_lower_bounds_m": {
+      "zebra": 1.0378,
+      "path": 1.4518,
+      "vehicle": 0.2647,
+      "prop": 0.1675,
+      "curb": 0.1675
+    },
+    "max_tire_gap_m": 1.3877787807814457e-17
+  },
+  "trails": {
+    "placements": {
+      "V01": {
+        "car": 15.4418,
+        "door": 17.4578,
+        "landing": 36.844,
+        "route": 130.714
+      },
+      "V03": {
+        "car": 37.5264,
+        "door": 38.3384,
+        "landing": 26.394,
+        "route": 73.297
+      },
+      "V05": {
+        "car": 21.8906,
+        "door": 24.2833,
+        "landing": 35.694,
+        "route": 87.014
+      },
+      "V08": {
+        "car": 26.4377,
+        "door": 47.8499,
+        "landing": 19.677,
+        "route": 142.844
+      },
+      "V11": {
+        "car": 77.413,
+        "door": 83.0467,
+        "landing": 5.477,
+        "route": 59.544
+      },
+      "V25": {
+        "car": 22.1257,
+        "door": 24.1632,
+        "landing": 18.427,
+        "route": 116.927
+      },
+      "V26": {
+        "car": 44.2374,
+        "door": 46.4511,
+        "landing": 10.977,
+        "route": 111.227
+      },
+      "M13": {
+        "car": 25.3766,
+        "door": 37.8853,
+        "landing": 21.194,
+        "route": 86.994
+      },
+      "M14": {
+        "car": 9.9306,
+        "door": 9.2681,
+        "landing": 6.094,
+        "route": 63.044
+      },
+      "M18": {
+        "car": 47.4407,
+        "door": 48.7707,
+        "landing": 14.427,
+        "route": 73.227
+      },
+      "M19": {
+        "car": 18.006,
+        "door": 17.3435,
+        "landing": 11.427,
+        "route": 73.297
+      },
+      "M20": {
+        "car": 35.7707,
+        "door": 42.5638,
+        "landing": 19.427,
+        "route": 68.327
+      },
+      "M25": {
+        "car": 43.766,
+        "door": 45.8035,
+        "landing": 15.177,
+        "route": 137.644
+      },
+      "M30": {
+        "car": 27.0189,
+        "door": 32.1032,
+        "landing": 6.094,
+        "route": 99.244
+      }
+    },
+    "min_clearance_m": {
+      "car": 9.9306,
+      "door": 9.2681,
+      "landing": 5.477,
+      "route": 59.544
+    },
+    "types": {
+      "prop": 14,
+      "rain": 117,
+      "patch": 128,
+      "skid": 32
+    },
+    "roads": 67
+  },
+  "budget": {
+    "baseline": "all57_before",
+    "target": "all57_closed",
+    "projected": false,
+    "scope": "Visible authored mesh bindings with exact staged IDs. Excludes unmeasured meshes and presets. PNG bytes refer to staged source files, not runtime memory.",
+    "before": {
+      "mesh_instances": 1789,
+      "distinct_meshes": 697,
+      "materials": 213,
+      "preset_instances": 162,
+      "matched_instances": 285,
+      "matched_meshes": 285,
+      "instance_triangles": 312304,
+      "unique_triangles": 312304,
+      "unmeasured_instances": 1504,
+      "unmeasured_meshes": 412,
+      "unmeasured_repeats": {
+        "Joint130": 2,
+        "RS_Hedge_Overcast": 20,
+        "TransitBollard": 4,
+        "RS_Coconut_Overcast": 80,
+        "Box001": 991
+      },
+      "known_atlases": 8,
+      "unknown_atlas_dimensions": 0,
+      "known_atlas_pixels": 27262976,
+      "known_source_png_bytes": 20165798,
+      "materials_without_atlas_manifest": 205,
+      "triangles_by_pack": {
+        "RS53Quarter": 62441,
+        "RS54Fleet": 42613,
+        "RS56District": 38823,
+        "RS35District": 21530,
+        "RS55Sidewalk": 20413,
+        "RS54Outbreak": 19672,
+        "RS47Kerb": 14102,
+        "RS42Inside": 12460,
+        "RS39Meridian": 9596,
+        "RS46Street": 9267,
+        "RS50Leaf": 9254,
+        "RS52Register": 7378,
+        "RS40Stair": 7349,
+        "RS35Static": 7008,
+        "RS56Returns": 6367,
+        "RS37Returns": 5492,
+        "RS50Garden": 4770,
+        "RS43InteriorTrim": 3740,
+        "RS36Finish": 2220,
+        "RS47Paint": 2206,
+        "RS49Junction": 2124,
+        "RS51Arcade": 1444,
+        "RS49Returns": 1283,
+        "RS51Return": 330,
+        "RS56Canopy": 264,
+        "RS48Access": 158
+      },
+      "atlases": [
+        "RS35District",
+        "RS36Finish",
+        "RS42Inside",
+        "RS50Shade",
+        "RS53Quarter",
+        "RS54Outbreak",
+        "RS55Sidewalk",
+        "RS56District"
+      ]
+    },
+    "after": {
+      "mesh_instances": 1833,
+      "distinct_meshes": 741,
+      "materials": 214,
+      "preset_instances": 162,
+      "matched_instances": 329,
+      "matched_meshes": 329,
+      "instance_triangles": 330343,
+      "unique_triangles": 330343,
+      "unmeasured_instances": 1504,
+      "unmeasured_meshes": 412,
+      "unmeasured_repeats": {
+        "Joint130": 2,
+        "RS_Hedge_Overcast": 20,
+        "TransitBollard": 4,
+        "RS_Coconut_Overcast": 80,
+        "Box001": 991
+      },
+      "known_atlases": 9,
+      "unknown_atlas_dimensions": 0,
+      "known_atlas_pixels": 31457280,
+      "known_source_png_bytes": 24175271,
+      "materials_without_atlas_manifest": 205,
+      "triangles_by_pack": {
+        "RS57Compact": 109283,
+        "RS54Fleet": 42613,
+        "RS53Quarter": 32446,
+        "RS57Finish": 25384,
+        "RS56District": 21299,
+        "RS54Outbreak": 14364,
+        "RS47Kerb": 14102,
+        "RS55Sidewalk": 10426,
+        "RS46Street": 9267,
+        "RS50Leaf": 9254,
+        "RS35Static": 7008,
+        "RS40Stair": 5591,
+        "RS37Returns": 5492,
+        "RS50Garden": 4770,
+        "RS42Inside": 3540,
+        "RS36Finish": 2220,
+        "RS47Paint": 2206,
+        "RS49Junction": 2124,
+        "RS57Lane": 1727,
+        "RS35District": 1606,
+        "RS51Arcade": 1444,
+        "RS49Returns": 1283,
+        "RS57Corners": 756,
+        "RS56Returns": 700,
+        "RS57M06": 686,
+        "RS51Return": 330,
+        "RS56Canopy": 264,
+        "RS48Access": 158
+      },
+      "atlases": [
+        "RS35District",
+        "RS36Finish",
+        "RS42Inside",
+        "RS50Shade",
+        "RS53Quarter",
+        "RS54Outbreak",
+        "RS55Sidewalk",
+        "RS56District",
+        "RS57Finish"
+      ]
+    },
+    "changes": {
+      "instance_triangles": {
+        "before": 312304,
+        "after": 330343,
+        "change": 18039,
+        "percent": 5.776
+      },
+      "unique_triangles": {
+        "before": 312304,
+        "after": 330343,
+        "change": 18039,
+        "percent": 5.776
+      },
+      "mesh_instances": {
+        "before": 1789,
+        "after": 1833,
+        "change": 44,
+        "percent": 2.459
+      },
+      "materials": {
+        "before": 213,
+        "after": 214,
+        "change": 1,
+        "percent": 0.469
+      },
+      "known_atlases": {
+        "before": 8,
+        "after": 9,
+        "change": 1,
+        "percent": 12.5
+      },
+      "known_atlas_pixels": {
+        "before": 27262976,
+        "after": 31457280,
+        "change": 4194304,
+        "percent": 15.385
+      },
+      "known_source_png_bytes": {
+        "before": 20165798,
+        "after": 24175271,
+        "change": 4009473,
+        "percent": 19.883
+      }
+    },
+    "same_entities": 285,
+    "same_entity_triangles": {
+      "before": 312304,
+      "after": 302476,
+      "change": -9828,
+      "percent": -3.147
+    },
+    "unmeasured_mesh_counts_unchanged": true,
+    "compact": {
+      "planned": 70,
+      "bound": 70,
+      "triangles": {
+        "before": 119111,
+        "after": 109283,
+        "change": -9828,
+        "percent": -8.251
+      },
+      "source_vertices": {
+        "before": 249007,
+        "after": 222006,
+        "change": -27001,
+        "percent": -10.843
+      }
+    }
+  },
+  "classic_batch": 365,
+  "views": [
+    {
+      "id": "A_dispatch",
+      "title": "Bàn điều phối",
+      "position": [
+        -47.2,
+        1.97,
+        -152.06
+      ],
+      "rotation": [
+        5,
+        190,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "2b3a2794622d59908241a445a3dc07103e044859779e7eeb2085489defb7e003",
+      "right": "all57_review",
+      "right_sha256": "16bda6789e93c0de2236de03ef5c50cb1e6133fd3befa2163e28687c76861ee7"
+    },
+    {
+      "id": "A_aid",
+      "title": "Tủ vật tư y tế",
+      "position": [
+        -39.1,
+        1.81,
+        -150.85
+      ],
+      "rotation": [
+        4,
+        83,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "45eac3f28a22f4de7725e8328c2efe205c2a642a5897788faf05c00b2123454d",
+      "right": "all57_review",
+      "right_sha256": "41f7c8b4538f7fedc1e49d877d723c70503afbbc5f13edce50817553fd01c37a"
+    },
+    {
+      "id": "A_bay",
+      "title": "Khoang xe cứu thương",
+      "position": [
+        -43.93,
+        1.84,
+        -141.91
+      ],
+      "rotation": [
+        4,
+        172,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "21648701ea83289e447e606fe4318212b434f7ec0aec31f127076570e2e90e19",
+      "right": "all57_review",
+      "right_sha256": "cbc7eaf4947253d9bdb8ed025355c36586bd0684c119eb4baf8c115c5efba9bb"
+    },
+    {
+      "id": "B_register",
+      "title": "Quầy tính tiền",
+      "position": [
+        -21.32,
+        1.73,
+        -97.04
+      ],
+      "rotation": [
+        12,
+        90,
+        0
+      ],
+      "left": "all57_restored",
+      "left_sha256": "a52ee2800c65b81e0ee1e77bc3fbf5f606fa059942b5d2801174af0c63275ee8",
+      "right": "all57_lastlook",
+      "right_sha256": "4fbff7a2f09b52590576894e90d007bdecccd5b2fe5ccc12d13b0ddb220e4bfc"
+    },
+    {
+      "id": "B_shelves",
+      "title": "Dãy kệ nhu yếu phẩm",
+      "position": [
+        -21.43,
+        1.87,
+        -94.5
+      ],
+      "rotation": [
+        9,
+        270,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "133c6b9f7354e534fcc32407568452710c23a866880eed0e82d00a592cd59ba6",
+      "right": "all57_review",
+      "right_sha256": "14e5f6c58aea9df7814867ca03076a33e1abe7447ced5371bda125b9f045a711"
+    },
+    {
+      "id": "B_aisle",
+      "title": "Lối giữa hai dãy hàng",
+      "position": [
+        -20.68,
+        1.78,
+        -93.02
+      ],
+      "rotation": [
+        8,
+        180,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "387eb47c421d10094b95c7103c4fa3d5978022503e170362efd1827e91f0fd1d",
+      "right": "all57_post",
+      "right_sha256": "31a4a9eb09d53e156e618e5910e1488ef2484eaf01b64841926aeda89ecaeb4b"
+    },
+    {
+      "id": "C_triage",
+      "title": "Bàn tiếp nhận sơ tán",
+      "position": [
+        4.14,
+        1.89,
+        25.75
+      ],
+      "rotation": [
+        5,
+        79,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "385d50ee9967c6c6a1a96054baa3a1a94142d21cd3b51ada55ff980631d3bcb1",
+      "right": "all57_review",
+      "right_sha256": "aba3c842ff45ba1bca2d0aed88b3ceedaf2e78902a4d45ee590f54d51a57e429"
+    },
+    {
+      "id": "C_duty",
+      "title": "Phòng bảo vệ",
+      "position": [
+        -9.8,
+        1.89,
+        31.23
+      ],
+      "rotation": [
+        6,
+        181,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "da425ee0b8a405f7cec7bb7b4a2b3da76315c7581a694010a12da53191d68ef2",
+      "right": "all57_review",
+      "right_sha256": "95256dcdd9bbeb6dfed2c294cf076fc6b8388fc168a6c893010f1920d38af15a"
+    },
+    {
+      "id": "C_archive",
+      "title": "Phòng lưu trữ",
+      "position": [
+        -17.02,
+        1.91,
+        35.1
+      ],
+      "rotation": [
+        6,
+        55,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "b3c4ab844bca1b575a30c4005af9e9afc434949156a06e5258991641e73e5411",
+      "right": "all57_post",
+      "right_sha256": "4a55298445b76b5647014e73659efeaf8e6170435ea14dd38e62873d8149e1ff"
+    },
+    {
+      "id": "D_landing",
+      "title": "Chiếu nghỉ phía nam",
+      "position": [
+        6.31,
+        3.96,
+        33.3
+      ],
+      "rotation": [
+        1,
+        179,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "ea5b7d9781fedbcd500874e4f041298dcaab325e6de4f8b74c3cd4ce2a605690",
+      "right": "all57_review",
+      "right_sha256": "581ef06497681217acb5b89b9298fcbe164669b32cec71a8b7a0e7ca02264038"
+    },
+    {
+      "id": "D_stair",
+      "title": "Chân cầu thang",
+      "position": [
+        2.5,
+        1.82,
+        28.68
+      ],
+      "rotation": [
+        -6,
+        0,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "a190f9cc611f3d0a9c31b1b095daceaf1c574c0d26099b4df07f5be257e5b21e",
+      "right": "all57_post",
+      "right_sha256": "c9640e706608b791472b17591e88620b86dbc4f9a4b3a0075aae6c63a2e448da"
+    },
+    {
+      "id": "D_exit",
+      "title": "Lối ra sân đáp",
+      "position": [
+        6.12,
+        8.83,
+        33.19
+      ],
+      "rotation": [
+        0,
+        182,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "40010d9c53f5fa51f729cd73bd204496f5fa2a5e2ff54f87f9c330b368131ad1",
+      "right": "all57_lastlook",
+      "right_sha256": "86cda0a9c13cd0aa0bdcc0ccd33ed28b0717c8dfc01d643d529e4f619672e9dd"
+    },
+    {
+      "id": "Tower_desk",
+      "title": "Tháp C · Quầy khách",
+      "position": [
+        13.33,
+        1.76,
+        80.47
+      ],
+      "rotation": [
+        8,
+        320,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "34057ab957de9bc9e9dbdc9491f49083b7324b7b64fb23f4ce28f657eb942ce0",
+      "right": "all57_review",
+      "right_sha256": "663082271da2829a36adc699c92c6ad5bb95557e5a74ff10de65f4576a37b55d"
+    },
+    {
+      "id": "Tower_lift",
+      "title": "Tháp C · Cụm thang máy",
+      "position": [
+        14,
+        1.83,
+        82.15
+      ],
+      "rotation": [
+        2,
+        0,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "565f200f65faa620f2f6f032c16a7aa33fa74ec0be7a9293f95960a31b2300c0",
+      "right": "all57_post",
+      "right_sha256": "d58f7f77c69ce32eabfaec21706b590dd69526bd9f39f66d3cea95ef0bde3671"
+    },
+    {
+      "id": "Station_ticket",
+      "title": "Ga Đông · Quầy vé",
+      "position": [
+        153.32,
+        1.8,
+        13
+      ],
+      "rotation": [
+        4,
+        90,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "17f35005bf41257978e79f182171406c209cd014a868f185340efa30fcc2e81f",
+      "right": "all57_post",
+      "right_sha256": "397d5dc3dda65919f0a5710d94561f48ef41dbb82d1275fa1fe67bdc2ab7fc30"
+    },
+    {
+      "id": "Station_seats",
+      "title": "Ga Đông · Ghế chờ",
+      "position": [
+        152,
+        1.86,
+        16.9
+      ],
+      "rotation": [
+        6,
+        180,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "d7eac754f2fcf3a3ee816a7ce8244cec18f51478ad392495feff6ee4a12023b2",
+      "right": "all57_post",
+      "right_sha256": "788468173397cbd594aad3f8c3aa150cffd0487c43abad73b26f60ea94edd15f"
+    },
+    {
+      "id": "A_tools",
+      "title": "Góc dụng cụ",
+      "position": [
+        -45.4,
+        1.84,
+        -151.25
+      ],
+      "rotation": [
+        8,
+        155,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "4652f7c34ef2ffe0d345d0b956151cd0ff8eddb1943405d08a239a0f98bdb3bd",
+      "right": "all57_review",
+      "right_sha256": "35409e38390b9dfb36c8ff0f28e2df1e016fb18d9f2845b30e0b1a0fc28c0d96"
+    },
+    {
+      "id": "A_egress",
+      "title": "Đường ra sân",
+      "position": [
+        -46.2,
+        1.82,
+        -151.31
+      ],
+      "rotation": [
+        2,
+        346,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "850dffd875f6a22aac90cadf7a61a1853cf8acc8c70933e1b7bd9938bc322936",
+      "right": "all57_post",
+      "right_sha256": "cb376fecc05cca644abe4f96462def2a11a6df85610090d44765b7bb3481aa39"
+    },
+    {
+      "id": "B_receive",
+      "title": "Cửa nhận hàng",
+      "position": [
+        -20.55,
+        1.84,
+        -90.26
+      ],
+      "rotation": [
+        10,
+        38,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "c8763d0f520ca6ede92abb95e77ea83c7d37dbf496b5f310c702b83b964c1700",
+      "right": "all57_post",
+      "right_sha256": "a0ed9fbf3dfa719b1da7082d46408f887e47b7dfd27c838f18c56f78167ae468"
+    },
+    {
+      "id": "B_entry",
+      "title": "Cửa chính của chợ",
+      "position": [
+        -20.8,
+        1.79,
+        -101.9
+      ],
+      "rotation": [
+        5,
+        8,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "a88bdbc4e9bd495b33dfeac1ec23bd9c62f8c18d147884156a206c77a2b0e987",
+      "right": "all57_post",
+      "right_sha256": "eeee5d82ef83a1f2e9f54027ad2e93c513e603ce6e067e1e2cb19e8045bb2e4c"
+    },
+    {
+      "id": "C_desk",
+      "title": "Quầy trực đêm",
+      "position": [
+        -3.22,
+        1.87,
+        25.15
+      ],
+      "rotation": [
+        6,
+        292,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "47aebfdb725a94ed7be2d0441680ef1aa92d9446833d428a6cff7ca94a536d9e",
+      "right": "all57_post",
+      "right_sha256": "eeab12ff4d5906e75db314db894a029e8d0bb517d98a5da1f16b8e17e71b1292"
+    },
+    {
+      "id": "C_breaker",
+      "title": "Khu cầu dao",
+      "position": [
+        -12.8,
+        1.84,
+        31.54
+      ],
+      "rotation": [
+        0,
+        108,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "ccb8fab45ea565719ee61472f2afd3cc0f52e7fc9b66d85db3f0bb98f02f19a5",
+      "right": "all57_post",
+      "right_sha256": "badf346627819f27c0eb1ef6b1accefa6781ef50e5c901c0be2b0bd990450462"
+    },
+    {
+      "id": "D_half",
+      "title": "Điểm đổi hướng",
+      "position": [
+        4.24,
+        5.88,
+        27.5
+      ],
+      "rotation": [
+        2,
+        4,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "1b67121b48c7e865f8fb08a6c105648024292a28de83bf72c21d44f802f55523",
+      "right": "all57_post",
+      "right_sha256": "b1c031b0d26d359fb2922fbeae41f13c1c10f7170f7ccae1c2b22c4e6c05c8e9"
+    },
+    {
+      "id": "D_skyline",
+      "title": "Đường nhìn từ chiếu nghỉ",
+      "position": [
+        2.5,
+        3.88,
+        37
+      ],
+      "rotation": [
+        -36,
+        5,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "64b1a684af9f0815d7f3cc711fcbb6e2b851d161638be8cda058298b117bbfb1",
+      "right": "all57_post",
+      "right_sha256": "c91a0157a075e8193777621c592a6cb2a8807b72d50cd01979d404f07806d07c"
+    },
+    {
+      "id": "Tower_entry",
+      "title": "Tháp C · Lối vào",
+      "position": [
+        14,
+        1.86,
+        76.44
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "a680a039d5a1f343bb04c2fcd12bb31f3736be47d34ee673ab90c6494ab36079",
+      "right": "all57_post",
+      "right_sha256": "a28f2ed309b794c5c946971e6942fe32058fbd6288f253719efa8724055de8f1"
+    },
+    {
+      "id": "Station_board",
+      "title": "Ga Đông · Bảng giờ tàu",
+      "position": [
+        152,
+        1.87,
+        22.8
+      ],
+      "rotation": [
+        -7,
+        180,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "8e47525383e9408f3a365dbd36f2e26582a1e51f70cf8ba5057600eada81ef44",
+      "right": "all57_post",
+      "right_sha256": "748bded5779c28fd10d5ed0708b534ecd7915d963d7a3e3891b2f27abbe73b53"
+    },
+    {
+      "id": "borderSouth",
+      "title": "Ranh phía nam",
+      "position": [
+        -42.95,
+        1.82,
+        -163.6
+      ],
+      "rotation": [
+        3,
+        181,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "502586060f17f3c966f197fceba6acc896e927bddfaab2dbea83a3ab4f952b6d",
+      "right": "all57_review",
+      "right_sha256": "1c3ded823e38805d4a432a4efbd3ad73ef0ca38e8b46840a911586db7bfa73b5"
+    },
+    {
+      "id": "borderEast",
+      "title": "Ranh phía đông",
+      "position": [
+        172.76,
+        1.86,
+        -48.91
+      ],
+      "rotation": [
+        2,
+        89,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "2917151c6d9ef0da3e94d7481f03f48c6e22d1eb2bfee0190602015e78c26a07",
+      "right": "all57_review",
+      "right_sha256": "0da63b57e84449216ee12fa23bbe7020d07d3e14c7e438ba7caa8a2e91200aa6"
+    },
+    {
+      "id": "borderWest",
+      "title": "Ranh phía tây",
+      "position": [
+        -172.88,
+        1.84,
+        14.09
+      ],
+      "rotation": [
+        3,
+        269,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "2f9555f9d1cb742dae5353bc6c33f5d1d5dbfb1538ca6e8a3a823aaa5c68d2b4",
+      "right": "all57_post",
+      "right_sha256": "7579a9f7513211e0a292ea9c0afcc711b9663198e711ba2c7b01895f8a7f3ca2"
+    },
+    {
+      "id": "borderNorth",
+      "title": "Ranh phía bắc",
+      "position": [
+        -97.02,
+        1.86,
+        176.6
+      ],
+      "rotation": [
+        4,
+        2,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "4a84b65ad4109cf41161cb749d0c8273176c334cca9a3438077c7cf62c32da0c",
+      "right": "all57_post",
+      "right_sha256": "a1b0723e3ea7b731cbb081490f5232c04d16d935ba731cbe68be7f31b2409f44"
+    },
+    {
+      "id": "borderQuay",
+      "title": "Bến ven kênh",
+      "position": [
+        131.94,
+        1.86,
+        174.55
+      ],
+      "rotation": [
+        1,
+        4,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "01f4673f7ef622e977cb4a20912ccb4e5aa49d2ef96f784714625aef8a8ce167",
+      "right": "all57_review",
+      "right_sha256": "e71f77e2df627cd54dfa46e5d4db9ac921fdbfd533dbf4afa35e02656ae61154"
+    },
+    {
+      "id": "borderSE",
+      "title": "Góc đông nam",
+      "position": [
+        176.46,
+        2.56,
+        -164.76
+      ],
+      "rotation": [
+        4,
+        135,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "719c1cbb803f818010991e14bbcffa783047999f6509c358b1de3247f8f76d0f",
+      "right": "all57_lastlook",
+      "right_sha256": "8595788c978ce91bffb4e31cc385e17a148fcca3531af03a9246eca0c01ae6e9"
+    },
+    {
+      "id": "borderUpper",
+      "title": "Rìa tây từ trên cao",
+      "position": [
+        -160.57,
+        15.7,
+        -96.09
+      ],
+      "rotation": [
+        12,
+        247,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "039aeba55d87357ddf7dcbb2276690b678cfd6068772d7ac875cc6f99ad7f7ca",
+      "right": "all57_post",
+      "right_sha256": "7b1789e44c2ed577a96385a5816aec307bdb4c840a4d3e7b9500ca0e8a0faf8f"
+    },
+    {
+      "id": "greenB",
+      "title": "Bồn cây gần tòa B",
+      "position": [
+        21.37,
+        1.9,
+        42.11
+      ],
+      "rotation": [
+        22,
+        248,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "5568ef5c047fa8185cf5d0a9909c2674b64529f1632338e97454ff098bc0b97f",
+      "right": "all57_post",
+      "right_sha256": "0cf479b7c316a52a069383cc4ea2d77184f806ce5d70da6de584ff43e89cdc52"
+    },
+    {
+      "id": "greenC",
+      "title": "Khoảng xanh phía công viên",
+      "position": [
+        -21.1,
+        1.84,
+        59.14
+      ],
+      "rotation": [
+        21,
+        68,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "dabdd3818f3b5de030f042dab056b6652b205270186a27b39d6ff9e2a0f2a0fd",
+      "right": "all57_post",
+      "right_sha256": "813449ce367b336dca11abd8893ff2ee48fba46e10936dd51a8dafdc57d17fdc"
+    },
+    {
+      "id": "greenTree",
+      "title": "Gốc cây cạnh ngã tư",
+      "position": [
+        -31.91,
+        1.89,
+        -43.84
+      ],
+      "rotation": [
+        19,
+        327,
+        0
+      ],
+      "left": "all57_post",
+      "left_sha256": "b25e43157d73c56de8b58cc1f12fc3365f845b7960edbbdd08bb72219c2ec127",
+      "right": "all57_lastlook",
+      "right_sha256": "87605d3b9ed754b5be564d2c4c0737c5495819e4f74fbce11c4ae561eb78eba1"
+    },
+    {
+      "id": "greenBelt",
+      "title": "Hành lang xanh phía bắc",
+      "position": [
+        -56.14,
+        1.76,
+        128.18
+      ],
+      "rotation": [
+        10,
+        31,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "7a90639db5f4d7193c6d96a92811741720df33e42af2ddabddadd96dab817233",
+      "right": "all57_lastlook",
+      "right_sha256": "9170ddfb6168a3ce1bedbaf2e40b46b32a9c6230a3f4c9e466c1689abccab606"
+    },
+    {
+      "id": "greenHedge",
+      "title": "Hàng cây bụi",
+      "position": [
+        62.6,
+        1.76,
+        149.52
+      ],
+      "rotation": [
+        12,
+        205,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "9e6e1279ec68c4ab939820b536ec31928af3b59ad6911e69d250b861254d7ca7",
+      "right": "all57_lastlook",
+      "right_sha256": "fd25b58dfda8edf0d9a4e96dd836c81180177e21e50fff1b7a1e348ea9335232"
+    },
+    {
+      "id": "greenPalm",
+      "title": "Gốc cọ phía tây",
+      "position": [
+        -154.77,
+        1.8,
+        -44.28
+      ],
+      "rotation": [
+        16,
+        316,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "4e157f6e2a9a6d5fac792a4f542e0d4f9f5dec5b1d584e0837882de3f2ecd766",
+      "right": "all57_post",
+      "right_sha256": "9323cbb2f6c76a38a0bfe2c09a40c0bb12a2a682b702ae68058392f5d32f101d"
+    },
+    {
+      "id": "gate",
+      "title": "Cổng dịch vụ ga Đông",
+      "position": [
+        170.95,
+        0.78,
+        14.5
+      ],
+      "rotation": [
+        19,
+        263,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "0b8bed8b528b1e78951909bb8983c1de798bee42057211da3b01cdedc54fa599",
+      "right": "all57_post",
+      "right_sha256": "d969a4072deb4cdbc629824057c47b36c35588badabdb412b19254e76e49924a"
+    },
+    {
+      "id": "gateSide",
+      "title": "Mép dốc ở cổng ga",
+      "position": [
+        168.13,
+        0.32,
+        11.21
+      ],
+      "rotation": [
+        5,
+        0,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "253daec87677f6de443edfc27bbd40447e870727fbd4806a1875db5f528bcb39",
+      "right": "all57_post",
+      "right_sha256": "a4cdbab7362ff7ff0618376b403b6ef78464b2949fdd4fffdca108c900754d26"
+    },
+    {
+      "id": "slabWide",
+      "title": "Đoạn nối mặt đường",
+      "position": [
+        -8,
+        14,
+        -23
+      ],
+      "rotation": [
+        89.995,
+        0,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "0f9c823f3dfa39edb101bf53db73d838fd7cf6ee20183a17e3c9c1e904d95266",
+      "right": "all57_post",
+      "right_sha256": "25a4f73102e4993f27b3d809a6ecd4099c6d276fcdc71f8fe9b30c3e263ecb41"
+    },
+    {
+      "id": "slabNear",
+      "title": "Cận cảnh mối nối",
+      "position": [
+        -7.73,
+        1.8,
+        -27.5
+      ],
+      "rotation": [
+        18,
+        0,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "40ae4e179b48524211ded5f0799f7e85581dc17c66494644a5358a7afdaf9c81",
+      "right": "all57_post",
+      "right_sha256": "95fb2d112ccec2c2d74a0e2e4dbfc65208170b352e96dacc3b7a90d6c7879d17"
+    },
+    {
+      "id": "van22",
+      "title": "Xe giao hàng trên V22",
+      "position": [
+        -171,
+        1.82,
+        -77.24
+      ],
+      "rotation": [
+        4,
+        103,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "3b2f3c81d76be0376ef853d9337104429b25e16db0eea2941d6ea6022bbc1623",
+      "right": "all57_review",
+      "right_sha256": "aacec31604e1ccce357cbf52347235a2f76e57e90d5e48ce624f5e7e6a6307b1"
+    },
+    {
+      "id": "boulevard",
+      "title": "Đại lộ Meridian",
+      "position": [
+        -51.17,
+        1.84,
+        15.65
+      ],
+      "rotation": [
+        4,
+        95,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "a33a48066c0a3fac7d741fb2eb2212198ef97241ca167001e7e42c33da0995a1",
+      "right": "all57_review",
+      "right_sha256": "f2518501fa0d9b0c0c9197f94fc0d9856802c69ccbf50b277022e7642ab10cf9"
+    },
+    {
+      "id": "jam",
+      "title": "Điểm ùn xe",
+      "position": [
+        -44.95,
+        1.89,
+        -38.71
+      ],
+      "rotation": [
+        9,
+        1,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "394852ddc2f7512b7c581d50800a60675d7855fac625f6e94bf9655fd150f8a3",
+      "right": "all57_post",
+      "right_sha256": "ab73ba81b46360a22f7e05d0e37e7fb68628cb042e15340b0903efbcaeb21957"
+    },
+    {
+      "id": "south",
+      "title": "Dãy cửa hàng phía nam",
+      "position": [
+        -80.14,
+        1.8,
+        -78.54
+      ],
+      "rotation": [
+        7,
+        88,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "2146b5c9cdd9647b05768a4a43d509bdb3e5aeff67a64120685ba49a4369266b",
+      "right": "all57_post",
+      "right_sha256": "abf2b842d5bc3dc352f1910eff7c3ed6b82fa5aebb8e7c8b6dbabff66b2ad264"
+    },
+    {
+      "id": "west",
+      "title": "Trục phía tây",
+      "position": [
+        -127.42,
+        1.86,
+        14.56
+      ],
+      "rotation": [
+        6,
+        270,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "3f029bcdd6a01d4318eabaeca63b3327c51fc4c341d82694b8f731c1316485bb",
+      "right": "all57_post",
+      "right_sha256": "1e36d6228caec927728d2213da8207df63ceccf9c4acdd51e6bcf07203e0bdfe"
+    },
+    {
+      "id": "east",
+      "title": "Hướng về ga Đông",
+      "position": [
+        121.52,
+        1.82,
+        11.62
+      ],
+      "rotation": [
+        7,
+        97,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "daec27a0ed3e1f47b903162af4cc5d2b0d162370c5648c1011a0e1c095a2c936",
+      "right": "all57_post",
+      "right_sha256": "069e580d8c8fe07e581f91446091146c4db77c3b8d8eb3d502f32fb9e093771c"
+    },
+    {
+      "id": "civic",
+      "title": "Đường qua công viên",
+      "position": [
+        -7.55,
+        1.89,
+        47
+      ],
+      "rotation": [
+        5,
+        32,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "eb5843a07bf489daebcff022158081e6a3ae47556c12006c222afb7255533917",
+      "right": "all57_post",
+      "right_sha256": "352baed45f9f49bfe69a297894afd6fa1091b3d09f87f8e5f85f4c6f259d6d64"
+    },
+    {
+      "id": "north",
+      "title": "Dãy phố phía bắc",
+      "position": [
+        -46.95,
+        1.84,
+        122
+      ],
+      "rotation": [
+        8,
+        99,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "dca881dfe542156d029bd46458fdf22a64de062bd9c194ded18cd135780305e5",
+      "right": "all57_post",
+      "right_sha256": "a0e4d3596fffcd7bc2172d9b7332dee1bf79b1a09b52a1e8a15f5a2fdec9102b"
+    },
+    {
+      "id": "mid",
+      "title": "Ngã đường phía tây",
+      "position": [
+        -64.31,
+        10.5,
+        -52.67
+      ],
+      "rotation": [
+        -5,
+        313,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "f9728da421aa46638a7423a189e1a5245b4eb65a7293422279e6617f07aa09fe",
+      "right": "all57_post",
+      "right_sha256": "60f2afd312e171351484e2fafba411c172c468f0e39e9655cca58100e97050e2"
+    },
+    {
+      "id": "alley",
+      "title": "Hẻm giữa hai dãy nhà",
+      "position": [
+        -79,
+        1.94,
+        -44.91
+      ],
+      "rotation": [
+        3,
+        5,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "4d9811db409bad2025ba421f4423585f859c373cdadaed8304e7117a7cebafb6",
+      "right": "all57_review",
+      "right_sha256": "71cd996ec2a25c6b4d779d452d77d3503e3163839ed7e916fad85f4b4a0928e3"
+    },
+    {
+      "id": "rooftop",
+      "title": "Cửa buồng thang phía mái",
+      "position": [
+        1.62,
+        9,
+        32
+      ],
+      "rotation": [
+        0,
+        14,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "133c78b2e35e8bd170c2a718c4e586b43b47affa2181c08d357aa818ce6a0b14",
+      "right": "all57_review",
+      "right_sha256": "c6d02275a7beab625a188a09b56b58b0410a59a4b225a79354f3a7b86fa204ee"
+    },
+    {
+      "id": "garage",
+      "title": "Sân trạm cứu hộ",
+      "position": [
+        -44.52,
+        1.86,
+        -130.32
+      ],
+      "rotation": [
+        2,
+        359,
+        0
+      ],
+      "left": "all57_pre",
+      "left_sha256": "e3f56da7f86f01e05e7f96cf106a838826a221c1c5fb0e0d7f12170c889fc86c",
+      "right": "all57_post",
+      "right_sha256": "416355af11fb95d8840e32f614b32e59f544bb3376c062adefa1dd93417f05d9"
+    },
+    {
+      "id": "poleA",
+      "title": "Chân cột ven đường phía nam",
+      "position": [
+        -39.21,
+        1.814,
+        -45.31
+      ],
+      "rotation": [
+        0,
+        342,
+        0
+      ],
+      "left": "all57_poles_pre",
+      "left_sha256": "4c5c4c266fe2a837c9255722346364f7fa97357c951dd4522b9283631ede4472",
+      "right": "all57_side_post",
+      "right_sha256": "932f82de4a91331eaf13adbd816d25240890d816a5f090c60ab869193aa5382a"
+    },
+    {
+      "id": "poleB",
+      "title": "Cột đèn gần đại lộ",
+      "position": [
+        -51.19,
+        1.794,
+        -24.77
+      ],
+      "rotation": [
+        1,
+        167,
+        0
+      ],
+      "left": "all57_poles_pre",
+      "left_sha256": "40f55aa08616c55330402df4cc246de0b68f920a4ec4a6a4af92c5e07882b5b8",
+      "right": "all57_side_post",
+      "right_sha256": "7e157eba1d9e55f02ab297afc4d81413d20d7ac9f9292e73f8aeb1f9d3d86ff9"
+    },
+    {
+      "id": "westway57",
+      "title": "Sân phía tây · Hướng nam",
+      "position": [
+        -166.21,
+        1.86,
+        -17.9
+      ],
+      "rotation": [
+        -36,
+        176,
+        0
+      ],
+      "left": "all57_side_pre",
+      "left_sha256": "fcbdf2fb9381533ab965eaa4ed7717ee48fa14660e73f47e09ddda3526b9280c",
+      "right": "all57_side_post",
+      "right_sha256": "29ec089d40b6f9518c920b1be59b0aec20db0b225e4a14466e68c21754dff744"
+    },
+    {
+      "id": "yard57",
+      "title": "Sân phía tây · Hướng bắc",
+      "position": [
+        -167.12,
+        1.87,
+        -21.19
+      ],
+      "rotation": [
+        -45,
+        14,
+        0
+      ],
+      "left": "all57_side_pre",
+      "left_sha256": "6409a443458681644128df9ae8f8c8821e3e3458ab69d854440ce18be0252da3",
+      "right": "all57_side_post",
+      "right_sha256": "636baaccd0bd31ef78da034ed88b4b3aeba3c8e34f44a34d2469131f9ae716ff"
+    },
+    {
+      "id": "westSide57",
+      "title": "Hông dãy nhà phía tây",
+      "position": [
+        -144.2,
+        3.24,
+        -38.51
+      ],
+      "rotation": [
+        -27,
+        306,
+        0
+      ],
+      "left": "all57_side_pre",
+      "left_sha256": "bb565679aac663cd107a23b6da1a89e119ccb9fc4fd9c1111ec2ae6b11a312d4",
+      "right": "all57_side_post",
+      "right_sha256": "bff831fc158deefb2fe89c2da76c27f97c6e7cc411fb3f00f4accdef3cc91386"
+    },
+    {
+      "id": "westBack57",
+      "title": "Dãy nhà phía tây · Mặt sau",
+      "position": [
+        -172.92,
+        8.9,
+        -50.02
+      ],
+      "rotation": [
+        -6,
+        25,
+        0
+      ],
+      "left": "all57_side_pre",
+      "left_sha256": "1ff98b9d7ba3520ae4f324c8adea2d41f8232a8bca097e61c915467633d804e1",
+      "right": "all57_side_post",
+      "right_sha256": "38ad2919a3293aef876c9c963903a2ef59cfc7bf28e3f9dd3dc6a7c7201bb946"
+    },
+    {
+      "id": "southcourt57",
+      "title": "Khu kho phía nam",
+      "position": [
+        -2.36,
+        2.19,
+        -137.85
+      ],
+      "rotation": [
+        -25,
+        109,
+        0
+      ],
+      "left": "all57_side_pre",
+      "left_sha256": "322ed75aaa63bc1e378188f6c0929a1f197205764bb56062bba00dc42228db45",
+      "right": "all57_side_post",
+      "right_sha256": "9ace8070cf12e046eb293cc8221e9062045e0396472b1984c86e60eb7dbf279d"
+    },
+    {
+      "id": "southBus57",
+      "title": "Nhà điều hành bến xe",
+      "position": [
+        22.62,
+        4.01,
+        -132.14
+      ],
+      "rotation": [
+        -28,
+        187,
+        0
+      ],
+      "left": "all57_side_pre",
+      "left_sha256": "cd1b8830c52e52d7fe9071fcf77bc889dcb926138ed39ab01963653752c07ecf",
+      "right": "all57_side_post",
+      "right_sha256": "53462167be6b1c0909d499856862b7e0d119d6350c8aba716deb7c4819098e17"
+    },
+    {
+      "id": "southPlant57",
+      "title": "Kho tiếp tế thành phố",
+      "position": [
+        66.81,
+        6.73,
+        -134.01
+      ],
+      "rotation": [
+        -18,
+        159,
+        0
+      ],
+      "left": "all57_side_pre",
+      "left_sha256": "23547dc7016327d80b809f22e751723c0465b9069fec68570479d7e7e826e978",
+      "right": "all57_side_post",
+      "right_sha256": "4053d289855ecbc5f6bca9cb95cdb6901391d34ba9ec71baae4b5131549e7ff6"
+    },
+    {
+      "id": "southRear57",
+      "title": "Mặt sau kho tiếp tế",
+      "position": [
+        78.62,
+        9.22,
+        -167.18
+      ],
+      "rotation": [
+        -9,
+        333,
+        0
+      ],
+      "left": "all57_side_pre",
+      "left_sha256": "06d995aad8f9c75ea2261c2eb2547823f0cbba2c2b0196d1203f6eb4b16bb6f6",
+      "right": "all57_side_post",
+      "right_sha256": "2ae08db0a09492d0086b7863bf049fa659979f8031e97029f00a72cf715113c3"
+    },
+    {
+      "id": "southRail57",
+      "title": "Xưởng đường sắt",
+      "position": [
+        151.43,
+        8.27,
+        -132.42
+      ],
+      "rotation": [
+        -24,
+        132,
+        0
+      ],
+      "left": "all57_side_pre",
+      "left_sha256": "760df25723212619ea4d8162d78dd0f969ad834dde70ad30da9931467fb7cd82",
+      "right": "all57_side_post",
+      "right_sha256": "449dfe6e519489bf86ade8617e6d38191aae74cb4810e81ebdf2ab73e5c07c77"
+    },
+    {
+      "id": "westYard57",
+      "title": "Sân sau nhà in",
+      "position": [
+        -167.33,
+        1.94,
+        -48.93
+      ],
+      "rotation": [
+        -31,
+        170,
+        0
+      ],
+      "left": "all57_side_pre",
+      "left_sha256": "c4a7cc9ba28006df13bea2b71e6bf8817944df28e226e524122a694c039e4d55",
+      "right": "all57_side_post",
+      "right_sha256": "6a0d5adc2e4b5b9466e55a68da10d8a7c088aac4740ff096dd530cca7e51ae0e"
+    },
+    {
+      "id": "tile00",
+      "title": "Ô 01 · Hàng 1, cột 1",
+      "position": [
+        -139,
+        103,
+        144
+      ],
+      "rotation": [
+        89.995,
+        0,
+        0
+      ],
+      "left": "district56_aerial",
+      "left_sha256": "b84f894c5a10cf0081705e81a7d29b812baebf67da666852df5ead21d0f3d32b",
+      "right": "all57_above",
+      "right_sha256": "3b7b04eb4d072d46f37b7a53cf8277df11eb22842b3dda4c34013620658d3524"
+    },
+    {
+      "id": "tile01",
+      "title": "Ô 02 · Hàng 1, cột 2",
+      "position": [
+        -47,
+        103,
+        144
+      ],
+      "rotation": [
+        89.995,
+        0,
+        0
+      ],
+      "left": "district56_aerial",
+      "left_sha256": "5e093a7b6e98414035f50f975619fd475b9a13d570056ddf9ef101a2a288f28b",
+      "right": "all57_above",
+      "right_sha256": "ebfb77b26e7a7f1b43903102dabc19d657b362dff6d3dfdb39b57103f0baf308"
+    },
+    {
+      "id": "tile02",
+      "title": "Ô 03 · Hàng 1, cột 3",
+      "position": [
+        47,
+        103,
+        144
+      ],
+      "rotation": [
+        89.995,
+        0,
+        0
+      ],
+      "left": "district56_aerial",
+      "left_sha256": "9ff5edeb0c4c1e2f8ff00a80d9ea6126808d4d3060244f0ca8f5ae5efd3ef2eb",
+      "right": "all57_above",
+      "right_sha256": "7990a7842f7061b89c38d48be63b589303ff4b6f71328f521bbf55ea73106505"
+    },
+    {
+      "id": "tile03",
+      "title": "Ô 04 · Hàng 1, cột 4",
+      "position": [
+        139,
+        103,
+        144
+      ],
+      "rotation": [
+        89.995,
+        0,
+        0
+      ],
+      "left": "district56_aerial",
+      "left_sha256": "837bbe4f9c7ecbbc9ca483393bb6e13e96a4f9fe986cdb0d01b2bfff7679a9f1",
+      "right": "all57_above",
+      "right_sha256": "baa00925f3b982d5685d510248c34a5cd0dc57989532bee55474d11bf62c3c7f"
+    },
+    {
+      "id": "tile04",
+      "title": "Ô 05 · Hàng 2, cột 1",
+      "position": [
+        -139,
+        103,
+        54
+      ],
+      "rotation": [
+        89.995,
+        0,
+        0
+      ],
+      "left": "district56_aerial",
+      "left_sha256": "f57cca95f760df6e3c3b5fda2dbd9600291dd06e8fcfb848ec7b07c182d03f23",
+      "right": "all57_above",
+      "right_sha256": "2d5e8414e56de4e823fe64acf490b5a98113f2b942872ebb071710434c320139"
+    },
+    {
+      "id": "tile05",
+      "title": "Ô 06 · Hàng 2, cột 2",
+      "position": [
+        -47,
+        103,
+        54
+      ],
+      "rotation": [
+        89.995,
+        0,
+        0
+      ],
+      "left": "district56_aerial",
+      "left_sha256": "e1a7afbd1b13a09cf4174798542e25c195291ff6f7e913e6eff7bbe10f1770aa",
+      "right": "all57_above",
+      "right_sha256": "ed7c9f5ee48ec42325b6f207083f7dd1c5591a7051de24c73cae463dfbc83e72"
+    },
+    {
+      "id": "tile06",
+      "title": "Ô 07 · Hàng 2, cột 3",
+      "position": [
+        47,
+        103,
+        54
+      ],
+      "rotation": [
+        89.995,
+        0,
+        0
+      ],
+      "left": "district56_aerial",
+      "left_sha256": "3a1b7acb98a955534cc5cf4c440d3a411f4f23ace310eeb74067a7024f575d95",
+      "right": "all57_above",
+      "right_sha256": "4267d26179c3da030327a3b66b1f17e343d5a597f9f226d1a78ecf0892741d4f"
+    },
+    {
+      "id": "tile07",
+      "title": "Ô 08 · Hàng 2, cột 4",
+      "position": [
+        139,
+        103,
+        54
+      ],
+      "rotation": [
+        89.995,
+        0,
+        0
+      ],
+      "left": "district56_aerial",
+      "left_sha256": "79ec118cfe990f1358f7c517eb6403a53ba3e7372c660eac3c809c4a6640a947",
+      "right": "all57_above",
+      "right_sha256": "8d9fa5351b7a7cdd9e4bab1d98aec4484af8981af20655056b81d5fcefe381be"
+    },
+    {
+      "id": "tile08",
+      "title": "Ô 09 · Hàng 3, cột 1",
+      "position": [
+        -139,
+        103,
+        -36
+      ],
+      "rotation": [
+        89.995,
+        0,
+        0
+      ],
+      "left": "district56_aerial",
+      "left_sha256": "05b294ecf391d1fb6956c6473b49e21921fb546841b1cce7c4a92b5d89f8d6ac",
+      "right": "all57_above",
+      "right_sha256": "89c6aa2535949977919533922b1e239d59e909c7fe09f524d7563a86fbe157ba"
+    },
+    {
+      "id": "tile09",
+      "title": "Ô 10 · Hàng 3, cột 2",
+      "position": [
+        -47,
+        103,
+        -36
+      ],
+      "rotation": [
+        89.995,
+        0,
+        0
+      ],
+      "left": "district56_aerial",
+      "left_sha256": "fb777c8962775b087d3de515b80de703c37070118205d8a2a4681b3feb812475",
+      "right": "all57_above",
+      "right_sha256": "1b91966747a2ab22de203665d077282c9dc6bf0099818d8b08230f73d2d19ea9"
+    },
+    {
+      "id": "tile10",
+      "title": "Ô 11 · Hàng 3, cột 3",
+      "position": [
+        47,
+        103,
+        -36
+      ],
+      "rotation": [
+        89.995,
+        0,
+        0
+      ],
+      "left": "district56_aerial",
+      "left_sha256": "02d065b21846832e10a593fe2c782fc56815771ea1cf9900649bbcb8dfbfc42b",
+      "right": "all57_above",
+      "right_sha256": "b1dfdb58cda6f1f7ab9befa5f319c1ace71949f0dc5b57b63761ba699b9c3b8a"
+    },
+    {
+      "id": "tile11",
+      "title": "Ô 12 · Hàng 3, cột 4",
+      "position": [
+        139,
+        103,
+        -36
+      ],
+      "rotation": [
+        89.995,
+        0,
+        0
+      ],
+      "left": "district56_aerial",
+      "left_sha256": "c201da42eb61dc855a18181069762eb9765a4ecd0331c93d5b415686ae9d4c74",
+      "right": "all57_above",
+      "right_sha256": "1cc1dc1e7a3517b62effdbc41b19d9781c282674c4b69fcd1b82fdbe54147797"
+    },
+    {
+      "id": "tile12",
+      "title": "Ô 13 · Hàng 4, cột 1",
+      "position": [
+        -139,
+        103,
+        -126
+      ],
+      "rotation": [
+        89.995,
+        0,
+        0
+      ],
+      "left": "district56_aerial",
+      "left_sha256": "19a11b5c5c68b3e1aa71f953b123534b96d50394731f7c068df86bb44c508362",
+      "right": "all57_above",
+      "right_sha256": "ce0aca9dd7d1af8bb631ecdb079c19b0d8fba71fafbfddffba8452646fe6819e"
+    },
+    {
+      "id": "tile13",
+      "title": "Ô 14 · Hàng 4, cột 2",
+      "position": [
+        -47,
+        103,
+        -126
+      ],
+      "rotation": [
+        89.995,
+        0,
+        0
+      ],
+      "left": "district56_aerial",
+      "left_sha256": "afe20e6945e8544097e577fa42e112e2a209eeba98d0df6113317eaddb474a7a",
+      "right": "all57_above",
+      "right_sha256": "97e38b545f2f3dc10c162e153c52a830946eb691832519fb7c0144d1f98665c9"
+    },
+    {
+      "id": "tile14",
+      "title": "Ô 15 · Hàng 4, cột 3",
+      "position": [
+        47,
+        103,
+        -126
+      ],
+      "rotation": [
+        89.995,
+        0,
+        0
+      ],
+      "left": "district56_aerial",
+      "left_sha256": "6ad034629fbaf2b7ff53db71966802d5aefc6fc8283410703c7cb8d90b601980",
+      "right": "all57_above",
+      "right_sha256": "fc9c43f68a8d48705e9cef367517a365f2797669da94a659130ab7870cd23940"
+    },
+    {
+      "id": "tile15",
+      "title": "Ô 16 · Hàng 4, cột 4",
+      "position": [
+        139,
+        103,
+        -126
+      ],
+      "rotation": [
+        89.995,
+        0,
+        0
+      ],
+      "left": "district56_aerial",
+      "left_sha256": "6a0a1211246f2c9b44f0cff9690a07046155286a9f29ab714ba69e5e6040ce04",
+      "right": "all57_above",
+      "right_sha256": "c3c7773e15c40d633dd7e3bafc7a49d7465d3f68bde622121d8c4fb9fec6a283"
+    },
+    {
+      "id": "V01",
+      "title": "V01 · Nhìn về phía bắc",
+      "position": [
+        -181.0,
+        1.85,
+        -159.7
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "ced0fc9289b9160ceeb4ebf9c7250c1c383618bd2887528e85ab9cfb0e62e7d4",
+      "right": "all57_endroads",
+      "right_sha256": "38c90ac5623ca8d186f665cf160f36ac41802facd9c11c626c6b8d3400e5d895"
+    },
+    {
+      "id": "V02",
+      "title": "V02 · Máy phát và dây bỏ lại",
+      "position": [
+        181.0,
+        1.85,
+        -159.7
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "8d1b92abad8f2546c22bc59901eb1837feb1288fe2107b06cbe6f84ebbda7131",
+      "right": "all57_endroads",
+      "right_sha256": "db591313a6dd3a2979853d537b8a4f97eb0fbcb755e2c158cdd5c15b85266972"
+    },
+    {
+      "id": "V03",
+      "title": "V03 · Nhìn về phía đông",
+      "position": [
+        -174.7,
+        1.85,
+        -166.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "844249c653b1347dfe745075c5cd52f6ae95067df530bbe6bfe6339f09fa6861",
+      "right": "all57_endroads",
+      "right_sha256": "6c9fde8a85780f1f1bc27ef7b0c05ff0fbf169a48f2105246ee12aca2863f0ff"
+    },
+    {
+      "id": "V04",
+      "title": "V04 · Nhìn về phía đông",
+      "position": [
+        -174.7,
+        1.85,
+        155.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "a649a518d817da4188971efda565fd96f8f0e1976488aa77a9c4fc64efb0f931",
+      "right": "all57_road",
+      "right_sha256": "aeb6f4180460cfeaca86c9e93bceb0808180f6d493410aa5c22945d844c9fa26"
+    },
+    {
+      "id": "V05",
+      "title": "V05 · Nhìn về phía bắc",
+      "position": [
+        -143.0,
+        1.85,
+        -159.7
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "5cd9002e92f42ec88b2d57faea2b89ff5d5825e353b78c7b3bc7653b0f825c66",
+      "right": "all57_road",
+      "right_sha256": "81cb54fb6ad498701dce26e0318738aada28c6ff026748c836e89398e96ef394"
+    },
+    {
+      "id": "V06",
+      "title": "V06 · Xe đạp bỏ lại",
+      "position": [
+        -143.0,
+        1.85,
+        57.3
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "0b603dbdccc6fe6b1881d53534a6d64f9ecd819b8ae85cc464f766baaf6c9820",
+      "right": "all57_road",
+      "right_sha256": "b9a7fdaae0b71103d1c3657c261f03c3cd8a938877eec167e06e48c783a253d8"
+    },
+    {
+      "id": "V07",
+      "title": "V07 · Xe đẩy hàng",
+      "position": [
+        143.0,
+        1.85,
+        -159.7
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "47c77220a97661654ffbf89cbbc55a9e3d5945e8f26418a702ba2809f438d170",
+      "right": "all57_road",
+      "right_sha256": "a8d892f19ead3a3b0ebd1ea33537a9eca3e38edb0d23149f319651a31b8b1d6a"
+    },
+    {
+      "id": "V08",
+      "title": "V08 · Nhìn về phía bắc",
+      "position": [
+        143.0,
+        1.85,
+        57.3
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "b7bb598cc529ff4afd027e51fd83eabb06144a4fdb386263a828e238a63b73d5",
+      "right": "all57_road",
+      "right_sha256": "7c11558ca02a7ceb7a71f0446968ebd1f1e09fa5733f207b7f399221cb6cffa5"
+    },
+    {
+      "id": "V09",
+      "title": "V09 · Nhìn về phía bắc",
+      "position": [
+        -97.0,
+        1.85,
+        -159.7
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "b2053b10956f35095e34d97557823bd86304ccd29c68ab2dbfacc911020d5cd6",
+      "right": "all57_road",
+      "right_sha256": "812db975c793cefe178ed945ee4aa4a451bff5700047766f3c4320a6e2aa84b2"
+    },
+    {
+      "id": "V10",
+      "title": "V10 · Nhìn về phía bắc",
+      "position": [
+        -97.0,
+        1.85,
+        126.44
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "de437be5bc295fbcd211112da3332408c3ab36df886dccefc1bc3e5cb1b47280",
+      "right": "all57_endroads",
+      "right_sha256": "c6acdf060afdefe8aff6ba703ff9c2c86b845abd35f9c6fbe49ed3ba833b2af0"
+    },
+    {
+      "id": "V11",
+      "title": "V11 · Nhìn về phía bắc",
+      "position": [
+        43.0,
+        1.85,
+        -159.7
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "77e900059c93816d03f08f5032a1aebc121074ae3693c04842c8b41ee57e4177",
+      "right": "all57_road",
+      "right_sha256": "df5a8cc99bafd55bc7a1e62443427599993a94ad518fec8d74510194f45eecc3"
+    },
+    {
+      "id": "V12",
+      "title": "V12 · Nhìn về phía bắc",
+      "position": [
+        43.0,
+        1.85,
+        126.44
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "601d2c754716f7e45fcfa3294749f5ffd3e41baccb67cceb7a32b9340528f725",
+      "right": "all57_endroads",
+      "right_sha256": "eb88376b6fe8660b4d0c33cb55e00722d7ebe25cd1ff973f3a5c0de3401d1603"
+    },
+    {
+      "id": "V13",
+      "title": "V13 · Thùng nước",
+      "position": [
+        97.0,
+        1.85,
+        -159.7
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "8efb7c8f916fa2f83a745e25ab16a3a04d6d44f55adea9ddc9a226688f88ef8b",
+      "right": "all57_road",
+      "right_sha256": "cbe08a5801852fe0c2ea81c1029e8e9a43d1125ef5ff69a03a3e0d078e423ec8"
+    },
+    {
+      "id": "V14",
+      "title": "V14 · Nhìn về phía bắc",
+      "position": [
+        97.0,
+        1.85,
+        126.44
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "85b0b8b3b90c523006b29a75a373768e1080de66c76a09fa562f9ce6d5011413",
+      "right": "all57_endroads",
+      "right_sha256": "dbd49da7f72c61ce38e6bc93d371f0234b6fc32e75fb5e96869ccf2a08eb8581"
+    },
+    {
+      "id": "V15",
+      "title": "V15 · Biển cảnh báo cong",
+      "position": [
+        -3.0,
+        1.85,
+        -159.7
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "629e275249c3c666290c9c759c6655bb99cacf2cd33dce4a55b8bb47744a9d13",
+      "right": "all57_road",
+      "right_sha256": "4ad772145a68ab9b7fb2dde5a4d1b27868914735af3b8e4bcb1e3586db532530"
+    },
+    {
+      "id": "V16",
+      "title": "V16 · Nhìn về phía bắc",
+      "position": [
+        -77.0,
+        1.85,
+        -129.7
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "07dc4f2e43bd32e363f31b923312626e87d0aa94bf2a3d3cc9d12dbb935965ee",
+      "right": "all57_road",
+      "right_sha256": "0aadd9396c03e8260979178be7276578bf0c6f8ab55c5bec6342ae2975c0a7e9"
+    },
+    {
+      "id": "V17",
+      "title": "V17 · Nhìn về phía đông",
+      "position": [
+        -70.7,
+        1.85,
+        -136.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "a9220c0822642d0359cc08f316055a18aa2ad09f023c7335182ed9d2640ad8a6",
+      "right": "all57_road",
+      "right_sha256": "789b81794fe5d4069a419ff283927261eccd1dc885b39157088a0b421b32683e"
+    },
+    {
+      "id": "V18",
+      "title": "V18 · Nhìn về phía đông",
+      "position": [
+        -174.7,
+        1.85,
+        -136.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "c625c95587c24753119f41973054759871bb44731b51f90d9182dc8eed6ff891",
+      "right": "all57_road",
+      "right_sha256": "6482673236da7156bcdb66e049d2ee271082bdac5eacb67707c9f0e01faf6353"
+    },
+    {
+      "id": "V19",
+      "title": "V19 · Nhìn về phía đông",
+      "position": [
+        3.3,
+        1.85,
+        -136.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "0429fe2021eba314a725f93f7a556b03f93dc6c75c2eb5b006af1fa34fa45edb",
+      "right": "all57_road",
+      "right_sha256": "ce0e56b77f28bb4cf73a7ddb6347280bd96cf04392d5774f91e2dd09e9e603e3"
+    },
+    {
+      "id": "V20",
+      "title": "V20 · Hành lý mở",
+      "position": [
+        -174.7,
+        1.85,
+        -98.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "974c14cfa4afb8b99b1cf318bcf7cf2345759efc2a8107475079f93dd22af6bd",
+      "right": "all57_road",
+      "right_sha256": "5603bd89c2da206ed37c55cce99b354460d3601d272341e425ed00f87ca9fdb2"
+    },
+    {
+      "id": "V21a",
+      "title": "V21a · Đèn và nắp cống",
+      "position": [
+        3.3,
+        1.85,
+        -98.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "11bc3700a3d224c91a909c920112892978c71b8cdc8a9485b6cc5d9d094b4def",
+      "right": "all57_road",
+      "right_sha256": "7842cb348a6a805b8ccd9b8700177d5f221cae24dd2de6f4e412715eeebafcd4"
+    },
+    {
+      "id": "V21b",
+      "title": "V21b · Nhìn về phía bắc",
+      "position": [
+        103.0,
+        1.85,
+        -106.274
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "e63d283a0a9e40efd769e8fe7625e44b8ccd090924ee8d685b7c8dd771c6946f",
+      "right": "all57_road",
+      "right_sha256": "c48eddc25b90d5620cbe1da91276c2a872c28c4b0b6de2f7d0f36b4865b03ef6"
+    },
+    {
+      "id": "V21c",
+      "title": "V21c · Nhìn về phía đông",
+      "position": [
+        107.32,
+        1.85,
+        -107.85
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "16405f48289c89ecf71afe9525c5af9d7f6515a795f3edbc41292ffa156ea01e",
+      "right": "all57_road",
+      "right_sha256": "acacf2fc0eadc84b19a8dd850a5f924e7add1b02cea426520fbac824b653659d"
+    },
+    {
+      "id": "V21d",
+      "title": "V21d · Nhìn về phía bắc",
+      "position": [
+        130.0,
+        1.85,
+        -106.274
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "40aea8dc3a44c5939498240e8604f467d9b5677de06602a0d69c71d2f42a66ee",
+      "right": "all57_road",
+      "right_sha256": "1cbd06e3b24be01f9f7d759acaf7a14055853095da5fda477106ff397676c99d"
+    },
+    {
+      "id": "V21e",
+      "title": "V21e · Nhìn về phía đông",
+      "position": [
+        136.3,
+        1.85,
+        -98.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "549975c4ee18f51f5be67b180d933009455fd0ea1ea64f90c55c2e62084cf361",
+      "right": "all57_road",
+      "right_sha256": "2dba6b20df3c3c03cb581537ac40e50d5de24361f6c8936d7ad0ddc9422abf7e"
+    },
+    {
+      "id": "V22",
+      "title": "V22 · Xe giao hàng",
+      "position": [
+        -174.7,
+        1.85,
+        -78.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "c7ef052cde6e71e157fe2c336d1a10930a1dbbdbd266a2a8f29b100925401856",
+      "right": "all57_road",
+      "right_sha256": "d4d78cfc223a335d937ceee16b5824d2c065621cafaa4e582aa42fcd0f8d3513"
+    },
+    {
+      "id": "V23",
+      "title": "V23 · Nhìn về phía đông",
+      "position": [
+        103.3,
+        1.85,
+        -78.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "fa2522a7e5a8542e33f1df810ab787b8a344ea054c39e8eb5e9c422c03756ed5",
+      "right": "all57_road",
+      "right_sha256": "e7119cc6fc4aeaf63548634072fe92b1547f87297ded2154866a55f65d6a2d9d"
+    },
+    {
+      "id": "V24",
+      "title": "V24 · Xe hỏng sát lề",
+      "position": [
+        -174.7,
+        1.85,
+        -49.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "53d38d38b9cea3b2caa264fe6ddf437e64defc820d77c672da84e79887b45c06",
+      "right": "all57_road",
+      "right_sha256": "321fae5d64dc65885afa3b43c07e23095a65fd2a8b444ec7ea352da5ecb812a2"
+    },
+    {
+      "id": "V25",
+      "title": "V25 · Nhìn về phía đông",
+      "position": [
+        103.3,
+        1.85,
+        -49.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "22e8c3a2094605a43cd9c8f6339c5a4f35de56a180c5b780d88f44ff3e4c4cb8",
+      "right": "all57_road",
+      "right_sha256": "6e62a2e0134befa5288f97b053b600ee613f3b89ef158ad5ecd54c652f5cc19e"
+    },
+    {
+      "id": "V26",
+      "title": "V26 · Nhìn về phía đông",
+      "position": [
+        -174.7,
+        1.85,
+        14.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "bfbfa5594dceeea971180b254e4b53b6925e2a9966f26c13a6b72e891f0eeefb",
+      "right": "all57_road",
+      "right_sha256": "118dfb5adaf3881ec022452003987f9349fdfd3472c340b6213e5cfda35af89a"
+    },
+    {
+      "id": "V27",
+      "title": "V27 · Cổng ga Đông",
+      "position": [
+        165.88,
+        1.85,
+        14.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "15a0c098bca731c6c79989bd5fafb1d20cc395f78aefcbfb4109e2a9c82eea8f",
+      "right": "all57_road",
+      "right_sha256": "23fec9b87cb333457223091f4c2ae2709e27c8df7279234a7fd6061e55a652a0"
+    },
+    {
+      "id": "V28",
+      "title": "V28 · Nhìn về phía đông",
+      "position": [
+        -174.7,
+        1.85,
+        52.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "e513e89bfd958073bc4a087cbbe19eddc6bd866fad68c2e86804cd4719316557",
+      "right": "all57_road",
+      "right_sha256": "16784e1f5e69a41b4804e328438a7d76f3caecfb89ebdaf6fd5b5872f550ad49"
+    },
+    {
+      "id": "V29",
+      "title": "V29 · Nhìn về phía đông",
+      "position": [
+        103.3,
+        1.85,
+        52.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "afdb547310c6477d48ec26300944549757bef2e7855a8b67631cde75cf39aa5b",
+      "right": "all57_road",
+      "right_sha256": "9431ccb1f4be9402ca93bec9da1d644a751e5e69c6d57c9cd8bc17fc57c0ac27"
+    },
+    {
+      "id": "V30",
+      "title": "V30 · Nhìn về phía đông",
+      "position": [
+        -174.7,
+        1.85,
+        91.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "93501064f6357f3243980daebca0e3651dc60e5eb5f5eb959262a2fb580151ac",
+      "right": "all57_road",
+      "right_sha256": "a7e8d1cd3dc0fe2c8614cdb0f8e78edac6c7ce5fd1de2161e87372f4f926d595"
+    },
+    {
+      "id": "V31",
+      "title": "V31 · Xe dừng bên làn",
+      "position": [
+        103.3,
+        1.85,
+        91.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "fd20f93e2dc8e1fefb1a615273deb7374bb6a8f426a33030211577467afd0d76",
+      "right": "all57_road",
+      "right_sha256": "29082a203cd028e12e0b0d4f6e1a11c6a65a25155ffa7cad5239bb5cf07c8c64"
+    },
+    {
+      "id": "V32",
+      "title": "V32 · Nhìn về phía đông",
+      "position": [
+        -174.7,
+        1.85,
+        122.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "df8bae2fc512006d8384377a56dd617c5b578e79578ea921da98aa9020747bb7",
+      "right": "all57_road",
+      "right_sha256": "f1efeb93de31c07cc3457cbba9c120be53874630ab7197d6cc6fce1d2d0806af"
+    },
+    {
+      "id": "V33",
+      "title": "V33 · Nhìn về phía đông",
+      "position": [
+        103.3,
+        1.85,
+        122.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "b01c8a3d59429813dbb78ea40761b89deadc01cc0d12579db0210ff8ba5bca8b",
+      "right": "all57_road",
+      "right_sha256": "8a1faa7cc36f5a7529a39ebbb9471e0a77097c390d0ab0936e78a5ef2ce5c9c2"
+    },
+    {
+      "id": "V34",
+      "title": "V34 · Nhìn về phía đông",
+      "position": [
+        -174.7,
+        1.85,
+        183.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "50b6c524836877b51cc3ffec68324bcb2a29b1e230fccfde0176384cdbea3bdd",
+      "right": "all57_endroads",
+      "right_sha256": "e935e2899156520e3a13753923f66c0d113883e9fbb428899178db76f1278749"
+    },
+    {
+      "id": "V35",
+      "title": "V35 · Xe ở bến",
+      "position": [
+        138.3,
+        1.85,
+        183.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "bf7c34edc094b1ec1a4e59e31b3f1a17f2706b85de36a700f8e9080d40c7b2c7",
+      "right": "all57_endroads",
+      "right_sha256": "b09bf84e266842811162b8a1bc15ae46044edab49bb23f1ecbdb69151ec87fd8"
+    },
+    {
+      "id": "V36",
+      "title": "V36 · Nhìn về phía bắc",
+      "position": [
+        -97.0,
+        1.85,
+        159.48
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "8171ba8ad916c54c2971b57c7d4dd86662c60e91362282268139d44dfdf2dab5",
+      "right": "all57_endroads",
+      "right_sha256": "4a1bd3fd8308725a37f3929c5645c027b6864d503482bd351f976f8fbb4d483e"
+    },
+    {
+      "id": "V37",
+      "title": "V37 · Nhìn về phía bắc",
+      "position": [
+        132.0,
+        1.85,
+        159.48
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "84327ea070a456ccb8c3206e28c19e26bcec5c2b6e54df40ea087cf2d59c4328",
+      "right": "all57_endroads",
+      "right_sha256": "d64b019ed03a211e8b89d4cdd6c7834674189591e6eb30c639698ffdf4a32fb8"
+    },
+    {
+      "id": "M01",
+      "title": "M01 · Nhìn về phía bắc",
+      "position": [
+        0.0,
+        1.85,
+        -20.7
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "6b8849aec4094fbc8a71bc0b9975c201e81280cc3209fbd81812effe3ee67ab0",
+      "right": "all57_road",
+      "right_sha256": "05dbdf88a72031f4d9a9130c4e731700d2a91cd295cb70faefa930f1b03baefe"
+    },
+    {
+      "id": "M02",
+      "title": "M02 · Nhìn về phía đông",
+      "position": [
+        -24.4,
+        1.85,
+        -50.9
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "fcd59dfdd2c39cd66e9bdd4f7999f0fb3cc40e31cef6eaf88e7e2c7db0d25e5e",
+      "right": "all57_road",
+      "right_sha256": "32c4313389999f1bdc5b1f3711c287f720cf3fc0b811711c10db6922870d1f29"
+    },
+    {
+      "id": "M03",
+      "title": "M03 · Lối bên phòng khám",
+      "position": [
+        -24.0,
+        1.85,
+        24.48
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "6c0187e4ed59b839ec9914294c4110c700e771d52c68ab0317578145b4377488",
+      "right": "all57_road",
+      "right_sha256": "a6aa2cc3e4c5262c449a2114e411a1bfe5eb9c5a1f6d9022b0ceac919d1ad560"
+    },
+    {
+      "id": "M04",
+      "title": "M04 · Nhìn về phía đông",
+      "position": [
+        -21.12,
+        1.85,
+        43.485
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "691449e9fdb24df886a93d156cdfaecc657925b2e53abbcd5293a5757148a779",
+      "right": "all57_road",
+      "right_sha256": "59b86fd7e57d7221dc3b1a9714be22a895e5dc45834ba53692ebea9090cb1d17"
+    },
+    {
+      "id": "M05",
+      "title": "M05 · Nhìn về phía bắc",
+      "position": [
+        -97.0,
+        1.85,
+        -74.7
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "3d39baa53f207103431d69e673e807096b0ee2ce71384ae371619051c0d85e48",
+      "right": "all57_road",
+      "right_sha256": "a8b5b8609a7f9dc8bb4e0f1d265fad02c90472c4e17c5393f568ce3765f3f532"
+    },
+    {
+      "id": "M06",
+      "title": "M06 · Nhìn về phía bắc",
+      "position": [
+        -45.0,
+        1.85,
+        -74.7
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "47715568b3a0b86a184b1647b54df0c11ac3f3c47381f6275fd8fb4ac1a81f74",
+      "right": "all57_road",
+      "right_sha256": "679f4fcd04785430190a95c30bbaba5319dfbe47c7580c2c9188da44ad323f8f"
+    },
+    {
+      "id": "M07",
+      "title": "M07 · Nhìn về phía bắc",
+      "position": [
+        43.0,
+        1.85,
+        -74.7
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "063e7965bfe8c33c6fb9fe61791fcd23a9065b0e3d72a37fee9d501a42bb7e00",
+      "right": "all57_road",
+      "right_sha256": "32f7bc082178d6353e48c5e95a04e45023e8072847a70160bec17715aba0de79"
+    },
+    {
+      "id": "M08",
+      "title": "M08 · Xe giao hàng",
+      "position": [
+        97.0,
+        1.85,
+        -74.7
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "eaa89a39d629f3ead69db29a004adf2cf28a49d6b2e77bcab253f92835bf4e23",
+      "right": "all57_road",
+      "right_sha256": "0f7d93cfa3cfd022f0cd196f3fbae9aa6ebb382ca1693229e394c29c94016f91"
+    },
+    {
+      "id": "M09",
+      "title": "M09 · Nhìn về phía đông",
+      "position": [
+        -93.7,
+        1.85,
+        -78.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "d90738baf1cc9dd994ebffc9cc4b2b610cc3d9678d8f976f6eda01256cb10d87",
+      "right": "all57_road",
+      "right_sha256": "0b1b3f24a7c551664b926039c9a50a70eb245d14b2dd37c2022abf31095041cd"
+    },
+    {
+      "id": "M10",
+      "title": "M10 · Vạch đứt",
+      "position": [
+        -93.7,
+        1.85,
+        -49.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "5adfd0faafdff4fc4aeaeb7a307d7fce9f5b5010c5bd66c88e0cda2eefd5d7eb",
+      "right": "all57_road",
+      "right_sha256": "5f487c9f9e3664ffe5e7ff94cfab16a0cb40cf5a709c322127c99b9c1c5d9337"
+    },
+    {
+      "id": "M11",
+      "title": "M11 · Nhìn về phía đông",
+      "position": [
+        -93.7,
+        1.85,
+        14.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "f0954c233b3a18dd4628f509dae736c14912c93a05d1bed32a6f9a52171d5ea8",
+      "right": "all57_road",
+      "right_sha256": "6f6896b80ac060f0bc9a3b9deeca325bc90893352eec74b902d3d747566c514b"
+    },
+    {
+      "id": "M12",
+      "title": "M12 · Xe kẹt trước công viên",
+      "position": [
+        -93.7,
+        1.85,
+        52.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "48bb732ab08145a84f87af074fd1b97546885709a9b714b591a4ea8eec4c8db5",
+      "right": "all57_road",
+      "right_sha256": "9c4272ccc222cb74abcbe1d2b2eb09ccf0c39350f351db11db7a94f53d22aa91"
+    },
+    {
+      "id": "M13",
+      "title": "M13 · Nhìn về phía đông",
+      "position": [
+        -93.7,
+        1.85,
+        91.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "846b4059a6397386f4fc1bfd1187134d6c212ba637d591301638eddd540d3b8c",
+      "right": "all57_road",
+      "right_sha256": "e05dae6d4965b085b0c5cf92a529acf6b438091fad9897a754b60d4d0e8c4d1f"
+    },
+    {
+      "id": "M14",
+      "title": "M14 · Nhìn về phía đông",
+      "position": [
+        38.3,
+        1.85,
+        91.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "b54c557a8653f7aea1b51927faf1abbf0ffdfdf0365afb5ff02295d938a0edcf",
+      "right": "all57_road",
+      "right_sha256": "60f4d3e1432efb3ffa6554938c49a38eb247a143d90a17173ea3bb22e7a1e281"
+    },
+    {
+      "id": "M15",
+      "title": "M15 · Nhìn về phía đông",
+      "position": [
+        -87.7,
+        1.85,
+        -19.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "5949ae0455afdcbb4d8900731dd6a053bacb77899954959e7c1f9eaf6f7bb143",
+      "right": "all57_endroads",
+      "right_sha256": "ae8ef8c3156f73ac71428d4d56cfc7b2c764043015f0ffa6e2b4cd7aedbaf263"
+    },
+    {
+      "id": "M16",
+      "title": "M16 · Nhìn về phía đông",
+      "position": [
+        55.3,
+        1.85,
+        -17.6
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "3ea2e4781ec57d6fb00058e5eaf8321753cfb8869650e9206942a48686eff9bb",
+      "right": "all57_endroads",
+      "right_sha256": "b608b7d1c20c4a0fb800b035c942dc5c8f7265d2cf0e3db6aacab6eaff0f8171"
+    },
+    {
+      "id": "M17",
+      "title": "M17 · Nhìn về phía đông",
+      "position": [
+        19.36,
+        1.85,
+        -20.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "49e6a09d4145df6883d8aa656f7bd0386d30b76d4966d42aa3ebadaecf8cc78f",
+      "right": "all57_road",
+      "right_sha256": "c915c2755eb116154dad13aa69fd9e82df7a47e6851bebe2af082acead6865c9"
+    },
+    {
+      "id": "M18",
+      "title": "M18 · Nhìn về phía đông",
+      "position": [
+        -137.7,
+        1.85,
+        14.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "983210d94d5d0e07a04527baa20bd0ba75a742961117db1636ea9576430de920",
+      "right": "all57_road",
+      "right_sha256": "00689759bd9ea505d098e0eed1fdb9eee4da31a866c18603bcbc45a7adf13a9e"
+    },
+    {
+      "id": "M19",
+      "title": "M19 · Nhìn về phía đông",
+      "position": [
+        -137.7,
+        1.85,
+        -49.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "8a96b011927670828fb50895a0ced3bb89aae8e4083773c3a883e55b4ddbec11",
+      "right": "all57_road",
+      "right_sha256": "8408517fff6ecac088c5d88663d5a3778c8898a7a7247e2557e559e7da217551"
+    },
+    {
+      "id": "M20",
+      "title": "M20 · Nhìn về phía đông",
+      "position": [
+        -137.7,
+        1.85,
+        52.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "6116f967067a208e59dab28ac190d0785fed6a97859e95ce52140598c2b0fe6d",
+      "right": "all57_road",
+      "right_sha256": "553536c0b88997d78c72d5419832f28425a696288ddc6630ec5ab2e526e4adcb"
+    },
+    {
+      "id": "M21",
+      "title": "M21 · Xe dừng chéo",
+      "position": [
+        -143.0,
+        1.85,
+        -46.2
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "550e8730639851751e1b7415385d5c593ca9ac640f8c84183c80cef0620591bd",
+      "right": "all57_road",
+      "right_sha256": "709af1b15592900a27e6fb390dfc4f77bfd97bee0e99600aa9fa7681f82d0dc9"
+    },
+    {
+      "id": "M22",
+      "title": "M22 · Nhìn về phía đông",
+      "position": [
+        106.3,
+        1.85,
+        14.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "ba143ff81d08cf0a8ff5814e284263ac1421d913b5d68fbfb2465447e18ab029",
+      "right": "all57_road",
+      "right_sha256": "f44ac3b2b9f13c9fee01e0da31272218df7c5c9c9c4c746c17c102ba54ecec72"
+    },
+    {
+      "id": "M23",
+      "title": "M23 · Nhìn về phía đông",
+      "position": [
+        106.3,
+        1.85,
+        -49.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "9d0a15156bd434863fac9062c38decec2d4a4c8d85ddf7d4f5710744f2b5409f",
+      "right": "all57_road",
+      "right_sha256": "cb0177f48530058788f5995d498dd65d60c26d85d0cf68a6186dd328e7f182b7"
+    },
+    {
+      "id": "M24",
+      "title": "M24 · Taxi hỏng",
+      "position": [
+        106.3,
+        1.85,
+        52.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "d94571314ccd1e2d28b668800b42c35a74e65a46cfb58ebd7478aba403f3f3ab",
+      "right": "all57_road",
+      "right_sha256": "615c1697fc58d6c880062e3f1751e2708eead0deb47416022526005c2682672e"
+    },
+    {
+      "id": "M25",
+      "title": "M25 · Nhìn về phía bắc",
+      "position": [
+        143.0,
+        1.85,
+        -46.2
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "5e7f292b78864c5d395a99a9368caf752609f0bfdd3e6ba831d9804f5303b5ac",
+      "right": "all57_road",
+      "right_sha256": "4c24d3022c4ea145f1a7d041a6688c9237dad755ccaedaa4f5c0676a54acd084"
+    },
+    {
+      "id": "M26",
+      "title": "M26 · Nhìn về phía bắc",
+      "position": [
+        -97.0,
+        1.85,
+        98.32
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "faa5064f55c53746138fc826791bd4da3e65be9686bd4513320c7e6e320de01d",
+      "right": "all57_road",
+      "right_sha256": "5d3cc87925891b42c5b58e097c1cf316dab46d19a8b4cc49b73389ad1696de2a"
+    },
+    {
+      "id": "M27",
+      "title": "M27 · Nhìn về phía bắc",
+      "position": [
+        -45.0,
+        1.85,
+        98.32
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "a4573f53549203ee7662c5ea8b1a66339eebc028df3dc1a528514a5ec7313535",
+      "right": "all57_road",
+      "right_sha256": "cb16d9ee1dca8a149391477c8cd39df48cc19e14dd465c250822dd27a595306d"
+    },
+    {
+      "id": "M28",
+      "title": "M28 · Nhìn về phía bắc",
+      "position": [
+        43.0,
+        1.85,
+        98.32
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "b6f4732b8737c0c37d64a96bb001e5641ddf886e196e9dd44025edae9ee498a2",
+      "right": "all57_road",
+      "right_sha256": "4943c4b0c625ce71c3358fb8a31b8583e265aae0f085ac8fa9efb484b6c9ddf7"
+    },
+    {
+      "id": "M29",
+      "title": "M29 · Nhìn về phía bắc",
+      "position": [
+        97.0,
+        1.85,
+        98.32
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "ec9a970023b7839d54ecbad4e04c57baa58cb1a309becd60272aa9494a9a23cd",
+      "right": "all57_road",
+      "right_sha256": "3318762ff9cb036863f43ccdfa01f80090d09dd60d3c01a1389f7ba0a7be7cb5"
+    },
+    {
+      "id": "M30",
+      "title": "M30 · Xe hư hại",
+      "position": [
+        -93.7,
+        1.85,
+        122.0
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "d0d004d1b32a5ac6b33a4708f68d09512be0e75bb4fdcc72e9c291e1725f84dd",
+      "right": "all57_road",
+      "right_sha256": "252235598c5afb504a884c1435c89b3e7420cb0fdb9b1f024a748b9058ef4529"
+    },
+    {
+      "id": "M31",
+      "title": "M31 · Nhìn về phía bắc",
+      "position": [
+        103.0,
+        1.85,
+        -93.3
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "c327bf8afc880c8c964f89c4bf4fd37e0e71d3d47fd84f9f8a9b8ca284d47a0e",
+      "right": "all57_road",
+      "right_sha256": "8edd1cb5cf27e39c2ee0edab891381314fa5a52233f1e5d09e0e79a18784630b"
+    },
+    {
+      "id": "M32",
+      "title": "M32 · Nhìn về phía bắc",
+      "position": [
+        103.0,
+        1.85,
+        94.24
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "a4c0c2a116d4c63fe1ab35c88af333f39098b4c3cd2b3d63b9eb65864b833d52",
+      "right": "all57_road",
+      "right_sha256": "351039a8d35706590cac2a5c0dbbf40d9544bc414a82b07ac0db7aa7d92f465f"
+    },
+    {
+      "id": "M33",
+      "title": "M33 · Nhìn về phía bắc",
+      "position": [
+        -45.0,
+        1.85,
+        -98.80799999999999
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "0193853fc6631c6cd44a22eba76a5660c23072c384be9594e79246e15c332fa0",
+      "right": "all57_road",
+      "right_sha256": "f9306fd29ad8713aad0abd1e34a602bd5d7e64f010306e98a343dfc0ebcacbe0"
+    },
+    {
+      "id": "M34",
+      "title": "M34 · Nhìn về phía bắc",
+      "position": [
+        -77.0,
+        1.85,
+        -128.7
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "235f849ef3d7a4b1d73ac6a542b588cb72fd92f74f1c107a0887c41e003197e1",
+      "right": "all57_road",
+      "right_sha256": "0583f435237ae9a8983f30bc3377781462310cd517fb3c0f7aa411964c5a1074"
+    },
+    {
+      "id": "M35",
+      "title": "M35 · Nhìn về phía đông",
+      "position": [
+        -72.2,
+        1.85,
+        -131.5
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "c70c27a0b6e5e22543e6e91c1c815615dd502ccf924918ae54f4ddfeb1585245",
+      "right": "all57_road",
+      "right_sha256": "e0271c9648895f6a2e46df9ececcdcb3d24d5f77442edf15ff856ce07ad8db36"
+    },
+    {
+      "id": "M36",
+      "title": "M36 · Nhìn về phía bắc",
+      "position": [
+        0.0,
+        1.85,
+        -43.12
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "b0d3739c0a41bbbe5ba7ee499a4732ccfc282117355d1be1f7ea6a45ccb00b2c",
+      "right": "all57_road",
+      "right_sha256": "44c71539f13f92d24212e325d8176c7600ed38cf8cbe7e2d4ac3493a1822f6b8"
+    },
+    {
+      "id": "M37",
+      "title": "M37 · Nhìn về phía đông",
+      "position": [
+        -3.06,
+        1.85,
+        -27.2
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "896bdd75120f51d92d6a520060b5709c1de57b916a2e29e13035fd9d525b3789",
+      "right": "all57_road",
+      "right_sha256": "fe4dbd57f12d94d53e4e0add0f2fc8349b9bb24d29d7d7fa17bde8427b8de91f"
+    },
+    {
+      "id": "M38",
+      "title": "M38 · Nhìn về phía đông",
+      "position": [
+        -19.92,
+        1.85,
+        -52.1
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "01aefb42e20fe5d70fc98dca129c167e211d0db6b8d420c8a6a440345331606d",
+      "right": "all57_road",
+      "right_sha256": "61863ab82ca3d1307d5c8250517feda39468c007ab6c3b97974a0f6669164c92"
+    },
+    {
+      "id": "M39",
+      "title": "M39 · Nhìn về phía đông",
+      "position": [
+        -25.868000000000002,
+        1.85,
+        -51.6
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "9c4d1a95274d046e854fe7d0cb255f5119f9eaa6373b97903124121593dafa5c",
+      "right": "all57_road",
+      "right_sha256": "b679a06dfcd20891b9473129c74c6f3eb74ec53fb5f826dc172d3f85ddfabdad"
+    },
+    {
+      "id": "M40",
+      "title": "M40 · Nhìn về phía bắc",
+      "position": [
+        -30.25,
+        1.85,
+        -42.54
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "9ddc8d3b5c10281ec0c714ad8a4424425946ef85bd667d94a99b9043e72b6c63",
+      "right": "all57_road",
+      "right_sha256": "08fe0092952c35840062ef9ff4a290e1d2a415c28d14e4adc5d3f9f21b1b0435"
+    },
+    {
+      "id": "M41",
+      "title": "M41 · Nhìn về phía đông",
+      "position": [
+        -30.06,
+        1.85,
+        -15.7
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "09a03d9aeecc52230e27ef239388e96e1eae7d0944eed3f65b4062d29db07f75",
+      "right": "all57_road",
+      "right_sha256": "592f7458c11c886a9ed695e8a7b701b2c95b929902507c1b93b4f061cb919257"
+    },
+    {
+      "id": "M42",
+      "title": "M42 · Nhìn về phía bắc",
+      "position": [
+        -23.35,
+        1.85,
+        -11.271999999999998
+      ],
+      "rotation": [
+        8,
+        0,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "a90dc2550c8f478921acb5b2d7fad9a7d28dddafdcfa2f933638082ddea3e5fe",
+      "right": "all57_road",
+      "right_sha256": "ee57d625aeeca032ac23734d76ea82fd75ae503f66f3deb8c73ca2fdfe1480dd"
+    },
+    {
+      "id": "M43",
+      "title": "M43 · Nhìn về phía đông",
+      "position": [
+        100.24,
+        1.85,
+        -77.5
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "b70a83a44ac348dab5c89ce63c3b3e9c9843737e746133dc505d66fe81828847",
+      "right": "all57_road",
+      "right_sha256": "db3ef4ee70a475dcb635a311ef2a86d16ce2dd5dcc6c48f11b393b616ee74cf4"
+    },
+    {
+      "id": "M44",
+      "title": "M44 · Nhìn về phía đông",
+      "position": [
+        100.24,
+        1.85,
+        93.4
+      ],
+      "rotation": [
+        8,
+        90,
+        0
+      ],
+      "left": "district56_roads",
+      "left_sha256": "c2df2cbd2e266cb1487e931ea633067fb703182a668762faa92788484a444fd7",
+      "right": "all57_road",
+      "right_sha256": "84dd0778e1fb9d2b9be30de1598dc05a546b5856a6f10caad6ac895381878afc"
+    }
+  ],
+  "closed_missing": [
+    "V01",
+    "V03",
+    "V05",
+    "V08",
+    "V09",
+    "V10",
+    "V11",
+    "V12",
+    "V14",
+    "V16",
+    "V17",
+    "V21b",
+    "V21c",
+    "V21d",
+    "V21e",
+    "V25",
+    "V26",
+    "V34",
+    "V36",
+    "V37",
+    "M01",
+    "M02",
+    "M04",
+    "M05",
+    "M07",
+    "M13",
+    "M14",
+    "M15",
+    "M16",
+    "M17",
+    "M23",
+    "M26",
+    "M27",
+    "M28",
+    "M29",
+    "M31",
+    "M32",
+    "M34",
+    "M35",
+    "M36",
+    "M37",
+    "M38",
+    "M39",
+    "M40",
+    "M41",
+    "M42",
+    "M43"
+  ]
+}
