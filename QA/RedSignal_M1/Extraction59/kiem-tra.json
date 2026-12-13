@@ -1,0 +1,338 @@
+{
+  "routes": {
+    "Meridian 0": {
+      "points": 1901,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.1667,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Meridian 0.22": {
+      "points": 1908,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.1667,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Meridian -0.22": {
+      "points": 1886,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.1667,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Park 0": {
+      "points": 1223,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.03,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Park 0.52": {
+      "points": 1244,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.03,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Park -0.52": {
+      "points": 1202,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.03,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Lobby 0": {
+      "points": 315,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.031,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Lobby 0.57": {
+      "points": 315,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.031,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Lobby -0.57": {
+      "points": 315,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.031,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Ring 0": {
+      "points": 548,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.025,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Ring 0.57": {
+      "points": 568,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.025,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Ring -0.57": {
+      "points": 570,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.025,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Pad 0": {
+      "points": 232,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.0064,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Pad 0.57": {
+      "points": 232,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.0064,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Pad -0.57": {
+      "points": 232,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.0064,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Pad 1.3": {
+      "points": 232,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.0064,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Pad -1.3": {
+      "points": 232,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.0064,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    }
+  },
+  "length": {
+    "Meridian": 90.362,
+    "Park": 58.442,
+    "Lobby": 14.964,
+    "Ring": 26.142,
+    "Pad": 10.992
+  },
+  "building_issues": [],
+  "failed": {},
+  "door_errors": [],
+  "door_checks": 120,
+  "door_max_step": 0.025,
+  "door_headroom": 2.437,
+  "total": 13155,
+  "edge": {
+    "ok": true,
+    "n": 249,
+    "step": 0.14,
+    "finish": 33.64,
+    "clearance": null,
+    "first": null,
+    "hits": {}
+  },
+  "cabins": {
+    "Ground": {
+      "floor": 0.18,
+      "centre": [
+        14,
+        0.205,
+        89.6
+      ],
+      "projected_closed_blocks": true,
+      "sill_z": 88.35,
+      "bindings": {
+        "": "veWUxOSW",
+        "Left": "tgvYD8ro",
+        "Right": "y1UX1D11",
+        "Digits": "HK8xBhyV"
+      }
+    },
+    "Roof": {
+      "floor": 33.5,
+      "centre": [
+        14,
+        33.525,
+        93.6
+      ],
+      "projected_closed_blocks": true,
+      "sill_z": 92.35,
+      "bindings": {
+        "": "SQHYxvrm",
+        "Left": "SgSEGJAq",
+        "Right": "PEeLvmd5",
+        "Digits": "MVWG0xT6"
+      }
+    }
+  },
+  "pad_points": 7580,
+  "rays": {
+    "total": 1217,
+    "cross": 187,
+    "roof": 529,
+    "by_name": {
+      "Block sidewalk 52 1 -1 - QA 2": 53,
+      "RS59Airbridge Cross59": 233,
+      "RS47Kerb Coping11": 1,
+      "RS47Kerb Coping01": 1,
+      "Block sidewalk 52 1 1": 8,
+      "Monument park west walk": 1,
+      "RS59Airbridge Promenade59": 84,
+      "RS59Airbridge Pad59Light": 11,
+      "RS59Airbridge Pad59Deck": 676,
+      "RS35District C_Observatory": 129,
+      "RS59Airbridge Lift59Roof": 8,
+      "RS59Airbridge Lift59RoofDigits": 1,
+      "RS59Airbridge Rim59": 11
+    }
+  },
+  "roads": {
+    "routes": 85,
+    "sections": 234,
+    "ends": 140,
+    "route_samples": 86755,
+    "crossing_samples": 28420,
+    "paint_samples": 12649,
+    "unsupported": 0,
+    "unsupported_crossing": 0,
+    "legacy_paint_under_decks": {
+      "c7jXr0vo#0": {
+        "name": "Station forecourt",
+        "samples": 11,
+        "first": [
+          165.375,
+          0.074,
+          14.0
+        ],
+        "stroke": "Paint21 yellow"
+      },
+      "GNIY2SVX#0": {
+        "name": "RS59Airbridge Cross59",
+        "samples": 3,
+        "first": [
+          -7.9631,
+          0.101,
+          52.0
+        ],
+        "stroke": "Paint11 yellow"
+      }
+    }
+  },
+  "old_navigation": {
+    "active_boxes": 1461,
+    "merged_boxes": 890,
+    "matched_meshes": 207,
+    "unprofiled_meshes": 64,
+    "reviewed_presets": 101,
+    "spawns": 3,
+    "movement_locked": 3,
+    "samples": 8851,
+    "unsupported": 0,
+    "box_contacts": 0,
+    "preset_contacts": 0,
+    "lamp_envelopes": 9
+  },
+  "old_formations": 10,
+  "fleet": 75,
+  "geometry": {
+    "instance_triangles": [
+      355296,
+      381368
+    ],
+    "known_atlases": [
+      9,
+      10
+    ],
+    "materials": [
+      214,
+      215
+    ],
+    "matched_instances": [
+      355,
+      372
+    ],
+    "unmeasured_instances": [
+      1504,
+      1504
+    ]
+  },
+  "added_triangles": 29738,
+  "entities": [
+    2271,
+    2291
+  ],
+  "active": [
+    2254,
+    2270
+  ],
+  "logs": {
+    "editor": 0,
+    "build": 0,
+    "resource": 0,
+    "client": 0,
+    "server": 0
+  },
+  "build": true,
+  "photos": {
+    "pairs": 58,
+    "repeat": 44,
+    "video_seconds": 60
+  },
+  "mode": "Craftland Studio camera and static geometry. No Play session.",
+  "replaced_checks": {
+    "old": [
+      "Nhóm C_Lobby",
+      "C · hai cạnh sân đáp"
+    ],
+    "new": [
+      "Lift59Lobby, 22 boxes",
+      "D2 deck Y=33.64"
+    ]
+  }
+}

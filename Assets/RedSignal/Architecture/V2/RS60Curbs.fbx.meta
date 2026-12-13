@@ -1,0 +1,152 @@
+{
+  "fileId": "0doqo50mh4hs-mxln42xe-xqu7vq3pcx",
+  "globalscale": 1,
+  "enabletangent": false,
+  "properties": {
+    "Common": ""
+  },
+  "subDynamicResources": {},
+  "version": "1.6.4",
+  "manifest": {
+    "Meshes": [
+      {
+        "Name": "Curbs60AB.~@FFFUB",
+        "MeshName": "Curbs60AB",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Curbs60BCN.~@FFFUB",
+        "MeshName": "Curbs60BCN",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Curbs60BCS.~@FFFUB",
+        "MeshName": "Curbs60BCS",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Curbs60CD.~@FFFUB",
+        "MeshName": "Curbs60CD",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      }
+    ],
+    "BoneInfos": [],
+    "Anims": [],
+    "ManifestJSON": {
+      "FBXName": "RS60Curbs",
+      "ImportSucceeded": true,
+      "MaterialCount": 1,
+      "MaterialDetail": [
+        {
+          "Index": 0,
+          "MaterialName": "DefaultMaterial"
+        }
+      ],
+      "MeshCount": 4,
+      "MeshDetail": [
+        {
+          "MeshName": "Curbs60AB",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Curbs60BCS",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Curbs60BCN",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Curbs60CD",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "subColliderLOD": {
+    "0doqo50mh4hs-mxln42xe-xqu7vq3pcx-Curbs60AB.~@FFFUB": 0,
+    "0doqo50mh4hs-mxln42xe-xqu7vq3pcx-Curbs60BCN.~@FFFUB": 0,
+    "0doqo50mh4hs-mxln42xe-xqu7vq3pcx-Curbs60BCS.~@FFFUB": 0,
+    "0doqo50mh4hs-mxln42xe-xqu7vq3pcx-Curbs60CD.~@FFFUB": 0
+  }
+}

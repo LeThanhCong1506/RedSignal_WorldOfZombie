@@ -1,0 +1,632 @@
+{
+  "fileId": "kod7uj8v8oe-mxllxoyw-qhigzbea95r",
+  "globalscale": 1,
+  "enabletangent": false,
+  "properties": {
+    "Common": ""
+  },
+  "subDynamicResources": {},
+  "version": "1.6.4",
+  "manifest": {
+    "Meshes": [
+      {
+        "Name": "Cross59.~@FFFUB",
+        "MeshName": "Cross59",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Dispatch59.~@FFFUB",
+        "MeshName": "Dispatch59",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Escape59Rail.~@FFFUB",
+        "MeshName": "Escape59Rail",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Escape59Roof.~@FFFUB",
+        "MeshName": "Escape59Roof",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Escape59Street.~@FFFUB",
+        "MeshName": "Escape59Street",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Garden59.~@FFFUB",
+        "MeshName": "Garden59",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Lift59Ground.~@FFFUB",
+        "MeshName": "Lift59Ground",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Lift59GroundDigits.~@FFFUB",
+        "MeshName": "Lift59GroundDigits",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Lift59GroundLeft.~@FFFUB",
+        "MeshName": "Lift59GroundLeft",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Lift59GroundRight.~@FFFUB",
+        "MeshName": "Lift59GroundRight",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Lift59Lobby.~@FFFUB",
+        "MeshName": "Lift59Lobby",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Lift59Roof.~@FFFUB",
+        "MeshName": "Lift59Roof",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Lift59RoofDigits.~@FFFUB",
+        "MeshName": "Lift59RoofDigits",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Lift59RoofLeft.~@FFFUB",
+        "MeshName": "Lift59RoofLeft",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Lift59RoofRight.~@FFFUB",
+        "MeshName": "Lift59RoofRight",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Pad59Deck.~@FFFUB",
+        "MeshName": "Pad59Deck",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Pad59Frame.~@FFFUB",
+        "MeshName": "Pad59Frame",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Pad59Light.~@FFFUB",
+        "MeshName": "Pad59Light",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Promenade59.~@FFFUB",
+        "MeshName": "Promenade59",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      },
+      {
+        "Name": "Rim59.~@FFFUB",
+        "MeshName": "Rim59",
+        "Type": "common",
+        "OrgExtName": ".~@FFFUB"
+      }
+    ],
+    "BoneInfos": [],
+    "Anims": [],
+    "ManifestJSON": {
+      "FBXName": "RS59Airbridge",
+      "ImportSucceeded": true,
+      "MaterialCount": 1,
+      "MaterialDetail": [
+        {
+          "Index": 0,
+          "MaterialName": "DefaultMaterial"
+        }
+      ],
+      "MeshCount": 20,
+      "MeshDetail": [
+        {
+          "MeshName": "Escape59Roof",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Escape59Rail",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Escape59Street",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Cross59",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Promenade59",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Garden59",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Dispatch59",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Lift59Lobby",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Lift59Ground",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Lift59GroundLeft",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Lift59GroundRight",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Lift59GroundDigits",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Lift59Roof",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Lift59RoofLeft",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Lift59RoofRight",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Lift59RoofDigits",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Pad59Frame",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Pad59Deck",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Pad59Light",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "MeshName": "Rim59",
+          "MaterialIndex": [
+            0
+          ],
+          "Transform": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "subColliderLOD": {
+    "kod7uj8v8oe-mxllxoyw-qhigzbea95r-Cross59.~@FFFUB": 0,
+    "kod7uj8v8oe-mxllxoyw-qhigzbea95r-Dispatch59.~@FFFUB": 0,
+    "kod7uj8v8oe-mxllxoyw-qhigzbea95r-Escape59Rail.~@FFFUB": 0,
+    "kod7uj8v8oe-mxllxoyw-qhigzbea95r-Escape59Roof.~@FFFUB": 0,
+    "kod7uj8v8oe-mxllxoyw-qhigzbea95r-Escape59Street.~@FFFUB": 0,
+    "kod7uj8v8oe-mxllxoyw-qhigzbea95r-Garden59.~@FFFUB": 0,
+    "kod7uj8v8oe-mxllxoyw-qhigzbea95r-Lift59Ground.~@FFFUB": 0,
+    "kod7uj8v8oe-mxllxoyw-qhigzbea95r-Lift59GroundDigits.~@FFFUB": 0,
+    "kod7uj8v8oe-mxllxoyw-qhigzbea95r-Lift59GroundLeft.~@FFFUB": 0,
+    "kod7uj8v8oe-mxllxoyw-qhigzbea95r-Lift59GroundRight.~@FFFUB": 0,
+    "kod7uj8v8oe-mxllxoyw-qhigzbea95r-Lift59Lobby.~@FFFUB": 0,
+    "kod7uj8v8oe-mxllxoyw-qhigzbea95r-Lift59Roof.~@FFFUB": 0,
+    "kod7uj8v8oe-mxllxoyw-qhigzbea95r-Lift59RoofDigits.~@FFFUB": 0,
+    "kod7uj8v8oe-mxllxoyw-qhigzbea95r-Lift59RoofLeft.~@FFFUB": 0,
+    "kod7uj8v8oe-mxllxoyw-qhigzbea95r-Lift59RoofRight.~@FFFUB": 0,
+    "kod7uj8v8oe-mxllxoyw-qhigzbea95r-Pad59Deck.~@FFFUB": 0,
+    "kod7uj8v8oe-mxllxoyw-qhigzbea95r-Pad59Frame.~@FFFUB": 0,
+    "kod7uj8v8oe-mxllxoyw-qhigzbea95r-Pad59Light.~@FFFUB": 0,
+    "kod7uj8v8oe-mxllxoyw-qhigzbea95r-Promenade59.~@FFFUB": 0,
+    "kod7uj8v8oe-mxllxoyw-qhigzbea95r-Rim59.~@FFFUB": 0
+  }
+}

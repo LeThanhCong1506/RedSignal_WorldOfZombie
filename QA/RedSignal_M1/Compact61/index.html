@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RedSignal · Kiểm tra hình ảnh sau tối ưu</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#10181b;--card:#1b262a;--text:#f3f5ef;--muted:#aebec4;--mint:#83e5c3;--line:#35464a;--amber:#ffbf7a}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.47 "Segoe UI",system-ui,sans-serif}
+main{max-width:1620px;width:92%;margin:2.35rem auto}
+header,nav,.line,.actions,.brand{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+header,.line{justify-content:space-between}header{margin:.9rem 0 1.45rem}
+.brand,small{font-size:.79rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--mint)}
+.brand:before{content:"";width:.82rem;height:.82rem;background:#ef634e}
+h1,h2,p{margin:0}h1{font-size:clamp(2rem,4vw,3.6rem);line-height:1.12;letter-spacing:-.042em}
+h2{font-size:clamp(1.32rem,2.55vw,2rem);line-height:1.23}
+p,#count,.hint{color:var(--muted)}header p{margin-top:.66rem}
+button,input,a{font:inherit;color:inherit}
+button,a,input[type=search]{background:var(--card);border:1px solid var(--line);padding:.48rem .87rem;border-radius:8px;text-decoration:none}
+button,a{cursor:pointer}button:hover,a:hover{border-color:var(--mint)}
+button[aria-pressed=true]{color:#0f2724;background:var(--mint);border-color:var(--mint)}
+input[type=search]{width:min(100%,22rem);padding:.75rem 1rem}
+nav{margin:1rem 0}nav button{font-size:.92rem}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+#count{border-top:1px solid var(--line);padding:1rem 0;font-size:.95rem}
+#cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(322px,100%),1fr));gap:1rem}
+.card{display:flex;flex-direction:column;padding:0;text-align:left;overflow:hidden}
+.card img{width:100%;aspect-ratio:1.49;object-fit:contain;background:#080e10}
+.body{display:grid;gap:.46rem;padding:.98rem;width:100%}
+.body strong{font-size:1.11rem}.body span{font-size:.94rem;color:var(--muted)}.body small{letter-spacing:.035em}
+.card b{margin:auto 1rem 1rem;color:var(--amber);font-size:.92rem}
+dialog{background:var(--bg);border:0;color:inherit;width:100%;max-width:100%;height:100dvh;max-height:100dvh;padding:1.1rem 2.6vw;overflow:auto}
+body:has(dialog[open]){overflow:hidden}
+dialog::backdrop{background:#000}dialog p{margin:.67rem 0}
+.actions{font-size:.95rem}.actions a{color:var(--mint)}
+#stage{position:relative;overflow:hidden;background:#071112;margin:.88rem auto;aspect-ratio:var(--ratio);width:min(100%,calc(66dvh * var(--ratio)));isolation:isolate}
+#stage.wide{width:100%}
+#stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;user-select:none;pointer-events:none}
+#before{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+#rule{position:absolute;top:0;bottom:0;left:var(--split);border-left:2px solid white;filter:drop-shadow(1px 0 4px #10181b);pointer-events:none}
+#rule:after{content:"↔";background:white;color:#182323;position:absolute;top:50%;transform:translate(-50%,-50%);font-size:1.24rem;border-radius:30px;padding:4px 9px}
+#slider{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:ew-resize;touch-action:none}
+.stamp{position:absolute;top:10px;padding:4px 10px;color:var(--amber);background:#071215ed;border-radius:5px;font-weight:700;pointer-events:none}
+#leftLabel{left:10px}#rightLabel{right:10px;color:var(--mint)}
+#stage:focus-within{outline:2px solid var(--amber)}.hint{text-align:center;font-size:.91rem}
+[hidden]{display:none!important}
+@media(max-width:650px){main{margin:1.45rem auto}button,a{padding:.43rem .62rem}nav,.actions{gap:.4rem}.actions{font-size:.88rem}input[type=search]{margin-top:.43rem;width:100%}#stage{width:100%}dialog{padding:1rem 3.2vw}}
+</style>
+<main>
+<div class="brand">RedSignal &nbsp; / &nbsp; Màn 1 &nbsp; / &nbsp; Craftland Studio</div>
+<header><div><h1>Kiểm tra hình ảnh sau tối ưu</h1>
+<p>Trước và sau khi gộp khối tĩnh. Cả hai bên đã cập nhật mật độ xe và sân D2.</p></div>
+<input id="query" type="search" placeholder="Tìm khu vực, địa điểm hoặc mã đường…" aria-label="Tìm góc máy"></header>
+<p>Ảnh chụp từ trình biên tập. Hai lượt dùng cùng vị trí và hướng nhìn. Ánh sáng và sương có thể khác nhau.</p>
+<nav id="filters" aria-label="Lọc theo khu vực"></nav>
+<div id="count" aria-live="polite"></div><section id="cards" aria-label="Các cặp ảnh"></section>
+</main>
+<dialog id="viewer" aria-labelledby="title">
+<div class="line"><div><small id="location"></small><h2 id="title"></h2></div>
+<div class="actions"><button id="prev">← Góc trước</button><button id="next">Góc sau →</button><button id="close">Đóng ✕</button></div></div>
+<p id="note"></p>
+<div class="line">
+<div class="actions"><button id="split">So sánh</button><button id="old">Trước</button><button id="new">Sau</button><button id="size">Toàn chiều rộng</button></div>
+<div class="actions"><a id="sheet" target="_blank" rel="noopener">Xem ảnh ghép ↗</a><span id="coords" class="hint"></span></div></div>
+<div id="stage"><img id="after" alt="Sau chỉnh sửa"><img id="before" alt="Trước chỉnh sửa">
+<span id="rule"></span><input id="slider" type="range" min="0" max="100" step=".1" value="50" aria-label="Tỷ lệ ảnh trước">
+<span class="stamp" id="leftLabel">Trước</span><span class="stamp" id="rightLabel">Sau</span></div>
+<p class="hint">Ảnh từ Studio. Ánh sáng và sương có thể khác nhau. Kéo vạch giữa ảnh hoặc chọn thanh trượt và dùng phím mũi tên.</p>
+</dialog>
+<script>
+const pages=[{"id":"parkWide","group":"Trên cao","title":"Meridian và công viên từ trên cao","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[0,85,53],[89.98,0,0]],"board":"parkWide.jpg","width":1152,"height":720,"left":"views/parkWide-left.jpg","thumb":"views/parkWide-thumb.jpg","right":"views/parkWide-right.jpg"},{"id":"groundB","group":"Trên cao","title":"Ô phố Minh An","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[-33.56,44,-92],[89.985,0,0]],"board":"groundB.jpg","width":1152,"height":720,"left":"views/groundB-left.jpg","thumb":"views/groundB-thumb.jpg","right":"views/groundB-right.jpg"},{"id":"padOrbit","group":"Từ trên mái","title":"Sân D2 và tháp D","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[-6,44,50],[20,49,0]],"board":"padOrbit.jpg","width":1152,"height":720,"left":"views/padOrbit-left.jpg","thumb":"views/padOrbit-thumb.jpg","right":"views/padOrbit-right.jpg"},{"id":"A_aid","group":"Tầm mắt","title":"Tủ vật tư y tế","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[-39.1,1.81,-150.85],[4,83,0]],"board":"A_aid.jpg","width":1152,"height":720,"left":"views/A_aid-left.jpg","thumb":"views/A_aid-thumb.jpg","right":"views/A_aid-right.jpg"},{"id":"B_shelves","group":"Tầm mắt","title":"Dãy kệ nhu yếu phẩm","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[-21.43,1.87,-94.5],[9,270,0]],"board":"B_shelves.jpg","width":1152,"height":720,"left":"views/B_shelves-left.jpg","thumb":"views/B_shelves-thumb.jpg","right":"views/B_shelves-right.jpg"},{"id":"C_triage","group":"Tầm mắt","title":"Bàn tiếp nhận sơ tán","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[4.14,1.89,25.75],[5,79,0]],"board":"C_triage.jpg","width":1152,"height":720,"left":"views/C_triage-left.jpg","thumb":"views/C_triage-thumb.jpg","right":"views/C_triage-right.jpg"},{"id":"D_landing","group":"Tầm mắt","title":"Chiếu nghỉ Meridian","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[6.31,3.96,33.3],[1,179,0]],"board":"D_landing.jpg","width":1152,"height":720,"left":"views/D_landing-left.jpg","thumb":"views/D_landing-thumb.jpg","right":"views/D_landing-right.jpg"},{"id":"Tower_desk","group":"Tầm mắt","title":"Quầy tiếp tân tại tháp D","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[13.33,1.76,80.47],[8,320,0]],"board":"Tower_desk.jpg","width":1152,"height":720,"left":"views/Tower_desk-left.jpg","thumb":"views/Tower_desk-thumb.jpg","right":"views/Tower_desk-right.jpg"},{"id":"liftRoofOut","group":"Từ trên mái","title":"Từ cabin tầng 09","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[14,35.083,94.285],[0,180,0]],"board":"liftRoofOut.jpg","width":1152,"height":720,"left":"views/liftRoofOut-left.jpg","thumb":"views/liftRoofOut-thumb.jpg","right":"views/liftRoofOut-right.jpg"},{"id":"station","group":"Tầm mắt","title":"Mặt tiền ga phía đông","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[139.5,1.88,14.04],[2,89,0]],"board":"station.jpg","width":1152,"height":720,"left":"views/station-left.jpg","thumb":"views/station-thumb.jpg","right":"views/station-right.jpg"},{"id":"carDelivery","group":"Tầm mắt","title":"4 · Xe giao hàng sau chợ","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[-30.16,1.76,-49.27],[7,73,0]],"board":"carDelivery.jpg","width":1152,"height":720,"left":"views/carDelivery-left.jpg","thumb":"views/carDelivery-thumb.jpg","right":"views/carDelivery-right.jpg"},{"id":"carPark","group":"Tầm mắt","title":"7 · Xe cạnh công viên","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[-7.42,1.81,50.16],[8,65,0]],"board":"carPark.jpg","width":1152,"height":720,"left":"views/carPark-left.jpg","thumb":"views/carPark-thumb.jpg","right":"views/carPark-right.jpg"},{"id":"A_bay","group":"Tầm mắt","title":"Khoang xe cứu thương","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[-43.93,1.84,-141.91],[4,172,0]],"board":null,"width":1152,"height":720,"left":"views/A_bay-left.jpg","thumb":"views/A_bay-thumb.jpg","right":"views/A_bay-right.jpg"},{"id":"B_register","group":"Tầm mắt","title":"Quầy tính tiền","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[-21.32,1.73,-97.04],[12,90,0]],"board":null,"width":1152,"height":720,"left":"views/B_register-left.jpg","thumb":"views/B_register-thumb.jpg","right":"views/B_register-right.jpg"},{"id":"C_duty","group":"Tầm mắt","title":"Phòng bảo vệ","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[-9.8,1.89,31.23],[6,181,0]],"board":null,"width":1152,"height":720,"left":"views/C_duty-left.jpg","thumb":"views/C_duty-thumb.jpg","right":"views/C_duty-right.jpg"},{"id":"D_exit","group":"Từ trên mái","title":"Từ buồng thang ra sân thứ nhất","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[6.12,8.83,33.19],[0,182,0]],"board":null,"width":1152,"height":720,"left":"views/D_exit-left.jpg","thumb":"views/D_exit-thumb.jpg","right":"views/D_exit-right.jpg"},{"id":"B_receive","group":"Tầm mắt","title":"Cửa nhận hàng","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[-20.55,1.84,-90.26],[10,38,0]],"board":null,"width":1152,"height":720,"left":"views/B_receive-left.jpg","thumb":"views/B_receive-thumb.jpg","right":"views/B_receive-right.jpg"},{"id":"C_breaker","group":"Tầm mắt","title":"Khu cầu dao","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[-12.8,1.84,31.54],[0,108,0]],"board":null,"width":1152,"height":720,"left":"views/C_breaker-left.jpg","thumb":"views/C_breaker-thumb.jpg","right":"views/C_breaker-right.jpg"},{"id":"eastRoof","group":"Trên cao","title":"Đường trước nhà ga","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[140,48,4],[89.98,0,0]],"board":null,"width":1152,"height":720,"left":"views/eastRoof-left.jpg","thumb":"views/eastRoof-thumb.jpg","right":"views/eastRoof-right.jpg"},{"id":"gateA","group":"Tầm mắt","title":"Từ cổng trạm cứu hộ","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[-42,1.84,-142.8],[4,1,0]],"board":null,"width":1152,"height":720,"left":"views/gateA-left.jpg","thumb":"views/gateA-thumb.jpg","right":"views/gateA-right.jpg"},{"id":"entryC","group":"Tầm mắt","title":"Cửa chính Meridian","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[1.54,1.78,10],[1,355,0]],"board":null,"width":1152,"height":720,"left":"views/entryC-left.jpg","thumb":"views/entryC-thumb.jpg","right":"views/entryC-right.jpg"},{"id":"padProfile","group":"Từ trên mái","title":"Dầm đỡ và tầng kính","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[43,25,52],[-8,315,0]],"board":null,"width":1152,"height":720,"left":"views/padProfile-left.jpg","thumb":"views/padProfile-thumb.jpg","right":"views/padProfile-right.jpg"},{"id":"parkCross","group":"Tầm mắt","title":"Lối băng qua M12","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[-7,1.79,45.98],[4,0,0]],"board":null,"width":1152,"height":720,"left":"views/parkCross-left.jpg","thumb":"views/parkCross-thumb.jpg","right":"views/parkCross-right.jpg"},{"id":"parkHigh","group":"Từ trên mái","title":"Cụm y tế và tháp D","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[1.36,19,42.5],[22,17,0]],"board":null,"width":1152,"height":720,"left":"views/parkHigh-left.jpg","thumb":"views/parkHigh-thumb.jpg","right":"views/parkHigh-right.jpg"},{"id":"liftGroundIn","group":"Tầm mắt","title":"Cabin tầng trệt","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[14.03,1.76,87.42999999999999],[4,0,0]],"board":null,"width":1152,"height":720,"left":"views/liftGroundIn-left.jpg","thumb":"views/liftGroundIn-thumb.jpg","right":"views/liftGroundIn-right.jpg"},{"id":"carBridge","group":"Tầm mắt","title":"2 · Sedan đỏ trước ngã tư","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[-40.05,1.83,-36.56],[7,215,0]],"board":null,"width":1152,"height":720,"left":"views/carBridge-left.jpg","thumb":"views/carBridge-thumb.jpg","right":"views/carBridge-right.jpg"},{"id":"aboveD","group":"Trên cao","title":"Tỷ lệ sân so với vành tháp","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[14,85,77],[89.99,0,0]],"board":null,"width":1152,"height":720,"left":"views/aboveD-left.jpg","thumb":"views/aboveD-thumb.jpg","right":"views/aboveD-right.jpg"},{"id":"site01","group":"Tầm mắt","title":"Thùng thuốc từ trạm y tế","note":"Đối chiếu trước và sau khi gộp mô hình. Cả hai lượt đều đã có xe mới và sân D2 thu gọn.","pose":[[-44.49,1.637,-125.52],[25,0.0,0]],"board":null,"width":1152,"height":720,"left":"views/site01-left.jpg","thumb":"views/site01-thumb.jpg","right":"views/site01-right.jpg"}], el=id=>document.getElementById(id)
+const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replaceAll('đ','d')
+const groups=['Tất cả','Tiêu biểu',...new Set(pages.map(p=>p.group))]
+const belongs=(p,i)=>i===0||(i===1?!!p.board:p.group===groups[i])
+function add(parent,tag,text){const node=document.createElement(tag);node.textContent=text;parent.append(node);return node}
+function press(node,value){node.setAttribute('aria-pressed',String(value))}
+let group=0,visible=[],index=0,mode='split'
+groups.forEach((g,i)=>{
+ const count=pages.filter(p=>belongs(p,i)).length
+ const b=add(el('filters'),'button',g+' · '+count)
+ b.disabled=count===0
+ b.onclick=()=>{group=i;list()}
+})
+function list(){
+ const words=fold(el('query').value).trim().split(/\s+/)
+ visible=pages.filter(p=>belongs(p,group)&&words.every(w=>fold([p.title,p.id,p.group,p.note].join(' ')).includes(w)))
+ Array.from(el('filters').children).forEach((b,i)=>press(b,i===group))
+ el('count').textContent=visible.length?visible.length+' / '+pages.length+' cặp ảnh · '+groups[group]:'Không tìm thấy góc máy. Hãy đổi nhóm hoặc từ khóa.'
+ el('cards').replaceChildren()
+ visible.forEach((p,i)=>{
+  const card=add(el('cards'),'button','');card.className='card'
+  const img=add(card,'img','');img.alt='';img.loading='lazy';img.src=p.thumb
+  const body=add(card,'span','');body.className='body'
+  add(body,'small',p.group+(p.board?' · Tiêu biểu':''))
+  add(body,'strong',p.title);add(body,'span',p.note)
+  add(card,'b','So sánh trước và sau →')
+  card.onclick=()=>{mode='split';el('slider').value=50;view(i)}
+ })
+}
+function cut(n){
+ el('stage').style.setProperty('--split',n+'%')
+ el('leftLabel').hidden=n<18;el('rightLabel').hidden=n>82
+}
+function show(which){
+ mode=which
+ for(const id of ['split','old','new'])press(el(id),id===mode)
+ el('rule').hidden=el('slider').hidden=which!=='split'
+ cut(mode==='split'?Number(el('slider').value):mode==='old'?100:0)
+}
+function view(i){
+ index=(i+visible.length)%visible.length
+ const p=visible[index],pos=p.pose[0]
+ el('location').textContent=p.group+'   /   '+(index+1)+' trên '+visible.length
+ el('title').textContent=p.title;el('note').textContent=p.note
+ el('coords').textContent=pos.map((v,i)=>'XYZ'[i]+' '+Number(v.toFixed(2))+' m').join('  ·  ')
+ el('before').src=p.left;el('after').src=p.right
+ el('sheet').hidden=!p.board;if(p.board)el('sheet').href=p.board
+ el('stage').style.setProperty('--ratio',p.width/p.height)
+ show(mode)
+ if(!el('viewer').open)el('viewer').showModal()
+ el('viewer').scrollTop=0
+}
+for(const id of ['split','old','new'])el(id).onclick=()=>show(id)
+el('query').oninput=list
+el('slider').oninput=e=>cut(Number(e.target.value))
+el('size').onclick=()=>{el('size').textContent=el('stage').classList.toggle('wide')?'Vừa màn hình':'Toàn chiều rộng'}
+el('prev').onclick=()=>view(index-1);el('next').onclick=()=>view(index+1)
+el('close').onclick=()=>el('viewer').close()
+el('viewer').onkeydown=e=>{
+ if(e.target===el('slider'))return
+ if(e.key==='ArrowLeft')view(index-1)
+ if(e.key==='ArrowRight')view(index+1)
+}
+list()
+</script>
+</html>

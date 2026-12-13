@@ -1,0 +1,933 @@
+{
+  "routes": {
+    "Meridian 0": {
+      "points": 1901,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.1667,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Meridian 0.22": {
+      "points": 1908,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.1667,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Meridian -0.22": {
+      "points": 1886,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.1667,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Park 0": {
+      "points": 1223,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.03,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Park 0.52": {
+      "points": 1244,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.03,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Park -0.52": {
+      "points": 1202,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.03,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Lobby 0": {
+      "points": 315,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.031,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Lobby 0.57": {
+      "points": 315,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.031,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Lobby -0.57": {
+      "points": 315,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.031,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Ring 0": {
+      "points": 548,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.025,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Ring 0.57": {
+      "points": 568,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.025,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Ring -0.57": {
+      "points": 570,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.025,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Pad 0": {
+      "points": 211,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.0064,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Pad 0.57": {
+      "points": 211,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.0064,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Pad -0.57": {
+      "points": 211,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.0064,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Pad 1.3": {
+      "points": 211,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.0064,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    },
+    "Pad -1.3": {
+      "points": 211,
+      "gap_count": 0,
+      "step_count": 0,
+      "peak_step": 0.0064,
+      "gaps": [],
+      "steps": [],
+      "blocked": {}
+    }
+  },
+  "length": {
+    "Meridian": 90.362,
+    "Park": 58.442,
+    "Lobby": 14.964,
+    "Ring": 26.142,
+    "Pad": 9.992
+  },
+  "building_issues": [],
+  "failed": {},
+  "door_errors": [],
+  "door_checks": 120,
+  "door_max_step": 0.025,
+  "door_headroom": 2.437,
+  "total": 13050,
+  "edge": {
+    "ok": true,
+    "n": 249,
+    "step": 0.14,
+    "finish": 33.64,
+    "clearance": null,
+    "first": null,
+    "hits": {}
+  },
+  "cabins": {
+    "Ground": {
+      "floor": 0.18,
+      "centre": [
+        14,
+        0.205,
+        89.6
+      ],
+      "projected_closed_blocks": true,
+      "sill_z": 88.35,
+      "bindings": {
+        "": "veWUxOSW",
+        "Left": "tgvYD8ro",
+        "Right": "y1UX1D11",
+        "Digits": "HK8xBhyV"
+      }
+    },
+    "Roof": {
+      "floor": 33.5,
+      "centre": [
+        14,
+        33.525,
+        93.6
+      ],
+      "projected_closed_blocks": true,
+      "sill_z": 92.35,
+      "bindings": {
+        "": "SQHYxvrm",
+        "Left": "SgSEGJAq",
+        "Right": "PEeLvmd5",
+        "Digits": "MVWG0xT6"
+      }
+    }
+  },
+  "roof": {
+    "deck_samples": 20736,
+    "clear_samples": 14964,
+    "access_samples": 5720,
+    "ring_samples": 1800,
+    "points": 28256,
+    "area_m2": 186.32,
+    "clear_radius": 6.9,
+    "deck_width": 14.0,
+    "deck_center": [
+      14.0,
+      33.64,
+      66.46777332937133
+    ],
+    "rim_diameter": 22.8
+  },
+  "fleet": {
+    "clusters": 38,
+    "vehicles": 82,
+    "kinds": {
+      "van": 23,
+      "sedan": 49,
+      "taxi": 10
+    },
+    "damage": {
+      "1": 32,
+      "2": 27,
+      "3": 23
+    },
+    "doors": 34,
+    "tire_samples": 656,
+    "road_samples": 21402,
+    "crossings_and_bays": 89,
+    "clearance_lower_bounds_m": {
+      "zebra": 1.0378,
+      "path": 1.4518,
+      "vehicle": 0.2647,
+      "prop": 0.1675,
+      "curb": 0.1585
+    },
+    "max_tire_gap_m": 1.3877787807814457e-17,
+    "before": {
+      "AB": 5,
+      "BC": 21,
+      "CD": 2,
+      "total": 28
+    },
+    "added": {
+      "AB": 1,
+      "BC": 5,
+      "CD": 1,
+      "total": 7
+    },
+    "after": {
+      "AB": 6,
+      "BC": 26,
+      "CD": 3,
+      "total": 35
+    },
+    "city_before": 84,
+    "city_after": 91,
+    "new_kinds": {
+      "sedan": 5,
+      "van": 1,
+      "taxi": 1
+    },
+    "new_doors": 4,
+    "extra_clearance_m": {
+      "decoration": 0.35541,
+      "raised_crossing": 0.79131,
+      "park_path": 4.62131
+    }
+  },
+  "decor": {
+    "counts": {
+      "before": {
+        "paper": 635,
+        "chip": 867,
+        "trim": 17,
+        "film": 37,
+        "skid_strips": 154,
+        "posts": 31,
+        "scenes": 20,
+        "file": 5,
+        "repair": 9
+      },
+      "added": {
+        "skid_strips": 62,
+        "paper": 254,
+        "film": 15,
+        "chip": 347,
+        "trim": 7,
+        "repair": 4,
+        "file": 2,
+        "scenes": 8,
+        "posts": 12
+      },
+      "after": {
+        "paper": 889,
+        "chip": 1214,
+        "trim": 24,
+        "film": 52,
+        "skid_strips": 216,
+        "posts": 43,
+        "scenes": 28,
+        "file": 7,
+        "repair": 13
+      }
+    },
+    "coverage": {
+      "before": {
+        "AB": {
+          "paper": 156,
+          "chip": 146,
+          "trim": 3,
+          "film": 3,
+          "skid_strips": 13,
+          "posts": 8,
+          "scenes": 5
+        },
+        "BC": {
+          "chip": 678,
+          "paper": 407,
+          "film": 28,
+          "skid_strips": 133,
+          "trim": 14,
+          "file": 4,
+          "posts": 17,
+          "scenes": 5,
+          "repair": 5
+        },
+        "CD": {
+          "chip": 43,
+          "paper": 72,
+          "film": 6,
+          "file": 1,
+          "skid_strips": 8,
+          "scenes": 10,
+          "posts": 6,
+          "repair": 4
+        }
+      },
+      "added": {
+        "CD": {
+          "skid_strips": 10,
+          "chip": 18,
+          "repair": 2,
+          "paper": 29,
+          "film": 2,
+          "scenes": 4,
+          "posts": 2
+        },
+        "BC": {
+          "paper": 163,
+          "film": 12,
+          "chip": 271,
+          "trim": 6,
+          "repair": 2,
+          "skid_strips": 52,
+          "file": 2,
+          "scenes": 2,
+          "posts": 7
+        },
+        "AB": {
+          "chip": 58,
+          "paper": 62,
+          "trim": 1,
+          "film": 1,
+          "scenes": 2,
+          "posts": 3
+        }
+      }
+    },
+    "checks": {
+      "ground_samples": 5724,
+      "prop_samples": 900,
+      "min_clearances": {
+        "built": 0.158,
+        "vehicle": 0.2812,
+        "route": 1.9862,
+        "crossing": 0.978
+      }
+    }
+  },
+  "roads": {
+    "routes": 85,
+    "sections": 234,
+    "ends": 140,
+    "route_samples": 86755,
+    "crossing_samples": 28420,
+    "paint_samples": 12649,
+    "unsupported": 0,
+    "unsupported_crossing": 0
+  },
+  "old_navigation": {
+    "active_boxes": 1480,
+    "merged_boxes": 909,
+    "matched_meshes": 207,
+    "unprofiled_meshes": 64,
+    "reviewed_presets": 101,
+    "spawns": 3,
+    "movement_locked": 3,
+    "samples": 8851,
+    "unsupported": 0,
+    "box_contacts": 0,
+    "preset_contacts": 0,
+    "lamp_envelopes": 9
+  },
+  "old_formations": 10,
+  "entities": [
+    2291,
+    2302
+  ],
+  "active": [
+    2270,
+    2278
+  ],
+  "culled": {
+    "RS60Skyline": {
+      "before": 3592,
+      "after": 3441,
+      "source_verts": 7200,
+      "final_verts": 6891
+    },
+    "RS60Fleet": {
+      "before": 6568,
+      "after": 6518,
+      "source_verts": 14088,
+      "final_verts": 13805
+    },
+    "RS60Curbs": {
+      "before": 3857,
+      "after": 3763,
+      "source_verts": 8659,
+      "final_verts": 8153
+    }
+  },
+  "removed": 3515,
+  "net": 10207,
+  "budget": {
+    "instance_triangles": [
+      381368,
+      391575
+    ],
+    "known_atlases": [
+      10,
+      10
+    ],
+    "materials": [
+      215,
+      215
+    ],
+    "matched_instances": [
+      372,
+      380
+    ],
+    "unmeasured_instances": [
+      1504,
+      1504
+    ]
+  },
+  "logs": {
+    "editor": 0,
+    "build": 0,
+    "resource": 0,
+    "client": 0,
+    "server": 0
+  },
+  "lifted": 14,
+  "build": true,
+  "cost": null,
+  "fps": null,
+  "playtested": false,
+  "video_seconds": 54,
+  "mode": "Studio MCP",
+  "pairs": 76,
+  "repeat": 17,
+  "retired_tests": {
+    "legacy": [
+      "Nhóm C_Lobby",
+      "C · hai cạnh sân đáp"
+    ],
+    "current": [
+      "Lift59Lobby",
+      "Pad60 @ 33.64"
+    ]
+  },
+  "rays": {
+    "deck": {
+      "count": 585,
+      "misses": 0,
+      "low": 33.6399993896484,
+      "high": 34.5169982910156
+    },
+    "ramp": {
+      "count": 211,
+      "misses": 0,
+      "low": 33.513500213623,
+      "high": 33.649600982666
+    },
+    "ring": {
+      "count": 137,
+      "misses": 0,
+      "low": 33.5,
+      "high": 36.6515007019043
+    },
+    "cross": {
+      "count": 187,
+      "misses": 0,
+      "low": 0.170999988913536,
+      "high": 0.175999999046326
+    },
+    "cars": {
+      "count": 7,
+      "misses": 0,
+      "low": 1.46860420703888,
+      "high": 2.41499996185303
+    },
+    "props": {
+      "count": 20,
+      "misses": 0,
+      "low": 0.138999998569489,
+      "high": 0.511193037033081
+    },
+    "street": {
+      "count": 636,
+      "misses": 0,
+      "low": 0.0238325670361519,
+      "high": 33.6479988098145
+    }
+  },
+  "sites": [
+    {
+      "index": 0,
+      "x": -51.404,
+      "z": -133.548,
+      "y": 0.112,
+      "yaw": 90,
+      "road": "V17",
+      "clearance": {
+        "built": 1.1797,
+        "vehicle": 0.9834,
+        "route": 5.0,
+        "crossing": 1.214
+      },
+      "section": "AB"
+    },
+    {
+      "index": 8,
+      "x": -44.49,
+      "z": -123,
+      "y": 0.107,
+      "yaw": 0,
+      "road": "M35",
+      "clearance": {
+        "built": 5.0,
+        "vehicle": 5.0,
+        "route": 2.0,
+        "crossing": 5.0
+      },
+      "section": "AB"
+    },
+    {
+      "index": 19,
+      "x": -34.748,
+      "z": -133.548,
+      "y": 0.062,
+      "yaw": 90,
+      "road": "V17",
+      "clearance": {
+        "built": 5.0,
+        "vehicle": 1.7807,
+        "route": 5.0,
+        "crossing": 1.152
+      },
+      "section": "AB"
+    },
+    {
+      "index": 23,
+      "x": -44.49,
+      "z": -113,
+      "y": 0.107,
+      "yaw": 0,
+      "road": "M35",
+      "clearance": {
+        "built": 5.0,
+        "vehicle": 5.0,
+        "route": 2.0,
+        "crossing": 5.0
+      },
+      "section": "AB"
+    },
+    {
+      "index": 25,
+      "x": -46.88,
+      "z": -90,
+      "y": 0.107,
+      "yaw": 0,
+      "road": "M33",
+      "clearance": {
+        "built": 0.73,
+        "vehicle": 1.4423,
+        "route": 5.0,
+        "crossing": 5.0
+      },
+      "section": "AB"
+    },
+    {
+      "index": 5,
+      "x": -16.802,
+      "z": -80.452,
+      "y": 0.089,
+      "yaw": 270,
+      "road": "M09",
+      "clearance": {
+        "built": 5.0,
+        "vehicle": 1.7232,
+        "route": 2.978,
+        "crossing": 1.378
+      },
+      "section": "BC"
+    },
+    {
+      "index": 11,
+      "x": -36.928,
+      "z": -52.452,
+      "y": 0.089,
+      "yaw": 270,
+      "road": "M10",
+      "clearance": {
+        "built": 0.5574,
+        "vehicle": 0.4314,
+        "route": 1.9862,
+        "crossing": 1.952
+      },
+      "section": "BC"
+    },
+    {
+      "index": 22,
+      "x": -36.234,
+      "z": -75.548,
+      "y": 0.089,
+      "yaw": 90,
+      "road": "M09",
+      "clearance": {
+        "built": 5.0,
+        "vehicle": 2.4648,
+        "route": 2.646,
+        "crossing": 1.046
+      },
+      "section": "BC"
+    },
+    {
+      "index": 24,
+      "x": -48.452,
+      "z": -58.18,
+      "y": 0.073,
+      "yaw": 0,
+      "road": "M06",
+      "clearance": {
+        "built": 0.158,
+        "vehicle": 2.399,
+        "route": 5.0,
+        "crossing": 1.27
+      },
+      "section": "BC"
+    },
+    {
+      "index": 28,
+      "x": -41.548,
+      "z": -32.502,
+      "y": 0.073,
+      "yaw": 180,
+      "road": "M06",
+      "clearance": {
+        "built": 0.158,
+        "vehicle": 0.5209,
+        "route": 2.578,
+        "crossing": 0.978
+      },
+      "section": "BC"
+    },
+    {
+      "index": 20,
+      "x": -21.66,
+      "z": -45.548,
+      "y": 0.089,
+      "yaw": 90,
+      "road": "M10",
+      "clearance": {
+        "built": 5.0,
+        "vehicle": 0.3277,
+        "route": 5.0,
+        "crossing": 5.0
+      },
+      "section": "BC"
+    },
+    {
+      "index": 17,
+      "x": -41.548,
+      "z": -7.518,
+      "y": 0.073,
+      "yaw": 180,
+      "road": "M06",
+      "clearance": {
+        "built": 0.158,
+        "vehicle": 0.8525,
+        "route": 5.0,
+        "crossing": 5.0
+      },
+      "section": "BC"
+    },
+    {
+      "index": 26,
+      "x": -41.548,
+      "z": 1.504,
+      "y": 0.073,
+      "yaw": 180,
+      "road": "M06",
+      "clearance": {
+        "built": 0.158,
+        "vehicle": 5.0,
+        "route": 2.976,
+        "crossing": 1.376
+      },
+      "section": "BC"
+    },
+    {
+      "index": 18,
+      "x": 5.452,
+      "z": 6.23,
+      "y": 0.07,
+      "yaw": 180,
+      "road": "M01",
+      "clearance": {
+        "built": 0.158,
+        "vehicle": 5.0,
+        "route": 3.462,
+        "crossing": 1.862
+      },
+      "section": "BC"
+    },
+    {
+      "index": 15,
+      "x": -22.354,
+      "z": 55.452,
+      "y": 0.089,
+      "yaw": 90,
+      "road": "M12",
+      "clearance": {
+        "built": 5.0,
+        "vehicle": 5.0,
+        "route": 5.0,
+        "crossing": 1.514
+      },
+      "section": "CD"
+    },
+    {
+      "index": 1,
+      "x": 9.57,
+      "z": 55.452,
+      "y": 0.089,
+      "yaw": 90,
+      "road": "M12",
+      "clearance": {
+        "built": 0.6799,
+        "vehicle": 0.5869,
+        "route": 5.0,
+        "crossing": 5.0
+      },
+      "section": "CD"
+    },
+    {
+      "index": 7,
+      "x": 13.734,
+      "z": 55.452,
+      "y": 0.089,
+      "yaw": 90,
+      "road": "M12",
+      "clearance": {
+        "built": 0.9881,
+        "vehicle": 0.8731,
+        "route": 5.0,
+        "crossing": 5.0
+      },
+      "section": "CD"
+    },
+    {
+      "index": 14,
+      "x": 3.1,
+      "z": 66.53,
+      "y": 0.015,
+      "yaw": 90,
+      "road": "Park",
+      "clearance": {
+        "built": 0.29,
+        "vehicle": 5.0,
+        "route": 3.69,
+        "crossing": 5.0
+      },
+      "section": "CD"
+    },
+    {
+      "index": 16,
+      "x": 1.242,
+      "z": 55.452,
+      "y": 0.089,
+      "yaw": 90,
+      "road": "M12",
+      "clearance": {
+        "built": 0.8634,
+        "vehicle": 0.2812,
+        "route": 5.0,
+        "crossing": 3.182
+      },
+      "section": "CD"
+    },
+    {
+      "index": 21,
+      "x": -27.212,
+      "z": 48.548,
+      "y": 0.089,
+      "yaw": 270,
+      "road": "M12",
+      "clearance": {
+        "built": 5.0,
+        "vehicle": 5.0,
+        "route": 5.0,
+        "crossing": 5.0
+      },
+      "section": "CD"
+    }
+  ],
+  "cars": [
+    {
+      "kind": "sedan",
+      "x": -31.81,
+      "z": -137.16,
+      "yaw": 81,
+      "color": "white",
+      "variant": 1,
+      "road": "V17",
+      "damage": 1,
+      "door": -1,
+      "y": 0.062
+    },
+    {
+      "kind": "sedan",
+      "x": -43.53,
+      "z": -41.45,
+      "yaw": -7,
+      "color": "red",
+      "variant": 3,
+      "road": "M06",
+      "damage": 2,
+      "door": 0,
+      "y": 0.073
+    },
+    {
+      "kind": "sedan",
+      "x": -43.21,
+      "z": -22.96,
+      "yaw": 7,
+      "color": "green",
+      "variant": 3,
+      "road": "M06",
+      "damage": 2,
+      "door": 0,
+      "y": 0.073
+    },
+    {
+      "kind": "van",
+      "x": -23.26,
+      "z": -47.23,
+      "yaw": -81,
+      "color": "blue",
+      "variant": 1,
+      "road": "M10",
+      "damage": 1,
+      "door": -1,
+      "y": 0.089
+    },
+    {
+      "kind": "sedan",
+      "x": -34.02,
+      "z": 10.56,
+      "yaw": 62,
+      "color": "metal",
+      "variant": 2,
+      "road": "M11",
+      "damage": 3,
+      "door": 0,
+      "y": 0.089
+    },
+    {
+      "kind": "taxi",
+      "x": -9.52,
+      "z": 18.24,
+      "yaw": -97,
+      "color": "yellow",
+      "variant": 1,
+      "road": "M11",
+      "damage": 1,
+      "door": -1,
+      "y": 0.089
+    },
+    {
+      "kind": "sedan",
+      "x": 0.18,
+      "z": 53.62,
+      "yaw": -67,
+      "color": "white",
+      "variant": 3,
+      "road": "M12",
+      "damage": 2,
+      "door": -1,
+      "y": 0.089
+    }
+  ]
+}
