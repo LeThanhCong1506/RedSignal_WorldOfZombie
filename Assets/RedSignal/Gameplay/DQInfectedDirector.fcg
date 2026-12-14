@@ -1,0 +1,724 @@
+// RedSignal M1. One server director, attached beside the existing breaker.
+// All distances are metres. GameTimeCount is in ms, including wave deadlines.
+import "StdLibrary.fcc" as StdLib
+import "AI.fcc" as AILib
+import "Player.fcc" as PlayerLib
+import "Workflow.fcc" as Workflow
+import "Hostility.fcc" as Hostility
+import "Physics.fcc" as Physics
+import "Math.fcc" as Math
+import "List.fcc" as Lists
+import "Strings.fcc" as Text
+import "EditorGenLib.fcc" as EditorLib
+
+[platform_server]
+graph DQInfectedDirector {
+    running bool
+    now int
+    nextTick int
+    // Zero is deliberately not a valid wave. No job survives a reset.
+    queue int
+    left int
+    mandatory bool
+    expire int
+    nextSpawn int
+    firstContact bool
+    street bool
+    flank bool
+    approach bool
+    motor bool
+    backup int
+    roof bool
+    nextRoof int
+    roofBursts int
+    park bool
+    crossing bool
+    tower bool
+    extraction bool
+    padClear bool
+    idleSince int
+    hadTeam bool
+
+    // Player histories use entity identity, never GetAllPlayers() order.
+    roster List<entity<Player>>
+    life List<int>
+    lastHit List<int>
+    intensity List<int>
+    offline List<entity<Player>>
+    eyes List<entity<Player>>
+    standing List<entity<Player>>
+    infected List<entity<Monster>>
+    lastSpot List<Vector3>
+    farSince List<int>
+    // 0 build, 1 peak, 2 fade, 3 relax
+    phase int
+    untilTime int
+    hardStop bool
+    inContact bool
+    cap int
+
+    func Report(reason string, lane int, amount int) {
+        LogInfo(FormatStr("[RS65] t=%v %v lane=%v n=%v live=%v cap=%v phase=%v",
+            List<object>{now, reason, lane, amount, Lists.Length(infected), cap, phase}))
+    }
+
+    func Exists(m entity<Monster>) bool {
+        if m == nil {
+            return false
+        }
+        return HasComponent(m, typeof(Monster))
+    }
+
+    func ClearHorde() {
+        for i, m in infected {
+            if Exists(m) {
+                Destroy(m)
+            }
+        }
+        infected = List<entity<Monster>>{}
+        lastSpot = List<Vector3>{}
+        farSince = List<int>{}
+    }
+
+    func ResetRun() {
+        ClearHorde()
+        roster = List<entity<Player>>{}
+        life = List<int>{}
+        lastHit = List<int>{}
+        intensity = List<int>{}
+        eyes = List<entity<Player>>{}
+        standing = List<entity<Player>>{}
+        phase = 0
+        untilTime = 0
+        hardStop = false
+        inContact = false
+        cap = 0
+        idleSince = -1
+        hadTeam = false
+        queue = 0
+        left = 0
+        firstContact = false
+        street = false
+        flank = false
+        approach = false
+        motor = false
+        backup = 0
+        roof = false
+        nextRoof = 0
+        roofBursts = 0
+        park = false
+        crossing = false
+        tower = false
+        extraction = false
+        padClear = false
+    }
+
+    func Begin() {
+        if running {
+            return
+        }
+        running = true
+        infected = List<entity<Monster>>{}
+        offline = List<entity<Player>>{}
+        now = 0
+        nextTick = 0
+        ResetRun()
+        LogInfo("[RS65] RedSignal director ready")
+    }
+
+    func EndRun() {
+        if running {
+            running = false
+            ResetRun()
+        }
+    }
+
+    func Connection(p entity<Player>, connected bool) {
+        if !running {
+            return
+        }
+        if connected {
+            if Contain(offline, p) {
+                Lists.Remove(offline, p)
+            }
+        } else if !Contain(offline, p) {
+            Append(offline, p)
+        }
+    }
+
+    func Oppose(m entity<Monster>, p entity<Player>) {
+        SetAttackableEntity(m, p, AttackableType.TRUE)
+        SetAttackableEntity(p, m, AttackableType.TRUE)
+    }
+
+    func Alive(p entity<Player>) bool {
+        return p<Player>.PlayerStatus == PlayerStateType.Alive && p<Player>.HP > 0
+    }
+
+    func ReadSquad() {
+        eyes = List<entity<Player>>{}
+        standing = List<entity<Player>>{}
+        hardStop = false
+        inContact = false
+        for i, p in GetAllPlayers() {
+            if p == nil || p<Player>.IsMonster || Contain(offline, p) {
+                continue
+            }
+            if Alive(p) {
+                Append(standing, p)
+            } else if p<Player>.PlayerStatus == PlayerStateType.KnockedDown {
+                hardStop = true
+            } else {
+                continue
+            }
+            Append(eyes, p)
+            if !Contain(roster, p) {
+                Append(roster, p)
+                Append(life, p<Player>.HP)
+                Append(lastHit, -10000)
+                Append(intensity, 0)
+                for k, m in infected {
+                    if Exists(m) {
+                        Oppose(m, p)
+                    }
+                }
+            }
+        }
+        var j = Lists.Length(roster) - 1
+        while j >= 0 {
+            if !Contain(eyes, roster[j]) {
+                RemoveAt(roster, j)
+                RemoveAt(life, j)
+                RemoveAt(lastHit, j)
+                RemoveAt(intensity, j)
+            }
+            j -= 1
+        }
+        cap = 2 + 2 * Lists.Length(standing)
+        if cap > 8 {
+            cap = 8
+        }
+    }
+
+    func Nearest(pos Vector3) entity<Player> {
+        var best entity<Player>
+        var score = 1000000.0
+        for i, p in standing {
+            var dst = Distance(pos, p<Player>.Position)
+            if dst < score {
+                score = dst
+                best = p
+            }
+        }
+        return best
+    }
+
+    // Downed teammates also observe spawns and prevent cleanup in their vicinity.
+    func ClearRadius(pos Vector3, radius float) bool {
+        for i, p in eyes {
+            if Distance(pos, p<Player>.Position) < radius {
+                return false
+            }
+        }
+        return true
+    }
+
+    func Reap() {
+        var j = Lists.Length(infected) - 1
+        while j >= 0 {
+            var m = infected[j]
+            var died = !Exists(m)
+            var gone = false
+            if !died {
+                died = m<Monster>.HP <= 0
+            }
+            if !died {
+                var pos = m<Transform>.Position
+                lastSpot[j] = pos
+                if ClearRadius(pos, 52.0) {
+                    if farSince[j] < 0 {
+                        farSince[j] = now
+                    } else if now - farSince[j] >= 8000 && Hidden(pos) {
+                        Destroy(m)
+                        gone = true
+                    }
+                } else {
+                    farSince[j] = -1
+                }
+                if !gone {
+                    // Do not interrupt native melee or continuously reset its path.
+                    var victim = m<Monster>.ChaseTarget
+                    if victim != nil && !Contain(standing, victim) {
+                        var replacement = Nearest(pos)
+                        if replacement != nil && Distance(pos, replacement<Player>.Position) < 27.0 {
+                            PursuitTarget(m, replacement)
+                        }
+                    }
+                }
+            }
+            if died {
+                for k, p in roster {
+                    if Distance(lastSpot[j], p<Player>.Position) < 4.5 {
+                        intensity[k] += 12
+                    }
+                }
+            }
+            if died || gone {
+                RemoveAt(infected, j)
+                RemoveAt(lastSpot, j)
+                RemoveAt(farSince, j)
+            }
+            j -= 1
+        }
+    }
+
+    func SetPhase(value int, duration int) {
+        phase = value
+        untilTime = now + duration
+        Report("phase", queue, left)
+    }
+
+    func Pace(peak int) {
+        if hardStop {
+            if phase != 2 {
+                SetPhase(2, 0)
+            }
+            return
+        }
+        if phase == 0 {
+            if peak >= 62 || Lists.Length(infected) >= cap {
+                SetPhase(1, 3500)
+            }
+        } else if phase == 1 {
+            if now >= untilTime {
+                SetPhase(2, 0)
+            }
+        } else if phase == 2 {
+            if !inContact && peak < 38 {
+                SetPhase(3, 10000)
+            }
+        } else if inContact {
+            SetPhase(2, 0)
+        } else if now >= untilTime {
+            SetPhase(0, 0)
+        }
+    }
+
+    func Pressure() {
+        var peak = 0
+        for i, p in roster {
+            var n = 0
+            for k, pos in lastSpot {
+                if Distance(pos, p<Player>.Position) < 5.5 {
+                    n += 1
+                }
+            }
+            var loss = life[i] - p<Player>.HP
+            life[i] = p<Player>.HP
+            if loss > 0 {
+                if now - lastHit[i] <= 5000 {
+                    hardStop = true
+                }
+                lastHit[i] = now
+                intensity[i] += 22 + loss
+            }
+            if !Alive(p) {
+                intensity[i] = 100
+            } else if n >= 2 {
+                intensity[i] += 4
+            } else if n == 0 && loss <= 0 {
+                intensity[i] -= 4
+            }
+            if n > 0 || now - lastHit[i] < 2500 {
+                inContact = true
+            }
+            if intensity[i] > 100 {
+                intensity[i] = 100
+            }
+            if intensity[i] < 0 {
+                intensity[i] = 0
+            }
+            if intensity[i] > peak {
+                peak = intensity[i]
+            }
+        }
+        Pace(peak)
+    }
+
+    // Reject the view from every connected teammate including the rear guard.
+    // Forward is the avatar bearing on server, not the client's free-look camera.
+    func Covered(eye Vector3, endPoint Vector3) bool {
+        var delta = Vector3{endPoint.X - eye.X, endPoint.Y - eye.Y, endPoint.Z - eye.Z}
+        var rayLength = Magnitude(delta)
+        SingleRaycast(eye, Normalize(delta), rayLength, List<int>{}, false,
+            out var obstacle, out var hitPos, out var hitDist, out var normal)
+        if obstacle == nil || hitDist < 0.85 || hitDist > rayLength - 0.55 {
+            return false
+        }
+        if HasComponent(obstacle, typeof(Player)) || HasComponent(obstacle, typeof(Monster)) {
+            return false
+        }
+        return true
+    }
+
+    func Hidden(pos Vector3) bool {
+        for i, p in eyes {
+            var at = p<Player>.Position
+            var dist = Distance(at, pos)
+            if dist < 9.0 {
+                return false
+            }
+            var offset = Vector3{pos.X - at.X, 0.0, pos.Z - at.Z}
+            var facing = p<Player>.Forward
+            if dist >= 15.0 && Magnitude(offset) > 1.0 && Dot(Normalize(offset), facing) < -0.5 {
+                continue
+            }
+            var eye = Vector3{at.X, at.Y + 1.55, at.Z}
+            if !Covered(eye, Vector3{pos.X, pos.Y + 1.72, pos.Z}) {
+                return false
+            }
+            if !Covered(eye, Vector3{pos.X, pos.Y + 0.75, pos.Z}) {
+                return false
+            }
+        }
+        return true
+    }
+
+    // Prefer an unused real team. Per-entity hostility also covers single-team rooms.
+    func MonsterTeam(p entity<Player>) int {
+        for i, team in GetAllTeams() {
+            if Lists.Length(team<Team>.AllTeammates) == 0 {
+                return team<Team>.TeamSeq
+            }
+        }
+        var own = p<Player>.HostTeam
+        if own != nil {
+            return own<Team>.TeamSeq
+        }
+        return 0
+    }
+
+    func SpawnOne(pos Vector3, rush bool) bool {
+        if Lists.Length(infected) >= cap {
+            return false
+        }
+        var focus = Nearest(pos)
+        if focus == nil || Distance(pos, focus<Player>.Position) > 39.0 {
+            return false
+        }
+        // The market and the avenue are separated by a continuous shop frontage.
+        // A flanker on the wrong side would need to run back around the block.
+        if queue == 3 && pos.Z < -76.0 {
+            if (pos.X < -34.0) != (focus<Player>.Position.X < -34.0) {
+                return false
+            }
+        }
+        for i, other in lastSpot {
+            if Distance(other, pos) < 1.75 {
+                return false
+            }
+        }
+        if !Hidden(pos) {
+            return false
+        }
+        SphereOverlap(0.39, Vector3{pos.X, pos.Y + 0.72, pos.Z}, List<int>{}, false, out var bodies)
+        if bodies != nil && Lists.Length(bodies) > 0 {
+            return false
+        }
+        CreateMonster(out var m, pos, MonsterType.Regular, MonsterTeam(focus), true, ActionType.Active, nil)
+        if m == nil {
+            Report("native-create-failed", queue, left)
+            return false
+        }
+        Append(infected, m)
+        Append(lastSpot, pos)
+        Append(farSince, -1)
+        for k, p in eyes {
+            Oppose(m, p)
+        }
+        m<Monster>.HPMax = 100
+        m<Monster>.HP = 100
+        m<Monster>.IsDeadDrop = false
+        m<Monster>.AttackDamage = 12
+        m<Monster>.RunSpeed = 4.35
+        m<Monster>.WanderRange = 2.5
+        m<Monster>.DetectRange = 15.0
+        if rush {
+            m<Monster>.DetectRange = 32.0
+            PursuitTarget(m, focus)
+        }
+        Report("spawn", queue, left - 1)
+        return true
+    }
+
+    // Entrance pools, in world XYZ. No pad centres, cabin, or shutter volume.
+    func Entrances(lane int) List<Vector3> {
+        if lane == 1 {
+            return List<Vector3>{Vector3{-53.13, 0.155, -118.45}, Vector3{-55.2, 0.155, -118.0}, Vector3{-53.13, 0.155, -117.0}, Vector3{-28.0, 0.215, -126.0}, Vector3{-35.0, 0.252, -106.0}}
+        }
+        if lane == 2 {
+            return List<Vector3>{Vector3{-20.9, 0.27, -96.0}, Vector3{-20.9, 0.27, -90.3}, Vector3{-20.9, 0.27, -86.5}, Vector3{-50.11, 0.252, -89.0}, Vector3{-40.0, 0.252, -83.0}, Vector3{-40.0, 0.159, -79.5}}
+        }
+        if lane == 3 {
+            return List<Vector3>{Vector3{-30.25, 0.159, -52.0}, Vector3{-30.25, 0.159, -49.0}, Vector3{-50.2, 0.252, -32.0}, Vector3{-30.25, 0.253, -33.0}, Vector3{-40.0, 0.252, -87.0}, Vector3{-40.0, 0.252, -84.0}, Vector3{-20.9, 0.27, -90.0}, Vector3{-20.9, 0.27, -87.0}}
+        }
+        if lane == 4 {
+            return List<Vector3>{Vector3{-30.25, 0.253, -19.0}, Vector3{-38.0, 0.248, 6.35}, Vector3{-2.7, 0.14, 6.4}, Vector3{1.6, 0.159, 17.0}, Vector3{-23.35, 0.255, -1.0}}
+        }
+        if lane == 5 {
+            return List<Vector3>{Vector3{1.6, 0.159, 9.2}, Vector3{-2.7, 0.14, 6.4}, Vector3{-6.6, 0.26, 6.4}, Vector3{-10.4, 0.213, 6.4}, Vector3{-14.0, 0.213, 6.4}}
+        }
+        if lane == 6 {
+            return List<Vector3>{Vector3{7.33, 0.27, 26.79}, Vector3{-8.5, 0.27, 24.81}, Vector3{1.6, 0.159, 15.0}, Vector3{1.6, 0.159, 11.6}, Vector3{-2.7, 0.14, 6.4}}
+        }
+        if lane == 7 {
+            return List<Vector3>{Vector3{-8.39, 6.27, 44.64}, Vector3{-8.39, 6.27, 42.52}, Vector3{-18.51, 8.27, 42.52}, Vector3{6.25, 8.27, 27.85}}
+        }
+        if lane == 8 {
+            return List<Vector3>{Vector3{-7.0, 0.222, 62.45}, Vector3{-1.5, 0.222, 62.45}, Vector3{-8.0, 0.222, 63.0}, Vector3{-7.0, 0.156, 66.0}, Vector3{14.0, 0.13, 68.0}, Vector3{14.0, 0.222, 62.45}}
+        }
+        if lane == 9 {
+            return List<Vector3>{Vector3{5.74, 0.25, 91.16}, Vector3{34.7, 0.249, 87.15}, Vector3{14.0, 0.13, 66.0}, Vector3{14.0, 0.13, 72.0}, Vector3{-17.0, 0.249, 47.2}, Vector3{14.0, 0.277, 77.4}, Vector3{-7.0, 0.222, 62.45}}
+        }
+        if lane == 10 {
+            return List<Vector3>{Vector3{22.1, 0.33, 105.55}, Vector3{28.9, 0.33, 108.0}, Vector3{22.1, 0.33, 103.0}, Vector3{28.9, 0.33, 103.0}, Vector3{9.0, 0.184, 102.25}, Vector3{34.7, 0.249, 87.15}}
+        }
+        return List<Vector3>{Vector3{5.74, 0.25, 91.16}, Vector3{34.7, 0.249, 87.15}, Vector3{25.3, 0.277, 88.7}, Vector3{20.6, 0.277, 84.0}, Vector3{14.0, 0.277, 77.4}}
+    }
+
+    // One short burst at a time. Slots denied by cap, pressure, or visibility
+    // are spent here, never carried into the next encounter.
+    func Offer(lane int, amount int, story bool) {
+        var room = cap - Lists.Length(infected)
+        if room <= 0 || (!story && (hardStop || phase >= 2 || (queue != 0 && mandatory))) {
+            Report("skip-pressure-or-cap", lane, amount)
+            return
+        }
+        var size = amount
+        if Lists.Length(standing) == 1 && size > 2 {
+            size = 2
+        } else if Lists.Length(standing) == 2 && size > 3 {
+            size = 3
+        }
+        if size > room {
+            size = room
+        }
+        queue = lane
+        left = size
+        mandatory = story
+        nextSpawn = now
+        expire = now + 4500
+        Report("offer", lane, size)
+    }
+
+    func Send() {
+        if queue == 0 {
+            return
+        }
+        if now >= expire || Lists.Length(infected) >= cap || (!mandatory && (phase >= 2 || hardStop)) {
+            Report("cancel", queue, left)
+            queue = 0
+            left = 0
+            return
+        }
+        if now < nextSpawn {
+            return
+        }
+        nextSpawn = now + 500
+        var pool = Entrances(queue)
+        var count = Lists.Length(pool)
+        var offset = RandomInt(0, count)
+        var n = 0
+        while n < count {
+            if SpawnOne(pool[(offset + n) % count], queue >= 3) {
+                left -= 1
+                break
+            }
+            n += 1
+        }
+        if n == count {
+            Report("skip-no-safe-entrance", queue, left)
+            left = 0
+        }
+        if left == 0 {
+            queue = 0
+        }
+    }
+
+    func Inside(x1 float, x2 float, y1 float, y2 float, z1 float, z2 float) bool {
+        for i, p in standing {
+            var at = p<Player>.Position
+            if at.X >= x1 && at.X <= x2 && at.Y >= y1 && at.Y <= y2 && at.Z >= z1 && at.Z <= z2 {
+                return true
+            }
+        }
+        return false
+    }
+
+    func Encounters(opened bool) {
+        // Prioritize the most advanced occupied zone. Each beat is consumed once.
+        if Inside(13.0, 38.0, 30.0, 40.0, 95.0, 125.0) && !Inside(-95.0, 95.0, -5.0, 29.9, -190.0, 170.0) {
+            if !padClear {
+                Report("D2-clear", 0, 0)
+            }
+            padClear = true
+        }
+        if padClear {
+            queue = 0
+            return
+        }
+        if !park && Inside(-28.0, 40.0, -1.0, 2.7, 46.85, 115.5) {
+            park = true
+            queue = 0
+            Offer(8, 3, false)
+        }
+        if park {
+            if !crossing && Inside(-9.0, 40.0, -1.0, 2.7, 61.0, 114.0) {
+                crossing = true
+                Offer(9, 3, false)
+            }
+            if !tower && Inside(3.0, 40.0, -1.0, 2.7, 76.0, 114.0) {
+                tower = true
+                Offer(10, 3, false)
+            }
+            if !extraction && Inside(17.0, 34.0, -1.0, 2.7, 98.3, 111.0) {
+                extraction = true
+                Offer(11, 4, true)
+            }
+            return
+        }
+        if Inside(-22.0, 8.0, 7.6, 12.0, 20.0, 43.0) {
+            if !roof {
+                roof = true
+                nextRoof = now + 15000
+                Offer(7, 4, true)
+            } else if roofBursts < 4 && now >= nextRoof {
+                roofBursts += 1
+                nextRoof = now + 15000
+                Offer(7, 3, false)
+            }
+            return
+        }
+        if roof {
+            queue = 0
+            return
+        }
+        if opened && !motor {
+            motor = true
+            backup = now + 6000
+            Offer(5, 4, true)
+        }
+        if motor {
+            var lobby = Inside(-14.0, 13.0, -1.0, 2.5, 17.0, 28.0)
+            if !lobby {
+                queue = 0
+            }
+            if backup > 0 && now >= backup {
+                backup = 0
+                if lobby {
+                    Offer(6, 3, false)
+                } else {
+                    Report("skip-stair-rest", 6, 3)
+                }
+            }
+            return
+        }
+        if !firstContact && !street && !flank && !approach && Inside(-61.0, -23.0, -1.0, 3.0, -158.0, -112.0) {
+            firstContact = true
+            Offer(1, 2, false)
+        }
+        if !street && !flank && !approach && Inside(-59.0, -10.0, -1.0, 3.0, -114.0, -82.0) {
+            street = true
+            Offer(2, 3, false)
+        }
+        if !flank && !approach && Inside(-60.0, -10.0, -1.0, 3.0, -68.0, -32.0) {
+            flank = true
+            Offer(3, 3, false)
+        }
+        if !approach && Inside(-60.0, 3.0, -1.0, 3.0, -19.0, 12.0) {
+            approach = true
+            Offer(4, 2, false)
+        }
+    }
+
+    func Tick() {
+        if !running {
+            return
+        }
+        now = globalEntity<Global>.GameTimeCount
+        if now < nextTick {
+            return
+        }
+        nextTick = now + 500
+        ReadSquad()
+        if Lists.Length(standing) == 0 {
+            queue = 0
+            if Lists.Length(eyes) > 0 {
+                SettleDown()
+            } else if hadTeam {
+                if idleSince < 0 {
+                    idleSince = now
+                } else if now - idleSince >= 5000 {
+                    Report("empty-reset", 0, 0)
+                    ResetRun()
+                }
+            }
+            return
+        }
+        hadTeam = true
+        idleSince = -1
+        Reap()
+        Pressure()
+        // Closed scale is 2.84. The motor shortens the shutter by 0.06 per step.
+        var leaf entity = EResSceneRescueDistrict.ShutterLeaf
+        var opened = false
+        if leaf != nil {
+            opened = leaf<Transform>.Scale.Y < 2.80
+        }
+        Encounters(opened)
+        Send()
+    }
+
+    func SettleDown() {
+        idleSince = -1
+        if phase != 2 {
+            SetPhase(2, 0)
+        }
+    }
+
+    event OnGameStart() {
+        Begin()
+    }
+
+    event OnRoundStart(roundIndex int) {
+        Begin()
+    }
+
+    event OnRoundEnd(roundIndex int) {
+        EndRun()
+    }
+
+    event OnGameEnd() {
+        EndRun()
+    }
+
+    event OnDisconnect(player entity<Player>) {
+        Connection(player, false)
+    }
+
+    event OnReconnect(player entity<Player>) {
+        Connection(player, true)
+    }
+
+    event OnPlayerQuit(player entity<Player>) {
+        Connection(player, false)
+    }
+
+    event OnPlayerJoin(player entity<Player>) {
+        Connection(player, true)
+    }
+
+    event OnUpdate() {
+        Tick()
+    }
+}
