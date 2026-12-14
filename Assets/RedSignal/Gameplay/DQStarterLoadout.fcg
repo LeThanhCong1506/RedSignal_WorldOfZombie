@@ -1,0 +1,146 @@
+// RedSignal M1. One server instance on the rescue station, shared by all spawn boxes.
+import "StdLibrary.fcc" as StdLib
+import "Items.fcc" as Items
+import "Player.fcc" as PlayerLib
+import "Workflow.fcc" as Workflow
+import "List.fcc" as Lists
+import "Strings.fcc" as Text
+
+[platform_server]
+graph DQStarterLoadout {
+    active bool
+    epoch int
+    pending List<entity<Player>>
+    served List<entity<Player>>
+
+    func Confirm(p entity<Player>, item entity<Entity>) bool {
+        if p<Player>.CurrentItemInHand != item {
+            return false
+        }
+        LogInfo(FormatStr("[RS66] held=%v reserve=%v", List<object>{item<Weapon>.ItemID, GetItemCount(p, ItemIDType.ARAmmo)}))
+        return true
+    }
+
+    // A successful AddItem can precede slot replication. Retry the read and
+    // selection only. Never reissue the same inventory on an equip delay.
+    async func Prepare(p entity<Player>, ticket int) {
+        var issued = false
+        var supplied = false
+        var attempt = 0
+        while attempt < 24 {
+            wait WaitForMillisecond(200)
+            if !active || ticket != epoch || !Contain(pending, p) {
+                return
+            }
+            if p == nil || !Contain(GetAllPlayers(), p) || p<Player>.IsMonster {
+                Lists.Remove(pending, p)
+                return
+            }
+            attempt += 1
+            if p<Player>.PlayerStatus != PlayerStateType.Alive || p<Player>.HP <= 0 {
+                continue
+            }
+            GetEquipments(p, EquipmentSlotType.PrimaryWeaponA, out var a, out var partsA)
+            GetEquipments(p, EquipmentSlotType.PrimaryWeaponB, out var b, out var partsB)
+            if a == nil && b == nil {
+                if !issued && GetItemCount(p, ItemIDType.M4A1) == 0 {
+                    AddItem(p, ItemIDType.M4A1, 1, out var created)
+                    issued = created != nil && Lists.Length(created) > 0
+                }
+                continue
+            }
+            // Respect an existing loadout and the player's active primary.
+            var item = a
+            var slot = SwitchEquipSlot.PrimaryWeaponA
+            if b != nil && (a == nil || p<Player>.CurrentItemInHand == b) {
+                item = b
+                slot = SwitchEquipSlot.PrimaryWeaponB
+            }
+            if item == nil || !HasComponent(item, typeof(Weapon)) {
+                continue
+            }
+            if !supplied && item<Weapon>.ItemID == ItemIDType.M4A1 {
+                var missing = 90 - GetItemCount(p, ItemIDType.ARAmmo)
+                if missing > 0 {
+                    AddItem(p, ItemIDType.ARAmmo, missing, out var ammo)
+                }
+                supplied = true
+            }
+            if Confirm(p, item) {
+                Lists.Remove(pending, p)
+                Append(served, p)
+                return
+            }
+            SwitchWeapon(p, slot, out var selected)
+            if selected && Confirm(p, item) {
+                Lists.Remove(pending, p)
+                Append(served, p)
+                return
+            }
+        }
+        Lists.Remove(pending, p)
+        LogWarning("[RS66] No primary confirmed in hand within the spawn window")
+    }
+
+    func QueuePlayer(p entity<Player>) {
+        if !active || p == nil || p<Player>.IsMonster {
+            return
+        }
+        if !Contain(pending, p) && !Contain(served, p) {
+            Append(pending, p)
+            start Prepare(p, epoch)
+        }
+    }
+
+    func Begin() {
+        if !active {
+            active = true
+            epoch += 1
+            pending = List<entity<Player>>{}
+            served = List<entity<Player>>{}
+        }
+        for i, p in GetAllPlayers() {
+            QueuePlayer(p)
+        }
+    }
+
+    event OnGameStart() {
+        Begin()
+    }
+
+    event OnRoundStart(roundIndex int) {
+        Begin()
+    }
+
+    event OnPlayerJoin(player entity<Player>) {
+        QueuePlayer(player)
+    }
+
+    event OnPlayerRevived(player entity<Player>, revivalSource PlayerReviveSourceType) {
+        if active && revivalSource == PlayerReviveSourceType.Death {
+            if Contain(served, player) {
+                Lists.Remove(served, player)
+            }
+            QueuePlayer(player)
+        }
+    }
+
+    event OnPlayerQuit(player entity<Player>) {
+        if active {
+            if Contain(pending, player) {
+                Lists.Remove(pending, player)
+            }
+            if Contain(served, player) {
+                Lists.Remove(served, player)
+            }
+        }
+    }
+
+    event OnRoundEnd(roundIndex int) {
+        active = false
+    }
+
+    event OnGameEnd() {
+        active = false
+    }
+}

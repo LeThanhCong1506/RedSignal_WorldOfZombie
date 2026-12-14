@@ -4486,7 +4486,16 @@
             "FreezePosZ": false,
             "FreezeRotZ": false
           },
-          "ecaScripts": [],
+          "ecaScripts": [
+            {
+              "fileId": "xlcpsmxeqbn-mxndj0hg-u1huedq0gbr",
+              "filePath": "Assets\\RedSignal\\Gameplay\\DQStarterLoadout.fcg",
+              "_tag": {
+                "type": "GFileRefer"
+              },
+              "fileType": "ugcscript"
+            }
+          ],
           "ecaProps": {
             "MeshRender": {}
           },
