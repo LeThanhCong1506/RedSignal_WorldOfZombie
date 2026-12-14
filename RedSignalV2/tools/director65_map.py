@@ -66,6 +66,8 @@ strong{display:block;font-size:15px;color:#f7f2e7;margin-bottom:2px}
 <p>Số lượng trên là mức tối đa từng đợt cho ba người. Tổng số đang hoạt động tối đa là 4 khi đi một mình, 6 khi đi đôi và 8 khi có ít nhất ba người đứng vững. Khi giảm trần, các con đang đuổi vẫn được giữ lại.</p>
 <p>Đợt tùy chọn bị bỏ khi có người gục, mất máu hai lần trong 5 giây hoặc đội đang hạ nhiệt. Máy chủ kiểm tra khoảng cách, hướng nhân vật, vật cản và chỗ trống trước khi gọi từng con. Điểm bị lộ có thể khiến cả lượt bị bỏ.</p>
 <h2>Đối chiếu khi chơi thử</h2>
+<p>Tại cổng A, đợt bổ sung ở sảnh C và chân thang ra công viên, hệ thống có thể tìm lại lối vào tối đa 3 lần trong cùng 4,5 giây. Nếu mọi điểm đều ở gần hoặc lộ trước mắt người chơi, đợt đó vẫn được bỏ qua. Xem lý do ở dòng <code>[RS65] blocked</code>.</p>
+<p>Ở gara, kiểm tra dòng <code>[RS66] held</code> và đối chiếu với vật phẩm trên tay nhân vật. Nếu hiện <code>timeout</code>, ghi lại cả dòng để phân biệt lỗi khởi tạo, cấp, chọn ô và xác nhận.</p>
 <ol><li>Play 1 Client từ gara. Tìm dòng <code>[RS65]</code> ở log máy chủ, rồi đi theo chợ và đại lộ trong hai lượt khác nhau.</li>
 <li>Tại C, kiểm tra cửa cuốn khi còn đồng đội ở dưới sảnh và khi cả nhóm lên thang. Quan sát đường vòng xe và cửa, kiểm tra có con nào kẹt hoặc đánh xuyên vách.</li>
 <li>Đi xuống công viên, vào D. Không có điểm sinh trong cabin hoặc trên bãi đáp cuối. Điểm ở cao độ khác nhau có thể trùng nhau trên sơ đồ.</li></ol>

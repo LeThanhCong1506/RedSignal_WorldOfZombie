@@ -50,6 +50,15 @@ graph DQInfectedDirector {
     infected List<entity<Monster>>
     lastSpot List<Vector3>
     farSince List<int>
+    // Parallel to infected. Only rush orders belong to the director.
+    // Native AI handles ambient targets; never unbox the engine's optional target.
+    ordered List<bool>
+    assigned List<entity<Player>>
+    retries int
+    tooFar int
+    exposed int
+    occupied int
+    createFailed bool
     // 0 build, 1 peak, 2 fade, 3 relax
     phase int
     untilTime int
@@ -78,6 +87,8 @@ graph DQInfectedDirector {
         infected = List<entity<Monster>>{}
         lastSpot = List<Vector3>{}
         farSince = List<int>{}
+        ordered = List<bool>{}
+        assigned = List<entity<Player>>{}
     }
 
     func ResetRun() {
@@ -98,6 +109,7 @@ graph DQInfectedDirector {
         queue = 0
         left = 0
         firstContact = false
+        retries = 0
         street = false
         flank = false
         approach = false
@@ -223,6 +235,16 @@ graph DQInfectedDirector {
         return true
     }
 
+    func Retarget(j int, m entity<Monster>, pos Vector3) {
+        if ordered[j] && !Contain(standing, assigned[j]) {
+            var replacement = Nearest(pos)
+            if replacement != nil && Distance(pos, replacement<Player>.Position) < 27.0 {
+                PursuitTarget(m, replacement)
+                assigned[j] = replacement
+            }
+        }
+    }
+
     func Reap() {
         var j = Lists.Length(infected) - 1
         while j >= 0 {
@@ -246,14 +268,7 @@ graph DQInfectedDirector {
                     farSince[j] = -1
                 }
                 if !gone {
-                    // Do not interrupt native melee or continuously reset its path.
-                    var victim = m<Monster>.ChaseTarget
-                    if victim != nil && !Contain(standing, victim) {
-                        var replacement = Nearest(pos)
-                        if replacement != nil && Distance(pos, replacement<Player>.Position) < 27.0 {
-                            PursuitTarget(m, replacement)
-                        }
-                    }
+                    Retarget(j, m, pos)
                 }
             }
             if died {
@@ -267,6 +282,8 @@ graph DQInfectedDirector {
                 RemoveAt(infected, j)
                 RemoveAt(lastSpot, j)
                 RemoveAt(farSince, j)
+                RemoveAt(ordered, j)
+                RemoveAt(assigned, j)
             }
             j -= 1
         }
@@ -352,13 +369,26 @@ graph DQInfectedDirector {
         var rayLength = Magnitude(delta)
         SingleRaycast(eye, Normalize(delta), rayLength, List<int>{}, false,
             out var obstacle, out var hitPos, out var hitDist, out var normal)
-        if obstacle == nil || hitDist < 0.85 || hitDist > rayLength - 0.55 {
+        if obstacle == nil || hitDist > rayLength - 0.55 {
             return false
         }
-        if HasComponent(obstacle, typeof(Player)) || HasComponent(obstacle, typeof(Monster)) {
-            return false
+        if hitDist >= 0.85 && !HasComponent(obstacle, typeof(Player)) && !HasComponent(obstacle, typeof(Monster)) {
+            return true
         }
-        return true
+        // The first hit may be the observer or another actor. Only real cover
+        // behind it counts. Keep the cheaper single-hit query on the usual path.
+        MultiRaycast(eye, Normalize(delta), rayLength, List<int>{}, false,
+            out var hits, out var points, out var distances, out var normals)
+        if hits != nil && distances != nil {
+            for i, hit in hits {
+                if hit != nil && i < Lists.Length(distances) && distances[i] >= 0.85 && distances[i] <= rayLength - 0.55 {
+                    if !HasComponent(hit, typeof(Player)) && !HasComponent(hit, typeof(Monster)) {
+                        return true
+                    }
+                }
+            }
+        }
+        return false
     }
 
     func Hidden(pos Vector3) bool {
@@ -404,35 +434,42 @@ graph DQInfectedDirector {
         }
         var focus = Nearest(pos)
         if focus == nil || Distance(pos, focus<Player>.Position) > 39.0 {
+            tooFar += 1
             return false
         }
         // The market and the avenue are separated by a continuous shop frontage.
         // A flanker on the wrong side would need to run back around the block.
         if queue == 3 && pos.Z < -76.0 {
             if (pos.X < -34.0) != (focus<Player>.Position.X < -34.0) {
+                tooFar += 1
                 return false
             }
         }
         for i, other in lastSpot {
             if Distance(other, pos) < 1.75 {
+                occupied += 1
                 return false
             }
         }
         if !Hidden(pos) {
+            exposed += 1
             return false
         }
         SphereOverlap(0.39, Vector3{pos.X, pos.Y + 0.72, pos.Z}, List<int>{}, false, out var bodies)
         if bodies != nil && Lists.Length(bodies) > 0 {
+            occupied += 1
             return false
         }
         CreateMonster(out var m, pos, MonsterType.Regular, MonsterTeam(focus), true, ActionType.Active, nil)
         if m == nil {
-            Report("native-create-failed", queue, left)
+            createFailed = true
             return false
         }
         Append(infected, m)
         Append(lastSpot, pos)
         Append(farSince, -1)
+        Append(ordered, rush)
+        Append(assigned, focus)
         for k, p in eyes {
             Oppose(m, p)
         }
@@ -454,7 +491,7 @@ graph DQInfectedDirector {
     // Entrance pools, in world XYZ. No pad centres, cabin, or shutter volume.
     func Entrances(lane int) List<Vector3> {
         if lane == 1 {
-            return List<Vector3>{Vector3{-53.13, 0.155, -118.45}, Vector3{-55.2, 0.155, -118.0}, Vector3{-53.13, 0.155, -117.0}, Vector3{-28.0, 0.215, -126.0}, Vector3{-35.0, 0.252, -106.0}}
+            return List<Vector3>{Vector3{-53.13, 0.155, -118.45}, Vector3{-55.2, 0.155, -118.0}, Vector3{-53.13, 0.155, -117.0}, Vector3{-28.0, 0.215, -126.0}, Vector3{-35.0, 0.252, -106.0}, Vector3{-51.0, 0.104, -117.0}, Vector3{-51.0, 0.104, -118.8}}
         }
         if lane == 2 {
             return List<Vector3>{Vector3{-20.9, 0.27, -96.0}, Vector3{-20.9, 0.27, -90.3}, Vector3{-20.9, 0.27, -86.5}, Vector3{-50.11, 0.252, -89.0}, Vector3{-40.0, 0.252, -83.0}, Vector3{-40.0, 0.159, -79.5}}
@@ -469,13 +506,13 @@ graph DQInfectedDirector {
             return List<Vector3>{Vector3{1.6, 0.159, 9.2}, Vector3{-2.7, 0.14, 6.4}, Vector3{-6.6, 0.26, 6.4}, Vector3{-10.4, 0.213, 6.4}, Vector3{-14.0, 0.213, 6.4}}
         }
         if lane == 6 {
-            return List<Vector3>{Vector3{7.33, 0.27, 26.79}, Vector3{-8.5, 0.27, 24.81}, Vector3{1.6, 0.159, 15.0}, Vector3{1.6, 0.159, 11.6}, Vector3{-2.7, 0.14, 6.4}}
+            return List<Vector3>{Vector3{7.33, 0.27, 26.79}, Vector3{-8.5, 0.27, 24.81}, Vector3{1.6, 0.159, 15.0}, Vector3{1.6, 0.159, 11.6}, Vector3{-2.7, 0.14, 6.4}, Vector3{-6.6, 0.26, 6.4}, Vector3{-10.4, 0.213, 6.4}, Vector3{-14.0, 0.213, 6.4}}
         }
         if lane == 7 {
             return List<Vector3>{Vector3{-8.39, 6.27, 44.64}, Vector3{-8.39, 6.27, 42.52}, Vector3{-18.51, 8.27, 42.52}, Vector3{6.25, 8.27, 27.85}}
         }
         if lane == 8 {
-            return List<Vector3>{Vector3{-7.0, 0.222, 62.45}, Vector3{-1.5, 0.222, 62.45}, Vector3{-8.0, 0.222, 63.0}, Vector3{-7.0, 0.156, 66.0}, Vector3{14.0, 0.13, 68.0}, Vector3{14.0, 0.222, 62.45}}
+            return List<Vector3>{Vector3{-7.0, 0.222, 62.45}, Vector3{-1.5, 0.222, 62.45}, Vector3{-8.0, 0.222, 63.0}, Vector3{-7.0, 0.156, 66.0}, Vector3{14.0, 0.13, 68.0}, Vector3{14.0, 0.222, 62.45}, Vector3{12.0, 0.085, 67.0}, Vector3{14.0, 0.13, 66.0}, Vector3{14.0, 0.13, 72.0}}
         }
         if lane == 9 {
             return List<Vector3>{Vector3{5.74, 0.25, 91.16}, Vector3{34.7, 0.249, 87.15}, Vector3{14.0, 0.13, 66.0}, Vector3{14.0, 0.13, 72.0}, Vector3{-17.0, 0.249, 47.2}, Vector3{14.0, 0.277, 77.4}, Vector3{-7.0, 0.222, 62.45}}
@@ -506,9 +543,18 @@ graph DQInfectedDirector {
         queue = lane
         left = size
         mandatory = story
+        retries = 0
+        if lane == 1 || lane == 6 || lane == 8 {
+            retries = 3
+        }
         nextSpawn = now
         expire = now + 4500
         Report("offer", lane, size)
+    }
+
+    func Blocked() {
+        LogInfo(FormatStr("[RS65] blocked lane=%v rangeOrRoute=%v visibleOrNear=%v occupied=%v createFailed=%v retries=%v",
+            List<object>{queue, tooFar, exposed, occupied, createFailed, retries}))
     }
 
     func Send() {
@@ -525,6 +571,10 @@ graph DQInfectedDirector {
             return
         }
         nextSpawn = now + 500
+        tooFar = 0
+        exposed = 0
+        occupied = 0
+        createFailed = false
         var pool = Entrances(queue)
         var count = Lists.Length(pool)
         var offset = RandomInt(0, count)
@@ -537,6 +587,14 @@ graph DQInfectedDirector {
             n += 1
         }
         if n == count {
+            Blocked()
+            // Retry only within the current beat. Never extend its expiration,
+            // bypass squad pressure or carry a failed burst to the next zone.
+            if retries > 0 && now + 750 < expire && !createFailed {
+                retries -= 1
+                nextSpawn = now + 750
+                return
+            }
             Report("skip-no-safe-entrance", queue, left)
             left = 0
         }

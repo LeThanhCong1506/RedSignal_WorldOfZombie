@@ -162,6 +162,50 @@ class DirectorPacing(unittest.TestCase):
         self.assertEqual(self.tick(500, enemies=range(120, 128)), 1)
 
 
+class TargetHandoff(unittest.TestCase):
+    """Only a rush order with a lost target should interrupt native movement."""
+    @classmethod
+    def setUpClass(cls):
+        fc = source()
+        cls.block = body(fc, 'Retarget')
+
+    def setUp(self):
+        self.old = dict(Position=(4, 0, 0))
+        self.new = dict(Position=(3, 0, 0))
+        self.s = dict(j=1, m='runner', pos=(0, 0, 0), nil=None,
+                      ordered=[False, True], assigned=[self.old, self.old],
+                      standing=[self.new])
+        self.orders = []
+        self.calls = dict(Contain=op.contains, Distance=math.dist,
+                          Nearest=lambda pos: next(iter(self.s['standing']), None),
+                          PursuitTarget=lambda m, p: self.orders.append((m, p)))
+
+    def test_native_and_valid_targets_are_left_alone(self):
+        self.s['j'] = 0
+        run(self.block, self.s, self.calls)
+        self.s['j'] = 1
+        self.s['standing'].append(self.old)
+        run(self.block, self.s, self.calls)
+        self.assertEqual(self.orders, [])
+        self.assertIs(self.s['assigned'][1], self.old)
+
+    def test_lost_target_handed_off_once(self):
+        for _ in range(4):
+            run(self.block, self.s, self.calls)
+        self.assertEqual(self.orders, [('runner', self.new)])
+        self.assertIs(self.s['assigned'][0], self.old)
+        self.assertIs(self.s['assigned'][1], self.new)
+
+    def test_no_handoff_until_a_survivor_is_near(self):
+        for players in ([], [dict(Position=(27.1, 0, 0))]):
+            self.s['standing'] = players
+            run(self.block, self.s, self.calls)
+            self.assertEqual(self.orders, [])
+        self.s['standing'] = [self.new]
+        run(self.block, self.s, self.calls)
+        self.assertEqual(self.orders, [('runner', self.new)])
+
+
 class Encounters(unittest.TestCase):
     lobby = (-4.55, 0.2, 26.83)
     stairs = (6.25, 4, 29)
@@ -178,7 +222,7 @@ class Encounters(unittest.TestCase):
         self.open = True
         self.calls = dict(
             Length=len, RandomInt=lambda lo, hi: hi - 1, Report=lambda *args: None,
-            ClearHorde=self.s['infected'].clear, SpawnOne=self.spawn,
+            ClearHorde=self.s['infected'].clear, SpawnOne=self.spawn, Blocked=lambda: None,
             Offer=lambda l, n, b: self.invoke('Offer', lane=l, amount=n, story=b),
             Entrances=lambda lane: self.invoke('Entrances', lane=lane),
             Inside=lambda *v: self.invoke('Inside', **dict(zip('x1 x2 y1 y2 z1 z2'.split(), v))))
@@ -252,6 +296,76 @@ class Encounters(unittest.TestCase):
         self.move(0, self.lobby, True)
         self.open = True
         self.assertEqual(self.move(500, self.lobby, True), [])
+
+    def test_short_retries_only_for_garage_backup_and_escape(self):
+        for lane in range(1, 12):
+            with self.subTest(lane=lane):
+                self.reset()
+                self.open = False
+                self.calls['Offer'](lane, 1, False)
+                self.invoke('Send')
+                self.open = True
+                self.invoke('Send', now=500)
+                self.assertEqual(self.s['infected'], [])
+                self.invoke('Send', now=1000)
+                expected = [lane] if lane in (1, 6, 8) else []
+                self.assertEqual(self.s['infected'], expected)
+                self.assertEqual(self.s['queue'], 0)
+
+    def test_three_retries_then_no_backlog(self):
+        self.open = False
+        self.calls['Offer'](1, 2, False)
+        for ms in (0, 1000, 2000):
+            self.invoke('Send', now=ms)
+            self.assertEqual(self.s['queue'], 1)
+            self.assertEqual(self.s['left'], 2)
+            self.assertEqual(self.s['expire'], 4500)
+        self.invoke('Send', now=3000)
+        self.open = True
+        self.invoke('Send', now=4000)
+        self.assertEqual(self.s['queue'], 0)
+        self.assertEqual(self.s['infected'], [])
+
+    def test_retry_rechecks_cap_pressure_and_deadline(self):
+        for reason in ('cap', 'knockdown', 'fade', 'relax', 'expired'):
+            with self.subTest(reason=reason):
+                self.reset()
+                self.open = False
+                self.calls['Offer'](8, 2, False)
+                self.invoke('Send')
+                self.open = True
+                self.s['hardStop'] = reason == 'knockdown'
+                self.s['phase'] = {'fade': 2, 'relax': 3}.get(reason, 0)
+                if reason == 'cap':
+                    self.s['infected'].extend([7]*self.s['cap'])
+                self.invoke('Send', now=4500 if reason == 'expired' else 1000)
+                self.assertEqual(self.s['queue'], 0)
+                self.assertNotIn(8, self.s['infected'])
+                self.s.update(phase=0, hardStop=False)
+                self.s['infected'].clear()
+                self.invoke('Send', now=5000)
+                self.assertEqual(self.s['infected'], [])
+
+    def test_stair_exit_cancels_blocked_backup(self):
+        for ms in range(0, 6000, 500):
+            self.move(ms, self.lobby, True)
+        self.open = False
+        self.move(6000, self.lobby, True)
+        self.assertEqual(self.s['queue'], 6)
+        self.open = True
+        self.move(7000, self.stairs, True)
+        self.assertEqual(self.s['queue'], 0)
+        self.assertEqual(self.move(8000, self.lobby, True), [5]*4)
+
+    def test_native_create_failure_is_not_a_visibility_retry(self):
+        def failed(pos, rush):
+            self.s['createFailed'] = True
+            return False
+        self.calls['SpawnOne'] = failed
+        self.calls['Offer'](1, 2, False)
+        self.invoke('Send')
+        self.assertEqual(self.s['queue'], 0)
+        self.assertEqual(self.s['left'], 0)
 
     def test_roof_cadence_ends_after_four_reinforcement_windows(self):
         for window, count in enumerate((4, 3, 3, 3, 3, 0)):

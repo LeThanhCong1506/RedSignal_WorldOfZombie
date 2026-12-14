@@ -22,9 +22,11 @@ SAMPLES = {
     'avenue-exit': (4, (-50.1,.18,-19,0,1)),
     'motor': (5, (-4.55,.2,26.83,0,1)),
     'reserve': (6, (-4.55,.2,26.83,0,1)),
+    'lobby-door': (6, (2.5,.2,26.,0,1)),
     'roof': (7, (6.25,8.2,27.85,-1,0)),
     'roof-pad': (7, (-10.3,8.354,31.6,0,1)),
     'escape': (8, (-17,.179,47.2,1,0)),
+    'park-entry': (8, (-20.4,.179,46.85,0,1)),
     'park': (9, (-7,.15,62.45,1,0)),
     'court': (10, (14,.20,77.4,1,1)),
     'D': (11, (25.3,.26,99.7,0,1)),
@@ -71,10 +73,8 @@ def screened(boxes, view, position):
         return True
     for high in (1.72,.75):
         ray=nav.ray([x,y+1.55,z],pos+[0,high,0],boxes,[])
-        if not ray['blockers']:
-            return False
-        first=ray['blockers'][0]
-        if not .85 <= first['t']*ray['distance_m'] <= ray['distance_m']-.55:
+        length=ray['distance_m']
+        if not any(.85 <= hit['t']*length <= length-.55 for hit in ray['blockers']):
             return False
     return True
 
